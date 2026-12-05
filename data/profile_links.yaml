@@ -1,53 +1,62 @@
-# Sidebar "About" buttons from the WordPress site, in original order.
-- title: VCDX-VCF Architect
-  image: /img/about/vcdx-vcf-architect.png
-  url: https://www.credly.com/badges/15b28936-1e26-49ed-8620-a19c5862ddd5
-  external: true
-- title: Original VCDX⁴
-  image: /img/about/original-vcdx.png
-  url: https://www.credly.com/badges/fb37cd1f-afc3-4ef5-9d38-43c8d8880092
-  external: true
-- title: NPX
-  image: /img/about/npx.jpg
-  url: https://www.nutanix.com/support-services/npx-certification/
-  external: true
-- title: Master EA
-  image: /img/about/master-ea.png
-  url: https://www.credly.com/badges/eaf8332e-0b7e-4916-9a94-8e5a17e719b0
-  external: true
-- title: Top 10 vBlog 2018
-  image: /img/about/top-vblog-2018.jpg
-  url: https://web.archive.org/web/20190330071107/http://vsphere-land.com/news/top-vblog-2018-top-25-category-results.html
-  external: true
-- title: Broadcom Transcript
-  image: /img/about/broadcom.png
-  url: https://www.certmetrics.com/vmware/public/transcript.aspx?transcript=33L6R3W2CF442P5V
-  external: true
-- title: Microsoft Transcript
-  image: /img/about/microsoft.png
-  url: https://learn.microsoft.com/en-us/users/vcdx133/transcript/v2y1yazkx6g9mo3
-  external: true
-- title: Credly Badges
-  image: /img/about/credly-badges.png
-  url: https://www.credly.com/users/rene-van-den-bedem/badges?sort=-state_updated_at&page=1
-  external: true
-- title: vExpert
-  image: /img/about/vexpert.png
-  url: https://vexpert.vmware.com/directory/1531
-  external: true
-- title: NTC
-  image: /img/about/ntc.png
-  url: https://next.nutanix.com/community-blog-154/introducing-the-nutanix-technology-champions-for-2026-45110
-  external: true
-- title: LinkedIn
-  image: /img/about/linkedin.png
+# Home-page profile icon row. Social first, then certifications, then RSS and Events.
+# LinkedIn is listed once; GitHub and X are kept from the original profile row.
+- icon: linkedin
+  title: LinkedIn
   url: https://www.linkedin.com/in/vcdx133/
   external: true
-- title: RSS
-  image: /img/about/rss.jpg
+- icon: github
+  title: GitHub
+  url: https://github.com/vcdx133
+  external: true
+- icon: x-twitter
+  title: X
+  url: https://x.com/vcdx133
+  external: true
+- icon: vcdx-vcf
+  title: VCDX-VCF Architect (Credly)
+  url: https://www.credly.com/badges/15b28936-1e26-49ed-8620-a19c5862ddd5
+  external: true
+- icon: vcdx4
+  title: Original VCDX⁴ (Credly)
+  url: https://www.credly.com/badges/fb37cd1f-afc3-4ef5-9d38-43c8d8880092
+  external: true
+- icon: nutanix
+  title: NPX (Nutanix)
+  url: https://www.nutanix.com/support-services/npx-certification/
+  external: true
+- icon: graduation-cap
+  title: Master EA (Credly)
+  url: https://www.credly.com/badges/eaf8332e-0b7e-4916-9a94-8e5a17e719b0
+  external: true
+- icon: trophy
+  title: Top 10 vBlog 2018
+  url: https://web.archive.org/web/20190330071107/http://vsphere-land.com/news/top-vblog-2018-top-25-category-results.html
+  external: true
+- icon: broadcom
+  title: Broadcom Transcript
+  url: https://www.certmetrics.com/vmware/public/transcript.aspx?transcript=33L6R3W2CF442P5V
+  external: true
+- icon: microsoft
+  title: Microsoft Transcript
+  url: https://learn.microsoft.com/en-us/users/vcdx133/transcript/v2y1yazkx6g9mo3
+  external: true
+- icon: credly
+  title: Credly Badges
+  url: https://www.credly.com/users/rene-van-den-bedem/badges?sort=-state_updated_at&page=1
+  external: true
+- icon: vmware
+  title: vExpert
+  url: https://vexpert.vmware.com/directory/1531
+  external: true
+- icon: nutanix
+  title: NTC (Nutanix)
+  url: https://next.nutanix.com/community-blog-154/introducing-the-nutanix-technology-champions-for-2026-45110
+  external: true
+- icon: rss
+  title: RSS
   url: /index.xml
   external: false
-- title: Events
-  image: /img/about/events.jpg
+- icon: calendar
+  title: Events
   url: /events/
   external: false
