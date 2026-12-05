@@ -1,0 +1,14 @@
+{{ with hugo.Data.about_buttons }}
+<section class="about-buttons w-full max-w-prose mx-auto mt-8 mb-2" aria-labelledby="about-buttons-heading">
+  <h2 id="about-buttons-heading" class="text-2xl font-extrabold text-neutral-900 dark:text-neutral">About</h2>
+  <ul class="about-buttons-grid">
+    {{ range . }}
+    <li>
+      <a href="{{ .url }}" title="{{ .title }}"{{ if .external }} target="_blank" rel="noopener noreferrer"{{ end }}>
+        <img src="{{ .image }}" alt="{{ .title }}" height="35" loading="lazy">
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+</section>
+{{ end }}
