@@ -6,6 +6,8 @@ slug: "ai-daily-report-dec-5-2026"
 url: "/2026/12/05/ai-daily-report-dec-5-2026/"
 description: "Covers news since the Dec 4 report."
 summary: "Covers news since the Dec 4 report."
+categories:
+  - "AI/SI"
 tags:
   - "AI"
 showComments: false
