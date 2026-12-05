@@ -1,0 +1,27 @@
+---
+title: "VCDX – Ask, Listen, React"
+date: "2015-01-23T15:12:58+03:00"
+lastmod: "2017-09-08T10:59:10-04:00"
+slug: "vcdx-ask-listen-react"
+url: "/2015/01/23/vcdx-ask-listen-react/"
+description: "I was on a group VCDX conference call with Chris Colotti, Matt Vandenbeld, Alexander Thoma, Karl Childs and a few other VCDX’s, where the discussion focused on the upcoming PEX VCDX Workshop (formerly known as the bootcamps). One of the key messages from Chris, Matt and Alex that is going to be deli"
+categories:
+  - "VCDX"
+tags:
+  - "Design Scenario"
+  - "Troubleshooting Scenario"
+  - "VCDX"
+  - "VCDX Defence"
+wp_id: 3359
+showComments: false
+---
+
+[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I was on a group VCDX conference call with [Chris Colotti](http://twitter.com/ccolotti), [Matt Vandenbeld](http://twitter.com/vcloudmatt), [Alexander Thoma](http://twitter.com/vcdx026), [Karl Childs](http://twitter.com/karlchilds) and a few other VCDX’s, where the discussion focused on the upcoming PEX VCDX Workshop (formerly known as the bootcamps).  One of the key messages from Chris, Matt and Alex that is going to be delivered to VCDX candidates: **“During the Design and Troubleshooting scenarios, be careful about what questions you ask and make sure you listen to the Panelist’s answer and react to it.” – Matt Vandenbeld**
+
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+
+A trend has evolved where candidates are simply asking a lot of questions, shotgun style, and then moving on without reacting to the responses.  If you ask general questions, you will get general answers.  You are there to demonstrate your expertise, not ask as many possible questions in the given time.  So make sure you know your stuff, be prepared and demonstrate your skills.
+
+If you are attending PEX and you are thinking about going for your VCDX, then I highly suggest going to the workshop on Sunday.
+
+As part of my [VCDX Prep series](/2014/04/24/vcdx-recipe-for-success/), I published some general strategies to help you prepare for the [Design](/2014/06/16/vcdx-design-scenario-strategy/) and [Troubleshooting scenarios](/2014/06/20/vcdx-troubleshooting-scenario-strategy/).

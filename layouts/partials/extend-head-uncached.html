@@ -1,0 +1,11 @@
+{{- if .IsHome -}}
+<script>
+(function () {
+  var q = new URLSearchParams(window.location.search);
+  var id = q.get("p") || q.get("page_id");
+  if (!id) return;
+  var map = {{ hugo.Data.wp_ids | jsonify | safeJS }};
+  if (map[id]) window.location.replace(map[id]);
+})();
+</script>
+{{- end -}}

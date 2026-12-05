@@ -1,0 +1,51 @@
+[
+ {
+  "id": 10647,
+  "parent": 0,
+  "author": "ravish chugh",
+  "date": "2015-04-17T22:38:30+03:00",
+  "content": "<p>hi..</p>\n<p>I installed Vsphere 6.0 on a VM workstation 11 and on booting it gave me an IP address (static) &#8211; 192.168.254.XX and i used the same address to log into the Vsphere Client.<br />\nIn Vsphere Client, I created 01 VM. My ESXI machine in workstation is connected to physical NIC (Bridges connection) and is supposedly getting internet access.<br />\nHow will the internet connection be routed to Vsphere VMs via ESXI system on VM Workstation. As per my understanding, the Vsphere client where my VMs are installed, is interfaced to ESXI system. So, do i need to NAT my NIC to the ESXI IP address or to my ISP address (DHCP)??</p>\n<p> i want to give internet access to my VMs in Vsphere client How should i go about it? My internet connection is a DHCP based system.</p>\n<p>Also, how to go about configuring DD-WRT to distribute internet to various VMs??</p>\n<p>Regards<br />\nRavs</p>\n"
+ },
+ {
+  "id": 10651,
+  "parent": 10647,
+  "author": "vcdx133",
+  "date": "2015-04-18T08:18:24+03:00",
+  "content": "<p>Hello Ravish,</p>\n<p>First, the methodology you should use to troubleshoot Internet connectivity is here: <a href=\"http://vcdx133.com/2014/07/25/tech101-home-internet-troubleshooting/\" rel=\"ugc\">http://vcdx133.com/2014/07/25/tech101-home-internet-troubleshooting/</a> (follow this procedure from your PC &#8211; where Workstation is running, ESXi host and VM Guest OS &#8211; Note: this is written for Win7 and OS X, however the ping and nslookup commands work with ESXi CLI).</p>\n<p>Second, if you configure Bridged (L2) or NAT (L3) for the nested ESXi Host within the Workstation VM Hardware Network settings, it will connect to the Internet (assuming your Workstation PC has Internet access).  The only mode that will not connect to the Internet is Host-only.</p>\n<p>Third, if your nested ESXi host has connectivity to the Internet, then any VMs you run on the nested ESXi host will also have Internet access.  Just make sure you correctly configure the VM IP Address, Subnet Mask, Gateway IP and DNS Servers (manually or via DHCP).  You do not need DD-WRT, which is Open-Source firmware for a WLAN Router (you already have a functioning Internet connection that is connected to your PC &#8211; running Workstation).</p>\n<p>Regards,<br />\nRene.</p>\n"
+ },
+ {
+  "id": 10652,
+  "parent": 0,
+  "author": "ravish chugh",
+  "date": "2015-04-18T09:56:39+03:00",
+  "content": "<p>Thanx Rene for a  quick reply.</p>\n<p>I am a little confused about the setup now. I have installed ESXi on VMware workstation(which is on Win 7 OS and has internet access) and then used Vsphere client to log into it and create another VM in Vsphere client&#8230;.How will the traffic flow now&#8211;Physical NIC to VMworkstation(ESXI) to VSphere Client(VM)?</p>\n<p>If this is the case, then i have to NAT on VM too to connect to ESXI and then Bridge on ESXI to access physical NIC??</p>\n"
+ },
+ {
+  "id": 10653,
+  "parent": 0,
+  "author": "ravish chugh",
+  "date": "2015-04-18T10:21:53+03:00",
+  "content": "<p>I have a diagram of my understanding&#8230;how can i show it to u?</p>\n"
+ },
+ {
+  "id": 10654,
+  "parent": 10652,
+  "author": "vcdx133",
+  "date": "2015-04-18T11:53:53+03:00",
+  "content": "<p>Short answer to your question: Virtual Switches</p>\n<p>Long answer: Internet Router &#8211; Physical Cable or WLAN &#8211; pNIC &#8211; PC H/W &#8211; Win7 OS &#8211; VMware Workstation Type-2 Hypervisor &#8211; vSwitch (NAT or Bridged mode) &#8211; nested ESXi Type-1 Hypervisor (VM) &#8211; vSwitch0 &#8211; double nested VM with Guest OS</p>\n<p>One clarification: VMware Workstation is NOT ESXi.  Are you trying to nest ESXi on Workstation?  Or just run a VM (Win7 Guest OS or RHELS Guest OS) on Workstation?</p>\n<p>You can click on the &#8220;@&#8221; icon of the &#8220;About&#8221; section of my Homepage to email me.</p>\n"
+ },
+ {
+  "id": 10794,
+  "parent": 0,
+  "author": "kj",
+  "date": "2015-04-27T05:52:44+03:00",
+  "content": "<p>Thanks Rene for the write up.</p>\n<p>Hi Ravish, bumped into this thread while researching the esxi6. I did something long time ago I think it might help your scenario. The &#8216;environment&#8217; has connectivity to the internet. Look at the diagram.<br />\n<a href=\"http://soa-playground.blogspot.com.au/2011/02/virtual-lab-on-esxi.html\" rel=\"nofollow ugc\">http://soa-playground.blogspot.com.au/2011/02/virtual-lab-on-esxi.html</a></p>\n"
+ },
+ {
+  "id": 18601,
+  "parent": 0,
+  "author": "Mary",
+  "date": "2017-12-08T09:50:57-05:00",
+  "content": "<p>Thank you, this is great!</p>\n"
+ }
+]

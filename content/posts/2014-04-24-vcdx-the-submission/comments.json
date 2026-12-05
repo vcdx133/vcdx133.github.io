@@ -1,0 +1,37 @@
+[
+ {
+  "id": 8983,
+  "parent": 0,
+  "author": "matejajovanovic",
+  "date": "2015-02-05T14:37:24+03:00",
+  "content": "<p>Nice guide. I´m still a bit confused regarding the Study Groups&#8230; do I actually need to form one, or is there an official group for us who have completed VCIX-NV and are going towards VCDX-NV? Thanks 🙂</p>\n"
+ },
+ {
+  "id": 8984,
+  "parent": 8983,
+  "author": "vcdx133",
+  "date": "2015-02-05T14:45:38+03:00",
+  "content": "<p>There is no official group.  For EMEA, Gregg Robertson (<a href=\"http://thesaffageek.co.uk\" rel=\"nofollow ugc\">http://thesaffageek.co.uk</a>, VCDX Candidate &amp; EMEA vBrownbag Volunteer) is currently the unofficial organiser; reach out to him on Twitter to connect (@GreggRobertson).  I have no idea how many current VCDX-NV candidates there are, but I would hope there is at least one you could form a group with.  Cheers, Rene.</p>\n"
+ },
+ {
+  "id": 8985,
+  "parent": 8984,
+  "author": "matejajovanovic",
+  "date": "2015-02-05T14:57:07+03:00",
+  "content": "<p>Great, thanks a lot Rene!!! I´ll contact him right now&#8230; Cheers</p>\n"
+ },
+ {
+  "id": 18928,
+  "parent": 0,
+  "author": "Animesh Dixit (@animesh41)",
+  "date": "2018-02-03T11:52:23-05:00",
+  "content": "<p>Great explanation, however is it necessary to have so many different documents, or the architecture design document can contain up to Refereces from the top of the list, and the rest of the documents such as implemenation plan, config guide, etc can be separate documents</p>\n"
+ },
+ {
+  "id": 18943,
+  "parent": 18928,
+  "author": "vcdx133",
+  "date": "2018-02-04T11:15:13-05:00",
+  "content": "<p>You can do either, have one super document or break them up into separate documents, it is up to your personal preference. Thanks for taking the time to read the post.</p>\n"
+ }
+]

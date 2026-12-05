@@ -1,0 +1,30 @@
+[
+ {
+  "id": 22,
+  "parent": 0,
+  "author": "Rachit Srivastava",
+  "date": "2014-05-06T12:28:44+03:00",
+  "content": "<p>Hi Rene,<br />\nThanks for this nice initiative for consolidating and sharing this valuable information. </p>\n<p>I found this Duncan Epping&#8217; s post which can serve as a supplement to what you have mentioned here.</p>\n<p>Link to post.</p>\n<blockquote class=\"wp-embedded-content\" data-secret=\"TiLQtR3oK5\"><p><a href=\"https://www.yellow-bricks.com/2011/08/05/sdrs-and-auto-tiering-solutions-the-injector/\">SDRS and Auto-Tiering solutions &#8211; The&nbsp;Injector</a></p></blockquote>\n<p><iframe class=\"wp-embedded-content\" sandbox=\"allow-scripts\" security=\"restricted\" style=\"position: absolute; visibility: hidden;\" title=\"&#8220;SDRS and Auto-Tiering solutions &#8211; The&nbsp;Injector&#8221; &#8212; Yellow Bricks\" src=\"https://www.yellow-bricks.com/2011/08/05/sdrs-and-auto-tiering-solutions-the-injector/embed/#?secret=BRggLFr6F5#?secret=TiLQtR3oK5\" data-secret=\"TiLQtR3oK5\" width=\"500\" height=\"282\" frameborder=\"0\" marginwidth=\"0\" marginheight=\"0\" scrolling=\"no\"></iframe> </p>\n<p>Thanks,<br />\nRachit.</p>\n"
+ },
+ {
+  "id": 23,
+  "parent": 0,
+  "author": "Rachit Srivastava",
+  "date": "2014-05-06T14:23:44+03:00",
+  "content": "<p>Hi Rene,</p>\n<p>I have a question about the abstract below:</p>\n<p>&#8220;Automatic Threshold detection should never be used with FAST-VP, this is because the SIOC Injection mechanism will measure a lower latency than is actually true due to the promotion of hot blocks of storage; SIOC will then throttle I/O prematurely across the entire datastore (all connected hosts) when congestion is not actually occurring.&#8221;</p>\n<p>When the measured latency is lower than actual, why would SIOC throttle I/O ?<br />\nI think SIOC throttles I/O only when congestion is detected and in this case it would be further delayed as detected latency is lower than actual due to promotion of hot blocks.</p>\n<p>Can you also please explain how does the promotion of hot blocks work ? </p>\n<p>Thanks in anticipation,</p>\n<p>Rachit.</p>\n"
+ },
+ {
+  "id": 24,
+  "parent": 23,
+  "author": "vcdx133",
+  "date": "2014-05-06T21:13:07+03:00",
+  "content": "<p>Hello Rachit,<br />\nThe measured latency of I/O to the Datastore is compared to the calculated congestion threshold (this is the congestion detection mechanism) with SIOC Automatic Threshold detection configured.  If the storage used by the Injection Mechanism was promoted to SSD, then SIOC will kick-in sooner than it should because the indicator for congestion of SSD (approx. 15ms) is much lower than the congestion indicator for 15K FC/SAS (approx. 30ms) or SATA/NL-SAS (approx. 50ms).  Therefore, if I have a Datastore with 5% SSD, 10% SAS and 85% NL-SAS, and the calculated congestion threshold was 15ms (Injection Mechanism was on SSD), then SIOC will kick-in at 15ms when I still have 15-35ms of headroom for 95% of the other tiers of storage.  This is a &#8220;false-positive&#8221; that you want to avoid, so a manual congestion threshold should be selected instead.<br />\nAuto-Tiering, known in the EMC world as FAST (&#8220;Fully Automated Storage Tiering&#8221;), allows you to take a large amount of cheap storage (SATA/NL-SAS) and mix it with a percentage of faster storage types (15K FC/SAS and SSD).  The storage array controllers then detect &#8220;hot spots&#8221; of high I/O and promote these blocks or sub-blocks to a faster storage tier automatically.  Assuming that your workloads have been analysed correctly and that the tiers of storage have been selected accordingly, this then allows you to build a cost-effective storage solution that has the optimum blend of speed (SSD/15K FC/SAS) and capacity (SATA/NL-SAS) for the cheapest price.  Without Auto-Tiering, you would have to purchase larger amounts of fast storage (SSD or 15K FC/SAS) and dedicate an entire LUN or Meta-LUN to a workload that may only use 10% of that tier of performance; the remaining 90% would be wasted.<br />\nHope this clarifies things.<br />\nRegards,<br />\nRene Van Den Bedem</p>\n"
+ },
+ {
+  "id": 25,
+  "parent": 0,
+  "author": "Rachit Srivastava",
+  "date": "2014-05-07T06:26:25+03:00",
+  "content": "<p>Thanks Rene ! Its crystal clear now..</p>\n<p>Read your response and in the mean while revisited an article from Frank Denneman on SIOC and Pluralsight blog on SIOC. Also read EMC whitepaper on FAST.</p>\n<p>Now can relate to all this much better and I can have a good sleep 😉<br />\nHope to read some more excellent post you VCDX folks.</p>\n<p>Keep rocking.</p>\n<p>Cheers,<br />\nRachit.</p>\n"
+ }
+]

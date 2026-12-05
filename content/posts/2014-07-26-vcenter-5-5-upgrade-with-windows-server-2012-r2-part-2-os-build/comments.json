@@ -1,0 +1,23 @@
+[
+ {
+  "id": 10413,
+  "parent": 0,
+  "author": "Vmware_vs",
+  "date": "2015-03-28T18:59:36+03:00",
+  "content": "<p>We will migrate everything from VC 5.5 U2 (running over win2k8r2) to VC 6.0 (would run over w2k12r2). The inventory snapshot fling is not supported for the same. What is the best way to migrate permissions, alarms, all datacenter objects including all rules set under cluster, inherited permissions etc. over to the new built vsphere VC 6.0 running on 2012r2 VM?</p>\n<p>Any help will be highly appreciated.</p>\n"
+ },
+ {
+  "id": 13447,
+  "parent": 0,
+  "author": "Gmiga",
+  "date": "2015-10-26T16:39:46+03:00",
+  "content": "<p>Thanks a lot for your documentation , I am currently in a similar situation . I also have to relocate Vcenter 5.1 to a new Vcenter 5.5 server.  I am bit confused based on your explanations about the database . You have mentionned a database backup but I don&#8217;t see the steps for a database restore in your tutorials.  I only see the 64 bits DSN steps.  You are also backing up and restoring the Vcenter MSSQL database, am I right ? .</p>\n"
+ },
+ {
+  "id": 13458,
+  "parent": 13447,
+  "author": "vcdx133",
+  "date": "2015-10-27T09:33:04+03:00",
+  "content": "<p>Thank you for reading.  This series assumes that the database server remains intact and separate during the vCenter Server upgrade/re-install.</p>\n"
+ }
+]

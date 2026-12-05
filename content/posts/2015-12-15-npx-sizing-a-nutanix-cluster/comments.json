@@ -1,0 +1,16 @@
+[
+ {
+  "id": 14277,
+  "parent": 0,
+  "author": "Tony Tsioulis (@tsioulis)",
+  "date": "2015-12-30T10:37:18+03:00",
+  "content": "<p>Great post! Where can I read more about &#8220;Intermix rules&#8221; ? :=)</p>\n"
+ },
+ {
+  "id": 14278,
+  "parent": 14277,
+  "author": "vcdx133",
+  "date": "2015-12-30T11:05:42+03:00",
+  "content": "<p>Compatibility Matrix &#8211; Intermixing rules filter at <a href=\"https://portal.nutanix.com/#/page/compatibilitymatrix\" rel=\"nofollow ugc\">https://portal.nutanix.com/#/page/compatibilitymatrix</a></p>\n"
+ }
+]

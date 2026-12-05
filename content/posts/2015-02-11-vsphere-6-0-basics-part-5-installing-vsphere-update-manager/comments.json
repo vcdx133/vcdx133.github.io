@@ -1,0 +1,16 @@
+[
+ {
+  "id": 10405,
+  "parent": 0,
+  "author": "Brent",
+  "date": "2015-03-28T02:07:12+03:00",
+  "content": "<p>Great walkthrough.  Have you been able to get VUM to show up in the web client?  It shows up for me in the thick client, but even though it claims the plug-in was successfully added I don&#8217;t get it in the web client.</p>\n"
+ },
+ {
+  "id": 11019,
+  "parent": 0,
+  "author": "martijnatlico",
+  "date": "2015-05-12T20:15:08+03:00",
+  "content": "<p>Somehow I did not get a &#8216;Client&#8217; option in the Autorun window, so I installed it using the VMware-UMClient.exe binary from the updateManager folder on the CD.</p>\n"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": 11629,
+  "parent": 0,
+  "author": "Vaseem Mohammed",
+  "date": "2015-06-21T22:06:54+03:00",
+  "content": "<p>Great learning from this series, Thank you Rene.</p>\n"
+ },
+ {
+  "id": 76257,
+  "parent": 0,
+  "author": "d5levelfc",
+  "date": "2021-01-22T21:40:29-05:00",
+  "content": "<p>Hi Rene,</p>\n<p>I am new to Nutanix, as I see on photo from Kohler example 1. Why it has total 08 x 10Gbe cable and 04x IPMI cable?</p>\n"
+ },
+ {
+  "id": 76273,
+  "parent": 76257,
+  "author": "vcdx133",
+  "date": "2021-01-23T18:34:44-05:00",
+  "content": "<p>Because it is a four node chassis.</p>\n"
+ }
+]

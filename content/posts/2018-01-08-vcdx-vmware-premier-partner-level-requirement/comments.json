@@ -1,0 +1,58 @@
+[
+ {
+  "id": 18778,
+  "parent": 0,
+  "author": "Dominik",
+  "date": "2018-01-08T09:30:09-05:00",
+  "content": "<p>Thanks a lot for speaking out loud in that regard, if a triple VCDX needs to voice this as the current state of affairs it should put VMware to shame.<br />\nThe way I see it, the current VMware programs are sales driven (from a VMware perspective) and do not reflect any technical knowledge &#8211; so they do not offer the customer any value.</p>\n<p>I am looking at the VCDX as a goal (and have been visiting your site quite often for this topic over the last months), but as you stated &#8211; it is hard to make a valid point for it.<br />\nSure, I am learning a lot in the process, I have met great people (it is a great community) and overall I enjoy it &#8211; but at the cost of nearly 4000 € this is a luxury I am barely able to afford/justify when I cannot expect anything in return. A year ago I was a bit more optimistic as I expect some changes coming with the price increase (e.g. the money would be used to advertise the program, etc.) but nothing has happened that would justify any price increase as far as I can see.<br />\nRecently I have heard a guy voice the opinion that he would be better off with an entry AWS certification for any kind of job offer &#8211; and I wouldn&#8217;t say he is lying. Certifications live from their reputation.</p>\n<p>So far I found next to zero acknowledgement for the &#8220;advanced&#8221; certifications from VMware (starting at VCAP) in the world of customers, recruiters and vendors and I do not see a tendency that things change.</p>\n<p>Sorry for the rant and thanks again for the great post.</p>\n"
+ },
+ {
+  "id": 18780,
+  "parent": 18778,
+  "author": "vcdx133",
+  "date": "2018-01-08T10:20:22-05:00",
+  "content": "<p>Hello Dominik, Thanks for taking the time to read and comment, you make some great points. And yes, even the VCAP/VCIX tracks are fairly undervalued; aside from VCP, you never see VCAP/VCIX or VCDX highlighted in the certification magazines as having value &#8211; so why would you invest your hard earned cash in achieving them? Cheers, René.</p>\n"
+ },
+ {
+  "id": 18783,
+  "parent": 18780,
+  "author": "Dominik",
+  "date": "2018-01-08T15:48:41-05:00",
+  "content": "<p>Indeed a good question. I have already doubts about it, perhaps we reached peak-VMware-certs?<br />\nLast year a discussion came up on twitter around which certs we are planning to achieve in the next time. As I am currently in a project where I am knee deep in NSX-v I voiced that I might take a shot at the VCAP/VCIX-NV.</p>\n<p>However, during the booking process the final price of around 500 Euro came up. Hefty price tag and so I postponed. If I wouldn&#8217;t care about the challenge and look at it from a ROI side: For this kind of money I can easily get an acloud.guru subscription plus one or two AWS certs. Or take another VCP exam &#8211; at least people know about it.<br />\nDoes it compare in tech or difficulty? Hell, no! But certs are for business/HR people and not for tech guys. </p>\n<p>&#8212;<br />\nOn a personal note:<br />\nFor the VCDX I feel I have gone too far to stop now (under the assumption that I can manage to submit in the next round). It is no longer about me and my goals but about the people who offered advice and stood by my side as mentor. Stopping now would mean I did not only throw away my progress but they donated their time for nothing and I am not letting them down like this. One point I cannot stress enough is: VMware &#8220;offloaded&#8221; the mentoring to the community. Only because of the helpful people who filled the gap I was able to make any kind of progress (e.g. your blog series or Greggs slack channel and mocks in the UK,  &#8230;). I am not sure if this is valued enough.</p>\n<p>I could write on but let&#8217;s stop here.</p>\n"
+ },
+ {
+  "id": 18784,
+  "parent": 0,
+  "author": "valdecircarvalho",
+  "date": "2018-01-08T20:48:11-05:00",
+  "content": "<p>Hi René! From a guy who does not have any VMware certification, I think you are absolutely right in your points. If anyone ask me which certification to choose, I would advise to get only the entry level ones &#8211; CCNA/MCSA/VCP and AWS Certified Solutions Architect – Associate. If you are not at a Premium partner, there is no point- besides personal achievements &#8211; to spend time and money to become CCIE/VCDX/etc because 90% of the companies out there does not have the need to such a skilled and costly professionals to spend the day closing tickets. </p>\n<p>Here in Brazil, for the last 2 years there is a BOOM of &#8220;Companies&#8221; advertising GET YOUR &#8211; PUT A BASIC CERTIFICATION NAME HERE &#8211; AND GET A JOB AND LOADS OF MONEY and people that are getting to the IT industry are believing and spending they money and get frustrated because there is no magic. </p>\n<p>Certifications are good, but they must have a higher entry barrier, not just the formula: Pay the course, read this books and take the test. Even for entry level ones, a amount of real world experience and dirt hands should be a prerequisite.</p>\n<p>I hope to do not sound disrespectful with my point of view. </p>\n<p>Cheers!</p>\n"
+ },
+ {
+  "id": 18786,
+  "parent": 18778,
+  "author": "Pierre-Yves",
+  "date": "2018-01-09T04:58:08-05:00",
+  "content": "<p>Hello, Once upon a time I had the dream of being a VCDX one day, so I got my vSphere VCAPs (Design and Admin). For a few year every time I was in a recruiting situation or talking with a recruiter I specifically asked it. Almost nobody knows what a VCAP is, certainly not the recruiting shops and their customers, even in the VMware ecosystem they are barely know outside of die-hard vSphere geeks. So basically I stopped passing vSphere certifications, because they have basically no market value and are a huge investment of money and time with no career benefit. So sending 600 hours+ of my time and 4000$ and travel costs, is clearly an not interesting proposition&#8230; So I guess you are right to worry about the future of VCDX&#8230;.</p>\n"
+ },
+ {
+  "id": 18793,
+  "parent": 0,
+  "author": "Mike Jones",
+  "date": "2018-01-09T15:45:40-05:00",
+  "content": "<p>At the current price tag, it would be silly to force Partners to have VCDX on staff.  The program would need to hold more defence session as well and it is quite evident this is not the case right now.  To increase the defence session you would need more VCDX in the pool to share the load.</p>\n<p>VCDX needs to be more affordable if it is going to see wider adoption.</p>\n"
+ },
+ {
+  "id": 20960,
+  "parent": 0,
+  "author": "niktips",
+  "date": "2018-06-29T03:27:34-04:00",
+  "content": "<p>Hi Rene, isn&#8217;t VCDX a requirement for SDDC partner solution competency?</p>\n<p>Regards,<br />\nNick</p>\n"
+ },
+ {
+  "id": 20966,
+  "parent": 20960,
+  "author": "vcdx133",
+  "date": "2018-06-29T09:43:42-04:00",
+  "content": "<p>Hey Nick, VCDX is recognized for the SDDC solution competency, but they also allow VCIX as well &#8211; which defeats the purpose of having VCDX on the list. Same goes for the Master Services competency, it is all based upon VCP, VCAP and customer references, VCDX is not listed at all. In my opinion, those 2 areas are the perfect place to make VCDX a mandatory requirement and provide a reason for VMware partners to have VCDX certified individuals on-staff. Then the VCDX program will actually grow. Cheers, René.</p>\n"
+ }
+]

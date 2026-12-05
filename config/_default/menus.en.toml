@@ -1,0 +1,31 @@
+[[main]]
+  name = "Posts"
+  pageRef = "posts"
+  weight = 10
+[[main]]
+  name = "Categories"
+  pageRef = "categories"
+  weight = 20
+[[main]]
+  name = "Tags"
+  pageRef = "tags"
+  weight = 30
+[[main]]
+  name = "Events"
+  url = "/events/"
+  weight = 40
+[[main]]
+  identifier = "search"
+  weight = 99
+  [main.params]
+    action = "search"
+    icon = "search"
+
+[[footer]]
+  name = "RSS"
+  url = "/feed/"
+  weight = 10
+[[footer]]
+  name = "Sitemap"
+  url = "/sitemap.xml"
+  weight = 20

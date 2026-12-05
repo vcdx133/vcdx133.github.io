@@ -1,0 +1,16 @@
+[
+ {
+  "id": 157,
+  "parent": 0,
+  "author": "vFK",
+  "date": "2014-06-30T13:02:25+03:00",
+  "content": "<p>can you provide possible answers? questions to ask, things to look out for and so on.  It would be nice to have answer we can validate our answers against.  RPO / RTO all the fun stuff&#8230;</p>\n"
+ },
+ {
+  "id": 170,
+  "parent": 157,
+  "author": "vcdx133",
+  "date": "2014-07-02T07:43:43+03:00",
+  "content": "<p>Hello vFK, The slides are deliberately vague to allow the Mock Panelist and the Candidate to improvise and innovate on the fly, this way you develop your troubleshooting skills and you can use the same slides repeatedly.  My Troubleshooting Strategy post gives you the methodology to get started.  The &#8220;VCDX Boot Camp&#8221; book has some scenarios with a post-mock break-down, which may be what you are looking for.</p>\n"
+ }
+]

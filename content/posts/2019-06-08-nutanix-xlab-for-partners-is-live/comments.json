@@ -1,0 +1,37 @@
+[
+ {
+  "id": 37972,
+  "parent": 0,
+  "author": "MxAdm!n",
+  "date": "2019-06-12T09:44:17-04:00",
+  "content": "<p>Good post on Nutanix XLAB.</p>\n"
+ },
+ {
+  "id": 39164,
+  "parent": 0,
+  "author": "MxAdm!n",
+  "date": "2019-06-23T20:52:48-04:00",
+  "content": "<p>Awesome updates about this latest add-on feature.<br />\nThanks.</p>\n"
+ },
+ {
+  "id": 50019,
+  "parent": 0,
+  "author": "Theo Steyn",
+  "date": "2019-11-08T08:13:41-05:00",
+  "content": "<p>We have 2x decommissioned NX-1365S which was upgraded with additional CPU&#8217;s and RAM, these units currently run starter. After setting the clusters to &#8220;software_only&#8221; I cannot see any products up for licensing after doing the cluster summary file upload or even when trying the dark site method.</p>\n<p>Has anyone come across an issue like this?</p>\n<p>ncli license update-license license-class=&#8221;software_only&#8221;; genesis restart</p>\n<p>The command above needs to be run on the NX kit to be able to do XLAB software only licensing.</p>\n"
+ },
+ {
+  "id": 50284,
+  "parent": 50019,
+  "author": "vcdx133",
+  "date": "2019-11-09T12:59:47-05:00",
+  "content": "<p>We have had similar problems.</p>\n"
+ },
+ {
+  "id": 50457,
+  "parent": 50284,
+  "author": "Theo Steyn",
+  "date": "2019-11-11T01:59:29-05:00",
+  "content": "<p>Thanks for the feedback Rene. I assume the issue was resolved seeing that you had similar problems. No one seems to have a solution at this point.</p>\n"
+ }
+]

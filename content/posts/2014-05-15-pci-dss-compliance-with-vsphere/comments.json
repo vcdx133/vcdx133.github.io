@@ -1,0 +1,44 @@
+[
+ {
+  "id": 52,
+  "parent": 0,
+  "author": "Simon Hamilton-Wilkes",
+  "date": "2014-05-16T00:11:22+03:00",
+  "content": "<p>Don&#8217;t forget PCI DSS is a minimum requirement &#8211; it&#8217;s always good to aim higher than the minimum.<br />\nI&#8217;d especially want vulnerability scans and associated patching very frequently &#8211; some of the nicer solutions integrate 3rd party scans with &#8216;virtual patching&#8217; of vulnerabilities on your Web Application Firewall &#8211; which enables you to protect from if not day 0 then at least day 1 or 2 vulnerabilities.  Certainly faster than perhaps waiting for a real patch to be released, then testing it, change control etc.</p>\n"
+ },
+ {
+  "id": 54,
+  "parent": 52,
+  "author": "vcdx133",
+  "date": "2014-05-16T14:44:38+03:00",
+  "content": "<p>Very true, thank you for the comment.</p>\n"
+ },
+ {
+  "id": 63,
+  "parent": 0,
+  "author": "Gareth Hogarth",
+  "date": "2014-05-23T22:09:26+03:00",
+  "content": "<p>Great post Rene, especially the mapping of design choices &#8211; very useful.<br />\nthanks</p>\n"
+ },
+ {
+  "id": 64,
+  "parent": 63,
+  "author": "vcdx133",
+  "date": "2014-05-23T22:20:37+03:00",
+  "content": "<p>Thank you for the feedback, Gareth.</p>\n"
+ },
+ {
+  "id": 8922,
+  "parent": 0,
+  "author": "kyle",
+  "date": "2015-02-03T18:59:29+03:00",
+  "content": "<p>I know this post is old, but I see that you&#8217;ve specified a dedicated management subnet, do you know if that needs to be split out into possibly two? One for PCI traffic and the other for non-PCI traffic? It seems odd to separate hosts physically, separate VLAN&#8217;s, etc, but then mix the management traffic, no?</p>\n"
+ },
+ {
+  "id": 8929,
+  "parent": 8922,
+  "author": "vcdx133",
+  "date": "2015-02-03T21:50:41+03:00",
+  "content": "<p>Hello Kyle, Assuming a single operations/administration entity has control of both PCI and Non-PCI assets, in conjunction with RBAC, ESXi Firewalls, ESXi lockdown, dedicated management subnet, etc. &#8211; a single management network for all ESXi hosts with a single vCenter is perfectly acceptable and will comply with the PCI DSS 2.0 standard.  If you want to increase operational complexity and solution cost, yes, you could have separate vCenters and management subnets for PCI and Non-PCI assets.  Cheers, Rene.</p>\n"
+ }
+]

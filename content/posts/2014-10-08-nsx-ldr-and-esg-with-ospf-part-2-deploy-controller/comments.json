@@ -1,0 +1,16 @@
+[
+ {
+  "id": 9591,
+  "parent": 0,
+  "author": "Hari",
+  "date": "2015-02-17T12:41:10+03:00",
+  "content": "<p>vNIC of NSX Controller is connected to which vDS Port Group type. Is it VMkernel Port Group or Virtual Machine Port Group.<br />\nHere you are connecting to vDS Management Port Group which i think is a VMkernel Port Group.</p>\n"
+ },
+ {
+  "id": 9593,
+  "parent": 9591,
+  "author": "vcdx133",
+  "date": "2015-02-17T13:49:17+03:00",
+  "content": "<p>Hello Hari,  The NSX Controllers are connected to a Virtual Machine Port Group that is also the same network for the vSphere Management VMkernels.  Cheers, Rene.</p>\n"
+ }
+]

@@ -1,0 +1,9 @@
+[
+ {
+  "id": 17730,
+  "parent": 0,
+  "author": "Grant Palmer",
+  "date": "2017-09-26T01:52:44-04:00",
+  "content": "<p>Hey there. Thank you for your post.</p>\n<p>FYI: I have seen this also with the 6.0 VCSA (various patch levels.) This appears to be a weird regression bug that VMware don&#8217;t seem to have closed.</p>\n"
+ }
+]

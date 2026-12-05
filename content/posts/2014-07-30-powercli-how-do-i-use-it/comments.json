@@ -1,0 +1,37 @@
+[
+ {
+  "id": 12607,
+  "parent": 0,
+  "author": "Javed",
+  "date": "2015-08-27T22:01:05+03:00",
+  "content": "<p>Connecting to VI Server<br />\nConnect-VIServer : The term &#8216;Connect-VIServer&#8217; is not recognized as the name of a cmdlet, function, script file, or operable program. Check the spelling of the name, or if a path was included, verify that the path is correct and try again.<br />\nAt D:\\vCenter_Check0.1\\Plugins\\00 Connection Plugin for vCenter.ps1:21 char:17<br />\n+ $VIConnection = Connect-VIServer $VIServer –user<br />\n+                 ~~~~~~~~~~~~~~~~<br />\n    + CategoryInfo          : ObjectNotFound: (Connect-VIServer:String) [], CommandNotFoundException     + FullyQualifiedErrorId : CommandNotFoundException<br />\nUnable to connect to vCenter, please ensure you have altered the vCenter server address correctly<br />\n to specify a username and password edit the connection string in the file D:\\vCenter_Check\\GlobalVariables.ps1</p>\n"
+ },
+ {
+  "id": 12608,
+  "parent": 0,
+  "author": "Javed",
+  "date": "2015-08-27T22:04:46+03:00",
+  "content": "<p>i am getting this message only windows 2012 R2 Only. Windows 2008 it works fine.</p>\n"
+ },
+ {
+  "id": 14763,
+  "parent": 0,
+  "author": "David Cartwright",
+  "date": "2016-03-16T18:02:35+03:00",
+  "content": "<p>Any idea why VMRC Plugin 5.1 is installed with PowerCLI 6.0 R3?</p>\n"
+ },
+ {
+  "id": 14767,
+  "parent": 14763,
+  "author": "vcdx133",
+  "date": "2016-03-17T12:02:53+03:00",
+  "content": "<p>It is so you can open VM Console windows via PowerCLI.</p>\n"
+ },
+ {
+  "id": 14768,
+  "parent": 14767,
+  "author": "David Cartwright",
+  "date": "2016-03-17T18:36:38+03:00",
+  "content": "<p>Indeed.  So I figured that part out, and I also figured out it&#8217;s because the cmdlet was introduced in 5.5.  For backwards compatibility with 5.1, it requires VMRC Plugin 5.1.  I also figured out that you can bypass the forced requirement of VMRC 5.1 with the following command.</p>\n<p>VMware-PowerCLI-version_number-build_number.exe /S /V&#8221;INSTALLLEVEL=1 REBOOT=ReallySuppress /qn&#8221;</p>\n<p>Thank you for the response.  Love your blog.</p>\n"
+ }
+]

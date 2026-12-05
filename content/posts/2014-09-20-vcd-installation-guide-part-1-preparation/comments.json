@@ -1,0 +1,9 @@
+[
+ {
+  "id": 933,
+  "parent": 0,
+  "author": "Jonathan Frappier",
+  "date": "2014-09-29T22:55:37+03:00",
+  "content": "<p>Looks like you can just yum install libXdmcp, assuming you have internet access.</p>\n"
+ }
+]

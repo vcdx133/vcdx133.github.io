@@ -1,0 +1,23 @@
+[
+ {
+  "id": 551,
+  "parent": 0,
+  "author": "Hari",
+  "date": "2014-09-02T06:16:44+03:00",
+  "content": "<p>I think its not a good idea to replace VCAPs. What they should do is let VCAP not be a Pre Req for VCIX  and VCDX. There are job works where VCAP is sufficient. Many people also would like to be certified at Professional level only. Also at the same time VCAPs can lay the ground work for Higher certification like VCIX/VCDX.<br />\nCisco Follows similar approach. They have CCNA/CCNP but they are not a Pre Req for CCIE. In fact you can be a CCIE without being a CCNA/CCNP.</p>\n"
+ },
+ {
+  "id": 565,
+  "parent": 0,
+  "author": "Jason Boche (@jasonboche)",
+  "date": "2014-09-02T16:51:28+03:00",
+  "content": "<p>As someone who invested a lot of time into several VCAPS and a VCDX, VMware replacing VCAP exams with VCIX as a &#8220;let&#8217;s see if this works&#8221; approach doesn&#8217;t instill a lot of confidence in me. Add to that what seems like all sorts of new tracks being defined. Is there customer/partner demand for this?  &#8220;Ready, fire, aim&#8221; comes to mind.</p>\n"
+ },
+ {
+  "id": 577,
+  "parent": 0,
+  "author": "Simon Hamilton-Wilkes",
+  "date": "2014-09-03T06:31:19+03:00",
+  "content": "<p>The tracks have to be updated to reflect the current product lines though &#8211; vCD &#8211; vCAC specifically, so I think the idea was to take a back to the drawing board approach and aim for a full suite of certs that makes sense, though it will take some time to get there.  I agree its a bit of a shame in terms of mindshare though, few employers have heard of VCAP or even VCDX and tinkering with the names doesn&#8217;t help.<br />\nI don&#8217;t see an issue with the lab being remote as long as bandwidth is there and the cloud providing it is not constrained &#8211; the CCIE labs haven&#8217;t been in the room where you take it for many years now with no ill effects.<br />\nRoll on the VCIX&#8230;</p>\n"
+ }
+]

@@ -1,0 +1,28 @@
+---
+title: "Top vBlog 2015 Voting Open"
+date: "2015-03-03T00:35:05+03:00"
+lastmod: "2015-04-02T17:41:19+03:00"
+slug: "top-vblog-2015-voting-open"
+url: "/2015/03/03/top-vblog-2015-voting-open/"
+description: "The Top vBlog 2015 Voting is now open until late March! Vote for your favourite blogs now. Sponsored by Infinio and run by Eric Siebert at vSphere-land.com. Some stats on VCDX133.COM:"
+categories:
+  - "VMware"
+tags:
+  - "vBlog 2015"
+wp_id: 4031
+showComments: false
+---
+
+[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) [The **Top vBlog 2015 Voting** is now open until late March!](http://www.surveygizmo.com/s3/2032977/TopvBlog2015)  Vote for your favourite blogs now.  Sponsored by [Infinio](http://infinio.com/) and run by [Eric Siebert at vSphere-land.com](http://vsphere-land.com/).
+
+Some stats on **VCDX133.COM**:
+
+- Started blogging in April 2014
+- *[Posted 154 articles in 11 months with 101K views](http://www.running-system.com/virtualization-blogs-2014-numbers/)*
+- Registered for **“Best New Blog”** and **“Best Independent Blog”** categories
+- Most popular posts:
+  1. [**NSX Link-O-Rama**](http://wp.me/p4znjP-FA)
+  2. *[Cisco UCS Config Guide Series (7 posts)](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)*
+  3. **[VCDX Prep Series (50+ posts)](http://wp.me/p4znjP-SO)**
+  4. *[EMC Symmetrix VMAX – Provisioning a LUN](/2014/09/09/emc-symmetrix-vmax-provisioning-a-lun/)*
+  5. **[IT Transformation Series (6 posts)](/2014/10/24/it-transformation-part-1-the-90-day-plan/)**

@@ -1,0 +1,30 @@
+[
+ {
+  "id": 8698,
+  "parent": 0,
+  "author": "Sendo Nene",
+  "date": "2015-01-28T22:21:12+03:00",
+  "content": "<p>How could a discussion of &#8220;availability&#8221; in the enterprise not include application-level high availability options like clustering?</p>\n"
+ },
+ {
+  "id": 8700,
+  "parent": 0,
+  "author": "Nikolay Nikolov (@niki_nikolov)",
+  "date": "2015-01-29T00:02:00+03:00",
+  "content": "<p>Very well explained! Thanks a lot for sharing!</p>\n"
+ },
+ {
+  "id": 8714,
+  "parent": 8698,
+  "author": "vcdx133",
+  "date": "2015-01-29T08:54:42+03:00",
+  "content": "<p>Hello Anonymous, This post covers the impact that Recoverability has upon Availability.  The High Availability mechanisms are touched upon in the &#8220;What are you protecting against?&#8221; section, but is not the focus of the article.  Thank you for taking the time to read and comment.  Cheers, Rene.</p>\n"
+ },
+ {
+  "id": 12813,
+  "parent": 0,
+  "author": "apollokre1d",
+  "date": "2015-09-13T19:33:04+03:00",
+  "content": "<p>Excellent post Rene thank you.</p>\n"
+ }
+]

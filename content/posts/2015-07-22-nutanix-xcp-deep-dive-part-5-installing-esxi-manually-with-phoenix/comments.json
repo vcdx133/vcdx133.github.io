@@ -1,0 +1,30 @@
+[
+ {
+  "id": 12452,
+  "parent": 0,
+  "author": "vds NatcoWeb.com",
+  "date": "2015-08-18T18:08:20+03:00",
+  "content": "<p>Thank you for the post about Nutanix XCP, you helped me a lot.</p>\n"
+ },
+ {
+  "id": 14873,
+  "parent": 0,
+  "author": "Patturaj B",
+  "date": "2016-04-01T15:59:00+03:00",
+  "content": "<p>Thank You for the post for Nutanix esxi installation</p>\n"
+ },
+ {
+  "id": 14955,
+  "parent": 0,
+  "author": "mchavez46",
+  "date": "2016-04-15T18:07:23+03:00",
+  "content": "<p>If all I need to do is change the ESXi Host names and Subnet Mask will it break the cluster?</p>\n"
+ },
+ {
+  "id": 14956,
+  "parent": 14955,
+  "author": "vcdx133",
+  "date": "2016-04-16T11:27:41+03:00",
+  "content": "<p>ESXi hostname, no, Subnet Mask, yes.  Contact Nutanix Support to take you through the process.</p>\n"
+ }
+]

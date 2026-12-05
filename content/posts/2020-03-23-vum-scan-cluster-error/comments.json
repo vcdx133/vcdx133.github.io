@@ -1,0 +1,9 @@
+[
+ {
+  "id": 97612,
+  "parent": 0,
+  "author": "Julian Milano",
+  "date": "2022-04-08T01:10:44-04:00",
+  "content": "<p>I had this issue after upgrading vCenter from 6.0 to 6.7 and was upgrading the hosts. The hosts upgraded OK, I just could not scan them to install updates.</p>\n<p>I found that since I was using Update Manager to update all hosts in the cluster in one hit (it actually upgrades one at a time, one-after-the-other), during this time, I could not install updates on the hosts which were <i>already</i> upgraded.</p>\n<p>Once the upgrade of all hosts was completed, I could then scan &amp; install updates on the hosts.</p>\n<p>&lt;&gt;</p>\n"
+ }
+]

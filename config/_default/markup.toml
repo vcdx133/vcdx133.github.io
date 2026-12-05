@@ -1,0 +1,13 @@
+[goldmark]
+  [goldmark.renderer]
+    unsafe = true
+  [goldmark.parser.attribute]
+    block = true
+
+[highlight]
+  noClasses = false
+  guessSyntax = false
+
+[tableOfContents]
+  startLevel = 2
+  endLevel = 4

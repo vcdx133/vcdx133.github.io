@@ -1,0 +1,23 @@
+{{- with .Resources.GetMatch "comments.json" -}}
+{{- $all := . | transform.Unmarshal -}}
+<section id="comments" class="archived-comments">
+  <h2 class="text-2xl font-bold">Archived comments ({{ len $all }})</h2>
+  <p class="text-sm text-neutral-500 dark:text-neutral-400">Comments are closed. These were imported from the original WordPress site.</p>
+  {{- template "wp-comment-thread" (dict "all" $all "parent" 0) -}}
+</section>
+{{- end -}}
+
+{{- define "wp-comment-thread" -}}
+{{- $kids := where .all "parent" .parent -}}
+{{- if $kids }}
+<ol class="wp-comments{{ if ne .parent 0 }} wp-replies{{ end }}">
+  {{- range $kids }}
+  <li class="wp-comment" id="comment-{{ .id }}">
+    <div class="wp-comment-meta"><strong>{{ .author }}</strong> · <time datetime="{{ .date }}">{{ (time .date).Format "January 2, 2006 at 3:04 PM" }}</time></div>
+    <div class="wp-comment-body prose dark:prose-invert">{{ .content | safeHTML }}</div>
+    {{- template "wp-comment-thread" (dict "all" $.all "parent" .id) -}}
+  </li>
+  {{- end }}
+</ol>
+{{- end -}}
+{{- end -}}

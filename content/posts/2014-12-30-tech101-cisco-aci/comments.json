@@ -1,0 +1,51 @@
+[
+ {
+  "id": 7304,
+  "parent": 0,
+  "author": "Simon Hamilton-Wilkes",
+  "date": "2014-12-30T19:55:38+03:00",
+  "content": "<p>What was the name of the course you attended, I take it it was the implementation one from Cisco themselves?  Would you recommend it?</p>\n"
+ },
+ {
+  "id": 7344,
+  "parent": 7304,
+  "author": "vcdx133",
+  "date": "2014-12-31T07:46:23+03:00",
+  "content": "<p>Hello Simon, This is a course that Cisco offers to their Partners and early adoption Customers: &#8220;Cisco ACI Field Engineering&#8221; course, 5 days, excellent hands on labs. Highly recommended for implementers and installers, not really tailored for architects who are interested in design nuances and caveats (as the title of the course suggests) &#8211; however the instructors are quite happy to chat about design when there is time.  Cheers, Rene.</p>\n"
+ },
+ {
+  "id": 7349,
+  "parent": 0,
+  "author": "Mohsin (@morakh)",
+  "date": "2014-12-31T11:00:01+03:00",
+  "content": "<p>Hi Rene, I have gone through several videos and content from Cisco, but the bottom lines in your post really give a brief. Really appreciate the heads up.</p>\n"
+ },
+ {
+  "id": 10815,
+  "parent": 0,
+  "author": "askbow",
+  "date": "2015-04-28T17:53:33+03:00",
+  "content": "<p>Thanks for a nice summary!<br />\nMy 5 cents:<br />\nThere is also a two-day Cisco ACI SE (sales engineer, apparently) course to pair the FE one. As far as I understand, the SE course content is a subset of FE&#8217;s content; so, if you attended ACI FE, there is no point in spending time on SE as well. And the lab part of the SE course is done on dcloud, with no real hardware.</p>\n"
+ },
+ {
+  "id": 11274,
+  "parent": 0,
+  "author": "aigiorgiAlberto",
+  "date": "2015-05-28T18:19:49+03:00",
+  "content": "<p>What happened with DFA (Dynamic Fabric Automation)? That was the previous solution offered by Cisco with Nexus 5000/7000, which seems to be abandoned.<br />\nWhat do you think about it?<br />\nI&#8217;m delivering the DCNX5K30 course and DFA is one of the chapters<br />\nI don&#8217;t know how to explain Cisco abandoning this technology.</p>\n"
+ },
+ {
+  "id": 11283,
+  "parent": 11274,
+  "author": "vcdx133",
+  "date": "2015-05-29T07:16:57+03:00",
+  "content": "<p>My guess would be that since Cisco developed ACI from the ground up with VXLAN, elements of DFA are probably present but the name has changed.  Pure speculation on my part.  I read the DFA data sheet and most of the functional elements are included in ACI.</p>\n"
+ },
+ {
+  "id": 11286,
+  "parent": 0,
+  "author": "aigiorgi",
+  "date": "2015-05-29T09:26:18+03:00",
+  "content": "<p>I agree with you!<br />\nBut the most important change is ACI is only supported with Nexus 9000<br />\nNexus 5000 and 7000 doesn&#8217;t support ACI<br />\nThanks</p>\n"
+ }
+]

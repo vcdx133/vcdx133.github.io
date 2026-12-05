@@ -1,0 +1,23 @@
+[
+ {
+  "id": 12367,
+  "parent": 0,
+  "author": "jbone",
+  "date": "2015-08-12T11:06:09+03:00",
+  "content": "<p>Great stuff ! Thanks much for taking the time to post this.</p>\n"
+ },
+ {
+  "id": 17242,
+  "parent": 0,
+  "author": "Vian",
+  "date": "2017-08-29T06:16:32-04:00",
+  "content": "<p>does this article still valid for today?</p>\n"
+ },
+ {
+  "id": 17243,
+  "parent": 17242,
+  "author": "vcdx133",
+  "date": "2017-08-29T09:13:06-04:00",
+  "content": "<p>Certainly is &#8211; you will have to read the release notes for 6.3.3 to address the new features that have appeared since this was written, eg. Cross-vCenter NSX.</p>\n"
+ }
+]

@@ -1,0 +1,23 @@
+[
+ {
+  "id": 92261,
+  "parent": 0,
+  "author": "Ralf",
+  "date": "2021-12-12T10:05:02-05:00",
+  "content": "<p>Is this exam &#8220;only“ based on multiple choice questions?</p>\n"
+ },
+ {
+  "id": 92264,
+  "parent": 92261,
+  "author": "vcdx133",
+  "date": "2021-12-12T12:45:10-05:00",
+  "content": "<p>Hello Ralf, The exam has single and multiple choice questions. Best of luck if you are going for it.</p>\n"
+ },
+ {
+  "id": 92265,
+  "parent": 92264,
+  "author": "Ralf",
+  "date": "2021-12-12T12:57:58-05:00",
+  "content": "<p>Good to hear that and thank you for your summary. This will be helpful while studying  !</p>\n"
+ }
+]

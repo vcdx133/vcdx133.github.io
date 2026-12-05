@@ -1,0 +1,23 @@
+locale = "en"
+label = "English"
+weight = 1
+title = "vcdx133.com"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "January 2, 2006"
+  logo = "img/logo.jpg"
+  description = "Complexity Simplified"
+
+[params.author]
+  name = "René van den Bedem"
+  image = "img/logo.jpg"
+  headline = "Complexity Simplified"
+  bio = "Architecture, design and certification notes. VCDX #133."
+  links = [
+    { linkedin = "https://www.linkedin.com/in/vcdx133/" },
+    { github = "https://github.com/vcdx133" },
+    { x-twitter = "https://x.com/vcdx133" },
+  ]

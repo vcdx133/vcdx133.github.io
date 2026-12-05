@@ -1,0 +1,16 @@
+[
+ {
+  "id": 18559,
+  "parent": 0,
+  "author": "Mick",
+  "date": "2017-11-29T06:56:27-05:00",
+  "content": "<p>Thanks for putting this together.    I&#8217;m still not clear on a couple of things though &#8211; we are currently with 6.0 U2 on Windows, with external PSC.    Is it possible to migrate onto 6.5 Appliance and keep the PSC external?     At which point, we would want to make the 6.5 appliance setup highly available using vCentre HA   (ie 2 PSC and 3 vCentre appliances, one being the witness) ?</p>\n"
+ },
+ {
+  "id": 18560,
+  "parent": 18559,
+  "author": "vcdx133",
+  "date": "2017-11-29T08:42:02-05:00",
+  "content": "<p>Is it possible to migrate onto 6.5 Appliance and keep the PSC external? &#8211; <strong>Yes, it is. My blog post shows the option of combined PSC/vCS in one vCSA.</strong><br />\nAt which point, we would want to make the 6.5 appliance setup highly available using vCentre HA? <strong>After you have migrated to vCSA 6.5, you would then configure vCenter HA from the vSphere Web Client.</strong></p>\n"
+ }
+]

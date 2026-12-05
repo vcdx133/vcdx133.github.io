@@ -1,0 +1,16 @@
+[
+ {
+  "id": 18773,
+  "parent": 0,
+  "author": "Vincent Han",
+  "date": "2018-01-06T01:06:38-05:00",
+  "content": "<p>Hi Rene,<br />\n1. May I know how you decide Availability, Performance and Recoverability as the Design Quality? </p>\n<p>2. Why do you leave out Manageability? 3 NSX Controllers consider more components to manage than 1 NSX Controller.</p>\n"
+ },
+ {
+  "id": 18774,
+  "parent": 18773,
+  "author": "vcdx133",
+  "date": "2018-01-06T09:11:55-05:00",
+  "content": "<p>Hello Vincent,</p>\n<p>Availability because you have more than one NSX controller, Performance because each NSX controller represents parallel processing and Recoverability because the NSX controllers can be restarted at a separate site using vSphere HA in a Metro Cluster (that was the configuration in the design this table was sampled from).</p>\n<p>Manageability is not listed because the NSX controller is considered to be part of the Control plan and NSX Manager is considered to be part of the Management Plane.</p>\n"
+ }
+]

@@ -1,0 +1,49 @@
+---
+title: "#VMworld 2015 US – Industry Direction"
+date: "2015-09-15T10:00:50+03:00"
+lastmod: "2017-09-07T08:34:05-04:00"
+slug: "vmworld-2015-us-industry-direction"
+url: "/2015/09/15/vmworld-2015-us-industry-direction/"
+description: "This was my third VMworld and I had a great time mixing and talking to people. My favourite areas were the Hang-Space and Solutions Exchange. The purpose of this post is to summarise my thoughts on where the industry is heading and how we as participants need to adapt."
+categories:
+  - "VMware Explore"
+tags:
+  - "VMworld 2015 US"
+wp_id: 5414
+showComments: false
+---
+
+[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This was my third VMworld and I had a great time mixing and talking to people.  My favourite areas were the Hang-Space and Solutions Exchange.  The purpose of this post is to summarise my thoughts on where the industry is heading and how we as participants need to adapt.
+
+VMworld merely confirmed what I have believed for quite some time now; that we, as Architects, Administrators and Operators, need to multi-skill and master multiple technology silos.  Here are some posts I wrote alluding to this last year:
+
+- [Rise of the Super Architect](http://wp.me/p4znjP-ew)
+- [Evolution of the Super Administrator](http://wp.me/p4znjP-HG)
+
+Cloud-native applications are already here in the **“Public Cloud space”** and the **“Enterprise space”** is merely playing catch-up.  Hence, VMworld had their first Hackathon, introduced the “unofficial” DevOps track (kudos to [Eric Nielsen](http://twitter.com/ericni25) for championing both) and [“VMware vSphere Integrated Containers” with the “Photon Platform”](http://wp.me/p4znjP-1mn) was the most significant announcement.
+
+**What do you need to do to evolve?**  I will use my last year of efforts as an example:
+
+- Educating myself on Amazon Web Services ([AWS Certified Solutions Architect – Associate Level](/wp-content/uploads/2015/08/awssolutionsarchitect_ae_vcdx133.pdf))
+- Learning about DevOps methodology and the tools that enable people and process to maximise the throughput of work through an organisation
+- Submitted my second VCDX (NV track) – expecting the result in early October
+- Working on my [NPX submission (Nutanix Hyper-Converged Infrastructure)](/2015/03/17/nutanix-platform-expert-vcdx-squared/) – hoping to defend in December
+
+For 2016, I am planning the following:
+
+- Continue my AWS Certification to the Professional level
+- Working on my third VCDX (CMA track) – hopefully I will make it to triple VCDX (the **SDDC super-track!**)
+- Educating myself on Pivotal Cloud Foundry
+- Return to coding with a modern language: eg. Python, Ruby, etc.  I started out as a Software Developer in the 90’s, but the last languages I used were Assembler/Pascal/C/C++ over 20 years ago.
+
+I do not think that you need to become an expert in each area.  But you do need to have a functional understanding of each region and the ability to have an intelligent conversation with an SME from that silo.
+
+**The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
+
+- [VMworld 2015 Homepage](http://www.vmworld.com/index.jspa?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Registration](http://www.vmworld.com/registration.jspa?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Gatherings](http://www.vmworld.com/en/gatherings.html?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Official Bloggers](http://www.vmworld.com/en/bloggers.html?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Social Stream](http://www.vmworld.com/en/social.html?src=vmw_so_vex_rvand_772)

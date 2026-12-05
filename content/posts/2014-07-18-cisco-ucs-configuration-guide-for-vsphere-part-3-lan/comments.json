@@ -1,0 +1,16 @@
+[
+ {
+  "id": 15106,
+  "parent": 0,
+  "author": "sputniklab",
+  "date": "2016-05-06T20:43:30+03:00",
+  "content": "<p>Hello,</p>\n<p>    I have 3 servers with ESXi 5.5 and I want to create 2 vlans for storage propose but I don’t have blade servers.</p>\n<p>    Do you know if its possible configure only vlans for use UCS Fabric Interconnects 6100 40XP to connect different vnics for use vMotion and vSan without blades? My networks cards are Intel Adapter X710-DA4</p>\n<p>    In case that I can, can you explain me how to do it, please?</p>\n<p>    Thanks</p>\n"
+ },
+ {
+  "id": 15107,
+  "parent": 15106,
+  "author": "vcdx133",
+  "date": "2016-05-06T21:00:22+03:00",
+  "content": "<p>Your statement: &#8220;I do not have blade servers&#8221;, means you have C-series rack mounted servers?  If yes, it is not possible unless you have the PCI-e VIC Adapters for the C series rack mounted servers, these adapters contain the ASIC functionality for vHBAs and vNICs.</p>\n<p>What you are describing, sounds like stand-alone UCS C-series servers that cannot be connected to the UCS Fabric Interconnects (need VICs for that with the 10GbE Coax cables to connect the C-series to the Fabric Interconnect).</p>\n<p>My advice, get Cisco Support on the line to assist you in understanding the capabilities of the hardware you have and how to configure it.</p>\n"
+ }
+]

@@ -1,0 +1,16 @@
+[
+ {
+  "id": 17128,
+  "parent": 0,
+  "author": "Scott Harney",
+  "date": "2017-08-21T21:39:55-04:00",
+  "content": "<p>If you need to do this a lot or migrate many zones  this may help : <a href=\"https://github.com/scottharney/python-mdszoning/blob/master/README.md\" rel=\"nofollow ugc\">https://github.com/scottharney/python-mdszoning/blob/master/README.md</a></p>\n"
+ },
+ {
+  "id": 17138,
+  "parent": 17128,
+  "author": "vcdx133",
+  "date": "2017-08-22T18:46:35-04:00",
+  "content": "<p>Thank you, Scott!</p>\n"
+ }
+]

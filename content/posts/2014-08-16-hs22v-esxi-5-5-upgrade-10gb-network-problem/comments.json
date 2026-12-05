@@ -1,0 +1,16 @@
+[
+ {
+  "id": 649,
+  "parent": 0,
+  "author": "ibeerens",
+  "date": "2014-09-07T08:39:56+03:00",
+  "content": "<p>Do you already have feedback from the VMware support case?</p>\n"
+ },
+ {
+  "id": 653,
+  "parent": 649,
+  "author": "vcdx133",
+  "date": "2014-09-07T19:02:58+03:00",
+  "content": "<p>No additional feedback, but I have my workaround which means I can continue to operate on vSphere 5.5 U1.</p>\n"
+ }
+]

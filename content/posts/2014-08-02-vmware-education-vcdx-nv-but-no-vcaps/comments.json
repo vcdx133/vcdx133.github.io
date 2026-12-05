@@ -1,0 +1,23 @@
+[
+ {
+  "id": 330,
+  "parent": 0,
+  "author": "Michael Stanclift (@vmstan)",
+  "date": "2014-08-07T07:13:24+03:00",
+  "content": "<p>What really excites me about this isn&#8217;t so much the VCDX level cert details, but the addition of a VCIX certification. I&#8217;d be thrilled to see this level of certification show up in the other branches, as an alternative for non-design folks like myself.</p>\n"
+ },
+ {
+  "id": 357,
+  "parent": 0,
+  "author": "Hatem",
+  "date": "2014-08-09T03:06:47+03:00",
+  "content": "<p>Rene Van Den you are the only one who appeared  to my Google search list of VCDX, vExpert in Saudia ,  i have two  questions if you do not mind i am a student  and a bout to finish my studies and come back to saudia will it be ok for me to do vcap-dcd before having any real world  experience ? which track do you think is having a better job prospects in saudi ? Thanks</p>\n"
+ },
+ {
+  "id": 367,
+  "parent": 357,
+  "author": "vcdx133",
+  "date": "2014-08-11T20:54:22+03:00",
+  "content": "<p>Recommend: VCA x 4, VCP-DCV, then VCAP-DCA, VCAP-DCD after you have a few years of experience.  vSphere is the foundation of VMware&#8217;s solutions, master that first, then move onto Cloud, Desktop and Network virtualisation.</p>\n"
+ }
+]

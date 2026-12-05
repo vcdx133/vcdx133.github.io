@@ -1,0 +1,23 @@
+[
+ {
+  "id": 982,
+  "parent": 0,
+  "author": "ser",
+  "date": "2014-10-03T11:11:32+03:00",
+  "content": "<p>Wait for VMworld 2014 Barcelona</p>\n"
+ },
+ {
+  "id": 983,
+  "parent": 0,
+  "author": "Julian Wood (@julian_wood)",
+  "date": "2014-10-03T13:37:56+03:00",
+  "content": "<p>Absolutely, VMware has handled this terribly!</p>\n<p>I published some blog posts about the contents of the vSphere Beta during VMworld. I was under NDA but only published information that VMware shared publicly in their keynotes and sessions. So, perhaps I technically broke the NDA but only after VMware spilled their own beans.</p>\n<p>I had some feedback from VMware and it seems that the product teams were not entirely aware of all the information the sessions were releasing. They said my post content was all fine but asked me to stress this was still a Beta and Tech Preview rather than finished product which I added to the post as it was a valid point.</p>\n<p>You can&#8217;t run a NDA beta with 10,000 people and also announce the name as well as major functionality at your worldwide conference. Either keep it private and under NDA or a public Beta everyone can talk about.</p>\n<p>Can you imaging Windows 10 being available to everyone and also under NDA?</p>\n<p>Hopefully next time, VMware will be able to navigate this a little better.</p>\n"
+ },
+ {
+  "id": 985,
+  "parent": 0,
+  "author": "Jay Rogers",
+  "date": "2014-10-03T15:29:34+03:00",
+  "content": "<p>I agree&#8230;they have moved to a public beta model&#8230;NDA should not be in effect. After all those of interested in the next release and the champions of the changes coming!</p>\n"
+ }
+]

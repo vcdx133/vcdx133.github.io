@@ -1,0 +1,9 @@
+[
+ {
+  "id": 191,
+  "parent": 0,
+  "author": "Simon Hamilton-Wilkes",
+  "date": "2014-07-08T22:27:05+03:00",
+  "content": "<p>Number 8 is the toughest of the list in my opinion, be it RPO and RTO or number of 9&#8217;s, it&#8217;s very difficult to quantitively say &#8216;this solution guarantees this availability&#8217;.  You can say &#8216;we needed to go from 3 9&#8217;s to 4 9&#8217;s so we added xyz clustering&#8217; but while demonstrating the incremental resiliency in the design has increased putting a number on it still tends to be a SWAG &#8211; things rapidly start looking/sounding like vendor ROI figures and other such indefensible/credibility busting stuff.</p>\n"
+ }
+]

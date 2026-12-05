@@ -1,0 +1,87 @@
+---
+title: "Cisco UCS Configuration Guide for vSphere – Part 4 – SAN"
+date: "2014-09-05T12:30:53+03:00"
+lastmod: "2018-01-22T09:00:59-05:00"
+slug: "cisco-ucs-configuration-guide-for-vsphere-part-4-san"
+url: "/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/"
+description: "This is part 4 of the Cisco UCS Configuration Guide, covering the creation of Cisco UCS SAN policies."
+categories:
+  - "Cisco"
+tags:
+  - "Cisco"
+  - "Cisco UCS"
+  - "Config"
+  - "FC"
+  - "FC Uplinks"
+  - "SAN"
+  - "Storage Array"
+  - "Storage Policies"
+wp_id: 672
+showComments: false
+featureimage: "feature.jpg"
+---
+
+[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 4 of the Cisco UCS Configuration Guide, covering the creation of Cisco UCS SAN policies.
+
+Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
+
+- [Cisco UCS Configuration Guide – Part 1 – Overview](http://wp.me/p4znjP-67)
+- [Cisco UCS Configuration Guide – Part 2 – Equipment](http://wp.me/p4znjP-aM)
+- [Cisco UCS Configuration Guide – Part 3 – LAN](http://wp.me/p4znjP-aO)
+- [Cisco UCS Configuration Guide – Part 4 – SAN](http://wp.me/p4znjP-aQ)
+- [Cisco UCS Configuration Guide – Part 5 – Server](http://wp.me/p4znjP-aS)
+- [Cisco UCS Configuration Guide – Part 6 – Admin](http://wp.me/p4znjP-b3)
+- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](http://wp.me/p4znjP-9Y)
+- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](http://wp.me/p4znjP-1TB)
+
+The UCS Manager SAN configuration has five areas: SAN Cloud, Storage Cloud, Policies and Pools.  The diagram below shows the breakdown of those areas.
+
+[![UCS SAN Overview](/wp-content/uploads/2014/06/ucs-san-overview.jpg)](/wp-content/uploads/2014/06/ucs-san-overview.jpg)
+
+**Configure SAN Policies**
+
+Before you begin, you will need the following:
+
+- Three Blocks of WWN Addresses for the nodes and virtual HBAs, one for Fabric A and one for Fabric B – for this exercise the ranges 20:00:00:25:B5:71:00:00 – 20:00:00:25:B5:71:00:63, 20:00:00:25:B5:73:1A:00 – 20:00:00:25:B5:73:1A:63 and 20:00:00:25:B5:73:1B:00 – 20:00:00:25:B5:73:1B:63 will be used.
+- Identify the FC Uplinks to SAN Fabrics A and B, in this example they are 1/27.
+- WWPNs of your Storage Array Service Processor ports.
+
+To configure the Cisco UCS SAN Policies, you need to:
+
+1. Access the “SAN” tab of the UCS Manager and expand the “SAN Cloud”.  Then select VSANs and right mouse click “Create VSAN”.
+
+[![Cisco_UCS_SAN_SAN_Cloud_VSAN_A](/wp-content/uploads/2014/09/cisco_ucs_san_san_cloud_vsan_a.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_san_cloud_vsan_a.jpg)
+
+2. Configure two VSANs with the following settings.
+
+[![SAN Cloud VSAN](/wp-content/uploads/2014/09/san-cloud-vsan.jpg)](/wp-content/uploads/2014/09/san-cloud-vsan.jpg)3. From “SAN Cloud”, select “Fabric A” and then “Uplink FC Interfaces”.
+
+[![Cisco_UCS_SAN_Uplink_FC_Interface_VSAN](/wp-content/uploads/2014/09/cisco_ucs_san_uplink_fc_interface_vsan.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_uplink_fc_interface_vsan.jpg)[![Cisco_UCS_SAN_FC_Interface_VSAN](/wp-content/uploads/2014/09/cisco_ucs_san_fc_interface_vsan1.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_fc_interface_vsan1.jpg)
+
+4. Configure the FC Uplinks with the following settings.
+
+[![Uplink FC Interface VSAN](/wp-content/uploads/2014/09/uplink-fc-interface-vsan.jpg)](/wp-content/uploads/2014/09/uplink-fc-interface-vsan.jpg)5. From the “Pools” object select “WWNN Pools”.
+
+[![Cisco_UCS_SAN_WWNN_Pools](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)6. Create a WWNN Pool with the following settings.
+
+[![SAN WWNN](/wp-content/uploads/2014/09/san-wwnn.jpg)](/wp-content/uploads/2014/09/san-wwnn.jpg)7. From the “Pools” object select “WWPN Pools”.
+
+[![Cisco_UCS_SAN_WWNN_Pools](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)
+
+8. Create two WWPN Pools with the following settings.
+
+[![SAN WWPN](/wp-content/uploads/2014/09/san-wwpn.jpg)](/wp-content/uploads/2014/09/san-wwpn.jpg)9. From the “Policies” object, select “vHBA Templates”.
+
+[![Cisco_UCS_SAN_SAN_Cloud_VSAN_A](/wp-content/uploads/2014/09/cisco_ucs_san_san_cloud_vsan_a1.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_san_cloud_vsan_a1.jpg)
+
+10. Create two vHBA templates with the following settings.
+
+[![vHBA Templates](/wp-content/uploads/2014/09/vhba-templates.jpg)](/wp-content/uploads/2014/09/vhba-templates.jpg)11. From the “Policies” object, select “Storage Connection Policies”.
+
+[![Cisco_UCS_SAN_Storage_Connection_Policies](/wp-content/uploads/2014/09/cisco_ucs_san_storage_connection_policies.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_storage_connection_policies.jpg)
+
+12. Create Storage Connection Policies with the following settings.
+
+[![Storage Connection Policy](/wp-content/uploads/2014/09/storage-connection-policy.jpg)](/wp-content/uploads/2014/09/storage-connection-policy.jpg)
+
+13.This completes the SAN Policy configuration, proceed to Part 5 to configure the Server policies.

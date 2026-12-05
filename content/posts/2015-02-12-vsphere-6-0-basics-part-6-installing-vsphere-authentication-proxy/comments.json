@@ -1,0 +1,37 @@
+[
+ {
+  "id": 9326,
+  "parent": 0,
+  "author": "Orna Berryman",
+  "date": "2015-02-13T02:54:55+03:00",
+  "content": "<p>You will need to update all of this by GA, we have even further improved our products, screens, usability and performance. You might be misleading others if you keep it as is.</p>\n"
+ },
+ {
+  "id": 9421,
+  "parent": 9326,
+  "author": "vcdx133",
+  "date": "2015-02-14T08:33:56+03:00",
+  "content": "<p>Thank you for the heads up, Orna.  Warning message inserted into the article; when I get the GA code and if I have time, I will update the procedure.</p>\n"
+ },
+ {
+  "id": 15766,
+  "parent": 0,
+  "author": "Marc-Andre Labelle",
+  "date": "2016-09-01T09:23:59-05:00",
+  "content": "<p>Hi, do you absolutely need auto deploy with it? Also, I have a windows 2012 R2 machine and I cannot join domain on my esx with it.. I see in the doc that the prerequisite is: Windows 2008 and Auto deploy&#8230; am I mistaken? thanks</p>\n"
+ },
+ {
+  "id": 15767,
+  "parent": 15766,
+  "author": "vcdx133",
+  "date": "2016-09-01T13:08:19-05:00",
+  "content": "<p>Hello Marc-Andre, No, you do not.  Authentication Proxy is needed with AutoDeploy since ESXi is stateless and uses the Host Profiles to be configured.  Authentication Proxy allows you to avoid the need to cache AD credentials within the Host Profile.</p>\n"
+ },
+ {
+  "id": 15793,
+  "parent": 15767,
+  "author": "Marc-Andre Labelle",
+  "date": "2016-09-09T13:13:36-05:00",
+  "content": "<p>Ok, I&#8217;ll try again then.. Probably missed something..</p>\n"
+ }
+]

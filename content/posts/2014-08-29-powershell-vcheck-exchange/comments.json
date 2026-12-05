@@ -1,0 +1,16 @@
+[
+ {
+  "id": 9941,
+  "parent": 0,
+  "author": "Zach",
+  "date": "2015-03-04T23:57:29+03:00",
+  "content": "<p>After running this scheduled task for about 4 months, we noticed several powershell.exe and  and conhost.exe processes stuck running.  The vCheck scripts would run completely but these processes would remain.  How did you change the script to closes these processes when it finishes?</p>\n"
+ },
+ {
+  "id": 9947,
+  "parent": 9941,
+  "author": "vcdx133",
+  "date": "2015-03-05T08:15:22+03:00",
+  "content": "<p>Hello Zack, Thank you for taking the time to read and comment.  My use of vCheck in production did not have any &#8220;hung&#8221; processes.  The PowerCLI community is very active, maybe reach out to @alanrenouf or @vtagion.  In the meantime, to mitigate this issue you could write a script to scan for hung processes and kill them if found or update your operational procedures to check on a scheduled basis.  I am not sure what level of support Microsoft or VMware GSS will give you for an unsupported script, but it is probably worth opening a ticket with both.  Regards, Rene.</p>\n"
+ }
+]

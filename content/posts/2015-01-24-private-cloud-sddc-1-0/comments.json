@@ -1,0 +1,9 @@
+[
+ {
+  "id": 8564,
+  "parent": 0,
+  "author": "Simon Hamilton-Wilkes",
+  "date": "2015-01-25T00:19:12+03:00",
+  "content": "<p>On the security side I would add F5 ASM in there too &#8211; valuable to protect the portal if it&#8217;s public facing and also if you need to expose certain API&#8217;s but restrict which ones.  Of course if you&#8217;re already planning LTM/GTM/APM then ASM comes along for free with Best licensing, just need to have big enough appliances/virtual appliances.</p>\n"
+ }
+]

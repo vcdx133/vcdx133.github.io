@@ -1,0 +1,54 @@
+---
+title: "The Next Elite Architecture Certification"
+date: "2014-10-03T13:10:44+03:00"
+lastmod: "2017-09-15T12:12:50-04:00"
+slug: "the-next-elite-architecture-certification"
+url: "/2014/10/03/the-next-elite-architecture-certification/"
+description: "The current Elite Architecture Design Certifications are: VMware Certified Design eXpert (VCDX) and Cisco Certified Architect (CCAr). At VMworld 2014 US, there was a lot of speculation about the integrity and future of the VCDX program with Mark Brunstad and John Arrasjid moving to greener pastures."
+categories:
+  - "Architecture Design & Strategy"
+  - "NPX"
+  - "VCDX"
+tags:
+  - "CCAr"
+  - "Cisco"
+  - "Elite certification"
+  - "Nutanix"
+  - "VCDX"
+  - "VMware"
+wp_id: 2464
+showComments: false
+---
+
+[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The current Elite Architecture Design Certifications are: [VMware Certified Design eXpert (VCDX)](http://mylearn.vmware.com/mgrreg/index.cfm?ui=www_edu&redirect=off) and [Cisco Certified Architect (CCAr)](http://www.cisco.com/web/learning/certifications/architect/ccar/index.html).
+
+At VMworld 2014 US, there was a lot of **speculation about the integrity and future** of the VCDX program with [Mark Brunstad](http://twitter.com/markbrunstad) and [John Arrasjid](http://twitter.com/vcdx001) moving to greener pastures.  With [Chris Colotti](http://twitter.com/ccolotti) taking over as Principal Architect and VCDX Evangelist, I think the **VCDX Program is in good hands**.  This will be further reinforced once the **new VCDX Program Manager is announced**.
+
+The VCDX program has evolved into multiple tracks (Data Center, Cloud, Desktop & Network) and is rumoured to be **adding the “Storage & Availability” and “Management” tracks in the future**.  The VCAP certifications (Data Center, Cloud, Desktop) will also be transmuted to the VCIX certification (CCIE equivalent) alongside the Network Virtualisation track.  The addition of the [VCDX Fast Track](https://mylearn.vmware.com/mgrreg/index.cfm?ui=www_edu&redirect=off) and [John Arrasjid](http://twitter.com/vcdx001)‘s upcoming publication **“Art of Infrastructure Design, A Practical Guide for IT Architects”** will continue to cement VMware’s position in this space.
+
+With **[Mark Brunstad](http://twitter.com/markbrunstad) moving to Nutanix and a plethora of VCDX holders currently working there**, I predict the **next generation of elite design certification will come from Nutanix**, which will complement and possibly supercede the programs of Cisco and VMware.
+
+**Why am I saying this?** Nutanix is a platform vendor, but they are distinguishing themselves with the quality of people they are hiring and the services they provide.  So far they have an **“End-to-End Application to Hardware” level 3 support service** and a “**VDI Design Guarantee”** program, so it is a **no-brainer to predict something special** in elite design certification.
+
+The other secret to their success is the “start-up” mentality, they can move quite quickly on implementing a strategy since it is “all hands on deck” when work needs to be done.  I know Nutanix is not a start-up anymore, but **they still think and act like a “start-up” and that makes a difference**.
+
+The **caveats to my prediction** are:
+
+- **Develop a vendor agnostic exam blueprint** that allows any type of enterprise design that meets the design qualities (AMPRS) and remain **hardware, hypervisor and software independent**.
+- It would be a **mistake to force the use of Nutanix technology** in each design submission.
+- Maintain a **single Enterprise track** where the **minimally qualified score for each silo ensures the candidate is an expert** in each area of the blueprint.
+- Retain a **core of design experts who will oversee the program** and ensure it maintains **integrity over the long-term**.
+- Continue the practice of **live panel defences**.
+- Also use **non-Nutanix experts** as panelists.
+- Continue with the **[Zachman Framework](http://www.zachman.com) for architecture design** methodology.
+- Use the **VCDX and CCAr programs to jump-start** the design submission requirements, ie. current VCDX, CCAr, CCDE holders should be eligible to submit without taking any additional professional or advanced exams.
+
+**Related links:**
+
+- [Rise of the Super Architect](http://wp.me/p4znjP-ew)
+- [VCDX-NV Explained](http://wp.me/p4znjP-ti)
+- [Next track – VCDX-SAA](http://wp.me/p4znjP-p4)
+- [VMworld 2014 – VCDX Program Announcements](http://wp.me/p4znjP-my)
+- [VMworld 2014 – VCDX Academy, Game On!](http://wp.me/p4znjP-nC)
+- [VMware Education – VCDX-NV, but no VCAPs](http://wp.me/p4znjP-2)
+- [20 Part VCDX Preparation series](http://wp.me/p4znjP-dN)

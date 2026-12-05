@@ -1,0 +1,75 @@
+---
+title: "VCDX Study Plan – Security"
+date: "2014-04-24T09:38:17+03:00"
+lastmod: "2017-09-26T18:36:04-04:00"
+slug: "vcdx-study-plan-security"
+url: "/2014/04/24/vcdx-study-plan-security/"
+description: "The essential VCDX study plan for security."
+categories:
+  - "VCDX"
+tags:
+  - "Security"
+  - "Study"
+  - "VCAP"
+  - "VCDX"
+  - "VCP"
+wp_id: 9
+showComments: false
+---
+
+[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The essential VCDX study plan for security.
+
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+
+Here is the list (in no particular order, I typed them as they occurred to me):
+
+- Compliance – PCI DSS, HIPAA, Sarbanes-Oxley etc. – How will it impact your design?
+- Network Filtering
+- Application Filtering
+- IPS/IDS/HIDS
+- SMTP Gateways
+- Web Proxy
+- Defence in Depth and Layering
+- Network Segmentation
+- DMZ
+- RBAC
+- Restricted Networks
+- Anti-Virus and EndPoint Protection
+- vCNS/vShield
+- UTM
+- HSM
+- Data Encryption
+- DLP
+- MFA
+- ACLs on Routers
+- Identity Management
+- Port Security – NAP/NAC
+- vSphere security mechanisms
+- How to secure iSCSI, NAS?
+- Wireless Security for VDI
+- IPSec/SSL VPNs
+- SSL Security/PKI
+- Physical Security
+- Hardening processes
+- Security Testing
+- Separation of IT Governance/Information Security and Security Operations
+- Identity and Access Management/Directory Services/Kerberos/LDAP
+- Security Event Monitoring
+- Configuration compliance
+- Security Incident Management
+- Types of Threats and Threat Matrices – what am I protecting against?
+- Who are the major vendors for security products?
+
+Resources you may want to consider:
+
+- [Security of the VMware vSphere Hypervisor Whitepaper](http://blogs.vmware.com/vsphere/2014/02/security-vmware-hypervisor-whitepaper.html) (recently updated by Mike Foley of VMware)
+- [VMware Free Compliance Checkers for VCM](https://my.vmware.com/web/vmware/evalcenter?p=compliance-chk)
+- Mike Foley’s [blog](http://blogs.vmware.com/vsphere/author/mfoley)
+- Security blog launch [point](http://www.gfi.com/blog/15-great-security-blogs-to-check-out/)
+- Another Security blog [collation](http://ddosattackprotection.org/blog/cyber-security-blogs/)
+
+Validate these scenarios:
+
+- My customer is a hospital and they have a HIPAA compliance requirement.  My plan is to use a common vSphere HA/DRS/SDRS cluster for all workloads.  Will the HIPAA Auditor approve my design?
+- My design places the vSphere management interfaces in a common subnet with Production workloads.  Is this a good idea?
+- My customer has a requirement for NAS storage.  I am going to secure the NAS by filtering host NFS traffic through a firewall.  Will I have performance issues?

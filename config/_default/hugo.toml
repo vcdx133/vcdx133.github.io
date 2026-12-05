@@ -1,0 +1,56 @@
+baseURL = "https://vcdx133.com/"
+locale = "en-us"
+title = "vcdx133.com"
+theme = "blowfish"
+timeZone = "America/New_York"
+enableRobotsTXT = true
+summaryLength = 30
+defaultContentLanguage = "en"
+buildFuture = false
+
+[pagination]
+  pagerSize = 20
+
+[taxonomies]
+  category = "categories"
+  tag = "tags"
+
+[permalinks]
+  [permalinks.page]
+    posts = "/:year/:month/:day/:slug/"
+  [permalinks.term]
+    categories = "/category/:slug/"
+    tags = "/tag/:slug/"
+
+# WordPress served feeds at /feed/ (and /category/x/feed/). Put Hugo's RSS there too.
+[outputFormats.rss]
+  baseName = "index"
+  path = "feed"
+
+[outputs]
+  home = ["HTML", "RSS", "JSON"]
+  section = ["HTML", "RSS"]
+  taxonomy = ["HTML"]
+  term = ["HTML", "RSS"]
+
+[sitemap]
+  changeFreq = "monthly"
+  filename = "sitemap.xml"
+  priority = 0.5
+
+[related]
+  threshold = 0
+  toLower = false
+  [[related.indices]]
+    name = "tags"
+    weight = 100
+  [[related.indices]]
+    name = "categories"
+    weight = 100
+
+[imaging]
+  anchor = "Center"
+
+
+[services.rss]
+  limit = 20

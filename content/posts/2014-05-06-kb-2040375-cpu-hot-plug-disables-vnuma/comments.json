@@ -1,0 +1,16 @@
+[
+ {
+  "id": 29,
+  "parent": 0,
+  "author": "Martin Hosken VCDX #117",
+  "date": "2014-05-07T18:18:17+03:00",
+  "content": "<p>Only today I had to explain this to a customer.  </p>\n<p>There are a couple of reasons why the Hot-Add features shouldn&#8217;t be enabled on your templates. This is why VMware doesn&#8217;t have these features enabled by default.</p>\n<p>1)    Operating System and Application Supportability, not all Operating Systems support hot-add. Even if the OS supports it, to get any benefit, the application itself needs to support hot-add too. For instance, Windows 2008 R2 Enterprise running SQL Server 2008. Additional changes in SQL are likely to be required.</p>\n<p>2)    Additional Memory Overhead, when you enable Hot-Add on the virtual machine, the amount of memory overhead that will be used to run that VM will increase. For instance, in vSphere 5.1, the amount of memory overhead used when enabling Hot-Add will be equivalent to a VM that is configured with 64 vCPUs and 1TB of vRAM (the maximum virtual resources available for the VM). If enabled by default on your templates this small overhead will add up quickly.</p>\n<p>3)    vNUMA is disabled on the Virtual Machine when the Hot-Add feature is enabled on a virtual machine, vNUMA is automatically disabled &#8211; which by default is enabled on VMs that have 8 or more vCPUs configured.</p>\n<p>So you have to consider these drawbacks when deciding your use cases. “<br />\nMartin Hosken<br />\nVCDX #117</p>\n"
+ },
+ {
+  "id": 31,
+  "parent": 29,
+  "author": "vcdx133",
+  "date": "2014-05-07T18:40:08+03:00",
+  "content": "<p>Thank you Martin, great insights.</p>\n"
+ }
+]

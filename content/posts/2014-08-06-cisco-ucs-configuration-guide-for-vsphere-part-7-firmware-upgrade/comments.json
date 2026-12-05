@@ -1,0 +1,30 @@
+[
+ {
+  "id": 376,
+  "parent": 0,
+  "author": "bilunov77",
+  "date": "2014-08-12T06:46:25+03:00",
+  "content": "<p>Reblogged this on <a href=\"http://495142622com.wordpress.com/2014/08/12/cisco-ucs-configuration-guide-for-vsphere-part-7-firmware-upgrade/\" rel=\"nofollow\">49514262200010</a>.</p>\n"
+ },
+ {
+  "id": 19076,
+  "parent": 0,
+  "author": "Nik Mistry",
+  "date": "2018-02-20T11:49:37-05:00",
+  "content": "<p>Awesome post, love the step-by-step instruction. However how would one plan such firmware upgrade for non-vmware UCS Oracle RAC Cluster? I have 4 blades between 2 chassis, that make up Oracle RAC (4-node cluster).</p>\n"
+ },
+ {
+  "id": 19092,
+  "parent": 19076,
+  "author": "vcdx133",
+  "date": "2018-02-21T10:47:50-05:00",
+  "content": "<p>It would be very similar, you would place each RAC node into maintenance state while you performed the UCS blade upgrade in sequence (one at a time).</p>\n"
+ },
+ {
+  "id": 19160,
+  "parent": 0,
+  "author": "Noor E Alam",
+  "date": "2018-02-24T15:20:24-05:00",
+  "content": "<p>Fantastic Information about UCS, I really appreciate your work Thanks a lot.</p>\n"
+ }
+]

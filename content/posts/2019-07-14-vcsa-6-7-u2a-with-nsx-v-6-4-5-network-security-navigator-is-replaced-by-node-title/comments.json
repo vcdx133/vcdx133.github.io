@@ -1,0 +1,16 @@
+[
+ {
+  "id": 59891,
+  "parent": 0,
+  "author": "Doug Baer",
+  "date": "2020-01-08T13:12:34-05:00",
+  "content": "<p>thanks for this. it helped a lot when I was starting to worry after a fresh install of 6.7u3b and accessing it from an old machine with a lot of &#8220;baggage&#8221;</p>\n<p>cheers,<br />\ndoug</p>\n"
+ },
+ {
+  "id": 69391,
+  "parent": 0,
+  "author": "Marc",
+  "date": "2020-07-02T09:29:51-04:00",
+  "content": "<p>Same problem here in VCSA 6.7 U3e. Deleting browser cache didn&#8217;t help. Even newly installed browser displays the same {{node.title}}.</p>\n"
+ }
+]

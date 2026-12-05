@@ -1,0 +1,58 @@
+[
+ {
+  "id": 791,
+  "parent": 0,
+  "author": "Paul _P",
+  "date": "2014-09-15T23:13:21+03:00",
+  "content": "<p>They&#8217;ve got a great trick when you upgrade the firmware &#8211; they wipe you data 🙂</p>\n"
+ },
+ {
+  "id": 800,
+  "parent": 0,
+  "author": "PiroNet",
+  "date": "2014-09-16T09:34:56+03:00",
+  "content": "<p>Awesome but&#8230; latency seems so high to me!?<br />\nI would expect sub ms actually especially with reads since there is no ack to return!?<br />\nCurious to see the same tests with the new firmware v3</p>\n"
+ },
+ {
+  "id": 802,
+  "parent": 0,
+  "author": "claude",
+  "date": "2014-09-16T11:48:30+03:00",
+  "content": "<p>the same thought&#8230; IO results are impressive, but latency should be &lt;1ms in such state-of-the art AFA box&#8230;</p>\n"
+ },
+ {
+  "id": 803,
+  "parent": 0,
+  "author": "John",
+  "date": "2014-09-16T12:35:27+03:00",
+  "content": "<p>Yes latencies seem very high for an AFA, maybe it&#8217;s because you&#8217;re pushing it to the limit. You&#8217;d usually be looking to see what it can deliver under 1ms, It would be really interested to see more of a real world test using 8K, 16K &amp; 24K, 100% random, @ 60/40 R/W ratio.</p>\n"
+ },
+ {
+  "id": 804,
+  "parent": 803,
+  "author": "vcdx133",
+  "date": "2014-09-16T13:49:19+03:00",
+  "content": "<p>Agreed, in the coming weeks I will post    the results for a BCA with SQL Server 2012.</p>\n"
+ },
+ {
+  "id": 806,
+  "parent": 0,
+  "author": "Mike Richardson",
+  "date": "2014-09-16T16:30:22+03:00",
+  "content": "<p>Once an array is at its 100% performance limit, latency will go higher.  Once over 100%, latency is determined by outstanding I/Os, not by array capabilities.  It is not an issue.</p>\n<p>I&#8217;m more interested in the artificially high deduplication rate.  Is IOMeter writing redundant data?  If so, the performance numbers are going to be way off from real world as those writes aren&#8217;t making it to disk  It would be like doing an IO meter write test to /dev/null.  Impressive, but useless.</p>\n<p>You should consider a similar benchmark with unique or less reducible data.  I know vdbench can simulate that, but I&#8217;m not sure about the current version of IOMeter.  I believe the 2008 version wrote all 0s.</p>\n"
+ },
+ {
+  "id": 859,
+  "parent": 0,
+  "author": "Mike Wilson",
+  "date": "2014-09-20T23:45:53+03:00",
+  "content": "<p>Isn&#8217;t this the box you have to wipe your data out for the last couple firmware upgrades? I think a million iOps in a benchmark are relatively useless (you really need a million iOps) vs mission critical uptime during failures and firmware upgrades. Show us the impact to latency during a code upgrade.</p>\n"
+ },
+ {
+  "id": 1254,
+  "parent": 0,
+  "author": "Yaniv",
+  "date": "2014-10-14T14:39:07+03:00",
+  "content": "<p>IOMeter is indeed writing redundant data. It&#8217;s &#8216;pseudo-random&#8217; wasn&#8217;t that good &#8211; perhaps it was fixed in the latest version (1.1.0) but earlier versions certainly weren&#8217;t good and produced dedup&#8217;able data.</p>\n<p>The latency is indeed high. I&#8217;d like to suggest to use the VSI 6.3 plugin, which should help in configuring the ESX with XtremIO best practices, which should effect performance, inc. latency.</p>\n<p>Would also be interesting to re-run with XtremIO 3.0.</p>\n"
+ }
+]

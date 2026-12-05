@@ -1,0 +1,16 @@
+[
+ {
+  "id": 96,
+  "parent": 0,
+  "author": "Craig",
+  "date": "2014-06-03T23:04:04+03:00",
+  "content": "<p>Great post Rene! </p>\n<p>With this volume of data, how are backups &amp; restores catered for against SLAs?</p>\n<p>Slightly off topic, but any considerations for data integrity?</p>\n"
+ },
+ {
+  "id": 98,
+  "parent": 96,
+  "author": "vcdx133",
+  "date": "2014-06-04T17:26:50+03:00",
+  "content": "<p>Hello Craig,<br />\nThanks for the feedback.<br />\nIn answer to your question: It depends.<br />\nThis question needs to be answered: How does the Availability of the services (SLAs) that run on this storage translate to RPO, RTO and MTD (ie. Business Impact Analysis)?<br />\nThese answers must then be translated to the following design considerations for Recovery (local site &#8211; HA and remote site &#8211; DR):<br />\n* Corruption/Destruction of the physical array (Datastores unavailable) &#8211; Switch to other Highly Available system (Anti-Affinity SDRS, separate Datastores &amp; array) of local site and continue running or initiate DR Failover to remote site and continue running<br />\n* Corruption/Deletion of Data of the VM (not replicated to HA VM/remote site) &#8211; same as above<br />\n* Accidental or Malicious Deletion of Data from the VM (replicated to HA VM/remote site)- Toughest to protect against and recover from &#8211; have to restore from daily image backup and restore hourly/quarter hour Application or Database consistent incrementals to within the RPO and be running again within the RTO.<br />\nIf your RPO/RTO is minutes, then you will have to use VADP (eg. EMC Avamar, Commvault Simpana, Veeam) for this to work and test, test &amp; test again to ensure you are meeting your RPO/RTO.  If you are using legacy Tape for this amount of data and an RPO/RTO of minutes, then you will break your SLA.</p>\n"
+ }
+]

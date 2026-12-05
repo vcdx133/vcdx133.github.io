@@ -1,0 +1,37 @@
+[
+ {
+  "id": 33467,
+  "parent": 0,
+  "author": "Vess",
+  "date": "2019-02-17T19:23:09-05:00",
+  "content": "<p>My vCenter is 6.7 build 11338799. I had to increase disk 4 from 50GB to 90GB. Increasing the size of disk 13 caused /storage/dblog to be increased.</p>\n"
+ },
+ {
+  "id": 33837,
+  "parent": 0,
+  "author": "John Beranek (@jberanek)",
+  "date": "2019-03-04T08:57:42-05:00",
+  "content": "<p>According to <a href=\"https://kb.vmware.com/s/article/57829\" rel=\"nofollow ugc\">https://kb.vmware.com/s/article/57829</a> this fix appears to be wrong &#8211; /storage/archive is *meant* to fill up</p>\n"
+ },
+ {
+  "id": 56705,
+  "parent": 0,
+  "author": "Talvasson",
+  "date": "2019-12-17T11:46:22-05:00",
+  "content": "<p>Thanks a lot solve my case</p>\n"
+ },
+ {
+  "id": 64006,
+  "parent": 33837,
+  "author": "RParker",
+  "date": "2020-05-08T12:59:15-04:00",
+  "content": "<p>not what it says.  &#8216;the /storage/archive partition can be full by design&#8217;.  Can does NOT imply should.. I don&#8217;t agree that systems &#8216;automatically&#8217; fix themselves.  Too many times I have been victim that services should rotate logs or delete older entries.. not doing it again.  Therefore if a volume is FULL it should be increased regardless of what automated batch files *SHOULD* address the issue.</p>\n"
+ },
+ {
+  "id": 64244,
+  "parent": 64006,
+  "author": "vcdx133",
+  "date": "2020-05-13T11:35:33-04:00",
+  "content": "<p>I would agree with that, a system should be self-healing &#8211; VMware struggles with that.</p>\n"
+ }
+]

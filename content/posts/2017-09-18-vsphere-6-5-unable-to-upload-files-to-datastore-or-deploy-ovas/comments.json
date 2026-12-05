@@ -1,0 +1,44 @@
+[
+ {
+  "id": 19198,
+  "parent": 0,
+  "author": "Tony",
+  "date": "2018-02-27T12:07:30-05:00",
+  "content": "<p>Awesome post, thanks for your help.</p>\n"
+ },
+ {
+  "id": 19295,
+  "parent": 0,
+  "author": "Marek Iwinski",
+  "date": "2018-03-07T02:44:48-05:00",
+  "content": "<p>Great Post ! Just add that under Firefox 52.6.0 (64-bit) you must add Security cert under OPTIONS &gt; ADVANCED &gt; CERTIFICATION &gt; VIEW CERTIFICATES &gt; IMPORT .</p>\n"
+ },
+ {
+  "id": 19310,
+  "parent": 0,
+  "author": "Susan Lewis",
+  "date": "2018-03-08T12:19:39-05:00",
+  "content": "<p>Thank you! I have been fighting with this for two days and this is the solution.</p>\n"
+ },
+ {
+  "id": 20192,
+  "parent": 0,
+  "author": "Zak Lyles",
+  "date": "2018-05-16T16:17:37-04:00",
+  "content": "<p>Thanks a ton dude!  VMware&#8217;s KB article was completely useless in helping me get around this.</p>\n"
+ },
+ {
+  "id": 48058,
+  "parent": 0,
+  "author": "kanchan mehta",
+  "date": "2019-10-23T08:45:41-04:00",
+  "content": "<p>I did the same, but it did not work from me. I am trying to upload 5 gb file to the datastore after 32% it throws the same error and datastore has TBs of space. please help me with this</p>\n"
+ },
+ {
+  "id": 48634,
+  "parent": 48058,
+  "author": "vcdx133",
+  "date": "2019-10-27T13:30:13-04:00",
+  "content": "<p>Try adding the certificates of your ESXi hosts to your PC also.</p>\n"
+ }
+]
