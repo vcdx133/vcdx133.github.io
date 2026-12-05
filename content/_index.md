@@ -3,4 +3,4 @@ title: "vcdx133.com"
 description: "Complexity Simplified"
 ---
 
-Architecture, design and certification notes by René van den Bedem, VCDX #133.
+Architecture, design and certification notes by Rene van den Bedem, VCDX #133.
