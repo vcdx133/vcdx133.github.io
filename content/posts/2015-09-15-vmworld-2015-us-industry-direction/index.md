@@ -20,7 +20,7 @@ VMworld merely confirmed what I have believed for quite some time now; that we, 
 - [Rise of the Super Architect](http://wp.me/p4znjP-ew)
 - [Evolution of the Super Administrator](http://wp.me/p4znjP-HG)
 
-Cloud-native applications are already here in the **“Public Cloud space”** and the **“Enterprise space”** is merely playing catch-up.  Hence, VMworld had their first Hackathon, introduced the “unofficial” DevOps track (kudos to [Eric Nielsen](http://twitter.com/ericni25) for championing both) and [“VMware vSphere Integrated Containers” with the “Photon Platform”](http://wp.me/p4znjP-1mn) was the most significant announcement.
+Cloud-native applications are already here in the **“Public Cloud space”** and the **“Enterprise space”** is merely playing catch-up.  Hence, VMworld had their first Hackathon, introduced the “unofficial” DevOps track (kudos to [Eric Nielsen](https://web.archive.org/web/20231107232439/http://twitter.com/ericni25) for championing both) and [“VMware vSphere Integrated Containers” with the “Photon Platform”](http://wp.me/p4znjP-1mn) was the most significant announcement.
 
 **What do you need to do to evolve?**  I will use my last year of efforts as an example:
 

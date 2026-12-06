@@ -44,7 +44,7 @@ For Rounds 1 and 2, no. But in Rounds 3 and 4, there was a [live Twitch stream w
 
 How can you access Odyssey Challenge now?
 
-[VMUG sometimes runs the VMware Odyssey event](https://www.vmug.com/events2/vmug-vmware-odyssey) as a separate competition and the [VMware Hands on Labs has a library of Odyssey Challenges](https://www.vmwarelearningplatform.com/HOL/catalogs/catalog/1416) that you can access at anytime.
+[VMUG sometimes runs the VMware Odyssey event](https://web.archive.org/web/20201021134117/https://www.vmug.com/events2/vmug-vmware-odyssey) as a separate competition and the [VMware Hands on Labs has a library of Odyssey Challenges](https://www.vmwarelearningplatform.com/HOL/catalogs/catalog/1416) that you can access at anytime.
 
 What were the results?
 

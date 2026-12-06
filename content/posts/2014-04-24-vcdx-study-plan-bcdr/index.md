@@ -77,8 +77,8 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 
 Resources you may want to consider:
 
-- [VMware DR blogs](https://blogs.vmware.com/smb/tag/disaster-recovery)
-- [Forrester DR blogs](http://blogs.forrester.com/category/disaster_recovery)
+- [VMware DR blogs](https://web.archive.org/web/20140420065448/https://blogs.vmware.com/smb/tag/disaster-recovery)
+- [Forrester DR blogs](https://web.archive.org/web/20140417065806/http://blogs.forrester.com/category/disaster_recovery)
 - [Storagecraft DR blog](http://www.storagecraft.com/blog/)
 
 Validate these scenarios:

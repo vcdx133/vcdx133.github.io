@@ -14,7 +14,7 @@ wp_id: 6598
 showComments: true
 ---
 
-[As of April 1, 2017, the cost of the VCDX certification will increase from US$1,200 to US$3,995.](https://blogs.vmware.com/education/2017/03/certification-exam-price-increase-april-1.html) Unfortunately for most candidates, this means the VCDX journey will now be an employer sponsored process.
+[As of April 1, 2017, the cost of the VCDX certification will increase from US$1,200 to US$3,995.](https://web.archive.org/web/20170317042108/https://blogs.vmware.com/education/2017/03/certification-exam-price-increase-april-1.html) Unfortunately for most candidates, this means the VCDX journey will now be an employer sponsored process.
 
 Update: The VMware Education blog post on this subject states that you can purchase a voucher now to be used later and VCDX candidates defending May/June will be charged the current fees. It also mentions prices for “Developing” countries, which is the first I have heard of it, so definitely ask about it.
 

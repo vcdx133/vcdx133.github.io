@@ -18,7 +18,7 @@ featureimage: "feature.jpg"
 
 Whilst I was working for [STC in Saudi Arabia](http://www.stc.com.sa/wps/wcm/connect/english/individual/individual), I spent considerable time building their Private Cloud strategy. One of the key decisions I promoted and evangelised was the adoption of Dell-EMC’s Enterprise Hybrid Cloud (EHC, formerly FEHC – Federated Enterprise Hybrid Cloud). This post covers the decision making process I followed, the problems solved and the benefits and mechanics of EHC.
 
-This post is the synopsis of a recent talk I gave for the [RoundTower – Dell-EMC EHC co-event that we held in Boston last month](https://twitter.com/Sara_Lehmer/status/821413150201380864), where we ([RoundTower Technologies](http://roundtower.com)) are on the cusp of achieving EHC Partner status.
+This post is the synopsis of a recent talk I gave for the RoundTower – Dell-EMC EHC co-event that we held in Boston last month, where we ([RoundTower Technologies](http://roundtower.com)) are on the cusp of achieving EHC Partner status.
 
 **What is EHC?**
 
@@ -26,7 +26,7 @@ This post is the synopsis of a recent talk I gave for the [RoundTower – Dell-E
 - Dell-EMC maintain a Foundation reference model and architecture that is used with the people necessary to support these solutions at customer sites.
 - Products included are VMware vSphere, vRA, Application Services, vRO, vROps, vRLI, NSX-v, vSphere, Dell-EMC Vblock, ViPR, etc.
 - You do have to work within the boundaries of the framework, however, they do allow you select options for customisation. For example, if you do not want to use vRealize Application Services, you can use Puppet or Chef instead.
-- [Dell-EMC Enterprise Hybrid Cloud product page.](https://www.emc.com/en-us/solutions/cloud/enterprise-hybrid-cloud.htm)
+- [Dell-EMC Enterprise Hybrid Cloud product page.](https://web.archive.org/web/20161123132609/https://www.emc.com/en-us/solutions/cloud/enterprise-hybrid-cloud.htm)
 - [Dell-EMC EHC Technical Documentation (pictures below are sourced from here).](https://community.emc.com/docs/DOC-42168)
 
 [![untitled1](/wp-content/uploads/2017/02/untitled1.jpeg)](/wp-content/uploads/2017/02/untitled1.jpeg) [![untitled](/wp-content/uploads/2017/02/untitled.jpeg)](/wp-content/uploads/2017/02/untitled.jpeg)[![untitled2](/wp-content/uploads/2017/02/untitled2.jpeg)](/wp-content/uploads/2017/02/untitled2.jpeg)
@@ -84,7 +84,7 @@ This post is the synopsis of a recent talk I gave for the [RoundTower – Dell-E
 
 This is not an exhaustive list by any means, but it is one I am familiar with. What these do not do, is give you the piece-of-mind for the complex northbound integrations into the ITSM layer. They remain your responsibility.
 
-- [VMware Validated Designs.](http://www.vmware.com/solutions/software-defined-datacenter/validated-designs.html)
+- [VMware Validated Designs.](https://web.archive.org/web/20170129064441/http://www.vmware.com/solutions/software-defined-datacenter/validated-designs.html)
 - [VMware Cloud Foundation.](https://www.vmware.com/products/cloud-foundation.html)
 - [Nutanix Enterprise Cloud (for basic IaaS baked into the platform, complete with their SDS stack and KVM-variant hypervisor).](https://www.nutanix.com/)
 - Use Public Cloud (AWS, Azure, Google Compute, vCAN, IBM SoftLayer) services from Day-1 and switch from a CapEx model to OpEx.
@@ -92,4 +92,4 @@ This is not an exhaustive list by any means, but it is one I am familiar with. W
 **What about NHC?**
 
 - For 12-Factor Cloud-native applications, Dell-EMC now have Native Hybrid Cloud (NHC) which leverages the Pivotal Cloud Foundry platform for PaaS, in a similar fashion to EHC with IaaS and Legacy PaaS.
-- [Dell-EMC Native Hybrid Cloud product page.](https://www.emc.com/en-us/solutions/cloud/native-hybrid-cloud.htm)
+- [Dell-EMC Native Hybrid Cloud product page.](https://web.archive.org/web/20170319053656/https://www.emc.com/en-us/solutions/cloud/native-hybrid-cloud.htm)

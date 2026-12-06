@@ -51,7 +51,7 @@ If you have a substantial investment in SAN storage, then server-side flash acce
 
 [![Traditional Monolithic Storage Array with Host Flash Cache Acceleration](/wp-content/uploads/2014/05/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.jpg)](/wp-content/uploads/2014/05/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.jpg)
 
-Vendors in this space: [VMware vFRC](http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
+Vendors in this space: [VMware vFRC](https://web.archive.org/web/20140525183711/http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://web.archive.org/web/20121028222819/http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
 
 NOTE: Consider Guest OS Read/Write I/O optimisation software as an alternative, eg. [Condusiv V-locity](http://www.condusiv.com/solutions/storage-solutions/storage-performance/)
 
@@ -87,7 +87,7 @@ Some very interesting Use Cases come to mind for Hyper-converged computing:
 
 Currently I would not use VMware VSAN for Business Critical Applications since it has only just been released as GA, I would wait until Update 1 or higher is available. However, Nutanix and SimpliVity are considered mature products and suitable for BCA.
 
-Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](http://www.simplivity.com/OmniCube/overview.html), [VMware VSAN](http://www.vmware.com/products/virtual-san) (with supported hardware from the [VMware Compatibility Guide](http://www.vmware.com/resources/compatibility/search.php?deviceCategory=vsan)), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), etc.
+Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](http://www.simplivity.com/OmniCube/overview.html), [VMware VSAN](https://web.archive.org/web/20140515202903/http://www.vmware.com/products/virtual-san) (with supported hardware from the [VMware Compatibility Guide](http://www.vmware.com/resources/compatibility/search.php?deviceCategory=vsan)), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), etc.
 
 **Possible Strategies:**
 
@@ -99,9 +99,9 @@ Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/pro
 
 **Some other interesting posts on this subject:**
 
-- Steven Poitras – [The Nutanix Bible](http://stevenpoitras.com/the-nutanix-bible/)
+- Steven Poitras – [The Nutanix Bible](https://web.archive.org/web/20140520181734/http://stevenpoitras.com/the-nutanix-bible/)
 - [Long White Virtual Clouds](http://longwhiteclouds.com/2014/05/06/nutanix-vdi-example-architecture-for-20k-to-200k-power-user-desktops/) Nutanix VDI Example Architecture
-- [Frank Denneman](http://frankdenneman.nl/pernixdata/) PernixData posts
+- [Frank Denneman](https://web.archive.org/web/20140507085342/http://frankdenneman.nl/pernixdata/) PernixData posts
 - [Cormac Hogan](http://cormachogan.com/vsan/) VMware VSAN series
 - [Long White Virtual Clouds](http://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
 - [WikiBon](http://wikibon.org/wiki/v/VMware_VSAN_vs_the_Simplicity_of_Hyperconvergence) VMware VSAN versus the simplicity of Hyper Convergence

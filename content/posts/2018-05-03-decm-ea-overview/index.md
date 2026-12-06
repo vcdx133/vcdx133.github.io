@@ -15,7 +15,7 @@ wp_id: 8442
 showComments: false
 ---
 
-Earlier this week I defended the [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html) qualification at Dell Technologies World. Unfortunately, I did not pass. A combination of an old design and not being as well versed in Cloud-native technologies as I believed led to that result. My intention is to use a more recent project as my base when I resubmit in 2019.
+Earlier this week I defended the [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](https://web.archive.org/web/20180705114452/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html) qualification at Dell Technologies World. Unfortunately, I did not pass. A combination of an old design and not being as well versed in Cloud-native technologies as I believed led to that result. My intention is to use a more recent project as my base when I resubmit in 2019.
 
 ***Background***
 
@@ -39,9 +39,9 @@ You need three recent projects that must be submitted in PDF format, including t
 
 You must have one of the following certifications to submit. [CCDE](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/expert/ccde.html), [NPX](https://go.nutanix.com/npx-application.html) and [VCIX6/VCDX-DTM](https://www.vmware.com/education-services/certification.html) are not recognized as prerequisites at the moment, which may change at a later time.
 
-- [Dell EMC Certified Specialist – Systems Administrator, Converged Infrastructure](https://education.emc.com/content/emc/en-us/home/certification-overview.html) & [VCP7-CMA](https://www.vmware.com/education-services/certification.html)
-- [Dell EMC Certified Specialist – Systems Administrator, Hyper Converged Infrastructure](https://education.emc.com/content/emc/en-us/home/certification-overview.html) & [VCP7-CMA](https://www.vmware.com/education-services/certification.html)
-- [Dell EMC Certified Specialist – Cloud Architecture, Cloud Infrastructure](https://education.emc.com/content/emc/en-us/home/certification-overview.html)
+- [Dell EMC Certified Specialist – Systems Administrator, Converged Infrastructure](https://web.archive.org/web/20180503031508/https://education.emc.com/content/emc/en-us/home/certification-overview.html) & [VCP7-CMA](https://www.vmware.com/education-services/certification.html)
+- [Dell EMC Certified Specialist – Systems Administrator, Hyper Converged Infrastructure](https://web.archive.org/web/20180503031508/https://education.emc.com/content/emc/en-us/home/certification-overview.html) & [VCP7-CMA](https://www.vmware.com/education-services/certification.html)
+- [Dell EMC Certified Specialist – Cloud Architecture, Cloud Infrastructure](https://web.archive.org/web/20180503031508/https://education.emc.com/content/emc/en-us/home/certification-overview.html)
 - [VCIX6-DCV, VCIX6-CMA/VCIX7-CMA or VCIX6-NV](https://www.vmware.com/education-services/certification.html)
 - [CCAr](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/architect/ccar.html)
 - [IBM Certified Architect – Level 2 Expert](https://www-03.ibm.com/services/learning/ites.wss/zz-en?pageType=badges&id=ae968d1f-6173-4669-b065-87d6457504f3)
@@ -50,8 +50,8 @@ You must have one of the following certifications to submit. [CCDE](https://www.
 
 You must have the following certifications to be awarded DECM-EA if you pass the defense. If you do not have any of these, you will be awarded “DECM-EA Provisional” certification and have one year to achieve the prerequisite certification before being awarded the full “DECM-EA” designation.
 
-- [Dell EMC Certified Expert – Systems Administrator, Multi Cloud](https://education.emc.com/content/emc/en-us/home/certification-overview.html)
-- [Dell EMC Certified Expert – Cloud Architecture, Cloud Services](https://education.emc.com/content/emc/en-us/home/certification-overview.html)
+- [Dell EMC Certified Expert – Systems Administrator, Multi Cloud](https://web.archive.org/web/20180503031508/https://education.emc.com/content/emc/en-us/home/certification-overview.html)
+- [Dell EMC Certified Expert – Cloud Architecture, Cloud Services](https://web.archive.org/web/20180503031508/https://education.emc.com/content/emc/en-us/home/certification-overview.html)
 - [VCDX6-DCV, VCDX-CMA/VCDX7-CMA or VCDX6-NV](https://www.vmware.com/education-services/certification.html)
 - [CCAr](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/architect/ccar.html)
 - [IBM Certified Architect – Level 2 Expert](https://www-03.ibm.com/services/learning/ites.wss/zz-en?pageType=badges&id=ae968d1f-6173-4669-b065-87d6457504f3)
@@ -65,7 +65,7 @@ You must have the following certifications to be awarded DECM-EA if you pass the
 
 ***The Blueprint***
 
-[The blueprint has three major areas: Business Enablement, Technology Strategy and Solution Planning for a total of 25 individual blueprint topics.](https://education.emc.com/content/dam/dell-emc/documents/en-us/Submission_and_Board_Review_Overview.pdf#page=4)
+[The blueprint has three major areas: Business Enablement, Technology Strategy and Solution Planning for a total of 25 individual blueprint topics.](https://web.archive.org/web/20211207145122/https://education.emc.com/content/dam/dell-emc/documents/en-us/Submission_and_Board_Review_Overview.pdf#page=4)
 
 ***Submission Process***
 
@@ -86,7 +86,7 @@ Currently one does not exist. One of my suggestions as GA Candidate #1, was to a
 
 ***Additional Resources:***
 
-- [Dell-EMC Certified Master Enterprise Architect Home Page](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html)
-- [Board Review Schedule](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html#ViewBoardReviewSchedule)
-- [Submission and Board Review Program Guide for Candidates (Blueprint included here)](https://education.emc.com/content/dam/dell-emc/documents/en-us/Submission_and_Board_Review_Overview.pdf)
-- [Candidate Agreement](https://education.emc.com/content/dam/dell-emc/documents/en-us/Candidate_Agreement.pdf)
+- [Dell-EMC Certified Master Enterprise Architect Home Page](https://web.archive.org/web/20180705114452/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html)
+- [Board Review Schedule](https://web.archive.org/web/20180705114452/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html#ViewBoardReviewSchedule)
+- [Submission and Board Review Program Guide for Candidates (Blueprint included here)](https://web.archive.org/web/20211207145122/https://education.emc.com/content/dam/dell-emc/documents/en-us/Submission_and_Board_Review_Overview.pdf)
+- [Candidate Agreement](https://web.archive.org/web/20211207140943/https://education.emc.com/content/dam/dell-emc/documents/en-us/Candidate_Agreement.pdf)

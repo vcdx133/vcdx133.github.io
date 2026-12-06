@@ -25,7 +25,7 @@ Summary of announcements from the Keynote session:
 - Third year of implementing the SDDC strategy
 - [NSX](http://wp.me/p4znjP-sJ) is gaining industry recognition and adoption
 - vCloud Suite is rebranded as [“vRealize”](http://wp.me/p4znjP-oL) to incorporate vCHS, vSAN, vVols & vSphere
-- VMware’s foray into the Hyper-Converged market: [**EVO suite**](http://blogs.vmware.com/tribalknowledge/2014/08/vmworld-2014-vmware-evorail-building-block-software-defined-data-center.html) (aka “Marvin” & “VMCI”) with Rail (medium enterprise) and Rack (large enterprise)
+- VMware’s foray into the Hyper-Converged market: [**EVO suite**](https://web.archive.org/web/20140828004430/http://blogs.vmware.com/tribalknowledge/2014/08/vmworld-2014-vmware-evorail-building-block-software-defined-data-center.html) (aka “Marvin” & “VMCI”) with Rail (medium enterprise) and Rack (large enterprise)
 - VMware will contribute code to the Open Stack project to support OpenStack APIs
 - “Containers without compromise” – VMware working with Docker and Google on “container” technologies
 - vCloud Governance service for vCloud Air (aka vCHS) customers with a heavy US Government compliance requirement (available September 2014)

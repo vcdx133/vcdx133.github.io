@@ -21,4 +21,4 @@ This three part series from Packet Pushers is a very educational discussion abou
 
 - [Packet Pushers – Show 186 – The Silicon Inside Your Network Device – Part 1](http://packetpushers.net/show-186-silicon-inside-network-device-part-1/) or [iTunes](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2)
 - [Packet Pushers – Show 187 – The Silicon Inside Your Network Device – Part 2](http://packetpushers.net/show-187-silicon-inside-network-device-part-2/) or [iTunes](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2)
-- [Packet Pushers – Show 190- The Silicon Inside Your Network Device – Part 3](http://packetpushers.net/show-190-silicon-inside-network-device-part-3/) or [iTunes](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2)
+- [Packet Pushers – Show 190- The Silicon Inside Your Network Device – Part 3](https://web.archive.org/web/20140608191132/http://packetpushers.net/show-190-silicon-inside-network-device-part-3/) or [iTunes](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2)

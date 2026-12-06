@@ -35,7 +35,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [VMC on AWS Documentation](https://docs.vmware.com/en/VMware-Cloud-on-AWS/index.html)
 - [VMC on AWS Marketplace](https://marketplace.cloud.vmware.com/services/?deployment-platforms=vmc)
 - [VMware Cloud on AWS Blogs](https://cloud.vmware.com/community/vmware-cloud-on-aws/)
-- [VMware Blogs – Partner News with VMC on AWS tag](https://blogs.vmware.com/partnernews/tag/vmc-on-aws)
+- [VMware Blogs – Partner News with VMC on AWS tag](https://web.archive.org/web/20210120164535/https://blogs.vmware.com/partnernews/tag/vmc-on-aws)
 
 ### Official AWS Resources for VMware Cloud on AWS
 
@@ -77,10 +77,10 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [NicoVibert.com](https://nicovibert.com/starthere/)
 - [SimonLong.co.uk – Public Cloud Hosted VMware Solution Matrix](https://www.simonlong.co.uk/blog/public-cloud-hosted-vmware-cloud-foundation-services/)
 - [virtuallyGhetto.com](https://www.virtuallyghetto.com/vmware-cloud-on-aws)
-- [ChrisDooks.com](https://www.chrisdooks.com/category/vmware/vmc-on-aws/)
+- [ChrisDooks.com](https://web.archive.org/web/20210126080401/https://www.chrisdooks.com/category/vmware/vmc-on-aws/)
 - [VirtualCloudBlog.com](https://virtualcloudblog.com/category/vmware/vmware-cloud/)
 - [OracleCloudBlog.com – Public Cloud Hosted VMware Solution Matrix](https://oc-blog.com/2020/12/01/comparing-vmware-solutions-on-aws-azure-gcp-and-oci/)
-- [ESXsi.com](https://esxsi.com/category/vmware-cloud-on-aws/)
+- [ESXsi.com](https://web.archive.org/web/20210118174237/https://esxsi.com/category/vmware-cloud-on-aws/)
 - [VirtualRamp.net](https://www.virtualramp.net/)
 - [PramodRane.com](https://www.pramodrane.com/category/vmware/)
 - [Gilles.Cloud](https://www.gilles.cloud/search/label/AWS)
@@ -95,21 +95,21 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 
 ### 3rd Party Integrations to VMC on AWS
 
-- [Palo Alto Networks with VMC on AWS](https://www.paloaltonetworks.com/partners/strategic-partners/vmware-aws)
+- [Palo Alto Networks with VMC on AWS](https://web.archive.org/web/20210121051543/https://www.paloaltonetworks.com/partners/strategic-partners/vmware-aws)
 - [F5 Networks with VMC on AWS](https://www.f5.com/services/resources/reference-architectures/migrating-workloads-to-VMware-cloud-on-AWS)
 - [Veeam with VMC on AWS](https://helpcenter.veeam.com/docs/backup/vsphere/vmware_cloud_aws.html?ver=100)
-- [Commvault with VMC on AWS](https://documentation.commvault.com/commvault/v11/article?p=93413.htm)
-- [Dell-EMC Avamar with VMC on AWS](https://kb.vmware.com/s/article/65196)
-- [Cohesity with VMC on AWS](https://kb.vmware.com/s/article/70921)
-- [Rackspace Managed Netapp Cloud Volumes with VMC on AWS](https://www.rackspace.com/blog/reduce-costs-of-vmware-cloud-on-aws-for-storage-heavy-workloads)
+- [Commvault with VMC on AWS](https://web.archive.org/web/20210125182443/https://documentation.commvault.com/commvault/v11/article?p=93413.htm)
+- [Dell-EMC Avamar with VMC on AWS](https://web.archive.org/web/20210117164837/https://kb.vmware.com/s/article/65196)
+- [Cohesity with VMC on AWS](https://web.archive.org/web/20210117164706/https://kb.vmware.com/s/article/70921)
+- [Rackspace Managed Netapp Cloud Volumes with VMC on AWS](https://web.archive.org/web/20210123151723/https://www.rackspace.com/blog/reduce-costs-of-vmware-cloud-on-aws-for-storage-heavy-workloads)
 - [Faction Cloud Control Volumes with VMC on AWS](https://get.factioninc.com/custom-proposal/?utm_term=%2Bfaction%20%2Bcloud%20%2Bstorage)
 - [Citrix with VMC on AWS](https://citrixready.citrix.com/vmware/vmware-cloud-on-aws.html)
 
 ### VMC on AWS Training & Certification
 
-- [VMware Certified VMC on AWS Master Specialist (5V0-33.19)](https://www.vmware.com/education-services/certification/vmware-cloud-on-aws.html)
+- [VMware Certified VMC on AWS Master Specialist (5V0-33.19)](https://web.archive.org/web/20210126014732/https://www.vmware.com/education-services/certification/vmware-cloud-on-aws.html)
 - [VMware Learning](https://www.vmware.com/learning/connect-learning.html)
-- [A Cloud Guru VMware Cloud on AWS Management Exam (5V0-31.19) Course](https://acloudguru.com/course/vmware-cloud-on-aws-management-exam-5vo-31-19)
+- [A Cloud Guru VMware Cloud on AWS Management Exam (5V0-31.19) Course](https://web.archive.org/web/20210117212725/https://acloudguru.com/course/vmware-cloud-on-aws-management-exam-5vo-31-19)
 - [Pluralsight VMC on AWS Fundamentals Course](https://www.pluralsight.com/courses/vmware-cloud-on-aws-fundamentals)
 
 ### Additional VMware Cloud Integrations

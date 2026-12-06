@@ -31,7 +31,7 @@ Check out other blog sites to get an idea of the appearance you want your blog s
 
 You will have to modify all of these settings to achieve your Blog site design:
 
-1. Dashboard – Administrator control panel. Access it from ***<https://blogname.wordpress.com/wp-admin/>***.
+1. Dashboard – Administrator control panel. Access it from ***https\://blogname.wordpress.com/wp-admin/***.
 
 [![WordPress_Dashboard](/wp-content/uploads/2014/07/wordpress_dashboard.jpg)](/wp-content/uploads/2014/07/wordpress_dashboard.jpg)
 

@@ -21,7 +21,7 @@ wp_id: 1510
 showComments: false
 ---
 
-[![HOL](/wp-content/uploads/2014/08/hol.jpg)](/wp-content/uploads/2014/08/hol.jpg) On the latest [VMware Communities Roundtable Podcast](http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) podcast (Episode #290), [Dave Rollins](http://twitter.com/vmwdave) announced updates to the [Hands-On-Lab](http://labs.hol.vmware.com/HOL/catalogs/) program:
+[![HOL](/wp-content/uploads/2014/08/hol.jpg)](/wp-content/uploads/2014/08/hol.jpg) On the latest [VMware Communities Roundtable Podcast](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) podcast (Episode #290), [Dave Rollins](https://web.archive.org/web/20231029080059/http://twitter.com/vmwdave) announced updates to the [Hands-On-Lab](http://labs.hol.vmware.com/HOL/catalogs/) program:
 
 - [**2013 HOL Catalog**](http://labs.hol.vmware.com/HOL/catalogs/) – Still available on the Internet.
 - **2014 HOL Catalog** – Third round of Beta testing has been completed in readiness for VMworld 2014.

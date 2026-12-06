@@ -16,7 +16,7 @@ wp_id: 8670
 showComments: false
 ---
 
-Yesterday, I defended [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html) for the second time and passed. This post has my recommendations to be successful, [visit this link for the DECM-EA program overview](/2018/05/03/decm-ea-overview/).
+Yesterday, I defended [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](https://web.archive.org/web/20190822055759/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html) for the second time and passed. This post has my recommendations to be successful, [visit this link for the DECM-EA program overview](/2018/05/03/decm-ea-overview/).
 
 Here are my suggestions:
 

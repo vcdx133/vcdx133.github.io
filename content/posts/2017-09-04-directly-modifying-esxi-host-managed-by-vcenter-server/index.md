@@ -21,7 +21,7 @@ In the world of Nutanix HCI on vSphere, you sometimes do not have access to the 
 
 There is one particular administrator task where this workaround comes into play: the Nutanix CVM resizing procedure to increase/decrease vCPU and RAM. I always forget the exact details of this workaround and then spend 30 minutes searching for it, so here it is. If this was a Production system, then obviously you would have an approved Change Request before you executed the workaround.
 
-This workaround is documented in [VMware KB 2021618](https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2021618).
+This workaround is documented in [VMware KB 2021618](https://web.archive.org/web/20140123080839/https://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2021618).
 
 1. SSH to the ESXi host you want to modify and login as “root”.
 2. Execute the command **“/etc/init.d/vpxa stop”**.

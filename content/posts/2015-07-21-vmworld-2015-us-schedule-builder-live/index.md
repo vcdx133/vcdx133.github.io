@@ -15,7 +15,7 @@ showComments: false
 
 The [VMworld 2015 US Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772) is now live.  Sign in and register for the most popular sessions before they become fully booked.
 
-If you have been listening to the [VMware Communities Roundtable Podcast](http://www.talkshoe.com/tc/19367), you will have heard talk about DevOps becoming an unofficial track with Expert-Led workshops and sessions.  Use “DevOps” as a keyword search to find them.
+If you have been listening to the VMware Communities Roundtable Podcast, you will have heard talk about DevOps becoming an unofficial track with Expert-Led workshops and sessions.  Use “DevOps” as a keyword search to find them.
 
 VMware have also added the TAM-day schedule to the builder, which is a first (only valid for TAM customers).
 

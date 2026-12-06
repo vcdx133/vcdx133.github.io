@@ -37,8 +37,8 @@ The vSphere Management and Automation layers (vCenter, vCOPs, vCD, vCAC, etc.) a
 
 The following sites provided the details of each stack and should be used for additional information:
 
-- [VMware vCloud Networking Poster](http://www.vmware.com/files/pdf/techpaper/VMware-vCloud-Networking-Poster.pdf)
-- [VMware vSphere: Optimise and Scale Training Course](http://www.vmware.com/training)
+- [VMware vCloud Networking Poster](https://web.archive.org/web/20140123172231/http://www.vmware.com/files/pdf/techpaper/VMware-vCloud-Networking-Poster.pdf)
+- [VMware vSphere: Optimise and Scale Training Course](https://web.archive.org/web/20140411144058/http://www.vmware.com/training)
 - [Interpreting esxtop statistics](https://communities.vmware.com/docs/DOC-9279)
 - [Troubleshooting Storage Performance in vSphere Part 1](https://blogs.vmware.com/vsphere/2012/05/troubleshooting-storage-performance-in-vsphere-part-1-the-basics.html)
 - [To which host-level latency statistic is the SIOC congestion threshold related?](http://frankdenneman.nl/2012/07/23/to-which-host-level-latency-statistic-is-the-sioc-congestion-threshold-related/)

@@ -61,7 +61,7 @@ Resources you may want to consider:
 - [Cormac Hogan](http://cormachogan.com/) VSAN, vSphere Storage
 - [Duncan Epping](http://www.yellow-bricks.com/) VSAN, vSphere Storage
 - [Frank Denneman](http://frankdenneman.nl/) PernixData, vSphere Storage
-- [Steven Poitras](http://stevenpoitras.com/the-nutanix-bible/) – The Nutanix Bible
+- [Steven Poitras](https://web.archive.org/web/20140520181734/http://stevenpoitras.com/the-nutanix-bible/) – The Nutanix Bible
 - [Software Defined Storage for Dummies](http://go.nutanix.com/DummiesBook_SDSD.html) eBook by Nutanix
 - [Storage Protocol Comparison White Paper](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.vmware.com%2Ffiles%2Fpdf%2Ftechpaper%2FStorage_Protocol_Comparison.pdf&ei=kUBOU-_5FMOKONbdgJgK&usg=AFQjCNEAlQqgh2Azb5L-gV12VruxVBzVNg&sig2=o5cl2EfEBW3bykqzze0WsQ&bvm=bv.64764171,d.ZWU) by VMware
 - [Using EMC Symmetrix Storage in VMware vSphere Environments](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.emc.com%2Fcollateral%2Fhardware%2Fsolution-overview%2Fh2529-vmware-esx-svr-w-symmetrix-wp-ldv.pdf&ei=P0FOU8rEM8LuOqbigaAL&usg=AFQjCNHieFkkWE5Vl9TVl6qgusCytKZjkg&sig2=OevDDERBpZ-3XZHi0WG4RQ&bvm=bv.64764171,d.ZWU)

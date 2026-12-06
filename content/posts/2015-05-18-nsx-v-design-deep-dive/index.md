@@ -46,7 +46,7 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 
 **A. NSX Infrastructure Components**
 
-1. **NSX-v version?** Understand the feature disparity between 6.0 and [6.1, eg. ECMP, L2VPN](https://www.vmware.com/support/nsx/doc/releasenotes_nsx_vsphere_613.html).
+1. **NSX-v version?** Understand the feature disparity between 6.0 and [6.1, eg. ECMP, L2VPN](https://web.archive.org/web/20150906012322/https://www.vmware.com/support/nsx/doc/releasenotes_nsx_vsphere_613.html).
 2. **Cluster Design:** Separate or combined Compute, Management, Edge Clusters?
 3. **Management Cluster:** Dedicated or shared vCenter (with NSX Manager)?
 4. **Logical Routing Deployment:** Physical Router as Next Hop (1 Tier) or ESG as Next Hop (2 Tier)?

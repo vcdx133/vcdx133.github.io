@@ -20,13 +20,13 @@ featureimage: "feature.jpg"
 **In a nutshell (more detail below):**
 
 - [**Photon Controller Open Source** is now available on GitHub.](https://github.com/vmware/photon-controller)
-- **[Photon Controller Getting Started Guide.](http://www.vmware.com/go/pcguide)**
+- **Photon Controller Getting Started Guide.**
 - **[Photon OS](https://github.com/vmware/photon)** and **[Lightwave](https://github.com/vmware/lightwave)** are already available on GitHub (from earlier this year).
 - The Photon Controller has an **API browser** (similar to the Nutanix Prism API browser).
 - **Photon Platform Components:** **Cloud-native Container Clusters** (Pivotal Cloud Foundry, Mesos, Docker, Google Kubernetes, etc.), **Photon Controller** (Distributed Management and Control, Project Lightwave, equivalent to vCenter Server), **Photon Machine** (equivalent to ESXi), **Photon OS** (equivalent to a VM that is container capable).
 - The Photon Machine will be a **stripped down version of ESXi**.
 - **Photon Platform licencing will be subscription based** (unlike vSphere Integrated Containers, which is Perpetual).
-- **[VMware Photon Controller Deep-Dive.](https://blogs.vmware.com/cloudnative/vmware-photon-controller-deep-dive/)**
+- **[VMware Photon Controller Deep-Dive.](https://web.archive.org/web/20151218235600/https://blogs.vmware.com/cloudnative/vmware-photon-controller-deep-dive/)**
 
 **Screenshots:**
 

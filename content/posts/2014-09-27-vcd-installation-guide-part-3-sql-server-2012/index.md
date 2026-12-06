@@ -90,7 +90,7 @@ This is a five part series describing the steps to install and configure the com
 1. Press the Start button of Windows Server and select the “SQL Server Management Studio” icon.
 2. Access the Database server with “SQL Server Authentication” and the “sa” login by pressing “Connect”.
 3. Press the “New Query” button.
-4. Access the following “Configure a Microsoft SQL Server Database” page of the [VMware vCD documentation site](http://pubs.vmware.com/vcd-51/index.jsp#com.vmware.vcloud.install.doc_51/GUID-C3C2E2DA-D760-413A-AA8A-A4BC674C068F.html) and paste the defined queries into the “SQL Query” window and press “Execute”. Check the following settings before executing the query: vCloud Database and Log Filenames and the vCloud user Password.
+4. Access the following “Configure a Microsoft SQL Server Database” page of the [VMware vCD documentation site](https://web.archive.org/web/20140925235945/http://pubs.vmware.com/vcd-51/index.jsp#com.vmware.vcloud.install.doc_51/GUID-C3C2E2DA-D760-413A-AA8A-A4BC674C068F.html) and paste the defined queries into the “SQL Query” window and press “Execute”. Check the following settings before executing the query: vCloud Database and Log Filenames and the vCloud user Password.
 
 [![SQL_Server_2012_Config_1](/wp-content/uploads/2014/09/sql_server_2012_config_1.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_1.jpg) [![SQL_Server_2012_Config_2](/wp-content/uploads/2014/09/sql_server_2012_config_2.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_2.jpg) [![SQL_Server_2012_Config_3](/wp-content/uploads/2014/09/sql_server_2012_config_3.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_3.jpg) [![SQL_Server_2012_Config_4](/wp-content/uploads/2014/09/sql_server_2012_config_4.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_4.jpg)
 
@@ -101,4 +101,4 @@ You are now ready to begin with the vCD Application RHEL Server build in [Part 4
 - [Pluralsight courses “vCloud Director 5.1 – Install and Configure” and “vCloud Director 5.1 – Manage & Monitor” by Chris Wahl](http://pluralsight.com/training/Authors/Details/chris-wahl)
 - [vCloud Director 101 series by David Hill](http://www.davidhill.co/2012/02/vmware-vcloud-director-101-overview-part-1/)
 - [vCloud Director Journey series by Mike Laverick](http://www.mikelaverick.com/cloud-journal-archive/)
-- [vCloud Director Installation Guide by Brian Smith](http://bsmith9999.blogspot.com/2012/09/buildinstall-vmware-vcloud-51-on-rhel-62.html)
+- [vCloud Director Installation Guide by Brian Smith](https://web.archive.org/web/20141215050950/http://bsmith9999.blogspot.com/2012/09/buildinstall-vmware-vcloud-51-on-rhel-62.html)

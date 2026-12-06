@@ -61,7 +61,7 @@ The CPU relationship is illustrated in the figure below.
 
 The formulas are illustrated in the figure below.  The “Protection” value is the number of tolerated host failures.  You need to build the amount of headroom required into each calculation (eg. 15% of overhead for Memory = Peak\_pRAM\_Per\_Cluster x 1.15).
 
-[![Host Calculation Formulas](/wp-content/uploads/2014/05/host-calculation-formulas2.jpg)](/wp-content/uploads/2014/05/host-calculation-formulas2.jpg)Pay particular attention to the [Configuration Maximums](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1003497) of vSphere; there is no sense designing a 40 node cluster when the configuration maximum is 32, or 7,000 VMs within a cluster when the configuration maximum is 4,000.
+[![Host Calculation Formulas](/wp-content/uploads/2014/05/host-calculation-formulas2.jpg)](/wp-content/uploads/2014/05/host-calculation-formulas2.jpg)Pay particular attention to the [Configuration Maximums](https://web.archive.org/web/20140124090656/http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1003497) of vSphere; there is no sense designing a 40 node cluster when the configuration maximum is 32, or 7,000 VMs within a cluster when the configuration maximum is 4,000.
 
 If you are using modern operating systems with modern applications that are NUMA aware with vSphere 5.x, then NUMA is not an issue.  However if you are virtualising non-NUMA aware physical servers or using pre-vSphere 5.x (vNUMA not supported), then you need to ensure that the widest VM fits within the cores of a single socket (with or without HT) and the RAM of a single NUMA node.
 

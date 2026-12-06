@@ -24,4 +24,4 @@ showComments: false
 - vSphere Lifecyle: vCenter Migration Assistant, vCenter Embedded Linked Mode Multiple Deployment CLI, Single Reboot during ESXi upgrades, Quick Boot
 - Performance & Availability: Fault Tolerance scalability improvements, Storage failure protection with Fault Tolerance-protected VMs, Support for memory mapping for 1GB page sizes
 
-[Want to know more? Head over to the vSphere-land vSphere 6.7 Link-O-Rama.](http://vsphere-land.com/news/vsphere-6-7-link-o-rama.html)
+[Want to know more? Head over to the vSphere-land vSphere 6.7 Link-O-Rama.](https://web.archive.org/web/20180424040219/http://vsphere-land.com/news/vsphere-6-7-link-o-rama.html)

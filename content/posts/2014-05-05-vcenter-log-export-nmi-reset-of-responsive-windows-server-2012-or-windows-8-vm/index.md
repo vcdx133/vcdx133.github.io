@@ -21,7 +21,7 @@ Here is an **Operational Risk** that should be mitigated with an update of your 
 
 [Windows Server 2012 and Windows 8](http://support.microsoft.com/kb/2750146) now process NMIs (Non-Maskable Interrupts) differently from previous versions.  NMI processing is now hard-coded and cannot be modified, as compared to previous versions (by setting the Registry key “NMICrashDump”).
 
-**Where is the risk?**  When your administrators generate the [system logs](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2050288) for a **responsive VM** via the vSphere C#/Web Client, there is a “Send\_NMI\_To\_Guest” sub-option to the “HungVM” option (**should only be used for unresponsive/hung VMs**).  If your administrators have been in the habit of selecting these options due to misunderstanding or by mistake, then these VMs will be reset for Windows Server 2012 and Windows 8 Guest Operating Systems.
+**Where is the risk?**  When your administrators generate the [system logs](https://web.archive.org/web/20140208005022/http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=2050288) for a **responsive VM** via the vSphere C#/Web Client, there is a “Send\_NMI\_To\_Guest” sub-option to the “HungVM” option (**should only be used for unresponsive/hung VMs**).  If your administrators have been in the habit of selecting these options due to misunderstanding or by mistake, then these VMs will be reset for Windows Server 2012 and Windows 8 Guest Operating Systems.
 
 In previous versions, this setting would only reset the Guest OS if the default “NMICrashDump” registry value had been changed.  *That is, you were avoiding a responsive VM reset even though you were selecting the wrong options.*
 

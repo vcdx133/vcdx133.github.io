@@ -66,12 +66,12 @@ Another great use case, is dedicated clusters for DMZ and PCI with Hyper-Converg
 
 Useful links:
 
-- [VMware Security & Compliance Blog](http://blogs.vmware.com/security/2014/02/vmware-cpc-releases-pci-dss-3-0-compliance-toolkit-virtual-environments-vcm.html) – PCI DSS 3.0 Compliance Toolkit
-- [VMware Architecture Design Guide for Payment Card Industry](http://www.vmware.com/files/pdf/VMware-Architecture-Design-Guide-for-PCI.pdf)
-- [VMware Payment Card Industry Solution Guide](http://www.vmware.com/files/pdf/VMware-Payment-Card-Industry-Solution-Guide.pdf)
-- [VMware PCI DSS 2.0 Validated Reference Architecture](http://www.vmware.com/files/pdf/VMware-Validated-PCI-Reference-Architecture.pdf)
-- [VMware Compliance Checker for PCI](http://www.vmware.com/products/pci-compliance-checker/overview)
-- [Coalfire PCI DSS Compliance and VMware](http://www.vmware.com/files/pdf/Coalfire-PCI-DSS-Compliance-and-VMware-WP.pdf)
+- [VMware Security & Compliance Blog](https://web.archive.org/web/20140714115357/http://blogs.vmware.com/security/2014/02/vmware-cpc-releases-pci-dss-3-0-compliance-toolkit-virtual-environments-vcm.html) – PCI DSS 3.0 Compliance Toolkit
+- [VMware Architecture Design Guide for Payment Card Industry](https://web.archive.org/web/20140123095633/http://www.vmware.com/files/pdf/VMware-Architecture-Design-Guide-for-PCI.pdf)
+- [VMware Payment Card Industry Solution Guide](https://web.archive.org/web/20140123095631/http://www.vmware.com/files/pdf/VMware-Payment-Card-Industry-Solution-Guide.pdf)
+- [VMware PCI DSS 2.0 Validated Reference Architecture](https://web.archive.org/web/20140123095626/http://www.vmware.com/files/pdf/VMware-Validated-PCI-Reference-Architecture.pdf)
+- [VMware Compliance Checker for PCI](https://web.archive.org/web/20140516210807/http://www.vmware.com/products/pci-compliance-checker/overview)
+- [Coalfire PCI DSS Compliance and VMware](https://web.archive.org/web/20140123164956/http://www.vmware.com/files/pdf/Coalfire-PCI-DSS-Compliance-and-VMware-WP.pdf)
 - [Payment Card Industry Security Standards Documents](https://www.pcisecuritystandards.org/security_standards/documents.php?agreements=pcidss&association=pcidss)
 - [PCI DSS 2.0 Standard](https://www.pcisecuritystandards.org/documents/pci_dss_v2.pdf)
 - [PCI DSS 3.0 Standard](https://www.pcisecuritystandards.org/documents/PCI_DSS_v3.pdf)

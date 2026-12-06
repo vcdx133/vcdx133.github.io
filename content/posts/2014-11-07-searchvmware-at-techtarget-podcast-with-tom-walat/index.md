@@ -15,4 +15,4 @@ wp_id: 3075
 showComments: false
 ---
 
-I recently had a great chat with [Tom Walat](http://www.techtarget.com/contributor/Tom-Walat) from [SearchVMware at TechTarget](http://searchvmware.techtarget.com), have a [listen to the podcast here](http://searchvmware.techtarget.com/podcast/From-VMware-virtualization-novice-to-VCDX-in-five-years).
+I recently had a great chat with [Tom Walat](http://www.techtarget.com/contributor/Tom-Walat) from [SearchVMware at TechTarget](http://searchvmware.techtarget.com), have a [listen to the podcast here](https://web.archive.org/web/20141112164330/http://searchvmware.techtarget.com/podcast/From-VMware-virtualization-novice-to-VCDX-in-five-years).

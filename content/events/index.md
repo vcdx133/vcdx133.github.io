@@ -55,11 +55,11 @@ showTableOfContents: false
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Recoverability Design Considerations”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-recoverability-design-considerations/ba-p/3746509)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Syslog Forwarder”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-syslog-forwarder/ba-p/3698210)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Performance Design Considerations”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-performance-design-considerations/ba-p/3903291)
-- [Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/docs/vmware-azure-vmware-solution-master-specialist-exam-guide.pdf)
+- Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam
 - [Online with an Architect Podcast – Guest discussing Enterprise Architecture and Azure VMware Solution](https://www.youtube.com/watch?v=mpdIcLAQM9w)
 - [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](https://event.vmware.com/flow/vmware/explore2023lv/content/page/catalog?search=CEIT3041LVS&tab.contentcatalogtabs=1627421929827001vRXW)
-- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”](https://www.vmware.com/explore/video-library/video-landing.html?sessionid=1695756693256001Bs9h&videoId=6340662073112)
-- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIT2451BCNS]”](https://www.vmware.com/explore/video-library/video-landing.html?sessionid=1695756934486001NJvj&videoId=6340723768112)
+- VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”
+- VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIT2451BCNS]”
 
 **2022**
 
@@ -88,8 +88,8 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion Elite 2016 – 2020 (5 years)](https://next.nutanix.com/blog-40/welcome-to-the-2020-nutanix-technology-champions-ntc-33872)
 - [Renewed VMware vExpert 2014 – 2020 (7 years)](https://vexpert.vmware.com/directory/1531)
-- [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
-- [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
+- [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://web.archive.org/web/20200926052853/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
+- [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://web.archive.org/web/20200926052853/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
 - [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](https://www.youtube.com/watch?v=N_vX5GtesTY&feature=youtu.be)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 1](https://soundcloud.com/nutanixnext/certification-and-education-with-npx8-part-1)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 2](https://soundcloud.com/nutanixnext/certification-and-education-with-npx8-part-2)
@@ -106,8 +106,8 @@ showTableOfContents: false
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
 - [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](/wp-content/uploads/2019/10/the-nutanix-design-guide-first-edition.pdf)
 - [Nutanix Podcast – Guest discussing The Nutanix Design Guide](https://soundcloud.com/nutanixnext/the-nutanix-design-guide-book-at-next)
-- [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html)
-- [Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv](http://nutanix.crndigitalnewsroom.com/?playlistVideoId=6038212216001)
+- [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](https://web.archive.org/web/20180705114452/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html)
+- [Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv](https://web.archive.org/web/20200925155147/http://nutanix.crndigitalnewsroom.com/?playlistVideoId=6038212216001)
 - [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](https://twitter.com/PGelsinger/status/1166818468739469312)
 - [Presented a session titled “The IT Utility Model” at a Nutanix Brewtanix event in Dayton, OH](https://events.nutanix.com/event/?id=1559050885-5ced3a8559826-5ced3d5dd10aa)
 - Presented a session titled “The IT Utility Model” at a Nutanix customer event in NYC, NY
@@ -115,9 +115,9 @@ showTableOfContents: false
 
 **2018**
 
-- [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](https://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2018-Nutanix-Technology-Champions-NTC/ba-p/26328)
+- [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](https://web.archive.org/web/20180122001501/https://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2018-Nutanix-Technology-Champions-NTC/ba-p/26328)
 - [Renewed VMware vExpert 2014 – 2018 (5 years)](https://vexpert.vmware.com/directory/1531)
-- [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
+- [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://web.archive.org/web/20180825084707/http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
 - [Tech Field Day – Storage Field Day 16 Delegate](http://techfieldday.com/event/sfd16/)
 - [Quoted in Nutanix Case Study – RoundTower Relies on Nutanix](https://nutanix.portal.relayware.com/content/EDUCollateral/CS%5FRoundTower%2DFinal.pdf)
 - [Nutanix Education – Nutanix Certification Story](https://www.youtube.com/watch?v=GOdc7-OfAnw)
@@ -126,16 +126,16 @@ showTableOfContents: false
 - [VMware vSphere 6.7 User Review Video](https://www.youtube.com/watch?v=97VlI9uvvo0)
 - Nutanix 2018 NTC & Community Award winner
 - Nutanix 2018 Certification & Education Award winner
-- [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](http://vsphere-land.com/news/top-vblog-2018-top-25-category-results.html)
+- [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](https://web.archive.org/web/20190324030134/http://vsphere-land.com/news/top-vblog-2018-top-25-category-results.html)
 
 **2017**
 
-- [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2017-Nutanix-Technology-Champions-NTC/ba-p/15978)
+- [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](https://web.archive.org/web/20161224054457/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2017-Nutanix-Technology-Champions-NTC/ba-p/15978)
 - [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](http://podcast.discoposse.com/e/ep-41-tools-and-strategies-for-advanced-and-rapid-it-learning-with-vcdx133-and-byronschaller/)
 - [Renewed VMware vExpert 2014 – 2017 (4 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [VMware Education & Certification Blog – The Triple VCDXs Interview](https://blogs.vmware.com/professional-services/2017/02/triple-vcdxs-interview-matt-vandenbeld-rene-van-den-bedem-kalen-arndt.html)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](https://greencircle.vmturbo.com/docs/DOC-4507-powered-by-turbonomic-reference-architecture-for-vmware-vsphere)
-- [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://community.vmug.com/events/event-description?CalendarEventKey=c4ad3c9e-9af8-457f-90cd-56aa24a5731c&CommunityKey=61e54bc0-62a9-44c3-a664-7b31d1230b2d&Home=%2Fhome)
+- [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://web.archive.org/web/20190722160118/https://community.vmug.com/events/event-description?CalendarEventKey=c4ad3c9e-9af8-457f-90cd-56aa24a5731c&CommunityKey=61e54bc0-62a9-44c3-a664-7b31d1230b2d&Home=%2Fhome)
 - [Quoted in SearchVMware Article – VCDX certification price change frustrates prospects](http://searchservervirtualization.techtarget.com/news/450414721/VCDX-certification-price-change-frustrates-prospects)
 - [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](http://events.actualtechmedia.com/register-now/12/data-center-madness-round-1/?pr=74)
 - [Dell-EMC Elect 2017](https://community.emc.com/docs/DOC-57425)
@@ -146,7 +146,7 @@ showTableOfContents: false
 - Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](https://mylearn.vmware.com/lcms/web/portals/certification/exam_prep_guides/Exam_Prep_Guide_VCAP7_CMA_Design.pdf)
 - [Exam Content Contributor to VMware Certified Advanced Professional 6.5 – Data Center Virtualization Design exam](https://mylearn.vmware.com/lcms/web/portals/certification/exam_prep_guides/Exam_Prep_Guide_VCAP6.5-DCV_Design.pdf)
-- [Voted #11 in the Top vBlog 2017](http://vsphere-land.com/news/top-vblog-2017-top-25-category-results.html)
+- [Voted #11 in the Top vBlog 2017](https://web.archive.org/web/20170813055803/http://vsphere-land.com/news/top-vblog-2017-top-25-category-results.html)
 - [VMware vExpert vSAN 2017](https://blogs.vmware.com/vmtn/2017/08/vexpert-2017-vsan-announcement.html)
 - [Renewed VMware vExpert NSX 2016 – 2017](https://blogs.vmware.com/vmtn/2017/08/vexpert-nsx-2017-award-announcement.html)
 - [Turbonomic Green Circle Podcast with Eric Wright (Episode 53) – Guest](http://podcast.discoposse.com/e/ep-53-vmworld-2017-us-announcements-recap-with-rene-van-den-bedem-vcdx133/)
@@ -164,7 +164,7 @@ showTableOfContents: false
 
 **2016**
 
-- [Nutanix Technology Champion 2016](http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2016-Nutanix-Technology-Champions/ba-p/6382)
+- [Nutanix Technology Champion 2016](https://web.archive.org/web/20151203195638/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2016-Nutanix-Technology-Champions/ba-p/6382)
 - [Renewed Cisco Champion 2014 – 2016](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
 - [Renewed VMware vExpert 2014 – 2016 (3 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [Published in PernixData vSphere Pocketbook 3.0](/wp-content/uploads/2017/10/vsphere_pocketbook_3-final.pdf)
@@ -173,10 +173,10 @@ showTableOfContents: false
 - [VMware vExpert NSX 2016](http://blogs.vmware.com/vmtn/2016/08/vexpert-nsx-2016-award-announcement.html)
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](https://youtu.be/rV0LDLO4uPw?t=3m11s)
 - [SiliconAngle theCube interview with Chris Skinner and myself about the NPX Program](http://siliconangle.com/blog/2016/06/21/top-1-of-it-architects-wanted-top-tier-certification-with-npx-nextconf/)
-- [Voted #19 in the Top vBlog 2016](http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
+- [Voted #19 in the Top vBlog 2016](https://web.archive.org/web/20160704094030/http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
 - [Virtual Design Master Competition Season 4 – Judge](http://virtualdesignmaster.io/)
 - [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](http://bit.ly/2bcYsxF)
-- [Co-host of the RoundTower “Cut the Noise” Podcast](https://itunes.apple.com/us/podcast/episode-1-all-things-vcenter/id1145868448?i=1000374330480&mt=2)
+- Co-host of the RoundTower “Cut the Noise” Podcast
 - VMware SDDC PTAB Attendee
 
 **2015**
@@ -188,7 +188,7 @@ showTableOfContents: false
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](http://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](http://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
 - [Voted #37 in the Top vBlog 2015](http://vsphere-land.com/news/top-vblog-2015-full-results.html)
-- [Virtual Design Master Competition – InterOp 2015 – Sponsor](http://www.virtualdesignmaster.com/interop2015/)
+- [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
 - Founder of [RapidMatter.com](http://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
 - [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](http://www.virtualdesignmaster.com/)
 - [VMworld US 2015 – Official Blogger](http://www.vmworld.com/en/bloggers.html)
@@ -202,16 +202,16 @@ showTableOfContents: false
 - [VMware vExpert 2014](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [VUPaaS Podcast #20 – Guest](http://vupaas.com/2014/08/12/episode20/)
 - [Virtual Design Master Competition Season 2 – Sponsor](http://www.youtube.com/watch?v=qMlQ_Uz_nHo)
-- [VMware Communities Roundtable Podcast #289 – Guest](http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc)
+- [VMware Communities Roundtable Podcast #289 – Guest](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc)
 - VMworld US 2014 – Official Blogger
 - [VMworld US 2014 – Co-Presented Session MGT2240](https://vmworld2014.activeevents.com/connect/search.ww#loadSearch-searchPhrase=MGT2240&searchType=session&tc=0&sortBy=&p=)
 - VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](http://www.youtube.com/watch?v=tSP7tZGM8PY) & [“Application Transformations”](http://www.youtube.com/watch?v=3bVJ8EyqStA)
 - vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](http://professionalvmware.com/2014/09/vbrownbag-follow-up-vmware-vcp-nv-objective-3-with-rene-van-den-bedem-vcdx133/)
-- [SearchVMware at TechTarget Podcast with Tom Walat](http://searchvmware.techtarget.com/podcast/From-VMware-virtualization-novice-to-VCDX-in-five-years)
+- [SearchVMware at TechTarget Podcast with Tom Walat](https://web.archive.org/web/20141112164330/http://searchvmware.techtarget.com/podcast/From-VMware-virtualization-novice-to-VCDX-in-five-years)
 - [vCatchup Podcast with Craig Waters](http://craigwaters.org/2014/12/16/vcatchup-with-rene-van-den-bedem/)
 
 **2013**
 
 - [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](http://www.eyeofriyadh.com/news/details/vmware-continues-expansion-in-the-middle-east)
 - [VMworld EU 2013 – Reference Customer Video](http://www.youtube.com/watch?v=riip7OxiS1g)
-- [Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award](https://www.temenos.com/en/news-and-events/news/2013/may/temenos-unveils-the-winners-of-its-customer-awards-at-tcf2013/)
+- Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award

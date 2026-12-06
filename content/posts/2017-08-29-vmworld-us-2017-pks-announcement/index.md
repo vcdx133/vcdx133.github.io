@@ -28,6 +28,6 @@ VMware, in collaboration with Google Cloud and Pivotal, has announced the **VMwa
 - Deep integration with NSX for container networking and security
 - Constant compatibility with Google Container Engine (GKE) and integration with Google Compute Platform services through the integrated Open Service Broker (OSB)
 - Production-grade features such as high availability, security, identity and access management, monitoring and logging at both the infrastructure and application layer.
-- More information here: [VMware, Pivotal and Google Cloud Collaborate to Unveil New Kubernetes-based Container Service – Pivotal Container Service (PKS)](https://blogs.vmware.com/cloudnative/2017/08/29/vmware-pivotal-container-service/)
+- More information here: [VMware, Pivotal and Google Cloud Collaborate to Unveil New Kubernetes-based Container Service – Pivotal Container Service (PKS)](https://web.archive.org/web/20170915120731/https://blogs.vmware.com/cloudnative/2017/08/29/vmware-pivotal-container-service/)
 
 [![](/wp-content/uploads/2017/08/pks-marketecture-launch-3m_v2-1024x413.jpg)](/wp-content/uploads/2017/08/pks-marketecture-launch-3m_v2-1024x413.jpg)

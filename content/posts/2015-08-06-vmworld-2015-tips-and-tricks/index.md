@@ -15,7 +15,7 @@ showComments: false
 
 This will be my third VMworld and I want to pass on some tips that maximised my experience in previous years:
 
-- The **[VMware Communities Roundtable Podcast](http://www.talkshoe.com/tc/19367)** announces a lot of VMworld news and activities during July and August – listen if you have the time.
+- The **VMware Communities Roundtable Podcast** announces a lot of VMworld news and activities during July and August – listen if you have the time.
 - **DevOps** is now becoming an unofficial track – filter these sessions with the keyword “DevOps”.
 - On the day of the Keynote, the Official VMworld Bloggers will release their posts about new VMware announcements – keep an eye out at [VMworld 2015 Official Bloggers](http://www.vmworld.com/en/bloggers.html?src=vmw_so_vex_rvand_772).
 - Keep up with what is happening via **#VMworld** on Twitter.

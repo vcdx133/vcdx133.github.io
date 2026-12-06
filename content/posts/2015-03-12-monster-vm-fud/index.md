@@ -21,7 +21,7 @@ Many vendors have teams of experts that specialise in virtualising mission-criti
 
 - [VMworld 2013: Software-Defined Datacenter Design Panel for Monster VM’s: Taking the Technology to the Limits for High Utilisation, High Performance Workloads](http://www.slideshare.net/VMworld/vmworld-2013-softwaredefined-datacenter-design-panel-for-monster-vms-taking-the-technology-to-the-limits-for-high-utilisation-high-performance-workloads)
 - [VMworld 2013: Extreme Performance Series: Monster Virtual Machines](http://www.slideshare.net/VMworld/vmworld-2013-extreme-performance-series-monster-virtual-machines)
-- [VMware White Paper: Virtualizing Business-Critical Applications on vSphere](http://www.vmware.com/files/pdf/solutions/VMware-Virtualizing-Business-Critical-Apps-on-VMware_en-wp.pdf)
+- [VMware White Paper: Virtualizing Business-Critical Applications on vSphere](https://web.archive.org/web/20150307090006/http://www.vmware.com/files/pdf/solutions/VMware-Virtualizing-Business-Critical-Apps-on-VMware_en-wp.pdf)
 - [VMware Blog: VROOM! Blog from the VMware Performance Team](http://blogs.vmware.com/performance/)
 - [Book: Virtualizing and Tuning Large Scale Java Platforms by Emad Benjamin](http://www.amazon.com/Virtualizing-Tuning-Platforms-VMware-Technology/dp/013349120X)
 - [Book: Virtualizing SQL Server with VMware: Doing IT Right by Michael Corey, Jeff Szastack and Michael Webster](http://www.amazon.com/Virtualizing-SQL-Server-VMware-Technology/dp/0321927753)
