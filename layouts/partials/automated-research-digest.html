@@ -1,6 +1,6 @@
 {{- $hasDigest := false -}}
 {{- range (.Param "tags") -}}
-  {{- if eq (lower (printf "%s" .)) "automated research digest" -}}
+  {{- if eq (lower (printf "%s" .)) "ai disclaimer" -}}
     {{- $hasDigest = true -}}
   {{- end -}}
 {{- end -}}

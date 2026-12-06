@@ -8,7 +8,7 @@ categories:
   - "NPX"
 tags:
   - "Nutanix"
-  - "automated research digest"
+  - "AI Disclaimer"
 showComments: false
 ---
 

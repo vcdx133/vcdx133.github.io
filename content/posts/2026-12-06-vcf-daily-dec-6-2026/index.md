@@ -9,7 +9,7 @@ categories:
   - "VCDX"
 tags:
   - "VCF"
-  - "automated research digest"
+  - "AI Disclaimer"
 showComments: false
 ---
 

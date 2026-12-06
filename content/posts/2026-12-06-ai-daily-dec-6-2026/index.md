@@ -9,7 +9,7 @@ categories:
   - "AI/SI"
 tags:
   - "AI"
-  - "automated research digest"
+  - "AI Disclaimer"
 showComments: false
 ---
 

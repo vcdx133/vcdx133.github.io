@@ -8,7 +8,7 @@ categories:
   - "Microsoft"
 tags:
   - "Microsoft"
-  - "automated research digest"
+  - "AI Disclaimer"
 showComments: false
 ---
 
