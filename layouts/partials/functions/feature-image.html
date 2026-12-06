@@ -1,18 +1,31 @@
-{{/* Microsoft or NPX category hero takes precedence over featureimage / feature.jpg.
-   Microsoft wins if a post has both. All other posts keep the theme behaviour. */}}
+{{/* Approved category heroes take precedence over featureimage / feature.jpg.
+   Precedence: Microsoft > NPX > VCDX > Generic.
+   Generic is only used when the post has none of AI/SI, Microsoft,
+   Architecture Design & Strategy, VCDX or NPX.
+   AI/SI and Architecture posts (without a higher-precedence category) keep the theme behaviour. */}}
 {{ $result := "" }}
 {{ if and (eq .Kind "page") (eq .Section "posts") }}
   {{ $hasMS := false }}
   {{ $hasNPX := false }}
+  {{ $hasVCDX := false }}
+  {{ $hasAISI := false }}
+  {{ $hasArch := false }}
   {{ range .Params.categories }}
     {{ $c := lower (trim . " ") }}
     {{ if eq $c "microsoft" }}{{ $hasMS = true }}{{ end }}
     {{ if eq $c "npx" }}{{ $hasNPX = true }}{{ end }}
+    {{ if eq $c "vcdx" }}{{ $hasVCDX = true }}{{ end }}
+    {{ if or (eq $c "ai/si") (eq $c "ai-si") }}{{ $hasAISI = true }}{{ end }}
+    {{ if or (eq $c "architecture design & strategy") (eq $c "architecture design and strategy") (eq $c "architecture-design-strategy") }}{{ $hasArch = true }}{{ end }}
   {{ end }}
   {{ if $hasMS }}
     {{ $result = "img/heroes/hero-microsoft.png" }}
   {{ else if $hasNPX }}
     {{ $result = "img/heroes/hero-npx.png" }}
+  {{ else if $hasVCDX }}
+    {{ $result = "img/heroes/hero-vcdx.png" }}
+  {{ else if not (or $hasAISI $hasArch) }}
+    {{ $result = "img/heroes/hero-generic.png" }}
   {{ end }}
 {{ end }}
 {{ if not $result }}
