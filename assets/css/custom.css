@@ -42,7 +42,13 @@ img.logo { border-radius: 9999px; }
   z-index: 20;
 }
 
-/* Let the post author icon row wrap beside the avatar */
+/* Let the post author icon row wrap beside the avatar.
+   Match the home profile row: text-2xl icons and the same gap.
+   Blowfish wraps the links in text-2xl sm:text-lg, which shrinks them on desktop. */
 .author > div {
   min-width: 0;
+}
+.author-links {
+  font-size: 1.5rem;
+  gap: 0.55rem 0.7rem;
 }
