@@ -15,7 +15,7 @@ wp_id: 7039
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Turbonomic](http://turbonomic.com) and [RoundTower Technologies](http://roundtower.com) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
+[Turbonomic](http://turbonomic.com) and [RoundTower Technologies](http://roundtower.com) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
 
 [Eric Wright](http://twitter.com/discoposse) and [myself](http://twitter.com/vcdx133) worked together on producing the [**Turbonomic Technical Poster**](https://greencircle.vmturbo.com/docs/DOC-4743-the-turbonomic-poster-quick-links-and-tips-for-your-turbonomic-environment). Click on the link to download. Any feedback or questions you may have are welcomed. You will also be able to collect your hardcopy from the Turbonomic boot at industry events such as VMworld.
 

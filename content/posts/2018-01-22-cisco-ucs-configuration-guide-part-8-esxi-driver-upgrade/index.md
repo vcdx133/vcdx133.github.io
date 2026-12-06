@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 8 of the Cisco UCS Configuration Guide, covering the upgrade of the Cisco UCS ESXi drivers using the vSphere Update Manager (vUM).
+This is part 8 of the Cisco UCS Configuration Guide, covering the upgrade of the Cisco UCS ESXi drivers using the vSphere Update Manager (vUM).
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

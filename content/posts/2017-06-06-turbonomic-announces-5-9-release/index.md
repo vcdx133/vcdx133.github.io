@@ -12,7 +12,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Turbonomic](http://turbonomic.com) has announced the release of version 5.9 of their Automation Platform. Most of the new features are implemented in their new HTML5 UI, since their Flash-based UI will be deprecated by the end of the year.
+[Turbonomic](http://turbonomic.com) has announced the release of version 5.9 of their Automation Platform. Most of the new features are implemented in their new HTML5 UI, since their Flash-based UI will be deprecated by the end of the year.
 
 **What’s New with Turbonomic 5.9:**
 

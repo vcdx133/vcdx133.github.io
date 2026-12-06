@@ -20,7 +20,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post provides a Tech101 breakdown of VMware NSX.  If you have heard the buzz-word “NSX” or “Network Virtualisation” and want to learn more about it, this post is for you.
+This post provides a Tech101 breakdown of VMware NSX.  If you have heard the buzz-word “NSX” or “Network Virtualisation” and want to learn more about it, this post is for you.
 
 VMware NSX has **two distinct variants** – **NSX for vSphere** (NSX-v) and **NSX Multi-Hypervisor** (NSX-MH).  The most feature rich version is NSX-v (as you would expect) and the most flexible and vendor agnostic is NSX-MH (albeit with less features).  Currently these are separate binaries that you download and deploy, however there is talk that in the future it will be a single binary set with a V/MH software setting during deployment.
 

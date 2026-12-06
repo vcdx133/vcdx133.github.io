@@ -15,7 +15,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post is applicable to customers using the VMware vCenter Server Appliance (vCSA) 6.7.
+This post is applicable to customers using the VMware vCenter Server Appliance (vCSA) 6.7.
 
 [Update: This KB indicates VMware Engineering is aware of the issue and has been fixed. The workaround detailed below may not be supported, so implement it at your own risk.](https://web.archive.org/web/20200527011853/https://kb.vmware.com/s/article/57829)
 

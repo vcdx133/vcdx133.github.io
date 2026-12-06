@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 8 of the vCenter 5.1 to 5.5 Update 1c upgrade, detailing the upgrade and re-integration of vCenter Configuration Manager.
+This is part 8 of the vCenter 5.1 to 5.5 Update 1c upgrade, detailing the upgrade and re-integration of vCenter Configuration Manager.
 
 This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCenter 5.5:
 

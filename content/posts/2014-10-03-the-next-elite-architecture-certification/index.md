@@ -20,7 +20,7 @@ wp_id: 2464
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The current Elite Architecture Design Certifications are: [VMware Certified Design eXpert (VCDX)](http://mylearn.vmware.com/mgrreg/index.cfm?ui=www_edu&redirect=off) and [Cisco Certified Architect (CCAr)](http://www.cisco.com/web/learning/certifications/architect/ccar/index.html).
+The current Elite Architecture Design Certifications are: [VMware Certified Design eXpert (VCDX)](http://mylearn.vmware.com/mgrreg/index.cfm?ui=www_edu&redirect=off) and [Cisco Certified Architect (CCAr)](http://www.cisco.com/web/learning/certifications/architect/ccar/index.html).
 
 At VMworld 2014 US, there was a lot of **speculation about the integrity and future** of the VCDX program with [Mark Brunstad](http://twitter.com/markbrunstad) and [John Arrasjid](http://twitter.com/vcdx001) moving to greener pastures.  With [Chris Colotti](http://twitter.com/ccolotti) taking over as Principal Architect and VCDX Evangelist, I think the **VCDX Program is in good hands**.  This will be further reinforced once the **new VCDX Program Manager is announced**.
 

@@ -14,7 +14,7 @@ wp_id: 3962
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) My brain is **visually oriented** and I can tell which bloggers **consume information** in the same way as me, because I find their posts ***very easy to read***.
+My brain is **visually oriented** and I can tell which bloggers **consume information** in the same way as me, because I find their posts ***very easy to read***.
 
 I have spent a lot of time in the past year writing blog posts and developing my blog site to make it as **efficient as possible in delivering content**.  Here is **what I have learned during that time** with the **following techniques**:
 

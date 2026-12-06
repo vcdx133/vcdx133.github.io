@@ -20,7 +20,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) D-day has arrived, you have just completed the 75 minute session presenting and defending your design.  You have left the room for the 10 minute break and now you have returned for the 45 minute “Design Scenario”.  How should you tackle this task?  What should be your strategy?
+D-day has arrived, you have just completed the 75 minute session presenting and defending your design.  You have left the room for the 10 minute break and now you have returned for the 45 minute “Design Scenario”.  How should you tackle this task?  What should be your strategy?
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

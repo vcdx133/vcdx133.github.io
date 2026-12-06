@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I was listening to the latest [vSoup podcast (#53)](http://vsoup.net/2015/01/vsoup-filer-swinger-parties-53/) yesterday and it crystallised my thoughts on the availability options of vCenter that I have been ruminating about over the last few months.
+I was listening to the latest [vSoup podcast (#53)](http://vsoup.net/2015/01/vsoup-filer-swinger-parties-53/) yesterday and it crystallised my thoughts on the availability options of vCenter that I have been ruminating about over the last few months.
 
 Those of you who use VMware products extensively know that vSphere is the bedrock of the entire VMware eco-system.  Without the simplicity, reliability and performance of vSphere, it all collapses like a house of cards in a light breeze (read vCAC, vCAD, vCD, NSX, Horizon, Pivotal, etc.).
 

@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 4 of the Information Technology Transformation series, defining **the reference “Target Architecture”**.  This involves collecting **Business Requirements**, translating them into **“Architectural” technical requirements**, creating the **“Target Architecture”** and then sharing it **via summarised Architecture Posters**.
+This is part 4 of the Information Technology Transformation series, defining **the reference “Target Architecture”**.  This involves collecting **Business Requirements**, translating them into **“Architectural” technical requirements**, creating the **“Target Architecture”** and then sharing it **via summarised Architecture Posters**.
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 

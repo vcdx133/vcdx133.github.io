@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Today Nutanix announced three major products: Xi Cloud Services, Calm and Xtract.
+Today Nutanix announced three major products: Xi Cloud Services, Calm and Xtract.
 
 **Nutanix Xi Cloud Services**
 

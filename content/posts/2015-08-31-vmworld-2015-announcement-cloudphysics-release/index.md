@@ -14,7 +14,7 @@ wp_id: 5318
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [CloudPhysics](http://www.cloudphysics.com/get-cloudphysics) has announced a new release of their analytics platform.
+[CloudPhysics](http://www.cloudphysics.com/get-cloudphysics) has announced a new release of their analytics platform.
 
 **In a nutshell:**
 

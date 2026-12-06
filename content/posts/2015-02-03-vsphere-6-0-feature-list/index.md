@@ -20,7 +20,7 @@ wp_id: 739
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The **amazing VMware vSphere 6.0** has just been announced and will be released in March 2015!  [Michael Webster wrote a great article about the significance of vSphere 6.0 that is worth reading.](http://longwhiteclouds.com/2015/02/03/vmware-vsphere-release-revolution-for-mobile-cloud-era/)  This a **“brain-dump”** of the impressive new features and improvements:
+The **amazing VMware vSphere 6.0** has just been announced and will be released in March 2015!  [Michael Webster wrote a great article about the significance of vSphere 6.0 that is worth reading.](http://longwhiteclouds.com/2015/02/03/vmware-vsphere-release-revolution-for-mobile-cloud-era/)  This a **“brain-dump”** of the impressive new features and improvements:
 
 - **Enhancement of vCenter Server architecture** – SSO has evolved to the multi-service Platform Services Controller (SSO, Licencing, Certificate Authority, Certificate Store, Service Registration).
 - **vCenter Server Appliance** – supports large (1000 hosts, 10,000 VMs) environments and Linked Mode

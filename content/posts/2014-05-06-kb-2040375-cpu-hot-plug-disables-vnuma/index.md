@@ -17,7 +17,7 @@ wp_id: 307
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This operational risk/misconfiguration was detected by a visiting SQL server consultant from Microsoft at my organisation recently.  Just goes to show how you can achieve the VCDX and still know nothing.
+This operational risk/misconfiguration was detected by a visiting SQL server consultant from Microsoft at my organisation recently.  Just goes to show how you can achieve the VCDX and still know nothing.
 
 Use Case: SQL Server 2012 running on Windows Server 2012 with vSphere 5.1 configured for 16 vCPU/128GB RAM on an ESXi host with 2 x 10 Core sockets and 512GB RAM.
 

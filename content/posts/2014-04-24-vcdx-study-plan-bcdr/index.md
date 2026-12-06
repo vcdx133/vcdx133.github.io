@@ -17,7 +17,7 @@ wp_id: 13
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Business Continuity and Disaster Recovery will be the weakest point for most VCDX candidates; I know it was for me, I flopped miserably during my first VCDX attempt.  So make it your strongest point, become a Disaster Recovery guru.
+Business Continuity and Disaster Recovery will be the weakest point for most VCDX candidates; I know it was for me, I flopped miserably during my first VCDX attempt.  So make it your strongest point, become a Disaster Recovery guru.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

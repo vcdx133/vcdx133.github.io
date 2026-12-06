@@ -21,7 +21,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) PowerCLI is an incredible tool that you can use to automate many of your operational procedures, particularly useful if you are constrained by budget and you are competent in scripting with Windows PowerShell.  This post covers setting up and using PowerCLI, the operational risks entailed, how to use [Virtu-al.net’s vCheck](http://www.virtu-al.net/featured-scripts/vcheck/) script and a “Delete Snapshot, notify by email” script.
+PowerCLI is an incredible tool that you can use to automate many of your operational procedures, particularly useful if you are constrained by budget and you are competent in scripting with Windows PowerShell.  This post covers setting up and using PowerCLI, the operational risks entailed, how to use [Virtu-al.net’s vCheck](http://www.virtu-al.net/featured-scripts/vcheck/) script and a “Delete Snapshot, notify by email” script.
 
 **What is PowerCLI?**
 

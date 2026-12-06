@@ -14,7 +14,7 @@ wp_id: 17
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Your presentation should be no more than 60 slides.  No two presentations are the same, it should be tailored to help YOU speak and deliver a continuous flow of information.  So do not stress if your Study Group members have different content/formats to yourself.
+Your presentation should be no more than 60 slides.  No two presentations are the same, it should be tailored to help YOU speak and deliver a continuous flow of information.  So do not stress if your Study Group members have different content/formats to yourself.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

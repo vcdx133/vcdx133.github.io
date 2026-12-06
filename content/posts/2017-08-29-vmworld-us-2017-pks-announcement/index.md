@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware, in collaboration with Google Cloud and Pivotal, has announced the **VMware Pivotal Container Service**. This is an exciting collaboration that will help fill the current gaps in the container ecosystem.
+VMware, in collaboration with Google Cloud and Pivotal, has announced the **VMware Pivotal Container Service**. This is an exciting collaboration that will help fill the current gaps in the container ecosystem.
 
 **In a nutshell:**
 

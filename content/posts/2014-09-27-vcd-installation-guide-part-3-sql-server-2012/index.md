@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the vCD Installation guide, describing the installation of the vCloud Director Database: SQL Server 2012 running on Windows Server 2012.
+This is part 3 of the vCD Installation guide, describing the installation of the vCloud Director Database: SQL Server 2012 running on Windows Server 2012.
 
 This is a five part series describing the steps to install and configure the components of vCloud Director 5.1:
 

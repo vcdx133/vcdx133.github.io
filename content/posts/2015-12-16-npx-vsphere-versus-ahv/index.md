@@ -18,7 +18,7 @@ wp_id: 4250
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) If you are familiar with **VMware vSphere**, you can use this feature comparison to understand what the **Nutanix Acropolis Hypervisor** and **Acropolis Management Framework** is capable of in **Acropolis-base software version (AOS) 4.5**.
+If you are familiar with **VMware vSphere**, you can use this feature comparison to understand what the **Nutanix Acropolis Hypervisor** and **Acropolis Management Framework** is capable of in **Acropolis-base software version (AOS) 4.5**.
 
 [The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
 

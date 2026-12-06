@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The VMware EUC announcement (**“VMware Digital Workspace”**) has three major components:
+The VMware EUC announcement (**“VMware Digital Workspace”**) has three major components:
 
 1. **VMware Workspace ONE** (new)
 2. **VMware Horizon 7**

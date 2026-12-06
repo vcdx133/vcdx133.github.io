@@ -15,7 +15,7 @@ wp_id: 4561
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) It has been a busy year for me, working with the **“Dream Team”** to design a complete Private Cloud solution with most of the VMware Eco-system.  Hence, we have a lot to talk about at VMworld this year.
+It has been a busy year for me, working with the **“Dream Team”** to design a complete Private Cloud solution with most of the VMware Eco-system.  Hence, we have a lot to talk about at VMworld this year.
 
 [If you are interested in hearing about how **great architects design and implement real solutions for the real world**, then consider voting for these sessions:](http://www.vmworld.com/voting.jspa)
 

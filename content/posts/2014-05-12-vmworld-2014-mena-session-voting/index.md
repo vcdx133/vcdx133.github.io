@@ -14,7 +14,7 @@ wp_id: 346
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I know, not another request for VMworld voting.  Thanks to [Shiv Diddee](https://web.archive.org/web/20231107232559/http://twitter.com/vitman75), VMware TAM Team Lead (MENA), for compiling this post.
+I know, not another request for VMworld voting.  Thanks to [Shiv Diddee](https://web.archive.org/web/20231107232559/http://twitter.com/vitman75), VMware TAM Team Lead (MENA), for compiling this post.
 
 “I would like your help, to assist the MENA team, to gain votes for the 9 papers we have submitted to be presented at VMworld 2014. It will be a great honour to have regional representation, both from customers, and internally at VMworld. The voting process is now open, and I would encourage all of you to vote for our sessions – the more votes the greater the chance we have! I have collected a list of all sessions being presented from MENA below – get voting now!
 

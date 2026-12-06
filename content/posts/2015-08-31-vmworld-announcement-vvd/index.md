@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware Validated Designs (VVD) has been announced.  This one is quite exciting, it kind of parallels my **“Enterprise-Architecture-Design as a Service”** concept at [RapidMatter.com](http://rapidmatter.github.io/).  I have not seen the final product, but it will help architects with **“build-your-own”** VMware SDDC solutions.
+VMware Validated Designs (VVD) has been announced.  This one is quite exciting, it kind of parallels my **“Enterprise-Architecture-Design as a Service”** concept at [RapidMatter.com](http://rapidmatter.github.io/).  I have not seen the final product, but it will help architects with **“build-your-own”** VMware SDDC solutions.
 
 In addition, it will be interesting to see how the VCDX program reacts to designs being submitted with this framework and how the EMC Federation incorporates this into the EHC and VxBlock reference architectures.
 

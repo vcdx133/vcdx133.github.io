@@ -26,7 +26,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post covers a 7 step process for troubleshooting your home Internet connection from a Desktop (Windows 7 or OS X).  I wrote this for someone who was having ISP problems a few years ago.  The failure scenario of each step has a canned **“Technical Statement”** that you can communicate to the Help Desk to assist in resolving the issue.
+This post covers a 7 step process for troubleshooting your home Internet connection from a Desktop (Windows 7 or OS X).  I wrote this for someone who was having ISP problems a few years ago.  The failure scenario of each step has a canned **“Technical Statement”** that you can communicate to the Help Desk to assist in resolving the issue.
 
 [![ISP_Overview](/wp-content/uploads/2014/07/isp_overview.jpg)](/wp-content/uploads/2014/07/isp_overview.jpg)
 

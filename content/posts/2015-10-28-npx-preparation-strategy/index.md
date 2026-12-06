@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The NPX blueprint is quite a challenge because it requires the mastery of two hypervisors, the Nutanix XCP eco-system (including Dell OEM appliances) and the silos of Enterprise Information Technology (Compute, Network, Storage, Backup/Recovery, Security, etc.).
+The NPX blueprint is quite a challenge because it requires the mastery of two hypervisors, the Nutanix XCP eco-system (including Dell OEM appliances) and the silos of Enterprise Information Technology (Compute, Network, Storage, Backup/Recovery, Security, etc.).
 
 Once you have submitted your NPX document set, you have 60 days to get ready for your defence, with the belief that you will receive your invitation to defend on day 30.
 

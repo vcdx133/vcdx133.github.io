@@ -17,7 +17,7 @@ wp_id: 2943
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the Information Technology Transformation series, describing the **creation of the current “As Is” Baseline**.  This involves talking to people, creating a **library of technical Blueprints** and **sharing information via summarised Baseline Posters**.
+This is part 3 of the Information Technology Transformation series, describing the **creation of the current “As Is” Baseline**.  This involves talking to people, creating a **library of technical Blueprints** and **sharing information via summarised Baseline Posters**.
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 

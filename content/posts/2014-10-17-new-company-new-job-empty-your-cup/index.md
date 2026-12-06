@@ -19,7 +19,7 @@ wp_id: 1761
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [I have just completed the first week at my new company.](https://www.linkedin.com/pub/rene-van-den-bedem/72/134/27)  I have moved from a **medium sized bank** with 3,000 employees to the **largest service provider in the Middle East** with 30,000 employees and millions of customers.
+[I have just completed the first week at my new company.](https://www.linkedin.com/pub/rene-van-den-bedem/72/134/27)  I have moved from a **medium sized bank** with 3,000 employees to the **largest service provider in the Middle East** with 30,000 employees and millions of customers.
 
 During my time with my previous employer, I was a significant part of the team pushing infrastructure consolidation and application transformation over **five years to reach 99% virtualisation with the VMware vCloud Enterprise suite** of products.  Things were small enough that I could perform a lot of the work myself, which definitely will not work here: **team-work and a unified sense of purpose** will be the **key to success**.
 

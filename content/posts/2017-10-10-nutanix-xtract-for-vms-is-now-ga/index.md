@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [At .NEXT 2017 US, Nutanix announced Xtract for VMs.](http://wp.me/p4znjP-1QE) Today it has been released.
+[At .NEXT 2017 US, Nutanix announced Xtract for VMs.](http://wp.me/p4znjP-1QE) Today it has been released.
 
 **In a nutshell (more detail below):**
 

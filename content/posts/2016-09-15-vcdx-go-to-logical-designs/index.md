@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As an Enterprise Architect, whether you are getting ready for the [VCDX Design Scenario](http://wp.me/p4znjP-9a) portion of your VCDX defence or improving your “on the fly” consulting skills in client meetings, it makes a lot of sense to have a standard set of “Go-To” logical design templates that you can rely upon when white boarding.
+As an Enterprise Architect, whether you are getting ready for the [VCDX Design Scenario](http://wp.me/p4znjP-9a) portion of your VCDX defence or improving your “on the fly” consulting skills in client meetings, it makes a lot of sense to have a standard set of “Go-To” logical design templates that you can rely upon when white boarding.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

@@ -14,7 +14,7 @@ wp_id: 8586
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) There are levels to this game. There is a significant amount of effort that goes into achieving your first VCDX, but I would argue that the level of effort and skill required for multi-VCDX is significantly more than the first. In addition, the amount of time for multi-VCDX is approximately 9-12 months of effort per track and it takes a laser focus to concentrate on the task at hand and ignore the “noise” around you.
+There are levels to this game. There is a significant amount of effort that goes into achieving your first VCDX, but I would argue that the level of effort and skill required for multi-VCDX is significantly more than the first. In addition, the amount of time for multi-VCDX is approximately 9-12 months of effort per track and it takes a laser focus to concentrate on the task at hand and ignore the “noise” around you.
 
 [List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
 

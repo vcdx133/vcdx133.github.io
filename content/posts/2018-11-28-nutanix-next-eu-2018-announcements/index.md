@@ -14,7 +14,7 @@ wp_id: 8608
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This week, Nutanix .NEXT EU 2018 is being held in London. There are six announcements of note:
+This week, Nutanix .NEXT EU 2018 is being held in London. There are six announcements of note:
 
 - Nutanix Xtract announcements:
   - Xtract 2.0 GA Targeted for FY Q2

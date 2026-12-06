@@ -18,7 +18,7 @@ wp_id: 1398
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) With [John Arrasjid’s](http://twitter.com/vcdx001) permission, I talked about this during the [“VCDX Prep” vBrownbag EMEA Podcast](http://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/) in May 2014.  Following on from that podcast, be expecting more information on the following during VMworld 2014:
+With [John Arrasjid’s](http://twitter.com/vcdx001) permission, I talked about this during the [“VCDX Prep” vBrownbag EMEA Podcast](http://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/) in May 2014.  Following on from that podcast, be expecting more information on the following during VMworld 2014:
 
 1. **VCAP/VCDX Boot Camps** – 8 hours, will include *NV track* *(NSX), launch by* *VMworld* *2014* (Free)
 2. **New book -&gt; “Art** **of Infrastructure Design, A Practical Guide for IT** **Architects”** – Q4 2014 (By John Arrasjid & co.)

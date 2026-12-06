@@ -20,7 +20,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I previously posted about my [“Baby Dragon Triplets” VSAN Home Lab](/2014/05/23/baby-dragon-triplets-vsan-home-lab/) that I recently built.  One of the design requirements was to meet 5,000 IOPS @ 4K 50/50 R/W, 100% Random, which from the performance testing below has been met.
+I previously posted about my [“Baby Dragon Triplets” VSAN Home Lab](/2014/05/23/baby-dragon-triplets-vsan-home-lab/) that I recently built.  One of the design requirements was to meet 5,000 IOPS @ 4K 50/50 R/W, 100% Random, which from the performance testing below has been met.
 
 The performance testing was executed with two tools:
 

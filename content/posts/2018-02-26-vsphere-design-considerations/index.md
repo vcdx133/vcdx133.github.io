@@ -17,7 +17,7 @@ wp_id: 8340
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is the **VMware vSphere Design Deep-Dive**.  I have aggregated all of the design considerations that I could find that need to be assessed in a VMware vSphere architecture design.  Brevity and bullet-points are used to keep the information concise and readable. [If you are going down the VMware vSAN route, consider these design considerations as well in the physical design.](/2017/02/13/vsan-design-considerations/)
+This is the **VMware vSphere Design Deep-Dive**.  I have aggregated all of the design considerations that I could find that need to be assessed in a VMware vSphere architecture design.  Brevity and bullet-points are used to keep the information concise and readable. [If you are going down the VMware vSAN route, consider these design considerations as well in the physical design.](/2017/02/13/vsan-design-considerations/)
 
 [List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
 

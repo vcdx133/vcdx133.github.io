@@ -17,7 +17,7 @@ wp_id: 7
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) In a previous [blog](http://wp.me/p4znjP-5) I talked about “T-skilling” being a major requirement for the VCDX.  Below are some of the things that you need to be knowledgeable about in the Networking stack.
+In a previous [blog](http://wp.me/p4znjP-5) I talked about “T-skilling” being a major requirement for the VCDX.  Below are some of the things that you need to be knowledgeable about in the Networking stack.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

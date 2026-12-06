@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is the **VMware NSX for vSphere Troubleshooting Deep Dive**.  I have aggregated all of the troubleshooting commands, diagrams and explanations that I could find into this post.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the Additional Resources section at the end.
+This is the **VMware NSX for vSphere Troubleshooting Deep Dive**.  I have aggregated all of the troubleshooting commands, diagrams and explanations that I could find into this post.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the Additional Resources section at the end.
 
 You do not have access to an NSX-v lab environment and you want to practice these commands? Use [HOL-SDC-1425 – VMware NSX Advanced](http://labs.hol.vmware.com/HOL/catalogs/).
 

@@ -17,7 +17,7 @@ wp_id: 3139
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Scenario: You work for a Service Provider that wants to start offering Public Cloud services.  However, your company has no Public Cloud expertise.  What is the best way to provide these services with the minimum risk?
+Scenario: You work for a Service Provider that wants to start offering Public Cloud services.  However, your company has no Public Cloud expertise.  What is the best way to provide these services with the minimum risk?
 
 Here is what I came up with:
 

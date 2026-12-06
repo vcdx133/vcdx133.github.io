@@ -24,7 +24,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 6 of the Cisco UCS Configuration Guide, covering the advanced management features of the Cisco UCS (AD integration, DNS, Cisco Call Home, UCS Central integration, Time Zone, NTP & Port Licencing).
+This is part 6 of the Cisco UCS Configuration Guide, covering the advanced management features of the Cisco UCS (AD integration, DNS, Cisco Call Home, UCS Central integration, Time Zone, NTP & Port Licencing).
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

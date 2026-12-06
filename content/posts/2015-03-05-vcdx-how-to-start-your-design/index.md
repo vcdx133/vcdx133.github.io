@@ -14,7 +14,7 @@ wp_id: 4050
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) When you start your first architecture design project, it will likely be **very organic and unstructured** and will **focus on physical technology**, where you will **“add tech, for the sake of coolness”**.  In the back of your mind, **you will have some requirements**, but you will not use them to **measure success** (ie. *were my business requirements met and is my design the simplest it can be?*).  Your **supporting documentation will probably be non-existent** and you will be **lucky to have an implementation plan**.  This certainly was true for me when I began my VCDX journey.
+When you start your first architecture design project, it will likely be **very organic and unstructured** and will **focus on physical technology**, where you will **“add tech, for the sake of coolness”**.  In the back of your mind, **you will have some requirements**, but you will not use them to **measure success** (ie. *were my business requirements met and is my design the simplest it can be?*).  Your **supporting documentation will probably be non-existent** and you will be **lucky to have an implementation plan**.  This certainly was true for me when I began my VCDX journey.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

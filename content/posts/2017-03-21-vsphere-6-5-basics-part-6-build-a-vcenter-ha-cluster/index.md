@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 6 of the vSphere 6.5 Basics, detailing the setup of vCenter HA using the Basic method. If you have used vCenter Server Heartbeat (based upon Neverfail), then you will certainly appreciate the simplicity of this feature.
+This is part 6 of the vSphere 6.5 Basics, detailing the setup of vCenter HA using the Basic method. If you have used vCenter Server Heartbeat (based upon Neverfail), then you will certainly appreciate the simplicity of this feature.
 
 This is a 6 part series, describing the installation basics of vSphere 6.5:
 

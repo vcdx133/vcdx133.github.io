@@ -14,7 +14,7 @@ wp_id: 4472
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As a VCDX mentor and customer I review a lot of infrastructure architecture designs.  Bad design can be hard to quantify, but this is the consolidated list of frequent comments I have from reading said documents:
+As a VCDX mentor and customer I review a lot of infrastructure architecture designs.  Bad design can be hard to quantify, but this is the consolidated list of frequent comments I have from reading said documents:
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

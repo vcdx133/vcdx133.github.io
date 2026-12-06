@@ -17,7 +17,7 @@ wp_id: 8290
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is the **VMware vRealize Automation Design Deep-Dive**.  I have aggregated all of the design considerations that [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), [Andrea Siviero, VCDX#240](https://twitter.com/asivix) and [myself](https://twitter.com/vcdx133) needed to answer for our VMware vRealize Automation architecture design.  Brevity and bullet-points are used to keep the information concise and readable.
+This is the **VMware vRealize Automation Design Deep-Dive**.  I have aggregated all of the design considerations that [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), [Andrea Siviero, VCDX#240](https://twitter.com/asivix) and [myself](https://twitter.com/vcdx133) needed to answer for our VMware vRealize Automation architecture design.  Brevity and bullet-points are used to keep the information concise and readable.
 
 [List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
 

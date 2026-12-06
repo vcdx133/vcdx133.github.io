@@ -16,7 +16,7 @@ wp_id: 5115
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is Part 16 of the Nutanix XCP Deep-Dive, covering the common risks and pitfalls associated with moving to the Hyper-Converged Infrastructure platform of any vendor.
+This is Part 16 of the Nutanix XCP Deep-Dive, covering the common risks and pitfalls associated with moving to the Hyper-Converged Infrastructure platform of any vendor.
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 

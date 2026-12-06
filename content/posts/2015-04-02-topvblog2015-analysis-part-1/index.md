@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) You may be aware that the full results of the [**Top vBlog 2015** voting](http://vsphere-land.com/news/top-vblog-2015-full-results.html) by [Eric Siebert](http://twitter.com/ericsiebert) at [vSphere-land.com](http://vsphere-land.com/) are out (sponsored by [Infinio](http://infinio.com/)).  **Part 1 is an analysis of my blog performance** from a statistics perspective, since I have access to all of my blog data.  [Part 2 is based upon the Top 25 vBlogs.](http://wp.me/p4znjP-17C)
+You may be aware that the full results of the [**Top vBlog 2015** voting](http://vsphere-land.com/news/top-vblog-2015-full-results.html) by [Eric Siebert](http://twitter.com/ericsiebert) at [vSphere-land.com](http://vsphere-land.com/) are out (sponsored by [Infinio](http://infinio.com/)).  **Part 1 is an analysis of my blog performance** from a statistics perspective, since I have access to all of my blog data.  [Part 2 is based upon the Top 25 vBlogs.](http://wp.me/p4znjP-17C)
 
 **How did I go?**
 

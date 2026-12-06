@@ -25,7 +25,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) When you first start learning about virtualisation as an architect, the first design question you will learn is: “Scale Up or Scale Out?”  The basis of the question is quite simple: “Do I buy a small number of hosts with a large amount of resources, or do I buy a large number of hosts with a small amount of resources?”  Simply put: “Can I afford to put all of my eggs in one basket?”  The answer to that question varies, depending on the business requirements and constraints of your customer.
+When you first start learning about virtualisation as an architect, the first design question you will learn is: “Scale Up or Scale Out?”  The basis of the question is quite simple: “Do I buy a small number of hosts with a large amount of resources, or do I buy a large number of hosts with a small amount of resources?”  Simply put: “Can I afford to put all of my eggs in one basket?”  The answer to that question varies, depending on the business requirements and constraints of your customer.
 
 The Compute design actually has multiple components that need to be considered:
 

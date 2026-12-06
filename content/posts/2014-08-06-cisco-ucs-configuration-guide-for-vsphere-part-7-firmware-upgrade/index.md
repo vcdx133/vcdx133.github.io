@@ -20,7 +20,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post describes the procedure for the end-to-end upgrade of the firmware for a Cisco UCS Blade System.  At the time of writing, the UCS is delivered from the factory with version 2.2(1b) and the latest stable release is 2.2(1d).
+This post describes the procedure for the end-to-end upgrade of the firmware for a Cisco UCS Blade System.  At the time of writing, the UCS is delivered from the factory with version 2.2(1b) and the latest stable release is 2.2(1d).
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

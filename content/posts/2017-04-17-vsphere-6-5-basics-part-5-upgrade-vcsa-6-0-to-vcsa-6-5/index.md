@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 5 of the vSphere 6.5 Basics, detailing the upgrade of vCSA 6.0 to vCSA 6.5, including the cleanup and rollback processes.
+This is part 5 of the vSphere 6.5 Basics, detailing the upgrade of vCSA 6.0 to vCSA 6.5, including the cleanup and rollback processes.
 
 This is a 6 part series, describing the installation basics of vSphere 6.5:
 

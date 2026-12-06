@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 4 of the vSphere 6.0 Basics, detailing the installation of vCenter Server on Windows Server 2012 R2.
+This is part 4 of the vSphere 6.0 Basics, detailing the installation of vCenter Server on Windows Server 2012 R2.
 
 This is a 6 part series, describing the installation basics of vSphere 6.0:
 

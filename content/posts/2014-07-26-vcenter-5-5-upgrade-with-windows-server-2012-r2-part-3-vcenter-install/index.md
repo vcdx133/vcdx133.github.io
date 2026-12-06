@@ -21,7 +21,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the vCenter 5.1 to 5.5 Update 1c upgrade, detailing the vCenter 5.5 Installation.
+This is part 3 of the vCenter 5.1 to 5.5 Update 1c upgrade, detailing the vCenter 5.5 Installation.
 
 This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCenter 5.5:
 

@@ -16,7 +16,7 @@ wp_id: 3359
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I was on a group VCDX conference call with [Chris Colotti](http://twitter.com/ccolotti), [Matt Vandenbeld](http://twitter.com/vcloudmatt), [Alexander Thoma](http://twitter.com/vcdx026), [Karl Childs](http://twitter.com/karlchilds) and a few other VCDX’s, where the discussion focused on the upcoming PEX VCDX Workshop (formerly known as the bootcamps).  One of the key messages from Chris, Matt and Alex that is going to be delivered to VCDX candidates: **“During the Design and Troubleshooting scenarios, be careful about what questions you ask and make sure you listen to the Panelist’s answer and react to it.” – Matt Vandenbeld**
+I was on a group VCDX conference call with [Chris Colotti](http://twitter.com/ccolotti), [Matt Vandenbeld](http://twitter.com/vcloudmatt), [Alexander Thoma](http://twitter.com/vcdx026), [Karl Childs](http://twitter.com/karlchilds) and a few other VCDX’s, where the discussion focused on the upcoming PEX VCDX Workshop (formerly known as the bootcamps).  One of the key messages from Chris, Matt and Alex that is going to be delivered to VCDX candidates: **“During the Design and Troubleshooting scenarios, be careful about what questions you ask and make sure you listen to the Panelist’s answer and react to it.” – Matt Vandenbeld**
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

@@ -19,7 +19,7 @@ wp_id: 900
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) With the Software Defined Data Center, essential services are being pushed into the hypervisor: Server, Network, Storage, Security.  With that change in technology, you are starting to see a shift in the evolution of an architect’s skill-set.  It is now becoming necessary for an IT Professional to break the traditional model of single silo expertise and transform into a multi-silo “Super Architect”.
+With the Software Defined Data Center, essential services are being pushed into the hypervisor: Server, Network, Storage, Security.  With that change in technology, you are starting to see a shift in the evolution of an architect’s skill-set.  It is now becoming necessary for an IT Professional to break the traditional model of single silo expertise and transform into a multi-silo “Super Architect”.
 
 My take on the most difficult to obtain certifications on the planet at this point in time:
 

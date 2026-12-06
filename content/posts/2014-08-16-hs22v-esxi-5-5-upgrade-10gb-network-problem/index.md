@@ -24,7 +24,7 @@ wp_id: 1690
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post is applicable to customers using IBM BladeCenter HS22 and HS22V blades with the Emulex 10Gb adapter cards that connect to the IBM 10Gb Virtual Fabric Switch (formerly BNT).
+This post is applicable to customers using IBM BladeCenter HS22 and HS22V blades with the Emulex 10Gb adapter cards that connect to the IBM 10Gb Virtual Fabric Switch (formerly BNT).
 
 **Problem:**
 

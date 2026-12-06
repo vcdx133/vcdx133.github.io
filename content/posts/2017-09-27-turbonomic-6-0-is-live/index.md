@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Turbonomic](http://turbonomic.com) has announced the release of version 6.0 of their Automation Platform. The most exciting part for me, is the new HTML5 UI is now fully functional and you no longer need to use the Flash-based UI (the “Classic UI” will still be present in the near future for the purpose of user transitioning). There are also some very impressive features for Public Cloud and Hybrid Cloud use-cases, particularly around cost-control of OpEx spending.
+[Turbonomic](http://turbonomic.com) has announced the release of version 6.0 of their Automation Platform. The most exciting part for me, is the new HTML5 UI is now fully functional and you no longer need to use the Flash-based UI (the “Classic UI” will still be present in the near future for the purpose of user transitioning). There are also some very impressive features for Public Cloud and Hybrid Cloud use-cases, particularly around cost-control of OpEx spending.
 
 **What’s New with Turbonomic 6.0:**
 

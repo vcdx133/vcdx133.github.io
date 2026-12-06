@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post is applicable to customers using VMware vCenter Server 6.5.
+This post is applicable to customers using VMware vCenter Server 6.5.
 
 **Problem:**
 

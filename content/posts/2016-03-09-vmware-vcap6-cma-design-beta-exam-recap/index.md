@@ -14,7 +14,7 @@ wp_id: 6073
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Today I took the **VCAP6-CMA Design Beta exam (3V0-632)**.  I have to wait until the Beta period is complete before I get the result.
+Today I took the **VCAP6-CMA Design Beta exam (3V0-632)**.  I have to wait until the Beta period is complete before I get the result.
 
 **Impressions of the exam:**
 

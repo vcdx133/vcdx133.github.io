@@ -13,7 +13,7 @@ wp_id: 8383
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) **VMware vSphere 6.7** has just been released as Generally Available. This a list of the new features and improvements:
+**VMware vSphere 6.7** has just been released as Generally Available. This a list of the new features and improvements:
 
 - Compute: Persistent Memory (PMem)
 - Security & Compliance: Transport Layer Security protocol 1.2 (TLS 1.2), FIPS 140-2, TPM 2.0 Support and Host Attestation, Virtual TPM (vTPM), Support for Virtualization Based Security (VBS), Encrypted vMotion enhancements & VM Encryption enhancements

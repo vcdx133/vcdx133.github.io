@@ -14,7 +14,7 @@ wp_id: 6267
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is my recommendation for employers who have staff that recently achieved VCDX or Multi-VCDX certification.  This is the culmination of my experiences and thoughts, including the outcome of conversations I have had with like-minded individuals within the industry.
+This is my recommendation for employers who have staff that recently achieved VCDX or Multi-VCDX certification.  This is the culmination of my experiences and thoughts, including the outcome of conversations I have had with like-minded individuals within the industry.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

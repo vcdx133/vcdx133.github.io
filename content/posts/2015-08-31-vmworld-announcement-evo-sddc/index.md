@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware EVO SDDC (previously known as EVO:RACK) has been announced.  It will be interesting to see how VCE will use EVO SDDC Manager to complement VCE Vision.
+VMware EVO SDDC (previously known as EVO:RACK) has been announced.  It will be interesting to see how VCE will use EVO SDDC Manager to complement VCE Vision.
 
 **In a nutshell (more detail below):**
 

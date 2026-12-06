@@ -19,7 +19,7 @@ wp_id: 1394
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The [vBrownbag TechTalk schedule](http://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/) has just been posted online for VMworld US 2014.  These will be held in the “Hang Space” on the “Community Stage”, which is to your left as you walk through the doors.  It looks like there will be a lot of interesting things going on during the event:
+The [vBrownbag TechTalk schedule](http://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/) has just been posted online for VMworld US 2014.  These will be held in the “Hang Space” on the “Community Stage”, which is to your left as you walk through the doors.  It looks like there will be a lot of interesting things going on during the event:
 
 - vExpert Daily & HP Sessions
 - vBrownbag TechTalks – featuring Rene Van Den Bedem, Julian Wood, Vaughn Stewart, Andrew Nelson, Eric Wright, Shannon Snowden, Brian Trainor, Matt Brender, Anthony Spiteri, Byron Schaller, Fabio Rapposelli, Edward Haletky, Sean Crookston, Sean Massey, Brian Graf, Tim Gleed, David Espejo, James Green, Steve Flanders, Craig Waters, Keith Norbie, Tony Foster, David Klee and Chris Sears

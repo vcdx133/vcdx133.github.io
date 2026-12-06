@@ -16,7 +16,7 @@ wp_id: 1535
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I was very happy when VMware announced the **“vCloud Suite”** two years ago.  It unified the entire Data Center and Cloud Automation eco-system of VMware’s products under a single umbrella with a unified licencing model.  No more buying per VM licences for multiple products, just licence your physical sockets with the level you wanted and off you go.  It was a great move.
+I was very happy when VMware announced the **“vCloud Suite”** two years ago.  It unified the entire Data Center and Cloud Automation eco-system of VMware’s products under a single umbrella with a unified licencing model.  No more buying per VM licences for multiple products, just licence your physical sockets with the level you wanted and off you go.  It was a great move.
 
 [Fast forward to this year: **“vRealize”**?](https://web.archive.org/web/20140827175837/http://www.vmware.com/files/pdf/vmworld2014/VMworld_2014_vRealize_Media_Backgrounder.pdf) Who were the **vPeople** in **vMarketing** who **vSuggested** this **vChange** and who is the **vGroup** who **vDrank** the **vCoolaid** and **vSupported** this?  Who is the **vBoss** who **vSigned** off on it?  Sticking a **“v”** in front of every word does not make it cool, just look at the previous two sentences.  **You have done a good job of it so far, but placing a “vee” in front of verbs is taking it too far, stick to nouns!**
 

@@ -14,7 +14,7 @@ wp_id: 6319
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I get a lot of requests to mentor VCDX candidates and I am happy to assist, if you demonstrate a genuine drive and enthusiasm to learn and do the work.  I have streamlined my mentoring process to allow the maximum number of VCDX candidates for each defence cycle.
+I get a lot of requests to mentor VCDX candidates and I am happy to assist, if you demonstrate a genuine drive and enthusiasm to learn and do the work.  I have streamlined my mentoring process to allow the maximum number of VCDX candidates for each defence cycle.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

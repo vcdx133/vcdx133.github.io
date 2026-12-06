@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As an Enterprise Architect, you want to produce architecture designs that are elegant and simple whilst meeting your customer’s requirements.  It is very important that each design has proportion and balance.
+As an Enterprise Architect, you want to produce architecture designs that are elegant and simple whilst meeting your customer’s requirements.  It is very important that each design has proportion and balance.
 
 Consider an artist creating a painting, the artist does not churn out a perfect canvas in one sitting, but starts with a broad sketch to define the outline of the painting before filling in the details.
 

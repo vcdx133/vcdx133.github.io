@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware Unified Hybrid Cloud has been announced.
+VMware Unified Hybrid Cloud has been announced.
 
 **In a nutshell (more detail below):**
 

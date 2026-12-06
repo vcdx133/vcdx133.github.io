@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Dell EMC has announced the XtremIO X2 will now support replication (metadata aware). This was always an annoying limitation of XtremIO, so it is great to see that hole plugged.
+Dell EMC has announced the XtremIO X2 will now support replication (metadata aware). This was always an annoying limitation of XtremIO, so it is great to see that hole plugged.
 
 **Screenshots:**
 

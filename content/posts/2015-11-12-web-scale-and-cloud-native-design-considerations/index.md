@@ -16,7 +16,7 @@ wp_id: 5620
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is my take on how Web-Scale and Cloud-native technologies have changed the consulting process for infrastructure design.
+This is my take on how Web-Scale and Cloud-native technologies have changed the consulting process for infrastructure design.
 
 **First, a definition of terms** to ensure a common understanding:
 

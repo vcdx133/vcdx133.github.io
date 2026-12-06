@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware Virtual SAN version 6.2 has been announced.  Two big improvements are the inclusion of Data Integrity (checksum on write and read) and improved UI integration into the vSphere Web Client.
+VMware Virtual SAN version 6.2 has been announced.  Two big improvements are the inclusion of Data Integrity (checksum on write and read) and improved UI integration into the vSphere Web Client.
 
 This is the fourth major release of VSAN functionality.  VMware is definitely taking this product seriously and trying to evolve VSAN to a true enterprise-grade SDS stack.
 

@@ -18,6 +18,6 @@ wp_id: 6650
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Turbonomic](http://turbonomic.com) and [RoundTower Technologies](http://roundtower.com) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
+[Turbonomic](http://turbonomic.com) and [RoundTower Technologies](http://roundtower.com) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
 
 [Eric Wright](http://twitter.com/discoposse) and [myself](http://twitter.com/vcdx133) worked together on producing the first in this series, **the [Turbonomic Automation Platform with VMware vSphere Reference Architecture](https://greencircle.vmturbo.com/docs/DOC-4507-powered-by-turbonomic-reference-architecture-for-vmware-vsphere)**. Click on the link to download. Any feedback or questions you may have are welcomed.

@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware vRealize Automation 7.0 has been announced.  This release is about simplifying the deployment process and improving the user experience.  This release is the prelude to some major functionality additions next year.
+VMware vRealize Automation 7.0 has been announced.  This release is about simplifying the deployment process and improving the user experience.  This release is the prelude to some major functionality additions next year.
 
 **In a nutshell (more detail below):**
 

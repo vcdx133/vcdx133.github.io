@@ -26,7 +26,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is a series of posts describing the setup of VMware NSX with the Distributed Logical Router (DLR) connected to an Edge Services Gateway (ESG) configured with OSPF.  The DLR has two VMs connected and the ESG has a connection to the Internet.  You can build this in the HOL or your home lab.
+This is a series of posts describing the setup of VMware NSX with the Distributed Logical Router (DLR) connected to an Edge Services Gateway (ESG) configured with OSPF.  The DLR has two VMs connected and the ESG has a connection to the Internet.  You can build this in the HOL or your home lab.
 
 **Update: The term “LDR” has been corrected to “DLR”.**
 

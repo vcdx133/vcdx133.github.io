@@ -14,7 +14,7 @@ wp_id: 7865
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Earlier this year RoundTower hosted the NPX Boot Camp in Cincinnati. During the three day boot camp one of the participants came up with a way to summarize requirements on a diagram during white-boarding which was very interesting.
+Earlier this year RoundTower hosted the NPX Boot Camp in Cincinnati. During the three day boot camp one of the participants came up with a way to summarize requirements on a diagram during white-boarding which was very interesting.
 
 Why am I blogging about it? One of the problems that I have always experienced as a consulting architect, is that the level of time and effort to produce VCDX-level designs for customers is actually cost-prohibitive and time-intensive. So how can I deliver sophisticated designs for customers on a budget with the minimum of risk?
 

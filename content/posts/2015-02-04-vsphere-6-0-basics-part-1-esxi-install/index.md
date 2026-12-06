@@ -15,7 +15,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 1 of the vSphere 6.0 Basics, detailing the installation and initial configuration of ESXi 6.0.
+This is part 1 of the vSphere 6.0 Basics, detailing the installation and initial configuration of ESXi 6.0.
 
 This is a 6 part series, describing the installation basics of vSphere 6.0:
 

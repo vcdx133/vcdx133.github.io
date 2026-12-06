@@ -18,7 +18,7 @@ wp_id: 15
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I was not going to bother with this final Study Plan post, since all VCDX candidates should know this as their first port of call, however I wanted to provide a complete set of “VCDX Study Plan” posts.
+I was not going to bother with this final Study Plan post, since all VCDX candidates should know this as their first port of call, however I wanted to provide a complete set of “VCDX Study Plan” posts.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

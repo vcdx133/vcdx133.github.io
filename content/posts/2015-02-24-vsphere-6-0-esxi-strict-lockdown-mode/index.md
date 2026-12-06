@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post will explore the new ESXi Lockdown feature **“Strict Lockdown Mode”** where the DCUI is disabled and you can only manage each ESXi 6.0 host from vCenter Server.  If you use **“Strict Lockdown Mode”**, you need to make sure that you recognise and mitigate the operational risk of vCenter Server failure through availability and recoverability design.
+This post will explore the new ESXi Lockdown feature **“Strict Lockdown Mode”** where the DCUI is disabled and you can only manage each ESXi 6.0 host from vCenter Server.  If you use **“Strict Lockdown Mode”**, you need to make sure that you recognise and mitigate the operational risk of vCenter Server failure through availability and recoverability design.
 
 If **“Strict Lockdown Mode”** is enabled on an ESXi 6.0 host, you will get the following error messages when you try to connect:
 

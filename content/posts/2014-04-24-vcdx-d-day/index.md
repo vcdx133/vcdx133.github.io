@@ -16,7 +16,7 @@ wp_id: 19
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Loads of cash, months of effort and planning, hundreds of hours of preparation is now culminating in a two hour session before “THE PANEL.”  This is it, “DO OR DIE.”  It is easy to freak yourself out at this stage.
+Loads of cash, months of effort and planning, hundreds of hours of preparation is now culminating in a two hour session before “THE PANEL.”  This is it, “DO OR DIE.”  It is easy to freak yourself out at this stage.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

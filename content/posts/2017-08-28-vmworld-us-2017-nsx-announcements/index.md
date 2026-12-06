@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware has a vision to use NSX as the glue to bind heterogeneous endpoints together (Public Cloud, Private Cloud, New App Frameworks, End Users, Branch, Edge, IOT) that is secure, automated and consistent. The following VMware NSBU announcements are the first generation of this vision.
+VMware has a vision to use NSX as the glue to bind heterogeneous endpoints together (Public Cloud, Private Cloud, New App Frameworks, End Users, Branch, Edge, IOT) that is secure, automated and consistent. The following VMware NSBU announcements are the first generation of this vision.
 
 **In a nutshell (more detail below):**
 

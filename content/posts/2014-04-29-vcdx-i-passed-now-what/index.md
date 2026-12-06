@@ -19,7 +19,7 @@ wp_id: 168
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) So you have passed the VCDX – What are you going to do now?  Is that it?  You have reached this point and now your journey is over?  I think not, the journey has just begun.
+So you have passed the VCDX – What are you going to do now?  Is that it?  You have reached this point and now your journey is over?  I think not, the journey has just begun.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

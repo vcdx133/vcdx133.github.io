@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is Part 4 of the Nutanix XCP Deep-Dive, covering the Nutanix System Engineer Toolkit.
+This is Part 4 of the Nutanix XCP Deep-Dive, covering the Nutanix System Engineer Toolkit.
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 

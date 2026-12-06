@@ -23,7 +23,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) **The Problem:** From the vSphere Web Client Console (with OS X Safari) to the NSX Manager, NSX Controller, NSX Edge Services Gateway, NSX Logical Distributed Router Virtual Appliance or any Linux Guest OS, if I use the “ping &lt;IP Address&gt;” command, the “Control-C” key sequence is not received by the VM Console to escape the ping sequence.
+**The Problem:** From the vSphere Web Client Console (with OS X Safari) to the NSX Manager, NSX Controller, NSX Edge Services Gateway, NSX Logical Distributed Router Virtual Appliance or any Linux Guest OS, if I use the “ping &lt;IP Address&gt;” command, the “Control-C” key sequence is not received by the VM Console to escape the ping sequence.
 
 **Workarounds**
 

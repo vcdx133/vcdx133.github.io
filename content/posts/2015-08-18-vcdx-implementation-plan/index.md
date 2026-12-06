@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Every VCDX submission requires an Implementation Plan.  This post covers the standard activities that should be included and how to align your Project Schedule with the VCDX programme.
+Every VCDX submission requires an Implementation Plan.  This post covers the standard activities that should be included and how to align your Project Schedule with the VCDX programme.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

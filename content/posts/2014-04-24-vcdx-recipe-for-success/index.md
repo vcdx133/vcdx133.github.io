@@ -24,7 +24,7 @@ wp_id: 5
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved the [VCDX5-DCV](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=15652&ui=www_cert#Van%20Den%20Bedem%20Rene) certification (#133) in [Frimley 2014](https://web.archive.org/web/20140428001400/http://blogs.vmware.com/education/2014/04/welcome-two-new-vcdxs.html).  Thank you to all that supported me, particularly my wife and kids.
+After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved the [VCDX5-DCV](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=15652&ui=www_cert#Van%20Den%20Bedem%20Rene) certification (#133) in [Frimley 2014](https://web.archive.org/web/20140428001400/http://blogs.vmware.com/education/2014/04/welcome-two-new-vcdxs.html).  Thank you to all that supported me, particularly my wife and kids.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

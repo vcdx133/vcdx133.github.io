@@ -17,7 +17,7 @@ wp_id: 1794
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This was my first time at VMworld US and I was impressed with the level of planning and attention to detail.  The highlights of the conference where:
+This was my first time at VMworld US and I was impressed with the level of planning and attention to detail.  The highlights of the conference where:
 
 - **vCommunity Hang Space** – [vBrownbag TechTalks](http://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/), VMware Community and Blogger’s area, VMware Foundation “Give Back” event
 - **Hands On Labs** – 10,000 labs were taken this year.  They just get better and better.

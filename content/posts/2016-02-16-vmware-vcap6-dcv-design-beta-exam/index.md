@@ -14,7 +14,7 @@ wp_id: 6071
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Today I took the **VCAP6-DCV Design Beta exam (3V0-622)**.  I have to wait until the Beta period is complete before I get the result.  Really enjoyed the exam, there are a lot of subtle nuances that really test your expertise and understanding of vSphere.
+Today I took the **VCAP6-DCV Design Beta exam (3V0-622)**.  I have to wait until the Beta period is complete before I get the result.  Really enjoyed the exam, there are a lot of subtle nuances that really test your expertise and understanding of vSphere.
 
 **Observations of the exam:**
 

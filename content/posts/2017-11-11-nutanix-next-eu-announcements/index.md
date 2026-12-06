@@ -14,7 +14,7 @@ wp_id: 7975
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Last week, Nutanix .NEXT EU was held in Nice, France. There were four announcements of note:
+Last week, Nutanix .NEXT EU was held in Nice, France. There were four announcements of note:
 
 - [Nutanix announces support for Intel Skylake processors with Enterprise Cloud OS – their new G6 platform will be available soon.](https://www.nutanix.com/2017/11/08/nutanix-announces-support-intel-skylake-processors-enterprise-cloud-os/)
 - [How Nutanix Marketplace Brings Developers and IT Together – as part of the impending Calm release, the marketplace for code will be available for the rapid deployment of complex application blueprints.](https://www.nutanix.com/2017/11/08/nutanix-marketplace-brings-developers-together/)

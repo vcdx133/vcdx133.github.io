@@ -14,4 +14,4 @@ wp_id: 2708
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As part of [my Cisco Champion membership](https://communities.cisco.com/people/rvdbedem), I am encouraged to provide content for [blogs.cisco.com](http://blogs.cisco.com).  [Here is my post, titled “Evolution of the Super Administrator”](http://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/).
+As part of [my Cisco Champion membership](https://communities.cisco.com/people/rvdbedem), I am encouraged to provide content for [blogs.cisco.com](http://blogs.cisco.com).  [Here is my post, titled “Evolution of the Super Administrator”](http://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/).

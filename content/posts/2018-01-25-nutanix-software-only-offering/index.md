@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Nutanix has been speaking publicly about their Software-Only offering for a while, but it was never formally announced. Today we had the NTC briefing for this offering, so here is the  breakdown.
+Nutanix has been speaking publicly about their Software-Only offering for a while, but it was never formally announced. Today we had the NTC briefing for this offering, so here is the  breakdown.
 
 Similar to running VMware vSphere software on any hardware platform, Nutanix is going down the exact same route. All of the value is in the software, who cares what the hardware platform is, as long as it is a supported hardware configuration. This is much less restrictive than the current appliance approach, the customer can pick and choose what they want.
 

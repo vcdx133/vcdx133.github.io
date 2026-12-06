@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [vSphere 6.0 RC](http://blogs.vmware.com/vsphere/2014/10/vsphere-6-0-rc-now-live.html) was announced a few hours ago.  As a beta tester of vSphere 6.0 am I still under NDA? Rhetorical question, answer: Yes.
+[vSphere 6.0 RC](http://blogs.vmware.com/vsphere/2014/10/vsphere-6-0-rc-now-live.html) was announced a few hours ago.  As a beta tester of vSphere 6.0 am I still under NDA? Rhetorical question, answer: Yes.
 
 UPDATE: A few minutes after I posted this, VMware removed the post, [but you can see it here](http://forums.whirlpool.net.au/archive/2319166).  There is also an article at [The Register](http://www.theregister.co.uk/2014/10/03/vmware_squeezes_out_vsphere_60_or_is_it_vsphere_2015_release_candidate/).  By the way, “RC” stands for “Release Candidate”.
 

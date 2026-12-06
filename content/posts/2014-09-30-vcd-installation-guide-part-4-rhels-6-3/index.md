@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 4 of the vCD Installation guide, describing the installation of the Red Hat Enterprise Linux Server 6.3 OS that will be used for the vCD 5.1 application binaries.
+This is part 4 of the vCD Installation guide, describing the installation of the Red Hat Enterprise Linux Server 6.3 OS that will be used for the vCD 5.1 application binaries.
 
 This is a five part series describing the steps to install and configure the components of vCloud Director 5.1:
 

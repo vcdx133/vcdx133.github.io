@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) If you are unfortunate enough to be tasked with the design and implementation of an IBM PowerVM virtualisation environment for System p and you normally work with vSphere, then this is the post for you.  This entry has been written as a high-level overview of PowerVM and provides context via vSphere comparisons.
+If you are unfortunate enough to be tasked with the design and implementation of an IBM PowerVM virtualisation environment for System p and you normally work with vSphere, then this is the post for you.  This entry has been written as a high-level overview of PowerVM and provides context via vSphere comparisons.
 
 Next to vSphere, PowerVM is convoluted, finicky and difficult to implement.  My PowerVM implementation (4 hosts) took four months from start to finish, when an equivalent project with vSphere takes mere days.  In addition, PowerVM is approximately 8-20 times the cost of a comparable vSphere solution.  PowerVM is similar to any other IBM product, where the management interface exposes every single option available and you have to work out which permutation or combination is best for you.
 

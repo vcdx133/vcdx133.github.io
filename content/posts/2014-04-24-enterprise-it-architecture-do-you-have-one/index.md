@@ -14,7 +14,7 @@ wp_id: 29
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Any organisation that does not maintain an Enterprise Architecture leaves itself open to all kinds of risks:
+Any organisation that does not maintain an Enterprise Architecture leaves itself open to all kinds of risks:
 
 - Leaving strategic architectural decisions in the hands of vendors and consultants, when we should be taking ownership of these decisions, since we are responsible for the services we deliver to our customers
 - A “Hodge-podge” of different solutions from Vendors X, Y and Z that do not integrate well and are not compatible

@@ -15,7 +15,10 @@ title = "vcdx133.com"
   name = "Rene van den Bedem"
   image = "img/logo.png"
   headline = "Complexity Simplified"
-  bio = "Agentic AI/SI platform architect and product manager."
+  bio = "Agentic AI/SI platform architect and director product manager"
+  # Icon rows on the home profile and post author box come from data/profile_links.yaml.
+  # The author box omits Top 10 vBlog 2018, RSS, and Events; the home row still shows them.
+  # These links are only used for <link rel="me"> in the document head.
   links = [
     { linkedin = "https://www.linkedin.com/in/vcdx133/" },
     { github = "https://github.com/vcdx133" },

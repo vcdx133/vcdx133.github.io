@@ -18,7 +18,7 @@ wp_id: 2931
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I have always been **petrified of public speaking**.  During my VCDX certification journey, the presentation was always my toughest task, I would spend hours and days stressing and freaking out about talking to the panelists.  **Yesterday, I realised I was cured.**  Now public speaking does not bother me in the least; no nerves, no second guessing, just the concise delivery of information to my audience.  **How did this reversal occur?**
+I have always been **petrified of public speaking**.  During my VCDX certification journey, the presentation was always my toughest task, I would spend hours and days stressing and freaking out about talking to the panelists.  **Yesterday, I realised I was cured.**  Now public speaking does not bother me in the least; no nerves, no second guessing, just the concise delivery of information to my audience.  **How did this reversal occur?**
 
 Just over one year ago, I failed my first VCDX defence in Barcelona, where I spent a lot of time fidgeting and blathering to the panel.  If you had told me then that in 12 months I would be VCDX-certified, blogging, podcasting, presenting at VMworld and [changing jobs to the largest ISP in the Middle East](https://www.linkedin.com/pub/rene-van-den-bedem/72/134/27), **I would have labelled you “loco”**.
 

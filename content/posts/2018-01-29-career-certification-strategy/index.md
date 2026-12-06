@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Recently, I have been having many conversations about the value of advanced and expert-level certifications and what you should focus on as an IT professional in the SDDC space. This got me thinking about how I would distill this into a general strategy that a fresh graduate could use to leverage and enhance their career in Information Technology.
+Recently, I have been having many conversations about the value of advanced and expert-level certifications and what you should focus on as an IT professional in the SDDC space. This got me thinking about how I would distill this into a general strategy that a fresh graduate could use to leverage and enhance their career in Information Technology.
 
 ***The Career Certification Strategy***
 

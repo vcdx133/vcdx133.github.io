@@ -23,7 +23,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) You have been given the task of bringing a brand new Cisco UCS online.  However, you are used to traditional server infrastructure (eg. HP, IBM, Fujitsu). If you are asking yourself, **“What is policy-based computing? How do I configure this thing?”** Then this series of posts is for you.
+You have been given the task of bringing a brand new Cisco UCS online.  However, you are used to traditional server infrastructure (eg. HP, IBM, Fujitsu). If you are asking yourself, **“What is policy-based computing? How do I configure this thing?”** Then this series of posts is for you.
 
 This is an eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

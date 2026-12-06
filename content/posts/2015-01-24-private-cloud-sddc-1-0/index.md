@@ -28,7 +28,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [You may have read my recent Next-Generation Data Center post](http://wp.me/p4znjP-Pl), that summarised the Conceptual Model and Logical Design of my ideal Private Cloud solution.  This post describes the current vendors that are the leaders of their respective markets and I believe they have a compelling integration story with the highest chance of success.  The back-bone of the strategy relies upon VMware, who in my opinion are the current leaders of SDDC for technology, professional services, training and support.
+[You may have read my recent Next-Generation Data Center post](http://wp.me/p4znjP-Pl), that summarised the Conceptual Model and Logical Design of my ideal Private Cloud solution.  This post describes the current vendors that are the leaders of their respective markets and I believe they have a compelling integration story with the highest chance of success.  The back-bone of the strategy relies upon VMware, who in my opinion are the current leaders of SDDC for technology, professional services, training and support.
 
 The vendor list is as follows:
 

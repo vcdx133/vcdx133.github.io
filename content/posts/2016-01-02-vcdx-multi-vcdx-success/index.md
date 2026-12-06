@@ -15,7 +15,7 @@ wp_id: 5881
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) If you are VCDX certified and considering going for Multi-VCDX (double, triple or quadruple VCDX), this post covers the pre-requisites, requirements and a strategy for Multi-VCDX success.
+If you are VCDX certified and considering going for Multi-VCDX (double, triple or quadruple VCDX), this post covers the pre-requisites, requirements and a strategy for Multi-VCDX success.
 
 **UPDATE: The VCDX Program has 1 hour telephone defenses for Multi-VCDX candidates.**
 
