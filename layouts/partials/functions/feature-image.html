@@ -1,0 +1,26 @@
+{{/* Microsoft or NPX category hero takes precedence over featureimage / feature.jpg.
+   Microsoft wins if a post has both. All other posts keep the theme behaviour. */}}
+{{ $result := "" }}
+{{ if and (eq .Kind "page") (eq .Section "posts") }}
+  {{ $hasMS := false }}
+  {{ $hasNPX := false }}
+  {{ range .Params.categories }}
+    {{ $c := lower (trim . " ") }}
+    {{ if eq $c "microsoft" }}{{ $hasMS = true }}{{ end }}
+    {{ if eq $c "npx" }}{{ $hasNPX = true }}{{ end }}
+  {{ end }}
+  {{ if $hasMS }}
+    {{ $result = "img/heroes/hero-microsoft.png" }}
+  {{ else if $hasNPX }}
+    {{ $result = "img/heroes/hero-npx.png" }}
+  {{ end }}
+{{ end }}
+{{ if not $result }}
+  {{ $result = .Params.featureimage }}
+  {{ if not $result }}
+    {{ range .Translations }}
+      {{ with .Params.featureimage }}{{ $result = . }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $result }}
