@@ -15,6 +15,10 @@
   url = "/2015/01/27/vcdx-series/"
   weight = 35
 [[main]]
+  name = "NPX Series"
+  url = "/2015/03/06/nutanix-platform-link-o-rama/"
+  weight = 37
+[[main]]
   name = "Events"
   url = "/events/"
   weight = 40
