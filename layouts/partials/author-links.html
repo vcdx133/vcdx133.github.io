@@ -1,4 +1,5 @@
-{{ with hugo.Data.profile_links }}
+{{ $skip := slice "Top 10 vBlog 2018" "RSS" "Events" }}
+{{ with where hugo.Data.profile_links "title" "not in" $skip }}
   <div class="flex flex-wrap text-neutral-400 dark:text-neutral-500 author-links" aria-label="Author links">
     {{ partial "profile-link-items.html" . }}
   </div>
