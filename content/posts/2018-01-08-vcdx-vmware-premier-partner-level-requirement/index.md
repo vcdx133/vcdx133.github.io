@@ -1,7 +1,7 @@
 ---
 title: "VCDX – VMware Premier Partner Level Requirement?"
 date: "2018-01-08T09:00:18-05:00"
-lastmod: "2018-01-08T08:46:02-05:00"
+lastmod: "2026-12-06"
 slug: "vcdx-vmware-premier-partner-level-requirement"
 url: "/2018/01/08/vcdx-vmware-premier-partner-level-requirement/"
 description: "There have been observations within the VCDX community, that unless the VCDX count breaks 1,000 within 10 years, it will fade into obscurity. These anecdotal figures were derived from the CCIE program which Cisco built as the first elite certification program within the networking industry. We are a"
@@ -14,6 +14,8 @@ tags:
 wp_id: 8115
 showComments: true
 ---
+
+> **Update (December 2026):** For where the VCDX program stands today, see [The State of VCDX (2026)](/2026/09/06/the-state-of-vcdx-2026/).
 
 There have been [observations within the VCDX community, that unless the VCDX count breaks 1,000 within 10 years](http://www.chriscolotti.us/vmware/vcdx/the-state-of-vcdx-nearly-a-decade-later-vmworld-2017/), it will fade into obscurity. These anecdotal figures were derived from the CCIE program which Cisco built as the first elite certification program within the networking industry. [We are approaching a decade of VCDX and the current count is 265](https://vcdx.vmware.com/?src=vmw_so_vex_rvand_772), obviously very well short of 1,000. [And of those 265 VCDXs, 38 are double VCDX and 5 are triple VCDX at this time. To date, no-one has achieved quadruple VCDX. It is also interesting to note, that only 8 companies world-wide have 4 or more VCDX on-staff (with VMware, Nutanix and Dell Technologies being the top three respectively).](https://web.archive.org/web/20180109221543/http://www.virtualizetips.com/2013/09/27/vmware-vcdx-numbers/)
 
