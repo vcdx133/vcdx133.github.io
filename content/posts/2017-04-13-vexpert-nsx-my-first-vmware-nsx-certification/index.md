@@ -13,7 +13,7 @@ wp_id: 6889
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The VMware vExpert NSX program is running a community blog series and this post is about my first VMware NSX certification.
+The VMware vExpert NSX program is running a community blog series and this post is about my first VMware NSX certification.
 
 **Why did you decide to go for a second VMware certification (NV track)?**
 

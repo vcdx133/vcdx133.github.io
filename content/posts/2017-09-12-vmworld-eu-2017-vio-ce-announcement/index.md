@@ -16,7 +16,7 @@ wp_id: 7608
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware has announced VMware Integrated OpenStack – Carrier Edition (VIO-CE) as part of their Network Functions Virtualisation (NFV) Platform.
+VMware has announced VMware Integrated OpenStack – Carrier Edition (VIO-CE) as part of their Network Functions Virtualisation (NFV) Platform.
 
 What is NFV? These are virtualised Carrier/SP services that have historically run on dedicated, proprietary hardware in the field. A great example is an LTE Base-station controller or an MPLS Provider Edge router, where rather than buying the dedicated hardware appliance from the vendor, you buy the licence for the Virtual Appliance (NFV certified for use with vSphere) and deploy it in a vSphere cluster instead; which is much more efficient when you combine multiple NFV services in the same vSphere cluster.
 

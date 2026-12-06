@@ -27,7 +27,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The Chinese saying, “May you live in interesting times” certainly applies here. Right now so many new storage technologies are emerging, that if you are an infrastructure decision maker, you would be having a hard time selecting the right technology. The trick is to formulate a strategy that leverages the existing infrastructure you already have, but provides agility and scale for the future at a reduced cost.
+The Chinese saying, “May you live in interesting times” certainly applies here. Right now so many new storage technologies are emerging, that if you are an infrastructure decision maker, you would be having a hard time selecting the right technology. The trick is to formulate a strategy that leverages the existing infrastructure you already have, but provides agility and scale for the future at a reduced cost.
 
 This post covers what is available on the market right now and what use cases you should consider when developing your future storage strategy:
 

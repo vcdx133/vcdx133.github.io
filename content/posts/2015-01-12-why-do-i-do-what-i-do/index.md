@@ -13,7 +13,7 @@ wp_id: 3105
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Sounds like a bit of a tongue twister.  But it really is a valid question for each of us to answer when it comes to the important things in life, which for this post, is your current job and career path.
+Sounds like a bit of a tongue twister.  But it really is a valid question for each of us to answer when it comes to the important things in life, which for this post, is your current job and career path.
 
 Why are you here and what are you trying to achieve?  Are you here to help or to hurt?  Are you here for positive change or just a paycheck?
 

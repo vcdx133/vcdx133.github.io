@@ -13,7 +13,7 @@ wp_id: 5857
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I thought [2014 was big](/2014/12/31/2014-what-a-year/), now 2015 has exceeded all expectations:
+I thought [2014 was big](/2014/12/31/2014-what-a-year/), now 2015 has exceeded all expectations:
 
 - [First non-Nutanix person to be awarded NPX](/2015/12/23/npx-the-journey-to-number-8/)
 - [Awarded Double VCDX with the NV and DCV tracks](http://vcdx.vmware.com/?src=vmw_so_vex_rvand_772)

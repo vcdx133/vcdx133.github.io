@@ -18,7 +18,7 @@ wp_id: 59
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) For the past six months I have been working with various Data Center Facility consultants and specialists, developing a strategy for a trilogy of new “Green-Field” data centers within Saudi Arabia.
+For the past six months I have been working with various Data Center Facility consultants and specialists, developing a strategy for a trilogy of new “Green-Field” data centers within Saudi Arabia.
 
 This post is a snapshot of the Data Center Facility landscape right now. So if you are planning on expanding: going hybrid or public cloud, building your own, renting space, etc. then this post is for you.
 

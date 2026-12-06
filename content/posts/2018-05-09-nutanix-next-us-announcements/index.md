@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This week, Nutanix .NEXT US is being held in New Orleans. There are five announcements of note:
+This week, Nutanix .NEXT US is being held in New Orleans. There are five announcements of note:
 
 - Nutanix Beam: Rebranding of the Botmetric acquisition by Nutanix. This adds Cost Optimization and Visibility, Centralized Financial Governance and Intelligent Consumption Planning to the Nutanix Cloud Management suite.
 - Nutanix Era: Suite of software that adds Database Lifecycle Management to the Nutanix Cloud Management suite. Version 1.0 will support Oracle and PostgreSQL databases.

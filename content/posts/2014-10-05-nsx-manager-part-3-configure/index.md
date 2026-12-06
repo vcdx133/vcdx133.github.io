@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the NSX Manager Installation guide, describing the initial configuration of NSX Manager version 6.1.0 with vCenter Server 5.5.
+This is part 3 of the NSX Manager Installation guide, describing the initial configuration of NSX Manager version 6.1.0 with vCenter Server 5.5.
 
 This is the third post of a three part series describing the steps to install and configure VMware NSX Manager:
 

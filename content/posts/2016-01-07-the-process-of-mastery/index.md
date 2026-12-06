@@ -16,7 +16,7 @@ wp_id: 5908
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) When learning something completely new, whether it be a skill or technology, there are a specific sequence of steps that I always follow.  This is a technology focused post, but you can use this process for the mastery of any skill.
+When learning something completely new, whether it be a skill or technology, there are a specific sequence of steps that I always follow.  This is a technology focused post, but you can use this process for the mastery of any skill.
 
 **Step 1 – Value**
 

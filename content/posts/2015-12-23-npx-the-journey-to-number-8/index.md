@@ -14,7 +14,7 @@ wp_id: 5777
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) **VCDX and NPX sound great** (how can so few letters be so difficult to achieve?), but it is very, very hard work with many hours of effort and stress, including juggling a day-job that bleeds into your personal life.  I have to profoundly thank my wife and children for putting up with my passion (or obsession?) for knowledge and learning.
+**VCDX and NPX sound great** (how can so few letters be so difficult to achieve?), but it is very, very hard work with many hours of effort and stress, including juggling a day-job that bleeds into your personal life.  I have to profoundly thank my wife and children for putting up with my passion (or obsession?) for knowledge and learning.
 
 At VMworld US 2014, **[I first heard rumblings that Nutanix was planning an elite certification](http://wp.me/p4znjP-DK)** for HCI under the mentorship of [Mark Brunstad](http://twitter.com/markbrunstad).  **My opinion is that HCI is the future of data center infrastructure** and **legacy, three tier infrastructure will eventually die out**, just like Token-Ring and Novell Netware (what is that?).  Right there, I made the promise to myself that I would be one of the first to attempt (and hopefully pass) NPX once it became publicly available.  And who better to align my efforts with than the inventor and leader of the HCI space?
 

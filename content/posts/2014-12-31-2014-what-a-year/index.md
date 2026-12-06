@@ -13,7 +13,7 @@ wp_id: 3244
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I have been a very busy little bee during 2014:
+I have been a very busy little bee during 2014:
 
 - [Overcame my fear of public speaking](/2014/10/23/hardening-the-architect/)
 - [Awarded VCDX-133](http://mylearn.vmware.com/mgrReg/plan.cfm?src=vmw_so_vex_rvand_772&plan=15652&ui=www_cert#Van%20Den%20Bedem%20Rene)

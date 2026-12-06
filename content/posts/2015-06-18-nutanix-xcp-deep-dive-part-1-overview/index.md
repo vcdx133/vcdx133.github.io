@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) You have been given the task of bringing a brand new **Nutanix Xtreme Computing Platform (XCP) solution** online.  However, you are used to traditional server and storage infrastructure (eg. HP, IBM, EMC).  If you are asking yourself, **“What is hyper-converged infrastructure? How do I configure this thing?”** Then this series of posts is for you.
+You have been given the task of bringing a brand new **Nutanix Xtreme Computing Platform (XCP) solution** online.  However, you are used to traditional server and storage infrastructure (eg. HP, IBM, EMC).  If you are asking yourself, **“What is hyper-converged infrastructure? How do I configure this thing?”** Then this series of posts is for you.
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 

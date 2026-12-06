@@ -13,7 +13,7 @@ wp_id: 4941
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The [VMworld 2015 US Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772) is now live.  Sign in and register for the most popular sessions before they become fully booked.
+The [VMworld 2015 US Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772) is now live.  Sign in and register for the most popular sessions before they become fully booked.
 
 If you have been listening to the [VMware Communities Roundtable Podcast](http://www.talkshoe.com/tc/19367), you will have heard talk about DevOps becoming an unofficial track with Expert-Led workshops and sessions.  Use “DevOps” as a keyword search to find them.
 

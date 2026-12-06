@@ -28,7 +28,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 2 of the Cisco UCS Configuration Guide.  This post is broken into two components: the physical Cisco UCS installation and the initial configuration of the Cisco UCS.
+This is part 2 of the Cisco UCS Configuration Guide.  This post is broken into two components: the physical Cisco UCS installation and the initial configuration of the Cisco UCS.
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

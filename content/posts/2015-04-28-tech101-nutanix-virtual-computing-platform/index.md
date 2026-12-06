@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post provides a Tech101 breakdown of the **Nutanix Virtual Computing Platform**.  If you have **heard the buzz-words** “Nutanix”, “Web-Scale” and “Hyper-Convergence” and want to learn more about it, this post is for you.
+This post provides a Tech101 breakdown of the **Nutanix Virtual Computing Platform**.  If you have **heard the buzz-words** “Nutanix”, “Web-Scale” and “Hyper-Convergence” and want to learn more about it, this post is for you.
 
 The Nutanix Virtual Computing Platform (VCP) is a **Hyper-Converged Infrastructure solution**.  Termed the **“iPhone” of infrastructure**, what is the big deal?
 

@@ -19,7 +19,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) D-day is nearly finished, you have just completed the 75 minute presentation and the 30 minute design scenario.  With barely a pause you dive into the final 15 minute “Troubleshooting Scenario”.  How should you handle this task?  What should be your strategy?
+D-day is nearly finished, you have just completed the 75 minute presentation and the 30 minute design scenario.  With barely a pause you dive into the final 15 minute “Troubleshooting Scenario”.  How should you handle this task?  What should be your strategy?
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

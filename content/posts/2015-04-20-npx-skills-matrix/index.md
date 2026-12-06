@@ -15,7 +15,7 @@ wp_id: 4418
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) If you are considering taking the journey to the [newly announced Nutanix Platform Expert (NPX) certification](http://wp.me/p4znjP-10W), you may be wondering, **“Where do I start?”**  The first step is to **complete an NPX skills assessment matrix** and then **formulate a plan of attack** to get there.
+If you are considering taking the journey to the [newly announced Nutanix Platform Expert (NPX) certification](http://wp.me/p4znjP-10W), you may be wondering, **“Where do I start?”**  The first step is to **complete an NPX skills assessment matrix** and then **formulate a plan of attack** to get there.
 
 [The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
 

@@ -20,7 +20,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As part of my push to prepare for the **VCAP-CID/CIA** exams, I have been spending a lot of time with vCloud Director 5.1 in my lab.  I know it is not **vCAC with NSX**, but if you want to pass the VCAPs for Cloud, you will have to work with this configuration.
+As part of my push to prepare for the **VCAP-CID/CIA** exams, I have been spending a lot of time with vCloud Director 5.1 in my lab.  I know it is not **vCAC with NSX**, but if you want to pass the VCAPs for Cloud, you will have to work with this configuration.
 
 This is the first post of a five part series describing the steps to install and configure the various components of **vCloud Director 5.1**:
 

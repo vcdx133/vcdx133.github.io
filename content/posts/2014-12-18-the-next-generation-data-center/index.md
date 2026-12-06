@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Recently [I moved to a service provider](http://www.linkedin.com/pub/rene-van-den-bedem/72/134/27) and for the past few months have been looking at a multi-site, next-generation Private Cloud design and how it will scale over the next 5 to 10 years.  This is a high level view of the functional components and how they fit together.
+Recently [I moved to a service provider](http://www.linkedin.com/pub/rene-van-den-bedem/72/134/27) and for the past few months have been looking at a multi-site, next-generation Private Cloud design and how it will scale over the next 5 to 10 years.  This is a high level view of the functional components and how they fit together.
 
 **Business Requirements**
 

@@ -29,7 +29,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) You have been hired as the new **“Chief Architect and Strategist”** or **“Chief Information Officer”** for an organisation that is struggling to deliver services to their customers.  Customers are not satisfied, the company is losing money, staff are demoralised and looking for new jobs; **things do not work – how are you going to transform the IT Division?**  How do you make sure that your plans and actions will actually fix the problems your customers are complaining about?
+You have been hired as the new **“Chief Architect and Strategist”** or **“Chief Information Officer”** for an organisation that is struggling to deliver services to their customers.  Customers are not satisfied, the company is losing money, staff are demoralised and looking for new jobs; **things do not work – how are you going to transform the IT Division?**  How do you make sure that your plans and actions will actually fix the problems your customers are complaining about?
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 

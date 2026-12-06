@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware vSphere APIs for IO (VAIO) Filtering has been announced.  [It fits under the umbrella of VMware Unified Hybrid Cloud, however deserves a post on its own.](http://wp.me/p4znjP-1ml)
+VMware vSphere APIs for IO (VAIO) Filtering has been announced.  [It fits under the umbrella of VMware Unified Hybrid Cloud, however deserves a post on its own.](http://wp.me/p4znjP-1ml)
 
 **In a nutshell (more detail below):**
 

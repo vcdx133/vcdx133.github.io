@@ -15,7 +15,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware NSX for vSphere 6.3 and NSX Transformers 1.1 have been announced. Feature parity between NSX-v and NSX-T is still a long way off.
+VMware NSX for vSphere 6.3 and NSX Transformers 1.1 have been announced. Feature parity between NSX-v and NSX-T is still a long way off.
 
 **NSX-v 6.3 in a nutshell (more detail below):**
 

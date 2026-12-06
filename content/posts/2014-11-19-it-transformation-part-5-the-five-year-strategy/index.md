@@ -20,7 +20,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 5 of the Information Technology Transformation series, creating the **“Five Year Strategy”**.  This involves creating the **“Tracks”** of the **“Strategy”** and defining the **“Projects”** that make up each **“Track”**.  Once the “Strategy” is finalised (with priority, timeline and budget), it needs to be approved by Senior Management and then planning and implementation can begin.
+This is part 5 of the Information Technology Transformation series, creating the **“Five Year Strategy”**.  This involves creating the **“Tracks”** of the **“Strategy”** and defining the **“Projects”** that make up each **“Track”**.  Once the “Strategy” is finalised (with priority, timeline and budget), it needs to be approved by Senior Management and then planning and implementation can begin.
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 

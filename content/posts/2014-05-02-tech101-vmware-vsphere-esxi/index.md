@@ -22,7 +22,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) During my VCDX journey, I searched long and hard for a diagram that showed the components of VMware vSphere ESXi in a “big picture” to enhance my understanding.  The closest I could find was in the VMware vSphere: Optimise and Scale training manual (page 66 – [Image also here Section 4.1](https://communities.vmware.com/docs/DOC-9279)), but it lacked detail.  So I collated all that I could find into this diagram, which is a very handy one to have when troubleshooting vSphere issues. (#**VCDX HINT, HINT!)**
+During my VCDX journey, I searched long and hard for a diagram that showed the components of VMware vSphere ESXi in a “big picture” to enhance my understanding.  The closest I could find was in the VMware vSphere: Optimise and Scale training manual (page 66 – [Image also here Section 4.1](https://communities.vmware.com/docs/DOC-9279)), but it lacked detail.  So I collated all that I could find into this diagram, which is a very handy one to have when troubleshooting vSphere issues. (#**VCDX HINT, HINT!)**
 
 This diagram illustrates the four fundamental layers of vSphere (click on image for the high resolution version):
 

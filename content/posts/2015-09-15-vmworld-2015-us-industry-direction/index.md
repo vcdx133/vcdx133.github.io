@@ -13,7 +13,7 @@ wp_id: 5414
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This was my third VMworld and I had a great time mixing and talking to people.  My favourite areas were the Hang-Space and Solutions Exchange.  The purpose of this post is to summarise my thoughts on where the industry is heading and how we as participants need to adapt.
+This was my third VMworld and I had a great time mixing and talking to people.  My favourite areas were the Hang-Space and Solutions Exchange.  The purpose of this post is to summarise my thoughts on where the industry is heading and how we as participants need to adapt.
 
 VMworld merely confirmed what I have believed for quite some time now; that we, as Architects, Administrators and Operators, need to multi-skill and master multiple technology silos.  Here are some posts I wrote alluding to this last year:
 

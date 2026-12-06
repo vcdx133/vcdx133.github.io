@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I recently completed the Cisco ACI Field Engineering course.  This post describes the major building blocks of the Cisco Application Centric Infrastructure (ACI) and how it all fits together.
+I recently completed the Cisco ACI Field Engineering course.  This post describes the major building blocks of the Cisco Application Centric Infrastructure (ACI) and how it all fits together.
 
 Cisco ACI is the next generation of Data Center flexible network fabrics, it replaces what you currently have with Nexus 2K, 5K and 7K (traditional Core, Distribution, Access or FabricPath architecture).  Cisco’s previous TRILL-based leaf and spine technology is FabricPath, which has nothing to do with ACI (based upon VXLAN).  The two are not compatible and unrelated, aside from supporting the Clos-type architecture.
 

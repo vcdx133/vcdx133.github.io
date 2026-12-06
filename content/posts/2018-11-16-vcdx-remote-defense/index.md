@@ -14,7 +14,7 @@ wp_id: 8575
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) If you fail your first VCDX panel defense (in-person), you will be given the option of a VCDX Remote Defense if you resubmit. [The same is true for Multi-VCDX.](/2016/11/17/vcdx-the-60m-multi-vcdx-defence/) This was added to the VCDX program to reduce the travel expenses for VCDX candidates and to provide a more flexible VCDX defense schedule. This post is about my experience with the VCDX Remote Defense for the VCDX-DTM track.
+If you fail your first VCDX panel defense (in-person), you will be given the option of a VCDX Remote Defense if you resubmit. [The same is true for Multi-VCDX.](/2016/11/17/vcdx-the-60m-multi-vcdx-defence/) This was added to the VCDX program to reduce the travel expenses for VCDX candidates and to provide a more flexible VCDX defense schedule. This post is about my experience with the VCDX Remote Defense for the VCDX-DTM track.
 
 [List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
 

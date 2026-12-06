@@ -15,7 +15,7 @@ wp_id: 754
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post provides two example VCDX mock troubleshooting scenarios that you can use in your VCDX preparation.  The PDFs merely provide a scenario that you and your mock panel can leverage and build upon.  When the candidate asks questions, the mock panel will have to fabricate responses on the fly.
+This post provides two example VCDX mock troubleshooting scenarios that you can use in your VCDX preparation.  The PDFs merely provide a scenario that you and your mock panel can leverage and build upon.  When the candidate asks questions, the mock panel will have to fabricate responses on the fly.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

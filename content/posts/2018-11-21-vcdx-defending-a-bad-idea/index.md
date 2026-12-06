@@ -13,7 +13,7 @@ wp_id: 8577
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) When defending VCDX is it easy to let your ego take control and force you to defend a bad idea. This post explains how to recognize that and recover from it.
+When defending VCDX is it easy to let your ego take control and force you to defend a bad idea. This post explains how to recognize that and recover from it.
 
 [List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
 

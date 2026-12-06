@@ -22,7 +22,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Five months ago I [built my home lab with VSAN](http://wp.me/p4znjP-75) and [performance tested it (with the default policy).](http://wp.me/p4znjP-7L)  It turns out I was missing a key part of the configuration: the **“Service Provider URLs”**.  Here is the complete VMware Virtual SAN configuration process for a home lab.
+Five months ago I [built my home lab with VSAN](http://wp.me/p4znjP-75) and [performance tested it (with the default policy).](http://wp.me/p4znjP-7L)  It turns out I was missing a key part of the configuration: the **“Service Provider URLs”**.  Here is the complete VMware Virtual SAN configuration process for a home lab.
 
 **Requirements**
 

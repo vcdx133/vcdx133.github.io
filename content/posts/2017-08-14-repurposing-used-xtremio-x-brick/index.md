@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Recently we consolidated our labs at RoundTower and I re-purposed an XtremIO X-Brick into the Cincinnati Demonstration Lab. I figured it was going to be very easy, execute the “reset to factory defaults” command and off I go. You will not be surprised to hear, it was a little more complicated than that.
+Recently we consolidated our labs at RoundTower and I re-purposed an XtremIO X-Brick into the Cincinnati Demonstration Lab. I figured it was going to be very easy, execute the “reset to factory defaults” command and off I go. You will not be surprised to hear, it was a little more complicated than that.
 
 This post explains how to recover/re-purpose the X-Brick to a point where it is ready to provide storage services.
 

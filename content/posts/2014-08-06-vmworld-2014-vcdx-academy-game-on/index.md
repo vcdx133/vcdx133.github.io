@@ -23,7 +23,7 @@ wp_id: 1464
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) **UPDATE: Official name is “VCDX Fast Track”.**  Today [John Arrasjid](http://twitter.com/vcdx001) officially announced the “VCDX Academy” (aka “AcademyX”) in a series of tweets:
+**UPDATE: Official name is “VCDX Fast Track”.**  Today [John Arrasjid](http://twitter.com/vcdx001) officially announced the “VCDX Academy” (aka “AcademyX”) in a series of tweets:
 
 - First VCDX Academy “Beta” will be held in Palo Alto on the 15th of September 2014.
 - First VCDX Academy “Beta” will host 40 students.

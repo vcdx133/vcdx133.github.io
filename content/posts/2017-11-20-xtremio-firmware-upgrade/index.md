@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Recently I upgraded the XtremIO X-Brick in the RoundTower DemoLab to a later version. Dell-EMC requires you to open a ticket and schedule time for their support staff to do the upgrade for you. These are the steps required.
+Recently I upgraded the XtremIO X-Brick in the RoundTower DemoLab to a later version. Dell-EMC requires you to open a ticket and schedule time for their support staff to do the upgrade for you. These are the steps required.
 
 **Objective**
 

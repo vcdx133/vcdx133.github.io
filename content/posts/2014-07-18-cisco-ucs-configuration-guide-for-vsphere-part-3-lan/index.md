@@ -23,7 +23,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the Cisco UCS Configuration Guide.  This post is broken into two components: configuring the physical Server/FC/LAN links and the creation of UCS LAN policies.
+This is part 3 of the Cisco UCS Configuration Guide.  This post is broken into two components: configuring the physical Server/FC/LAN links and the creation of UCS LAN policies.
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

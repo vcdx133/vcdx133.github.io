@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware SABU has announced the **“HCI Acceleration Kit”**. Which allows enterprises to deploy vSAN, including single socket hardware, for under $25K per site for ROBO, distributed site use-cases. These types of deployments are typically seen in the retail, healthcare, oil/gas, military and manufacturing sectors.
+VMware SABU has announced the **“HCI Acceleration Kit”**. Which allows enterprises to deploy vSAN, including single socket hardware, for under $25K per site for ROBO, distributed site use-cases. These types of deployments are typically seen in the retail, healthcare, oil/gas, military and manufacturing sectors.
 
 **In a nutshell (more detail below):**
 

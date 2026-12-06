@@ -15,7 +15,7 @@ wp_id: 764
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) When you first start participating in Mock defences it will take you some time to learn “VCDXese”.  In “[Think like a Panelist](http://wp.me/p4znjP-1a)”, I briefly touched on the types of questions that you will be asked. This post expands on that and focuses on the meaning behind the “syntax” of the questions; a “VCDXese” dictionary if you will.
+When you first start participating in Mock defences it will take you some time to learn “VCDXese”.  In “[Think like a Panelist](http://wp.me/p4znjP-1a)”, I briefly touched on the types of questions that you will be asked. This post expands on that and focuses on the meaning behind the “syntax” of the questions; a “VCDXese” dictionary if you will.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

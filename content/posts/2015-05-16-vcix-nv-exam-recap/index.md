@@ -16,7 +16,7 @@ wp_id: 4627
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Today I took the **VCIX-NV exam (VCXN610)** and failed with a score of 277/500 (pass mark is 300).  Really enjoyed the exam, NSX-v is such a cool piece of technology, it is fun to build stuff with the **“swiss-army knife”** of data center networking.  I will retake the exam in two weeks.  **Update: 3 June 2015, passed today with 324/500.  Lab latency was particularly bad this time.**
+Today I took the **VCIX-NV exam (VCXN610)** and failed with a score of 277/500 (pass mark is 300).  Really enjoyed the exam, NSX-v is such a cool piece of technology, it is fun to build stuff with the **“swiss-army knife”** of data center networking.  I will retake the exam in two weeks.  **Update: 3 June 2015, passed today with 324/500.  Lab latency was particularly bad this time.**
 
 **Impressions of the exam:**
 

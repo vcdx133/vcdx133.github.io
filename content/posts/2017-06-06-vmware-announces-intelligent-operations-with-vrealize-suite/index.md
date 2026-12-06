@@ -12,7 +12,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware have announced the following enhancements to the vRealize Suite (vROps, vRBC, vRLI) and vRealize Network Insight.
+VMware have announced the following enhancements to the vRealize Suite (vROps, vRBC, vRLI) and vRealize Network Insight.
 
 **vRealize Operations 6.6**
 

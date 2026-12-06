@@ -23,7 +23,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This article builds upon the white papers and blogs that are available (listed below).  It took me a long time to understand how these mechanisms work together, since there was no single document (that I could find) describing their integration and correct usage; which left experimentation in my Pre-Production environment.  This post is an attempt to correct that knowledge gap.
+This article builds upon the white papers and blogs that are available (listed below).  It took me a long time to understand how these mechanisms work together, since there was no single document (that I could find) describing their integration and correct usage; which left experimentation in my Pre-Production environment.  This post is an attempt to correct that knowledge gap.
 
 There are a number of design decisions that need to be considered when using vSphere Storage DRS and Storage I/O Control with EMC’s FAST (VP or DP) with the EMC Symmetrix VMAX.  In particular, how your design choices relate to the correct system-wide settings within the EMC and VMware products, some well known and some not.
 

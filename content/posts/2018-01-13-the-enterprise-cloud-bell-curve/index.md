@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This set of questions comes up a lot in conversations with my customers, “What should my Enterprise Cloud look like? Should I stick with Private Cloud, should I go Hybrid Cloud or put everything into the Public Cloud? Which Public Cloud provider is the best?” It is a confusing time for enterprises developing their cloud strategies and my answer invariably is “it depends”, because every customer is a snow-flake with completely different business goals, business problems and constraints to be met.
+This set of questions comes up a lot in conversations with my customers, “What should my Enterprise Cloud look like? Should I stick with Private Cloud, should I go Hybrid Cloud or put everything into the Public Cloud? Which Public Cloud provider is the best?” It is a confusing time for enterprises developing their cloud strategies and my answer invariably is “it depends”, because every customer is a snow-flake with completely different business goals, business problems and constraints to be met.
 
 Recently, I have started drawing a bell curve on the whiteboard to describe where I think most enterprises are heading (25th, 50th and 75th percentiles) and then calling out the corner cases (1st, 5th, 95th and 99th percentiles).
 

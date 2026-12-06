@@ -21,7 +21,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 4 of the Cisco UCS Configuration Guide, covering the creation of Cisco UCS SAN policies.
+This is part 4 of the Cisco UCS Configuration Guide, covering the creation of Cisco UCS SAN policies.
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 

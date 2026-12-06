@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) **The Photon Controller Open Source is now available.**  The [VMware Photon Platform (announced at VMworld)](/2015/08/31/vmworld-announcement-cloud-native-apps) will be available in 2016 with Private Betas starting now.  To avoid confusion, be aware that vSphere Integrated Containers are separate from the Photon Platform.  vSphere Integrated Containers are a Unified Hybrid Platform that extends vSphere to be “container compatible” and the Photon Platform is a Cloud-native Platform that is optimised for containers and large-scale API automation.
+**The Photon Controller Open Source is now available.**  The [VMware Photon Platform (announced at VMworld)](/2015/08/31/vmworld-announcement-cloud-native-apps) will be available in 2016 with Private Betas starting now.  To avoid confusion, be aware that vSphere Integrated Containers are separate from the Photon Platform.  vSphere Integrated Containers are a Unified Hybrid Platform that extends vSphere to be “container compatible” and the Photon Platform is a Cloud-native Platform that is optimised for containers and large-scale API automation.
 
 **In a nutshell (more detail below):**
 

@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 1 of the NSX Manager Installation guide, describing the deployment of the NSX Manager version 6.0.4 OVA file.
+This is part 1 of the NSX Manager Installation guide, describing the deployment of the NSX Manager version 6.0.4 OVA file.
 
 This is the first post of a three part series describing the steps to install and configure VMware NSX Manager:
 

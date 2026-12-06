@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Dell EMC has announced the availability of the PowerEdge “xa” model (Xtreme Analytics, “xd” was Xtreme Density), where the ratio of CPU to GPU can be 1:1. They also previewed the new PowerEdge MX platform, which is slated to be released in 2H 2018. PowerEdge MX is taking the lessons learned from the M1000E and FX2 platforms and ties the emerging technology of [Gen-Z](https://genzconsortium.org/) to create the next-generation modular platform (Kinetic infrastructure stack – see slides at the end).
+Dell EMC has announced the availability of the PowerEdge “xa” model (Xtreme Analytics, “xd” was Xtreme Density), where the ratio of CPU to GPU can be 1:1. They also previewed the new PowerEdge MX platform, which is slated to be released in 2H 2018. PowerEdge MX is taking the lessons learned from the M1000E and FX2 platforms and ties the emerging technology of [Gen-Z](https://genzconsortium.org/) to create the next-generation modular platform (Kinetic infrastructure stack – see slides at the end).
 
 **In a nutshell:**
 

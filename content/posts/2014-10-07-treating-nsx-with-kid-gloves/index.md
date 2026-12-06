@@ -19,7 +19,7 @@ wp_id: 2664
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) When VMware acquired Nicira and developed the first version of NSX (4.x), they were very cagey about which customers would be allowed to evaluate it in a “Proof of Concept” (with very specific success criteria).  I fully understand the strategy, they wanted to manage expectations and minimise bad press by controlling it very carefully.
+When VMware acquired Nicira and developed the first version of NSX (4.x), they were very cagey about which customers would be allowed to evaluate it in a “Proof of Concept” (with very specific success criteria).  I fully understand the strategy, they wanted to manage expectations and minimise bad press by controlling it very carefully.
 
 **Jump to October 2014:**
 

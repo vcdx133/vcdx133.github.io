@@ -20,7 +20,7 @@ wp_id: 730
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Summary of announcements from the Keynote session:
+Summary of announcements from the Keynote session:
 
 - Third year of implementing the SDDC strategy
 - [NSX](http://wp.me/p4znjP-sJ) is gaining industry recognition and adoption

@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [VCDX133.COM](/) went live exactly one year ago after I achieved my VCDX certification.  This **review post** is for vBloggers who want some ideas on how to get started and increase their readership.
+[VCDX133.COM](/) went live exactly one year ago after I achieved my VCDX certification.  This **review post** is for vBloggers who want some ideas on how to get started and increase their readership.
 
 [VCDX133.COM](/), the low-down:
 

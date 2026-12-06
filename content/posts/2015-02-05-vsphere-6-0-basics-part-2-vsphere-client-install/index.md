@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 2 of the vSphere 6.0 Basics, detailing the installation of the **vSphere Client**.  The **vSphere Client** can now only be used for ESXi 6.0 direct connect (RC version), however, the GA version will support vCenter Server 6.0 (courtesy of [Derek Seaman](http://twitter.com/vDerekS) via PEX).  Be aware that **vSphere Update Manager** now uses a separate **vSphere Update Manager Client**, not the **vSphere Client** as in previous versions.
+This is part 2 of the vSphere 6.0 Basics, detailing the installation of the **vSphere Client**.  The **vSphere Client** can now only be used for ESXi 6.0 direct connect (RC version), however, the GA version will support vCenter Server 6.0 (courtesy of [Derek Seaman](http://twitter.com/vDerekS) via PEX).  Be aware that **vSphere Update Manager** now uses a separate **vSphere Update Manager Client**, not the **vSphere Client** as in previous versions.
 
 This is a 6 part series, describing the installation basics of vSphere 6.0:
 

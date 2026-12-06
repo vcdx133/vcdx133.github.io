@@ -14,7 +14,7 @@ wp_id: 6168
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) After completing 12 continuous years in Riyadh, Saudi Arabia, I am moving to Cincinnati, Ohio, to join [RoundTower Technologies](http://roundtower.com) as the [Chief Architect of their Emerging Technologies division](http://www.linkedin.com/pub/rene-van-den-bedem/72/134/27).
+After completing 12 continuous years in Riyadh, Saudi Arabia, I am moving to Cincinnati, Ohio, to join [RoundTower Technologies](http://roundtower.com) as the [Chief Architect of their Emerging Technologies division](http://www.linkedin.com/pub/rene-van-den-bedem/72/134/27).
 
 I am leaving the [Saudi Telecom Company](http://stc.com.sa) after spear-heading their Private Cloud strategy for the past two years, which is based upon ServiceNow integrated with the VMware SDDC and the EMC/Cisco hardware eco-system.
 

@@ -19,7 +19,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The NPX Design Review (NDR) has a 30 minute “Hands-on Exercise” where the NDR Examiners present an issue with a live system that you need to resolve.  This post is an enhancement of the [troubleshooting strategy I developed for VCDX](http://wp.me/p4znjP-9s) and tailored for NPX and Nutanix XCP troubleshooting.
+The NPX Design Review (NDR) has a 30 minute “Hands-on Exercise” where the NDR Examiners present an issue with a live system that you need to resolve.  This post is an enhancement of the [troubleshooting strategy I developed for VCDX](http://wp.me/p4znjP-9s) and tailored for NPX and Nutanix XCP troubleshooting.
 
 The NDR Examiners are the only ones with access to the live environment, so you need to talk them through what interfaces and screens to access.  They are playing the role of a “customer”, with minimal training and knowledge of the platform, and the NPX candidate is the “expert” driving the resolution.
 

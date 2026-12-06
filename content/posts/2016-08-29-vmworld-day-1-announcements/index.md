@@ -13,7 +13,7 @@ wp_id: 6383
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Today there will be announcements of VMware’s intention](http://www.vmware.com/radius/vmworld-2016-chris-wolf-recap-day-one/) to change its focus from competing against the big boys (AWS, Azure, etc.) with vCloud Air and deliver a Cross-Cloud Architecture solution stack that will allow customers to tie them all together with a single policy engine for customers.
+[Today there will be announcements of VMware’s intention](http://www.vmware.com/radius/vmworld-2016-chris-wolf-recap-day-one/) to change its focus from competing against the big boys (AWS, Azure, etc.) with vCloud Air and deliver a Cross-Cloud Architecture solution stack that will allow customers to tie them all together with a single policy engine for customers.
 
 This consolidated list of observations is from conversations I have had with people from within VMware over the past few days:
 

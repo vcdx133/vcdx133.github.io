@@ -15,7 +15,7 @@ wp_id: 7333
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware has announced **VMware Integrated OpenStack 4.0** today.
+VMware has announced **VMware Integrated OpenStack 4.0** today.
 
 **In a nutshell:**
 

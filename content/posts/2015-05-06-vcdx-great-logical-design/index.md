@@ -14,7 +14,7 @@ wp_id: 4527
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As Enterprise Architects we **instinctively understand** the purpose of the **Conceptual Model** (Requirements, Constraints and Assumptions) and the **Physical Design** (Vendor XYZ, Product A with setting B).  Unfortunately, the **Logical Design is something most architects struggle with, because it is abstract and theoretical.**  This is very common with Enterprise Architects who have been working with one vendor for a long time, because they are so used to building designs where Vendor XYZ has been preselected, that they overlook the need to provide a future possibility for other vendors.
+As Enterprise Architects we **instinctively understand** the purpose of the **Conceptual Model** (Requirements, Constraints and Assumptions) and the **Physical Design** (Vendor XYZ, Product A with setting B).  Unfortunately, the **Logical Design is something most architects struggle with, because it is abstract and theoretical.**  This is very common with Enterprise Architects who have been working with one vendor for a long time, because they are so used to building designs where Vendor XYZ has been preselected, that they overlook the need to provide a future possibility for other vendors.
 
 Note: The VCDX program accepts the referencing of VMware technology in the Logical Design section, as long as the Physical Design section covers the VMware technology software version selection and justification.
 

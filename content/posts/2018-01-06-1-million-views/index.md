@@ -13,7 +13,7 @@ wp_id: 8079
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I noticed yesterday that I hit one million views at [vcdx133.com](/) after 3 years of blogging and 291 posts. Thank you to everyone that reads this blog, I hope this site continues to provide value to you.
+I noticed yesterday that I hit one million views at [vcdx133.com](/) after 3 years of blogging and 291 posts. Thank you to everyone that reads this blog, I hope this site continues to provide value to you.
 
 [![](/wp-content/uploads/2018/01/1m-views1.jpeg)](/wp-content/uploads/2018/01/1m-views1.jpeg)
 

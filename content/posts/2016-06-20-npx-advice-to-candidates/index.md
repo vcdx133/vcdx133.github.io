@@ -14,7 +14,7 @@ wp_id: 6290
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I am at Nutanix .NEXT 2016 and I have just finished 4 days of attending the Nutanix NPX Workshops and NPX Design Reviews as a Trainee Examiner.  I have certainly learned a lot from sitting on the other side of the room and I can say that being an examiner is much harder than being a candidate.
+I am at Nutanix .NEXT 2016 and I have just finished 4 days of attending the Nutanix NPX Workshops and NPX Design Reviews as a Trainee Examiner.  I have certainly learned a lot from sitting on the other side of the room and I can say that being an examiner is much harder than being a candidate.
 
 [The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
 

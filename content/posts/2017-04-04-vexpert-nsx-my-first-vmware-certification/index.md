@@ -13,7 +13,7 @@ wp_id: 6887
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The VMware vExpert NSX program is running a community blog series and this post is about my first VMware certification.
+The VMware vExpert NSX program is running a community blog series and this post is about my first VMware certification.
 
 **Why did you decide to take your first test and what was your motivation?**
 

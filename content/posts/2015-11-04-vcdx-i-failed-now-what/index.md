@@ -15,7 +15,7 @@ wp_id: 5597
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) You have recently defended and received the message: **“I regret to inform you that your attempt to achieve VCDX certification was unsuccessful.”**  **What should you do next?**  Do you immediately submit for the next defence, wait and recuperate or just abandon it altogether?
+You have recently defended and received the message: **“I regret to inform you that your attempt to achieve VCDX certification was unsuccessful.”**  **What should you do next?**  Do you immediately submit for the next defence, wait and recuperate or just abandon it altogether?
 
 It all depends upon your personal circumstances and what you are trying to achieve.  **What is motivating you?**  Maybe you have moved into R&D or Senior Management and this skill-set is no longer applicable to your career path, ie. **the “juice is not worth the squeeze.”**
 

@@ -15,7 +15,7 @@ wp_id: 5424
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) As part of my VCDX mentoring process, I like to conduct “Pressure Testing” sessions to see how the VCDX Candidate reacts to rapid-fire questions, measuring how quickly they can access information and respond intelligently.
+As part of my VCDX mentoring process, I like to conduct “Pressure Testing” sessions to see how the VCDX Candidate reacts to rapid-fire questions, measuring how quickly they can access information and respond intelligently.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

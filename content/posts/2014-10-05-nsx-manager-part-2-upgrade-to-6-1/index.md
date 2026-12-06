@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 2 of the NSX Manager Installation guide, describing the upgrade of NSX Manager from version 6.0.4 to 6.1.0.
+This is part 2 of the NSX Manager Installation guide, describing the upgrade of NSX Manager from version 6.0.4 to 6.1.0.
 
 This is the second post of a three part series describing the steps to install and configure VMware NSX Manager:
 

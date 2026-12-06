@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Dell EMC has announced the next generation of the VMAX series: the PowerMax family.
+Dell EMC has announced the next generation of the VMAX series: the PowerMax family.
 
 **In a nutshell:**
 

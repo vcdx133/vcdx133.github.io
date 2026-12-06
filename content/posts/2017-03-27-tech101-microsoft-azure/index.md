@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) If you are comfortable with consuming services from AWS, then learning about Microsoft Azure will be easy. This post is the 40,000ft view of Microsoft Azure.
+If you are comfortable with consuming services from AWS, then learning about Microsoft Azure will be easy. This post is the 40,000ft view of Microsoft Azure.
 
 My employer uses Office 365 (I registered my O365 account for Azure), and it was cool to see the corporate ADFS objects within Azure (as a standard user). I was also surprised to learn that Azure has 30 active sites around the world and how rich their PaaS offering is.
 

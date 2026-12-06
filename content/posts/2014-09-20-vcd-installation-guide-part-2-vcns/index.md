@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 2 of the vCD Installation guide, describing the installation of the vCloud Networking and Security Manager.
+This is part 2 of the vCD Installation guide, describing the installation of the vCloud Networking and Security Manager.
 
 This is part of a five post series describing the steps to install and configure the various components of **vCloud Director 5.1**:
 

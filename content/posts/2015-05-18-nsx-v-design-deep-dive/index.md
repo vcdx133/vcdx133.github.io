@@ -16,7 +16,7 @@ wp_id: 4486
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is the **VMware NSX for vSphere Design Deep Dive**.  I have aggregated all of the design considerations I could find that need to be assessed in a VMware NSX-v architecture design.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the **Additional Resources section** at the end.
+This is the **VMware NSX for vSphere Design Deep Dive**.  I have aggregated all of the design considerations I could find that need to be assessed in a VMware NSX-v architecture design.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the **Additional Resources section** at the end.
 
 This post will be updated with additional information as part of the [NSX Link-O-Rama](http://wp.me/p4znjP-FA).  If you have content to contribute, post a comment below.
 

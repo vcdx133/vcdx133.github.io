@@ -23,7 +23,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) My VCDX design architecture was based upon the EMC Symmetrix VMAX 20K.  I spent a lot of time with EMC SMEs learning everything I could about it.  The first step was learning the major building blocks of the VMAX and how it all fits together.  The examples I provide below are with the vSphere ESXi host being the consumer of VMAX storage services.
+My VCDX design architecture was based upon the EMC Symmetrix VMAX 20K.  I spent a lot of time with EMC SMEs learning everything I could about it.  The first step was learning the major building blocks of the VMAX and how it all fits together.  The examples I provide below are with the vSphere ESXi host being the consumer of VMAX storage services.
 
 Be aware that buying a Symmetrix VMAX is like owning a McLaren F1 race car; consider yourself lucky to drive it at the track since everything else must be performed by McLaren.  Every VMAX requires valid EMC support, even adding one disk or reconfiguring a Front-End port from iSCSI to FCoE requires an EMC Engineer to generate a “BIN” file to update the VMAX configuration; you cannot do any of this yourself.  Furthermore, EMC support is second to none, EMC engineers will visit your site to replace a disk or component before you are even aware that there is a problem (via ESRS – see below).
 

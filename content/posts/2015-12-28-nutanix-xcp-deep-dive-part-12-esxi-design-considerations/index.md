@@ -16,7 +16,7 @@ wp_id: 5726
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is Part 12 of the Nutanix XCP Deep-Dive, covering ESXi design considerations.
+This is Part 12 of the Nutanix XCP Deep-Dive, covering ESXi design considerations.
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 

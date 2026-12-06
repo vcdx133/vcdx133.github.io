@@ -14,7 +14,7 @@ wp_id: 8566
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Nutanix has released version 5.9 of their Acropolis Operating System (AOS).
+Nutanix has released version 5.9 of their Acropolis Operating System (AOS).
 
 This obviously also means that many of the supporting components of the Nutanix eco-system also have new releases to complement AOS, namely AHV & Prism Central. Please refer to the resources section at the end for links to downloads and release notes.
 

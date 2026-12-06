@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the vSphere 6.5 Basics, detailing the installation of vCenter Server on Windows Server 2016 including the option of vSphere Update Manager.
+This is part 3 of the vSphere 6.5 Basics, detailing the installation of vCenter Server on Windows Server 2016 including the option of vSphere Update Manager.
 
 This is a 6 part series, describing the installation basics of vSphere 6.5:
 

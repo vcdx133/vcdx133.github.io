@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Here is an **Operational Risk** that should be mitigated with an update of your Operational Procedures and Administrator training/awareness.  This exact issue impacted my organisation recently.
+Here is an **Operational Risk** that should be mitigated with an update of your Operational Procedures and Administrator training/awareness.  This exact issue impacted my organisation recently.
 
 [Windows Server 2012 and Windows 8](http://support.microsoft.com/kb/2750146) now process NMIs (Non-Maskable Interrupts) differently from previous versions.  NMI processing is now hard-coded and cannot be modified, as compared to previous versions (by setting the Registry key “NMICrashDump”).
 

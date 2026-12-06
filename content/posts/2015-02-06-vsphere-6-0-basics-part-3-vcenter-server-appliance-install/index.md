@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 3 of the vSphere 6.0 Basics, detailing the installation of the vCenter Server Appliance.
+This is part 3 of the vSphere 6.0 Basics, detailing the installation of the vCenter Server Appliance.
 
 This is a 6 part series, describing the installation basics of vSphere 6.0:
 

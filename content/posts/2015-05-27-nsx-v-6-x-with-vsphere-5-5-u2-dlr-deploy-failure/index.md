@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post is applicable to those building a simplified, version specific VCIX-NV lab on VMware Workstation with nested ESXi.
+This post is applicable to those building a simplified, version specific VCIX-NV lab on VMware Workstation with nested ESXi.
 
 **Problem:**
 

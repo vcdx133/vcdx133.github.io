@@ -15,7 +15,7 @@ wp_id: 4186
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) **NEWS FLASH!**It blows my mind that in 2015 I am still having conversations where the statement, **“My workload is WAY TOO HEAVY for virtualisation”** makes an appearance.  Any Infrastructure Architect that utters these words should be fired.  **Monster VMs have been industry accepted for more than 4 years now.**
+**NEWS FLASH!**It blows my mind that in 2015 I am still having conversations where the statement, **“My workload is WAY TOO HEAVY for virtualisation”** makes an appearance.  Any Infrastructure Architect that utters these words should be fired.  **Monster VMs have been industry accepted for more than 4 years now.**
 
 Many vendors have teams of experts that specialise in virtualising mission-critical and business-critical services.  There are loads of resources available on said subject:
 

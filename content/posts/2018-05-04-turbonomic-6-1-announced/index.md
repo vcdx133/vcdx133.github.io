@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Turbonomic](http://turbonomic.com) has announced the release of version 6.1 of their Automation Platform.
+[Turbonomic](http://turbonomic.com) has announced the release of version 6.1 of their Automation Platform.
 
 **What’s New with Turbonomic 6.1:**
 

@@ -26,7 +26,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post is about **mitigating the “unplanned reset” operational risk of the “Control-Alt-Delete” button** in the vSphere Web Client/C# Client console for all **Linux VMs, including NSX Manager, NSX Controller, vCNS Manager and vCD.**
+This post is about **mitigating the “unplanned reset” operational risk of the “Control-Alt-Delete” button** in the vSphere Web Client/C# Client console for all **Linux VMs, including NSX Manager, NSX Controller, vCNS Manager and vCD.**
 
 All Linux Administrators will be aware that pressing **Control-Alt-Delete on the Console will reset the Linux OS immediately** unless disabled in the Linux Operating system.  However, Windows Administrators are not aware of this, because they press the same key sequence to access the login screen.  **Unfortunately, this behaviour is also true for some “hardened” virtual appliances such as NSX and vCNS.**
 

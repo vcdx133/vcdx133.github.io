@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Recently I added additional SSDs to a Starter XtremIO X-Brick in the RoundTower DemoLab that was partially populated with drives. There are a series of steps you need to execute to bring the added storage online.
+Recently I added additional SSDs to a Starter XtremIO X-Brick in the RoundTower DemoLab that was partially populated with drives. There are a series of steps you need to execute to bring the added storage online.
 
 **Objective**
 

@@ -15,7 +15,7 @@ wp_id: 2949
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 6 of the Information Technology Transformation series, detailing the importance of **two-way communication (speaking and listening)** with your customers and colleagues.  If **no-one understands “what, why, when and how”** you are going to fix things, then **they will resist** because they **do not understand** what is going on.  **This is human nature**.
+This is part 6 of the Information Technology Transformation series, detailing the importance of **two-way communication (speaking and listening)** with your customers and colleagues.  If **no-one understands “what, why, when and how”** you are going to fix things, then **they will resist** because they **do not understand** what is going on.  **This is human nature**.
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 

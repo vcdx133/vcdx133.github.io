@@ -23,7 +23,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Optical Fiber is what connects the Internet and our Data Centers, it is everywhere and it is important to know how to correctly handle it.  This post is about how to care for optical fiber and how it can injure you.
+Optical Fiber is what connects the Internet and our Data Centers, it is everywhere and it is important to know how to correctly handle it.  This post is about how to care for optical fiber and how it can injure you.
 
 In a Nutshell:
 

@@ -15,7 +15,7 @@ wp_id: 6121
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This was a multi-stage journey I started in September 2012 with the VMware vSphere 5 ICM course and the subsequent VCP/VCAP exams for VCDX-DCV. Part of that expedition was to provide a roadmap to VCDX, which resulted in the [VCDX Deep-Dive series](http://wp.me/p4znjP-SO). We all have opinions on what works and what does not; this chronicles what worked for me – if it adds value, use it, if not, ignore.
+This was a multi-stage journey I started in September 2012 with the VMware vSphere 5 ICM course and the subsequent VCP/VCAP exams for VCDX-DCV. Part of that expedition was to provide a roadmap to VCDX, which resulted in the [VCDX Deep-Dive series](http://wp.me/p4znjP-SO). We all have opinions on what works and what does not; this chronicles what worked for me – if it adds value, use it, if not, ignore.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

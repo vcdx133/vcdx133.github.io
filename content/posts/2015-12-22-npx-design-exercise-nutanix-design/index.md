@@ -19,7 +19,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The NPX Design Review (NDR) has a 60 minute “Design Exercise” where the NDR Examiners present a design scenario with a set of business requirements and constraints that you need to address.  This post is an enhancement of the [design strategy I developed for VCDX](http://wp.me/p4znjP-9a) and tailored for NPX and Nutanix XCP design.
+The NPX Design Review (NDR) has a 60 minute “Design Exercise” where the NDR Examiners present a design scenario with a set of business requirements and constraints that you need to address.  This post is an enhancement of the [design strategy I developed for VCDX](http://wp.me/p4znjP-9a) and tailored for NPX and Nutanix XCP design.
 
 The NDR Examiners are playing the role of a “customer”, with minimal training and knowledge of the platform, and the NPX candidate is the “expert” driving the logical design for the solution.
 

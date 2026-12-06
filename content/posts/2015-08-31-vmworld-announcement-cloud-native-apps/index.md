@@ -15,7 +15,7 @@ wp_id: 5231
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware has introduced **vSphere Integrated Containers** and the **Photon Platform** as part of their **Cloud Native Application** offering for **Production-grade Container Infrastructure**.
+VMware has introduced **vSphere Integrated Containers** and the **Photon Platform** as part of their **Cloud Native Application** offering for **Production-grade Container Infrastructure**.
 
 **In a nutshell:**
 

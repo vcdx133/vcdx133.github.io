@@ -13,7 +13,7 @@ wp_id: 8556
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The following announcements where made at VMworld US 2018 this week.
+The following announcements where made at VMworld US 2018 this week.
 
 **In a nutshell:**
 

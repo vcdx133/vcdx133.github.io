@@ -17,7 +17,7 @@ wp_id: 1505
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I attended TAM day yesterday which was a great event.  The keynote was fantastic with VMware President and COO, Carl Eschenbach, and the highlight of the day was the “Ask an Expert” lunch, where 100+ experts from all silos of VMware were available for discussions over lunch.
+I attended TAM day yesterday which was a great event.  The keynote was fantastic with VMware President and COO, Carl Eschenbach, and the highlight of the day was the “Ask an Expert” lunch, where 100+ experts from all silos of VMware were available for discussions over lunch.
 
 This is my second TAM day and I must say it just gets better and better every year with 1000+ TAM customers attending the event.  So if you are a serious VMware customer and you want to maximise and leverage your VMware investment, then consider joining the [TAM program](http://www.vmware.com/consulting/technical-account-manager).
 

@@ -15,7 +15,7 @@ wp_id: 1414
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This will be my second VMworld and I want to pass on some tips that I learned from the **“10 year” VMworld veterans** that maximised my experience last year:
+This will be my second VMworld and I want to pass on some tips that I learned from the **“10 year” VMworld veterans** that maximised my experience last year:
 
 - **Keep hydrated with H20**, carry a water bottle.
 - **Maintain your energy levels** by eating good, healthy food, regularly.

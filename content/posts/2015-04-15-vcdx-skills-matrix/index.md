@@ -14,7 +14,7 @@ wp_id: 4396
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) You have **submitted your design to the VCDX Program** and begun preparing for the defence which will be held in 60 days.  You are wondering, **“Where do I start?”**  A great first step is to **complete a VCDX skills matrix** and then **formulate your plan of attack** for the day of the defence.
+You have **submitted your design to the VCDX Program** and begun preparing for the defence which will be held in 60 days.  You are wondering, **“Where do I start?”**  A great first step is to **complete a VCDX skills matrix** and then **formulate your plan of attack** for the day of the defence.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

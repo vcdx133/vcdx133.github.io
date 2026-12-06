@@ -14,7 +14,7 @@ wp_id: 6102
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post describes the process for an Australian Citizen with a specialty skill-set to obtain the [US E3 Visa](http://canberra.usembassy.gov/e3visa.html).  I applied for mine in Riyadh, Saudi Arabia, using my BSc(Hons) degree, Enterprise Architect experience and qualifications to meet the “specialty skill-set” requirement.
+This post describes the process for an Australian Citizen with a specialty skill-set to obtain the [US E3 Visa](http://canberra.usembassy.gov/e3visa.html).  I applied for mine in Riyadh, Saudi Arabia, using my BSc(Hons) degree, Enterprise Architect experience and qualifications to meet the “specialty skill-set” requirement.
 
 **Background**
 

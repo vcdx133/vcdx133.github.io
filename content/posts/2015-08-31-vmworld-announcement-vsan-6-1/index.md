@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware Virtual SAN version 6.1 has been announced.  This is the third evolution of the platform and it certainly is maturing.
+VMware Virtual SAN version 6.1 has been announced.  This is the third evolution of the platform and it certainly is maturing.
 
 **In a nutshell (more detail below):**
 

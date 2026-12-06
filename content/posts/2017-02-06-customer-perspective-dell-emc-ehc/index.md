@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Whilst I was working for [STC in Saudi Arabia](http://www.stc.com.sa/wps/wcm/connect/english/individual/individual), I spent considerable time building their Private Cloud strategy. One of the key decisions I promoted and evangelised was the adoption of Dell-EMC’s Enterprise Hybrid Cloud (EHC, formerly FEHC – Federated Enterprise Hybrid Cloud). This post covers the decision making process I followed, the problems solved and the benefits and mechanics of EHC.
+Whilst I was working for [STC in Saudi Arabia](http://www.stc.com.sa/wps/wcm/connect/english/individual/individual), I spent considerable time building their Private Cloud strategy. One of the key decisions I promoted and evangelised was the adoption of Dell-EMC’s Enterprise Hybrid Cloud (EHC, formerly FEHC – Federated Enterprise Hybrid Cloud). This post covers the decision making process I followed, the problems solved and the benefits and mechanics of EHC.
 
 This post is the synopsis of a recent talk I gave for the [RoundTower – Dell-EMC EHC co-event that we held in Boston last month](https://twitter.com/Sara_Lehmer/status/821413150201380864), where we ([RoundTower Technologies](http://roundtower.com)) are on the cusp of achieving EHC Partner status.
 

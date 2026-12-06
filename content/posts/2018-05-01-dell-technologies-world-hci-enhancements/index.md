@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Dell EMC has announced improvements to the VxRail and VxRack SDDC platforms.
+Dell EMC has announced improvements to the VxRail and VxRack SDDC platforms.
 
 **In a nutshell:**
 

@@ -14,7 +14,7 @@ wp_id: 3845
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) I deliberately did not write my **“VCDX journey”** story last year, since there are a plethora of blogs with the same message *(read the blueprint, it is about the journey, everything is under NDA, etc.)*.  Instead I started the [**VCDX Deep-Dive Series to shed an “NDA-compliant” light onto the process**](http://wp.me/p4znjP-SO) and now 12 months later I am posting this **unique spin on my “journeyman” story**.
+I deliberately did not write my **“VCDX journey”** story last year, since there are a plethora of blogs with the same message *(read the blueprint, it is about the journey, everything is under NDA, etc.)*.  Instead I started the [**VCDX Deep-Dive Series to shed an “NDA-compliant” light onto the process**](http://wp.me/p4znjP-SO) and now 12 months later I am posting this **unique spin on my “journeyman” story**.
 
 **VCDX Candidate – First Attempt**
 

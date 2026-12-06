@@ -18,7 +18,7 @@ wp_id: 72
 showComments: true
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The Panelists are trained to ask questions without giving the answer away.  When you first hear the question, they will appear “vague” and “soft”.  So you need to train yourself to look beyond the generic question and extrapolate the answer from the possibilities contained within.  This includes clarifying the question with the Panel and demonstrating your knowledge.  Always be mindful of point scoring opportunities.  If you do not know the answer, try working through the question out loud and arrive at your answer dynamically.  This proves that you can think on your feet.
+The Panelists are trained to ask questions without giving the answer away.  When you first hear the question, they will appear “vague” and “soft”.  So you need to train yourself to look beyond the generic question and extrapolate the answer from the possibilities contained within.  This includes clarifying the question with the Panel and demonstrating your knowledge.  Always be mindful of point scoring opportunities.  If you do not know the answer, try working through the question out loud and arrive at your answer dynamically.  This proves that you can think on your feet.
 
 [List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
 

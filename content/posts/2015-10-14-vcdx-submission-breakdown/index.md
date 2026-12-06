@@ -16,7 +16,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert program](http://wp.me/p4znjP-10W).  I was reflecting on how my design skills have evolved over the last three years and wondered how that translated into actual metrics.  So I went through my last four major design submissions and came up with the following figures.
+Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert program](http://wp.me/p4znjP-10W).  I was reflecting on how my design skills have evolved over the last three years and wondered how that translated into actual metrics.  So I went through my last four major design submissions and came up with the following figures.
 
 **Update – I have added the VCDX-CMA statistics from my joint submission with [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), and [Andrea Siviero](https://twitter.com/asivix). And my VCDX-DTM statistics for my joint submission with Wayne Conrad, NPX#13.**
 

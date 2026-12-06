@@ -15,7 +15,7 @@ wp_id: 8442
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) Earlier this week I defended the [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html) qualification at Dell Technologies World. Unfortunately, I did not pass. A combination of an old design and not being as well versed in Cloud-native technologies as I believed led to that result. My intention is to use a more recent project as my base when I resubmit in 2019.
+Earlier this week I defended the [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html) qualification at Dell Technologies World. Unfortunately, I did not pass. A combination of an old design and not being as well versed in Cloud-native technologies as I believed led to that result. My intention is to use a more recent project as my base when I resubmit in 2019.
 
 ***Background***
 

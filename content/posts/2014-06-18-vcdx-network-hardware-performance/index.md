@@ -17,7 +17,7 @@ wp_id: 581
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This three part series from Packet Pushers is a very educational discussion about the construction and function of network hardware (routing and switching):
+This three part series from Packet Pushers is a very educational discussion about the construction and function of network hardware (routing and switching):
 
 - [Packet Pushers – Show 186 – The Silicon Inside Your Network Device – Part 1](http://packetpushers.net/show-186-silicon-inside-network-device-part-1/) or [iTunes](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2)
 - [Packet Pushers – Show 187 – The Silicon Inside Your Network Device – Part 2](http://packetpushers.net/show-187-silicon-inside-network-device-part-2/) or [iTunes](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2)

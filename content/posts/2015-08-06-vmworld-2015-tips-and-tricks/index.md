@@ -13,7 +13,7 @@ wp_id: 5146
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This will be my third VMworld and I want to pass on some tips that maximised my experience in previous years:
+This will be my third VMworld and I want to pass on some tips that maximised my experience in previous years:
 
 - The **[VMware Communities Roundtable Podcast](http://www.talkshoe.com/tc/19367)** announces a lot of VMworld news and activities during July and August – listen if you have the time.
 - **DevOps** is now becoming an unofficial track – filter these sessions with the keyword “DevOps”.

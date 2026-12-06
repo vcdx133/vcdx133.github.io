@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) VMware vSphere Integrated OpenStack 3.0 has been announced.  This release is about supporting OpenStack Mitaka and providing enterprise-level features within VIO.
+VMware vSphere Integrated OpenStack 3.0 has been announced.  This release is about supporting OpenStack Mitaka and providing enterprise-level features within VIO.
 
 **In a nutshell (more detail below):**
 

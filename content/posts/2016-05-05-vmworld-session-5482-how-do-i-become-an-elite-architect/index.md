@@ -15,7 +15,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [Gregg Robertson](https://twitter.com/GreggRobertson5) and myself are asking for your support in [voting for our proposed VMworld session.](http://www.vmworld.com/uscatalog.jspa?search=7482)  Unfortunately, the VMworld Catalog does not display the complete text of each proposed session, so I have provided that below to clearly explain what we intend to cover.
+[Gregg Robertson](https://twitter.com/GreggRobertson5) and myself are asking for your support in [voting for our proposed VMworld session.](http://www.vmworld.com/uscatalog.jspa?search=7482)  Unfortunately, the VMworld Catalog does not display the complete text of each proposed session, so I have provided that below to clearly explain what we intend to cover.
 
 The voting process is very simple: [Click on this session link](http://www.vmworld.com/uscatalog.jspa?search=7482), login with your VMworld credentials and press the “Favourite star” on the right side to vote.
 

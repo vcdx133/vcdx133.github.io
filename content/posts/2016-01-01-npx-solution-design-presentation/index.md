@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) The NPX Design Review (NDR) has a 90 minute “Solution Design Presentation” where the NPX candidate presents their design submission to the examiners.  This post is an enhancement of [the presentation strategy I developed for VCDX](http://wp.me/p4znjP-h) and customised for NPX.
+The NPX Design Review (NDR) has a 90 minute “Solution Design Presentation” where the NPX candidate presents their design submission to the examiners.  This post is an enhancement of [the presentation strategy I developed for VCDX](http://wp.me/p4znjP-h) and customised for NPX.
 
 [The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
 

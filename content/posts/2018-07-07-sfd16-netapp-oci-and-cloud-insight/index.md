@@ -16,7 +16,7 @@ wp_id: 8533
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) One of my largest enterprise customers is a prolific user of NetApp OnCommand Insight (OCI) for global storage management, which is how I came to appreciate the scale, flexibility and functionality of OCI. James Holden did a great job of covering OCI and the Cloud Insight SaaS offering in the sessions below.
+One of my largest enterprise customers is a prolific user of NetApp OnCommand Insight (OCI) for global storage management, which is how I came to appreciate the scale, flexibility and functionality of OCI. James Holden did a great job of covering OCI and the Cloud Insight SaaS offering in the sessions below.
 
 If you are an enterprise looking for a ubiquitous storage management system, then OCI is definitely worth considering, even if you do not have NetApp storage arrays. If you are an SMB or Commercial customer, then Cloud Insight would be a better fit, since it is the SaaS offering of OCI. OCI and Cloud Insight do not have feature parity, due to the markets being addressed.
 

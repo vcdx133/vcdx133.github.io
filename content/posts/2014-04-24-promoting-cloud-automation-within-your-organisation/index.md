@@ -14,7 +14,7 @@ wp_id: 25
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This post is about my experience over the past 10 years of promoting and progressing virtualisation and cloud automation within the Middle East (Saudi Arabia in particular).  However, people are people, wherever you are on this spinning globe we call Earth, these lessons apply everywhere.
+This post is about my experience over the past 10 years of promoting and progressing virtualisation and cloud automation within the Middle East (Saudi Arabia in particular).  However, people are people, wherever you are on this spinning globe we call Earth, these lessons apply everywhere.
 
 The lessons learned:
 

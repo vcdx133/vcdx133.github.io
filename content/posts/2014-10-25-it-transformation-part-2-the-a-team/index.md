@@ -27,7 +27,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) This is part 2 of the Information Technology Transformation series, describing the creation of the “A-Team” / Architecture Office and the associated Architecture Review process.
+This is part 2 of the Information Technology Transformation series, describing the creation of the “A-Team” / Architecture Office and the associated Architecture Review process.
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 
