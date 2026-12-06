@@ -4,7 +4,7 @@ date: "2015-03-12T10:16:31+03:00"
 lastmod: "2017-09-08T10:53:36-04:00"
 slug: "monster-vm-fud"
 url: "/2015/03/12/monster-vm-fud/"
-description: "NEWS FLASH! It blows my mind that in 2015 I am still having conversations where the statement, “My workload is WAY TOO HEAVY for virtualisation” makes an appearance. Any Infrastructure Architect that utters these words should be fired. Monster VMs have been industry accepted for more than 4 years no"
+description: "I find it interesting that in 2015 I am still having conversations where the statement, **“My workload is WAY TOO HEAVY for virtualisation”** makes an appearance."
 categories:
   - "Architecture Design & Strategy"
 tags:
