@@ -8,6 +8,7 @@ categories:
   - "Microsoft"
 tags:
   - "Microsoft"
+  - "automated research digest"
 showComments: false
 ---
 
