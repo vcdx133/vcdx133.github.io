@@ -27,11 +27,11 @@ This is part 5 of the NSX Distributed Logical Router (DLR) and Edge Services Gat
 
 This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](https://vcdx133.com/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](https://vcdx133.com/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **What are we trying to do in this section?**
 
@@ -109,7 +109,7 @@ The external router or firewall that is terminating the external network require
 3. Login to the DLR as “admin” with the password specified in Part 3.
 4. Enter the command **“show ip ospf neighbor”** and press “Enter”.  Verify that the “Neighbor” “State” is “Full/BDR”.
 5. Enter the command **“show ip route”** and press “Enter”.  Verify that the default route **“0.0.0.0”** is listed with **“O” (OSPF derived)** and **“E2” (OSPF External Type 2)**.
-6. Before you run the next command, open a Console session via the C# client to the DLR virtual appliance.  [This is because the ping exit **“Control-C”** sequence is not recognised from the Web Client.](/2014/10/07/nsx-console-ping-forever/)
+6. Before you run the next command, open a Console session via the C# client to the DLR virtual appliance.  [This is because the ping exit **“Control-C”** sequence is not recognised from the Web Client.](https://vcdx133.com/2014/10/07/nsx-console-ping-forever/)
 7. Enter the command **“ping &lt;external network Gateway IP Address&gt;”** and verify that ICMP responses are received.  Press **“Control-C”** to exit ping.
 8. Enter the command **“ping &lt;Google IP Address&gt;”** and verify that ICMP responses are received.  Press **“Control-C”** to exit ping.  You can find the Google IP Address with the command “nslookup google.com” from “Terminal” (OS X) or “CMD”/”PowerShell” (Windows 7).
 9. If ping responses are not received for this test, then test ping from the External Network Router/Firewall (eg. ping 10.0.0.1 – LDR Internal Interface Gateway IP)
@@ -150,4 +150,4 @@ This will only work for an “Internal” interface that is directly connected t
 
 **Other Resources**
 
-- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)

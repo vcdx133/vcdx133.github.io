@@ -16,6 +16,6 @@ showComments: false
 
 [Last night we had the third vBrownbag VCDX session – titled “The Art of Infrastructure Design”](http://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/) with [John Arrasjid](http://twitter.com/vcdx001) and [Mark Gabryjelski](http://twitter.com/markgabbs), [Gregg Robertson](http://twitter.com/greggrobertson5) and [myself](http://twitter.com/vcdx133).  The session focused upon the upcoming book, “The Art of Infrastructure Design”, authored by John, Mark and [Chris McCain](http://twitter.com/hcmccain).
 
-[The first session](/2015/01/29/vbrownbag-vcdx-series/) and [second session of the VCDX series is here](/2015/02/18/vbrownbag-vcdx-series-the-vcdx-submission/).
+[The first session](https://vcdx133.com/2015/01/29/vbrownbag-vcdx-series/) and [second session of the VCDX series is here](https://vcdx133.com/2015/02/18/vbrownbag-vcdx-series-the-vcdx-submission/).
 
 Next week, the vBrownbag VCDX series will be completed with the fourth and final session where [John Arrasjid](http://twitter.com/vcdx001) and [Mark Gabryjelski](http://twitter.com/markgabbs) will continue the delivery of additional infrastructure architecture design truths from a recent presentation John delivered at the Singapore vForum.  Follow [@vBrownbagEMEA](http://twitter.com/vbrownbagemea) and [@vBrownbag](http://twitter.com/vbrownbag) to be updated on the latest vBrownbag sessions.

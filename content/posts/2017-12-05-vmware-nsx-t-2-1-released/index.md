@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-**[![VMware_NSX_logo](/wp-content/uploads/2014/10/vmware_nsx_logo.jpg)](/wp-content/uploads/2014/10/vmware_nsx_logo.jpg)** VMware is releasing version 2.1 of NSX-T, which is being launched at [Pivotal SpringOne](https://springoneplatform.io/). VMware continues delivering on the announcements made at [VMworld 2017 regarding PKS](/2017/08/29/vmworld-us-2017-pks-announcement/).
+**[![VMware_NSX_logo](/wp-content/uploads/2014/10/vmware_nsx_logo.jpg)](/wp-content/uploads/2014/10/vmware_nsx_logo.jpg)** VMware is releasing version 2.1 of NSX-T, which is being launched at [Pivotal SpringOne](https://springoneplatform.io/). VMware continues delivering on the announcements made at [VMworld 2017 regarding PKS](https://vcdx133.com/2017/08/29/vmworld-us-2017-pks-announcement/).
 
 **In a nutshell (more detail below):**
 

@@ -34,13 +34,13 @@ Today I took the **VCIX-NV exam (VCXN610)** and failed with a score of 277/500 (
 
 **What does it take to pass the exam?**  Aside from the obvious “know the blueprint”, my advice is this:
 
-- Read the following **VCDX Study Plans for [Network](/2014/04/24/vcdx-study-plan-networking/) and [Security](/2014/04/24/vcdx-study-plan-security/).**  If these lists make no sense to you, consider taking the courses for CCNA and CCNP to understand the fundamentals of networking and security.
+- Read the following **VCDX Study Plans for [Network](https://vcdx133.com/2014/04/24/vcdx-study-plan-networking/) and [Security](https://vcdx133.com/2014/04/24/vcdx-study-plan-security/).**  If these lists make no sense to you, consider taking the courses for CCNA and CCNP to understand the fundamentals of networking and security.
 - Take the **[Pluralsight NSX courses by Jason Nash](http://www.pluralsight.com/author/jason-nash)**, they have enough information and lab demonstrations to understand most of the VCIX-NV blueprint.  Currently DFW, API and Service Composer are not covered in detail.  If you have the budget, take the [VMware NSX ICM course instead](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=48389&ui=www_edu?src=vmw_so_vex_rvand_772).
 - Follow the [HOL NSX lab guides](http://labs.hol.vmware.com/HOL/catalogs/?src=vmw_so_vex_rvand_772), there is **enough information here to fill in most of the gaps.**
-- Go to the **Education section of the [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)** for loads of study and certification material.
+- Go to the **Education section of the [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)** for loads of study and certification material.
 - Use the **[HOL for building and testing each component of NSX-v](http://labs.hol.vmware.com/HOL/catalogs/?src=vmw_so_vex_rvand_772).**  You can perform most tasks except for the NSX Manager install and NSX-v upgrades.  You can **reserve each lab for 4 hours and 40 minutes (with two time extensions)**, delete every NSX component except for the NSX manager, delete the vCenter-NSX Manager relationship and start from scratch.
 - Assuming you understand the routing/switching fundamentals and the network security fundamentals, you should be able to prepare for the exam over **four weeks with an approximate 40 hour investment of your time.**
-- **[Practice troubleshooting NSX-v.](/2015/05/14/nsx-v-troubleshooting-deep-dive/)**  It is complicated and takes some time to understand what goes where.  Remember – swiss-army knife!
+- **[Practice troubleshooting NSX-v.](https://vcdx133.com/2015/05/14/nsx-v-troubleshooting-deep-dive/)**  It is complicated and takes some time to understand what goes where.  Remember – swiss-army knife!
 
 **Residents of Riyadh – VCIX-NV Exam Center**
 
@@ -50,7 +50,7 @@ I normally attend the Global Knowledge test center on Al-Oroubah Road, however T
 
 **Additional Resources**
 
-- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
-- [NSX-v – Troubleshooting Deep Dive by Rene Van Den Bedem (@vcdx133)](/2015/05/14/nsx-v-troubleshooting-deep-dive/)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
+- [NSX-v – Troubleshooting Deep Dive by Rene Van Den Bedem (@vcdx133)](https://vcdx133.com/2015/05/14/nsx-v-troubleshooting-deep-dive/)
 - [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](http://lostdomain.org/vcix-nv-study-guide/)
 - [NSX Compendium by Network Inferno](http://networkinferno.net/nsx-compendium)

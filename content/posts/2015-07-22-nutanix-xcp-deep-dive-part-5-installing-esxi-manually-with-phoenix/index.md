@@ -21,23 +21,23 @@ This is Part 5 of the Nutanix XCP Deep-Dive, covering the manual installation of
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 
-- [Nutanix XCP Deep-Dive – Part 1 – Overview](/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
-- [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](/2015/06/19/nutanix-xcp-deep-dive-part-2-hardware-architecture/)
-- [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
-- [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
-- [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
+- [Nutanix XCP Deep-Dive – Part 1 – Overview](https://vcdx133.com/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
+- [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](https://vcdx133.com/2015/06/19/nutanix-xcp-deep-dive-part-2-hardware-architecture/)
+- [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](https://vcdx133.com/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
+- [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](https://vcdx133.com/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
+- [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](https://vcdx133.com/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
 - Nutanix XCP Deep-Dive – Part 6 – Installing ESXi with Foundation
 - Nutanix XCP Deep-Dive – Part 7 – Installing AHV Manually
 - Nutanix XCP Deep-Dive – Part 8 – Installing AHV with Foundation
 - Nutanix XCP Deep-Dive – Part 9 – Installing Hyper-V Manually with Phoenix
 - Nutanix XCP Deep-Dive – Part 10 – Installing Hyper-V with Foundation
 - Nutanix XCP Deep-Dive – Part 11 – Benchmark Performance Testing
-- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
-- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
 - Nutanix XCP Deep-Dive – Part 14 – Hyper-V Design Considerations
 - Nutanix XCP Deep-Dive – Part 15 – Data Center Facility Design Considerations
-- [Nutanix XCP Deep-Dive – Part 16 – The Risks](/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
-- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
+- [Nutanix XCP Deep-Dive – Part 16 – The Risks](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
+- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](https://vcdx133.com/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
 - Nutanix XCP Deep-Dive – Part 18 – more to come as the series evolves (Cloud Connect to AWS and Azure, Prism Central, APIs, Metro, DR, etc.)
 
 You would normally use Foundation to deploy a Nutanix cluster, however, you sometimes need to do this manually when Foundation is having issues.
@@ -50,14 +50,14 @@ So you have decided to follow the manual process of installing ESXi first and th
 
 **Prerequisites**
 
-- [You have your Nutanix SE toolkit complete with ESXi ISO (**VMware-VMvisor-Installer-201501001-2403361.x86\_64.iso**) and Phoenix ESXi ISO (**phoenix-2.0\_ESX\_NOS-4.0.2.1.iso**).](/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
+- [You have your Nutanix SE toolkit complete with ESXi ISO (**VMware-VMvisor-Installer-201501001-2403361.x86\_64.iso**) and Phoenix ESXi ISO (**phoenix-2.0\_ESX\_NOS-4.0.2.1.iso**).](https://vcdx133.com/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
 - You have the Nutanix XCP block connected to your 1GbE LAN switch with your Nutanix SE Laptop.
 - You have a DHCP server running from your Laptop with the same subnet as the installation requires.
 - If you are using Foundation 2.1.x, you can generate the latest Phoenix for ESXi image with a command.  For Phoenix 2.0 and below, you can download it from the [Nutanix Portal](https://portal.nutanix.com/).
 
 **Assumptions**
 
-- [You have your Nutanix SE Toolkit and you know what you are doing.](/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
+- [You have your Nutanix SE Toolkit and you know what you are doing.](https://vcdx133.com/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
 
 **Accessing the BIOS to set the IPMI IP Address**
 

@@ -19,7 +19,7 @@ The Nutanix Controller VM has some sizing guidelines that are published in the o
 
 As a customer you can ignore this under the guise of “invisible infrastructure”, but as an NPX candidate you need to understand the details.  Be aware that Nutanix is constantly trying to optimise the CVM code to “do more with less” and leverage the CPU features of each new generation of Intel processors.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Thank you to [Michael Webster](http://twitter.com/vcdxnz001) and [Jon Kohler](http://twitter.com/jonkohler) for collaborating with me on this post.
 

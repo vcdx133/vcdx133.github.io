@@ -20,7 +20,7 @@ In movies about courtroom dramas, you will commonly hear objections from the pro
 
 **DISCLAIMER: This article is completely based upon my experiences as an NPX Certified Examiner. However, my panel training was by former VCDX panelists and moderators.**
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 80 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 [When a panelist asks a question, it has to be generic and must force the candidate to drive the discussion](/2014/07/06/vcdx-learn-to-speak-vcdxese/) to address the area where the panelist wants the candidate to demonstrate expertise. There are the three fundamental questions that can be posed:
 

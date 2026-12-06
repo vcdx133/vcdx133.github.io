@@ -19,7 +19,7 @@ showComments: true
 
 Have you ever been walking up a set of stairs and when you think about what your legs are doing, you stumble and have to grab the handrail to save yourself from falling? Defending VCDX is the exact same thing, on the day of the defense you want to be in “the zone”, going with the flow, thinking on your feet and making it happen. You want to let your subconscious take control and perform the task at hand.
 
-[List of articles in my VCDX Deep-Dive series (more than 90 posts)](/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 90 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 In the early days of my VCDX-DCV journey, I used to “over-train” and spend a significant amount of time stressing about the defense and going through what-if scenarios, spinning my wheels. And now here we are 6 years later. What have I learned, you ask?
 

@@ -66,4 +66,4 @@ If you understand the benefits of server virtualisation with vSphere (abstractio
 
 For additional information:
 
-- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)

@@ -22,11 +22,11 @@ This is part 4 of the NSX Distributed Logical Router (DLR) and Edge Services Gat
 
 This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](https://vcdx133.com/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](https://vcdx133.com/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **What are we trying to do in this section?**
 
@@ -64,7 +64,7 @@ A diagram to clarify things:
 21. To view the “NSX Edge” virtual appliance within vCenter, select the “VMs and Templates” tab and locate the “&lt;Edge-Name&gt;-0” virtual appliance.  You can open the console to login as “admin” once the deployment process has finished.
 22. From the VM Summary tab, you can see that the ESG is deployed with the default VM Hardware resources of 1 vCPU, 512MB RAM and 500MB Hard Disk.  Also note that only a single Console session can exist concurrently and vSphere Infrastructure Navigator has no visibility of the ESG.
 23. You have completed the “NSX Edge” deployment process.
-24. You are now ready to begin the OSPF Configuration in [Part 5](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/).
+24. You are now ready to begin the OSPF Configuration in [Part 5](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/).
 
 Note: some of the configuration information in these screenshots does not match the diagram above.  The screenshots are provided for context.
 
@@ -72,4 +72,4 @@ Note: some of the configuration information in these screenshots does not match 
 
 **Other Resources**
 
-- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)

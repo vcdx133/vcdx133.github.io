@@ -28,13 +28,13 @@ Breakdown the “thing” to be mastered into the series of components that it i
 
 If you cannot deconstruct a skill into its component parts, then you should seek help from someone who does before beginning your journey.
 
-[Here is an example skills matrix for the VMware Certified Design Expert certification.](/2015/04/15/vcdx-skills-matrix/)
+[Here is an example skills matrix for the VMware Certified Design Expert certification.](https://vcdx133.com/2015/04/15/vcdx-skills-matrix/)
 
 **Step 3 – The Plan**
 
 What steps do I need to take to achieve basic-level, advanced-level and then expert-level mastery for each component of the “Proficiency Matrix”.  The more detailed and progressive the breakdown of steps, the more likely you will be to achieve each goal.  It is difficult to maintain enthusiasm when it feels like you are not progressing.
 
-[Here is an example plan for the Nutanix Platform Expert certification.](/2015/03/31/npx-preparation-plan/)
+[Here is an example plan for the Nutanix Platform Expert certification.](https://vcdx133.com/2015/03/31/npx-preparation-plan/)
 
 **Step 4 – The Timeline**
 
@@ -63,7 +63,7 @@ It is important to enjoy the process and maintain your passion during the journe
 
 **Step 7 – Maintenance Mode**
 
-[You are now rated as an expert, what now?](/2014/04/29/vcdx-i-passed-now-what/)  Well, in the technology world there is a continuous cycle of advancements that you need to keep abreast of.  All skills become rusty if you do not practice them regularly, so you will have to keep your hand in to remain proficient.  Also consider mentoring other students who are on the same journey you just completed, it is rewarding and forces you to truly understand what you have mastered by explaining it in simple terms that others can understand.
+[You are now rated as an expert, what now?](https://vcdx133.com/2014/04/29/vcdx-i-passed-now-what/)  Well, in the technology world there is a continuous cycle of advancements that you need to keep abreast of.  All skills become rusty if you do not practice them regularly, so you will have to keep your hand in to remain proficient.  Also consider mentoring other students who are on the same journey you just completed, it is rewarding and forces you to truly understand what you have mastered by explaining it in simple terms that others can understand.
 
 Then there is the continuous cycle of learning, it never stops.  So pick your next goal and follow the same process to mastery.
 

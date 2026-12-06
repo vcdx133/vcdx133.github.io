@@ -17,7 +17,7 @@ featureimage: "feature.jpg"
 
 If you are used to sizing traditional 3-tier infrastructure, you will have to alter your methodology to correctly size a Nutanix Cluster.  The major difference is the selection of the correct appliance hardware and sub-options for the cluster (Vendor, Sockets, Cores, GHz/core, RAM, SSD, HDD, SED, GPU, 1GbE, 10GbE, Rack Units, Power, Cooling) and allow for the correct sizing of the Controller VM (vCPU and RAM) per Node/Host.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Nutanix Cluster sizing is complicated and it is easy to get confused and miscalculate.  I use a spreadsheet to collect my requirements of how much I NEED (logical design) and a matching spreadsheet for the physical cluster size of how much I HAVE (physical design).
 
@@ -39,7 +39,7 @@ For a new cluster, start with a homogeneous configuration, this allows easy oper
 
 **Vendor selection:** Nutanix, Dell or Lenovo
 
-**Sockets, Cores, GHz/Core, RAM:** Recap here: [Host Design – Scale Up or Scale Out?](/2014/05/03/host-design-scale-up-or-scale-out/).  Just make sure you include the [Controller VM (this is your distributed storage processor) requirements](/2015/12/18/npx-controller-vm-sizing/) and remember that the Controller VM has a 50% reservation for each vCPU.  Also increase the RAM to 24GB or 32GB depending upon the Dedupe options you intend to configure or if Business Critical Apps will be running in the cluster.
+**Sockets, Cores, GHz/Core, RAM:** Recap here: [Host Design – Scale Up or Scale Out?](/2014/05/03/host-design-scale-up-or-scale-out/).  Just make sure you include the [Controller VM (this is your distributed storage processor) requirements](https://vcdx133.com/2015/12/18/npx-controller-vm-sizing/) and remember that the Controller VM has a 50% reservation for each vCPU.  Also increase the RAM to 24GB or 32GB depending upon the Dedupe options you intend to configure or if Business Critical Apps will be running in the cluster.
 
 Also be wary exceeding the 24 Slot DIMM limit for dual Haswell processors (ie. more than 512GB RAM per 2 Socket Node), there is a performance tax with the Haswell architecture.
 

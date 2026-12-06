@@ -16,7 +16,7 @@ showComments: false
 
 You have **submitted your design to the VCDX Program** and begun preparing for the defence which will be held in 60 days.  You are wondering, **“Where do I start?”**  A great first step is to **complete a VCDX skills matrix** and then **formulate your plan of attack** for the day of the defence.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 [This VCDX Skills Matrix spreadsheet is very easy to use:](/wp-content/uploads/2015/04/vcdx_skills_matrix1.pdf)
 
@@ -25,6 +25,6 @@ You have **submitted your design to the VCDX Program** and begun preparing for t
 - Have the rest of **your study group complete the same form** and you will be able to discern who should **lead the T-Skilling for each Technology area** (MCQ level).
 - A good strategy is to **target the Zero/Basic knowledge areas** and then work your way up to Advanced and MCQ.
 - The point of the preparation process is to **peak as MCQ for all blueprint areas on the day of the defence**.
-- **How do you assess your knowledge?**  [Check my study guides, and depending upon the number of terms you understand, mark yourself accordingly.](/2015/01/27/vcdx-series/)
+- **How do you assess your knowledge?**  [Check my study guides, and depending upon the number of terms you understand, mark yourself accordingly.](https://vcdx133.com/2015/01/27/vcdx-series/)
 - **How do you build your knowledge?**  Reading technical publications, blog posts, participating in Study Group T-Skilling, listening to podcasts and completing online training (eg. Pluralsight).
 - You need to **immerse yourself in the preparation process** to ensure you have the greatest chance of success.

@@ -26,7 +26,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-This post covers how to provision a LUN (less than 239GB) for vSphere on an EMC Symmetrix VMAX using the Unisphere for VMAX GUI.  The basic architecture of the [VMAX is covered here](/2014/05/09/tech101-emc-symmetrix-vmax-powerpathve/).  If you want to build LUNs greater than 238GB, you follow the same procedure, but with the additional step of creating a “Meta Volume” (multiple TDEVs bound to a single logical volume).
+This post covers how to provision a LUN (less than 239GB) for vSphere on an EMC Symmetrix VMAX using the Unisphere for VMAX GUI.  The basic architecture of the [VMAX is covered here](https://vcdx133.com/2014/05/09/tech101-emc-symmetrix-vmax-powerpathve/).  If you want to build LUNs greater than 238GB, you follow the same procedure, but with the additional step of creating a “Meta Volume” (multiple TDEVs bound to a single logical volume).
 
 **Summary**
 

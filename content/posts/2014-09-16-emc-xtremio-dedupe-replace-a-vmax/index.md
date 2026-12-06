@@ -18,7 +18,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![XTremIO](/wp-content/uploads/2014/09/xtremio.jpg)](/wp-content/uploads/2014/09/xtremio.jpg) I am currently testing my **EMC XtremIO PoC** system with EMC.  One of the great benefits of XtremIO is the Deduplication feature, which at a minimum will be 10:1, so the experts tell me and will be even better in version 3.0.  My current Symmetrix VMAX configurations are 250TB and 350TB of tiered SSD, 15KFC and SATA storage for 2 sites.  So assuming a 10:1 dedupe ratio, could I replace my two Symmetrix VMAX solutions with two XtremIO systems of 2 X-bricks (with 20TB model)?  **It almost seems too good to be true!**  From a price perspective, the XtremIO cost would be slightly cheaper than the VMAX **(after the highly combative process of vendor bashing, sorry – negotiation, in my region)** and from a space perspective 1/3rd the size (with SAN Fabric).  [No need to state the obvious about performance.](/2014/09/15/emc-extremio-performance-testing/)
+[![XTremIO](/wp-content/uploads/2014/09/xtremio.jpg)](/wp-content/uploads/2014/09/xtremio.jpg) I am currently testing my **EMC XtremIO PoC** system with EMC.  One of the great benefits of XtremIO is the Deduplication feature, which at a minimum will be 10:1, so the experts tell me and will be even better in version 3.0.  My current Symmetrix VMAX configurations are 250TB and 350TB of tiered SSD, 15KFC and SATA storage for 2 sites.  So assuming a 10:1 dedupe ratio, could I replace my two Symmetrix VMAX solutions with two XtremIO systems of 2 X-bricks (with 20TB model)?  **It almost seems too good to be true!**  From a price perspective, the XtremIO cost would be slightly cheaper than the VMAX **(after the highly combative process of vendor bashing, sorry – negotiation, in my region)** and from a space perspective 1/3rd the size (with SAN Fabric).  [No need to state the obvious about performance.](https://vcdx133.com/2014/09/15/emc-extremio-performance-testing/)
 
 **UPDATE: 10:1 is too good to be true, EMC experts tell me 1.x-2:1 is more realistic for business critical databases.  V3.0 will add compression, which will increase space efficiency by a small percentage also.  So hold your plans to drop spinning disks from your data center.**
 
@@ -28,8 +28,8 @@ The picture below shows my VNX VG8 NAS Gateway with a 3 bay, 2 Engine Symmetrix 
 
 **Additional Resources**
 
-- [EMC XtremIO – Provisioning a LUN](/2014/09/14/emc-xtremio-provisioning-a-lun/)
-- [EMC XtremIO – Performance Testing](/2014/09/15/emc-extremio-performance-testing/)
+- [EMC XtremIO – Provisioning a LUN](https://vcdx133.com/2014/09/14/emc-xtremio-provisioning-a-lun/)
+- [EMC XtremIO – Performance Testing](https://vcdx133.com/2014/09/15/emc-extremio-performance-testing/)
 - [EMC XtremIO Datasheets and Whitepapers](http://xtremio.com/white-papers-data-sheets)
 - [Pluralsight EMC XtremIO Implementation Training by Jason Nash](http://pluralsight.com/training/Courses/TableOfContents/emc-xtremio-implementation)
 - [XtremIO: The Out of the Box Experience by Jason Nash](https://web.archive.org/web/20141006072042/http://jasonnash.com/2014/03/31/xtremio-the-out-of-the-box-experience/)

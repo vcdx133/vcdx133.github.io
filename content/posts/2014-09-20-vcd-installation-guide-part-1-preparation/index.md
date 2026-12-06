@@ -24,11 +24,11 @@ As part of my push to prepare for the **VCAP-CID/CIA** exams, I have been spendi
 
 This is the first post of a five part series describing the steps to install and configure the various components of **vCloud Director 5.1**:
 
-- [vCD Installation Guide – Part 1 – Preparation](/2014/09/20/vcd-installation-guide-part-1-preparation/)
-- [vCD Installation Guide – Part 2 – vCNS](/2014/09/20/vcd-installation-guide-part-2-vcns/)
-- [vCD Installation Guide – Part 3 – SQL Server 2012](/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
-- [vCD Installation Guide – Part 4 – RHELS 6.3](/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
-- [vCD Installation Guide – Part 5 – Application](/2014/10/01/vcd-installation-guide-part-5-application/)
+- [vCD Installation Guide – Part 1 – Preparation](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-1-preparation/)
+- [vCD Installation Guide – Part 2 – vCNS](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-2-vcns/)
+- [vCD Installation Guide – Part 3 – SQL Server 2012](https://vcdx133.com/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
+- [vCD Installation Guide – Part 4 – RHELS 6.3](https://vcdx133.com/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
+- [vCD Installation Guide – Part 5 – Application](https://vcdx133.com/2014/10/01/vcd-installation-guide-part-5-application/)
 
 The vCloud Infrastructure layer has the following components (vApp, Org vDC, Provider vDC, Network types/pools, Extensibility, Management NOT shown):
 
@@ -58,7 +58,7 @@ The vCloud Infrastructure layer has the following components (vApp, Org vDC, Pro
 - You want to install the full version of vCloud Director on RHELS with an SQL Server 2012 database.  You are not interested in using the vCD “Evaluation” Virtual Appliance.
 - You are building this configuration for a lab environment and are content to use the “minimum” configuration methodology described here (eg. single vDisk for OS, App & DB, no AV agent, etc.).
 
-You are now ready to begin the build with [Part 2](/2014/09/20/vcd-installation-guide-part-2-vcns/).
+You are now ready to begin the build with [Part 2](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-2-vcns/).
 
 **Other Resources**
 

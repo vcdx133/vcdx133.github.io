@@ -31,12 +31,12 @@ This is part 2 of the Information Technology Transformation series, describing t
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 
-- [IT Transformation – Part 1 – The 90-Day Plan](/2014/10/24/it-transformation-part-1-the-90-day-plan/)
-- [IT Transformation – Part 2 – The “A-Team”](/2014/10/25/it-transformation-part-2-the-a-team/)
-- [IT Transformation – Part 3 – The Baseline](/2014/10/31/it-transformation-part-3-the-baseline/)
-- [IT Transformation – Part 4 – The Target Architecture](/2014/11/07/it-transformation-part-4-the-target-architecture-2/)
-- [IT Transformation – Part 5 – The Five Year Strategy](/2014/11/19/it-transformation-part-5-the-five-year-strategy/)
-- [IT Transformation – Part 6 – Communication](/2014/11/25/it-transformation-part-6-communication/)
+- [IT Transformation – Part 1 – The 90-Day Plan](https://vcdx133.com/2014/10/24/it-transformation-part-1-the-90-day-plan/)
+- [IT Transformation – Part 2 – The “A-Team”](https://vcdx133.com/2014/10/25/it-transformation-part-2-the-a-team/)
+- [IT Transformation – Part 3 – The Baseline](https://vcdx133.com/2014/10/31/it-transformation-part-3-the-baseline/)
+- [IT Transformation – Part 4 – The Target Architecture](https://vcdx133.com/2014/11/07/it-transformation-part-4-the-target-architecture-2/)
+- [IT Transformation – Part 5 – The Five Year Strategy](https://vcdx133.com/2014/11/19/it-transformation-part-5-the-five-year-strategy/)
+- [IT Transformation – Part 6 – Communication](https://vcdx133.com/2014/11/25/it-transformation-part-6-communication/)
 
 **The “A-Team”**
 
@@ -147,11 +147,11 @@ The “Architecture Review Process” has the following steps:
 
 **Other Resources**
 
-- [New Company, New Job: Empty Your Cup](/2014/10/17/new-company-new-job-empty-your-cup/)
-- [Rise of the Super Architect](/2014/07/15/rise-of-the-super-architect/)
+- [New Company, New Job: Empty Your Cup](https://vcdx133.com/2014/10/17/new-company-new-job-empty-your-cup/)
+- [Rise of the Super Architect](https://vcdx133.com/2014/07/15/rise-of-the-super-architect/)
 - [Evolution of the Super Administrator](http://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/)
-- [Enterprise Architecture – Do you have one?](/2014/04/24/enterprise-it-architecture-do-you-have-one/)
-- [Promoting Cloud Automation within your Organisation](/2014/04/24/promoting-cloud-automation-within-your-organisation/)
-- [Data Center Facility Strategy](/2014/04/25/data-center-facility-strategy/)
-- [Evolution of Storage – What is your strategy?](/2014/05/13/evolution-of-storage-what-is-your-strategy/)
+- [Enterprise Architecture – Do you have one?](https://vcdx133.com/2014/04/24/enterprise-it-architecture-do-you-have-one/)
+- [Promoting Cloud Automation within your Organisation](https://vcdx133.com/2014/04/24/promoting-cloud-automation-within-your-organisation/)
+- [Data Center Facility Strategy](https://vcdx133.com/2014/04/25/data-center-facility-strategy/)
+- [Evolution of Storage – What is your strategy?](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/)
 - [vBrownbag TechTalk at VMworld 2014 US – “Application Transformations”](http://www.youtube.com/watch?v=3bVJ8EyqStA)

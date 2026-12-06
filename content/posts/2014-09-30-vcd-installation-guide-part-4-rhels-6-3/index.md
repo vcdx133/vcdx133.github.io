@@ -23,11 +23,11 @@ This is part 4 of the vCD Installation guide, describing the installation of the
 
 This is a five part series describing the steps to install and configure the components of vCloud Director 5.1:
 
-- [vCD Installation Guide – Part 1 – Preparation](/2014/09/20/vcd-installation-guide-part-1-preparation/)
-- [vCD Installation Guide – Part 2 – vCNS](/2014/09/20/vcd-installation-guide-part-2-vcns/)
-- [vCD Installation Guide – Part 3 – SQL Server 2012](/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
-- [vCD Installation Guide – Part 4 – RHELS 6.3](/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
-- [vCD Installation Guide – Part 5 – Application](/2014/10/01/vcd-installation-guide-part-5-application/)
+- [vCD Installation Guide – Part 1 – Preparation](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-1-preparation/)
+- [vCD Installation Guide – Part 2 – vCNS](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-2-vcns/)
+- [vCD Installation Guide – Part 3 – SQL Server 2012](https://vcdx133.com/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
+- [vCD Installation Guide – Part 4 – RHELS 6.3](https://vcdx133.com/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
+- [vCD Installation Guide – Part 5 – Application](https://vcdx133.com/2014/10/01/vcd-installation-guide-part-5-application/)
 
 **Summary**
 
@@ -143,7 +143,7 @@ The Red Hat OS preparation is quite involved, especially if you are not used to 
 
 [![RHEL_6.3_Config_23](/wp-content/uploads/2014/09/rhel_6-3_config_23.jpg)](/wp-content/uploads/2014/09/rhel_6-3_config_23.jpg) [![RHEL_6.3_Config_24](/wp-content/uploads/2014/09/rhel_6-3_config_24.jpg)](/wp-content/uploads/2014/09/rhel_6-3_config_24.jpg)
 
-You are now ready to begin with the vCD Application install in [Part 5](/2014/10/01/vcd-installation-guide-part-5-application/).
+You are now ready to begin with the vCD Application install in [Part 5](https://vcdx133.com/2014/10/01/vcd-installation-guide-part-5-application/).
 
 **Other Resources**
 

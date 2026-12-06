@@ -15,9 +15,9 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-The NPX Design Review (NDR) has a 90 minute “Solution Design Presentation” where the NPX candidate presents their design submission to the examiners.  This post is an enhancement of [the presentation strategy I developed for VCDX](/2014/04/24/vcdx-the-presentation/) and customised for NPX.
+The NPX Design Review (NDR) has a 90 minute “Solution Design Presentation” where the NPX candidate presents their design submission to the examiners.  This post is an enhancement of [the presentation strategy I developed for VCDX](https://vcdx133.com/2014/04/24/vcdx-the-presentation/) and customised for NPX.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 You must deliver your presentation in such a way that demonstrates subject mastery with the Decision Reason and the Basic, Advanced and Expert details on each subject.  Josh Odgers’ [blog](http://www.joshodgers.com/2014/03/05/vcdx-defence-essentials-part-1-preparing-for-the-design-defence/) has a good write-up on this.
 
@@ -82,7 +82,7 @@ As soon as you have answered the question, continue delivering your presentation
 
 Make sure you:
 
-- Practice standing whilst presenting with the [NPX timer](/2015/12/13/npx-mock-timer/) running on a tablet
+- Practice standing whilst presenting with the [NPX timer](https://vcdx133.com/2015/12/13/npx-mock-timer/) running on a tablet
 - Develop your presentation style; Eliminate any rocking, fidgeting, hand wringing, “umming”, “ahhing” or blathering
 - Use a remote mouse with a laser pointer
 - Get used to checking the timer to see how much time is remaining

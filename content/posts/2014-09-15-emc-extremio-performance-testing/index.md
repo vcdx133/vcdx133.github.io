@@ -21,7 +21,7 @@ featureimage: "feature.jpg"
 
 **Business Requirement for XtremIO**
 
-I can imagine people reading this and asking, “Why?  It is so expensive!”.  Well, the organisation I work for uses monolithic storage (EMC Symmetrix VMAX) which has been sized for capacity, and after 2 years of use we are feeling the impact of performance degradation as we consume the total capacity of the solution.  My business requirement is to create a small but powerful “High Performance” cluster of compute, network and storage that will provide low latency, high I/O resources for my business critical applications that are currently suffering.  This XtremeIO PoC is an attempt to meet that business requirement; I am also seriously [considering hyper-converged infrastructure and server-side flash-cache acceleration as well](/2014/05/13/evolution-of-storage-what-is-your-strategy/).
+I can imagine people reading this and asking, “Why?  It is so expensive!”.  Well, the organisation I work for uses monolithic storage (EMC Symmetrix VMAX) which has been sized for capacity, and after 2 years of use we are feeling the impact of performance degradation as we consume the total capacity of the solution.  My business requirement is to create a small but powerful “High Performance” cluster of compute, network and storage that will provide low latency, high I/O resources for my business critical applications that are currently suffering.  This XtremeIO PoC is an attempt to meet that business requirement; I am also seriously [considering hyper-converged infrastructure and server-side flash-cache acceleration as well](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/).
 
 **Iometer Test Configuration**
 
@@ -46,8 +46,8 @@ I can imagine people reading this and asking, “Why?  It is so expensive!”.�
 
 **Additional Resources**
 
-- [EMC XtremIO – Provisioning a LUN](/2014/09/14/emc-xtremio-provisioning-a-lun/)
-- [EMC XtremIO – Dedupe: Replace a VMAX?](/2014/09/16/emc-xtremio-dedupe-replace-a-vmax/)
+- [EMC XtremIO – Provisioning a LUN](https://vcdx133.com/2014/09/14/emc-xtremio-provisioning-a-lun/)
+- [EMC XtremIO – Dedupe: Replace a VMAX?](https://vcdx133.com/2014/09/16/emc-xtremio-dedupe-replace-a-vmax/)
 - [Pluralsight EMC XtremIO Implementation Training by Jason Nash](http://pluralsight.com/training/Courses/TableOfContents/emc-xtremio-implementation)
 - [XtremIO: The Out of the Box Experience by Jason Nash](https://web.archive.org/web/20141006072042/http://jasonnash.com/2014/03/31/xtremio-the-out-of-the-box-experience/)
 - [XtremIO Gotcha by Andrew Dauncey](http://www.theoddangryshot.com/2014/09/xtremio-gotcha.html)

@@ -22,7 +22,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-Five months ago I [built my home lab with VSAN](/2014/05/23/baby-dragon-triplets-vsan-home-lab/) and [performance tested it (with the default policy).](/2014/05/30/baby-dragon-triplets-vsan-performance-testing/)  It turns out I was missing a key part of the configuration: the **“Service Provider URLs”**.  Here is the complete VMware Virtual SAN configuration process for a home lab.
+Five months ago I [built my home lab with VSAN](https://vcdx133.com/2014/05/23/baby-dragon-triplets-vsan-home-lab/) and [performance tested it (with the default policy).](https://vcdx133.com/2014/05/30/baby-dragon-triplets-vsan-performance-testing/)  It turns out I was missing a key part of the configuration: the **“Service Provider URLs”**.  Here is the complete VMware Virtual SAN configuration process for a home lab.
 
 **Requirements**
 

@@ -23,28 +23,28 @@ This is Part 13 of the Nutanix XCP Deep-Dive, covering AHV design considerations
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 
-- [Nutanix XCP Deep-Dive – Part 1 – Overview](/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
-- [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](/2015/06/19/nutanix-xcp-deep-dive-part-2-hardware-architecture/)
-- [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
-- [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
-- [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
+- [Nutanix XCP Deep-Dive – Part 1 – Overview](https://vcdx133.com/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
+- [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](https://vcdx133.com/2015/06/19/nutanix-xcp-deep-dive-part-2-hardware-architecture/)
+- [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](https://vcdx133.com/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
+- [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](https://vcdx133.com/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
+- [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](https://vcdx133.com/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
 - Nutanix XCP Deep-Dive – Part 6 – Installing ESXi with Foundation
 - Nutanix XCP Deep-Dive – Part 7 – Installing AHV Manually
 - Nutanix XCP Deep-Dive – Part 8 – Installing AHV with Foundation
 - Nutanix XCP Deep-Dive – Part 9 – Installing Hyper-V Manually with Phoenix
 - Nutanix XCP Deep-Dive – Part 10 – Installing Hyper-V with Foundation
 - Nutanix XCP Deep-Dive – Part 11 – Benchmark Performance Testing
-- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
-- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
 - Nutanix XCP Deep-Dive – Part 14 – Hyper-V Design Considerations
 - Nutanix XCP Deep-Dive – Part 15 – Data Center Facility Design Considerations
-- [Nutanix XCP Deep-Dive – Part 16 – The Risks](/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
-- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
+- [Nutanix XCP Deep-Dive – Part 16 – The Risks](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
+- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](https://vcdx133.com/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
 - Nutanix XCP Deep-Dive – Part 18 – more to come as the series evolves (Cloud Connect to AWS and Azure, Prism Central, APIs, Metro, DR, etc.)
 
-I have aggregated all of the design considerations I could find that need to be assessed in a Nutanix XCP architecture design with Acropolis Hypervisor.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the [NPX Link-O-Rama](/2015/03/06/nutanix-platform-link-o-rama/).  [NOTE: Clearly understand what AHV is capable of.](/2015/12/16/npx-vsphere-versus-ahv/)
+I have aggregated all of the design considerations I could find that need to be assessed in a Nutanix XCP architecture design with Acropolis Hypervisor.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/).  [NOTE: Clearly understand what AHV is capable of.](https://vcdx133.com/2015/12/16/npx-vsphere-versus-ahv/)
 
-This post will be updated with additional information as part of the [NPX Link-O-Rama](/2015/03/06/nutanix-platform-link-o-rama/).  If you have content to contribute, post a comment below.
+This post will be updated with additional information as part of the [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/).  If you have content to contribute, post a comment below.
 
 **Business Goals**
 
@@ -56,7 +56,7 @@ This post will be updated with additional information as part of the [NPX Link-O
 
 **Risks**
 
-- [Changing from a legacy, 3-tier infrastructure to HCI has many benefits, however there are some risks you need to mitigate.](/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
+- [Changing from a legacy, 3-tier infrastructure to HCI has many benefits, however there are some risks you need to mitigate.](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
 
 **A. Data Center Facility**
 
@@ -119,7 +119,7 @@ This post will be updated with additional information as part of the [NPX Link-O
 - HCI Vendor: Nutanix XCP, Dell XC or Lenovo (all other vendors/technologies have been dropped to align with the Logical Design/Conceptual Model)
 - Processor type: Intel (AMD not supported by Nutanix)
 - Intel CPU Features: VT-x, Hyper-threading, Turbo Boost, NUMA enabled?
-- [Cluster Hardware and Configuration?](/2015/12/15/npx-sizing-a-nutanix-cluster/)
+- [Cluster Hardware and Configuration?](https://vcdx133.com/2015/12/15/npx-sizing-a-nutanix-cluster/)
 - Inter-Mix rules are being followed?
 - Number of Acropolis clusters?
 - Nutanix family and model number?
@@ -156,7 +156,7 @@ This post will be updated with additional information as part of the [NPX Link-O
 - Number of SSD and HDD drives per Node?
 - Nutanix used to publish the Diagnostics results in the release notes of each NOS version, but has stopped doing this.
 - Also consider Number of Containers, Free-Space Reservations, Deduplication, Compression, Erasure Coding and Acropolis Volumes API.
-- [Controller VM Sizing across the cluster?](/2015/12/18/npx-controller-vm-sizing/)
+- [Controller VM Sizing across the cluster?](https://vcdx133.com/2015/12/18/npx-controller-vm-sizing/)
 - Capacity nodes required for existing or new clusters?
 - Inter-Mix rules are being followed?
 - The performance of each release is very subjective and the Diagnostics results are useful as an indicator and benchmark for basic verification.

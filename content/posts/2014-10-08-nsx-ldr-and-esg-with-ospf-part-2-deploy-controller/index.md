@@ -24,11 +24,11 @@ This is part 2 of the NSX Distributed Logical Router (DLR) and Edge Services Gat
 
 This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](https://vcdx133.com/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](https://vcdx133.com/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **Deploy the NSX Controller**
 
@@ -43,10 +43,10 @@ This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 9. From the VM Summary tab, you can see that the NSX controller is deployed with the default VM Hardware resources of 4 vCPU, 4GB RAM and 20GB Hard Disk.  Note that vCenter will not allow you to use “Edit Settings” to reduce the resources.  I have not tried editing the “vmx” file to modify the vCPU and RAM settings yet, let me know if it works.  Also note that only a single Console session can exist concurrently and vSphere Infrastructure Navigator has no visibility of the NSX Controller.
 10. From “NSX Home”, select the “Installation”, the “Management” tab and then verify that the “NSX Controller” “Status” has changed from “Deploying” to “Normal”.
 11. You have completed the “NSX Controller” deployment process.  Note that in a Production environment, you would deploy two or more NSX Controllers for availability.
-12. You are now ready to begin the Logical Switch and LDR deployment in [Part 3](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/).
+12. You are now ready to begin the Logical Switch and LDR deployment in [Part 3](https://vcdx133.com/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/).
 
 [![nsx_controller_1](/wp-content/uploads/2014/10/nsx_controller_1.jpg)](/wp-content/uploads/2014/10/nsx_controller_1.jpg)  [![nsx_controller_3](/wp-content/uploads/2014/10/nsx_controller_3.jpg)](/wp-content/uploads/2014/10/nsx_controller_3.jpg)[![nsx_controller_2](/wp-content/uploads/2014/10/nsx_controller_2.jpg)](/wp-content/uploads/2014/10/nsx_controller_2.jpg) [![nsx_controller_4](/wp-content/uploads/2014/10/nsx_controller_4.jpg)](/wp-content/uploads/2014/10/nsx_controller_4.jpg) [![nsx_controller_5](/wp-content/uploads/2014/10/nsx_controller_5.jpg)](/wp-content/uploads/2014/10/nsx_controller_5.jpg) [![nsx_controller_6](/wp-content/uploads/2014/10/nsx_controller_6.jpg)](/wp-content/uploads/2014/10/nsx_controller_6.jpg) [![nsx_controller_7](/wp-content/uploads/2014/10/nsx_controller_7.jpg)](/wp-content/uploads/2014/10/nsx_controller_7.jpg) [![nsx_controller_summary](/wp-content/uploads/2014/10/nsx_controller_summary.jpg)](/wp-content/uploads/2014/10/nsx_controller_summary.jpg)
 
 **Other Resources**
 
-- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
