@@ -76,7 +76,7 @@
   {{ $forcedHero := "" }}
   {{ if and (eq .Kind "page") (eq .Section "posts") }}
     {{ $fi := partial "functions/feature-image.html" . }}
-    {{ if or (eq $fi "img/heroes/hero-microsoft.png") (eq $fi "img/heroes/hero-npx.png") (eq $fi "img/heroes/hero-vcdx.png") (eq $fi "img/heroes/hero-ai-si.png") (eq $fi "img/heroes/hero-generic.png") }}
+    {{ if or (eq $fi "img/heroes/hero-microsoft.png") (eq $fi "img/heroes/hero-npx.png") (eq $fi "img/heroes/hero-vcdx.png") (eq $fi "img/heroes/hero-ai-si.png") (eq $fi "img/heroes/hero-architecture.png") (eq $fi "img/heroes/hero-generic.png") }}
       {{ $forcedHero = $fi }}
     {{ end }}
   {{ end }}
@@ -84,8 +84,9 @@
   {{ if $forcedHero }}
     {{ partial "social-meta.html" . }}
     {{ with resources.Get $forcedHero }}
-      <meta name="twitter:image" content="{{ .RelPermalink | absURL }}">
-      <meta property="og:image" content="{{ .RelPermalink | absURL }}">
+      {{ $img := replace (.RelPermalink | absURL) "http://" "https://" }}
+      <meta name="twitter:image" content="{{ $img }}">
+      <meta property="og:image" content="{{ $img }}">
     {{ end }}
   {{ else }}
   {{/* Social */}}

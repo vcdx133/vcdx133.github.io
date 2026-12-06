@@ -1,6 +1,6 @@
 {{/* Approved category heroes are for cards and og:image only, not the article top. */}}
 {{ $fi := partial "functions/feature-image.html" . }}
-{{ $hide := or (eq $fi "img/heroes/hero-microsoft.png") (eq $fi "img/heroes/hero-npx.png") (eq $fi "img/heroes/hero-vcdx.png") (eq $fi "img/heroes/hero-ai-si.png") (eq $fi "img/heroes/hero-generic.png") }}
+{{ $hide := or (eq $fi "img/heroes/hero-microsoft.png") (eq $fi "img/heroes/hero-npx.png") (eq $fi "img/heroes/hero-vcdx.png") (eq $fi "img/heroes/hero-ai-si.png") (eq $fi "img/heroes/hero-architecture.png") (eq $fi "img/heroes/hero-generic.png") }}
 {{ if not $hide }}
 {{ $disableImageOptimization := site.Store.Get "disableImageOptimization" }}
 
