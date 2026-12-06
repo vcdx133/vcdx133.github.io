@@ -1,5 +1,0 @@
-{{/* Plain-text summary with the heading-anchor "#" markers stripped. */}}
-{{ $s := .Summary | plainify }}
-{{ $s = replaceRE `(^|\s)#+(\s|$)` " " $s }}
-{{ $s = replaceRE `\s{2,}` " " $s }}
-{{ trim $s " " | safeHTML }}
