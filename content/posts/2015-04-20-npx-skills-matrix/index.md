@@ -17,7 +17,7 @@ showComments: false
 
 If you are considering taking the journey to the [newly announced Nutanix Platform Expert (NPX) certification](https://vcdx133.com/2015/03/17/nutanix-platform-expert-vcdx-squared/), you may be wondering, **“Where do I start?”**  The first step is to **complete an NPX skills assessment matrix** and then **formulate a plan of attack** to get there.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
 [This NPX Skills Matrix spreadsheet is very easy to use:](/wp-content/uploads/2015/04/npx_skills_matrix.pdf)
 

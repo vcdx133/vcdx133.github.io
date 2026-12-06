@@ -16,7 +16,7 @@ showComments: false
 
 I am at Nutanix .NEXT 2016 and I have just finished 4 days of attending the Nutanix NPX Workshops and NPX Design Reviews as a Trainee Examiner.  I have certainly learned a lot from sitting on the other side of the room and I can say that being an examiner is much harder than being a candidate.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
 However I digress, I wanted to highlight some key points that NPX candidates need to implement to enhance their chances of success:
 

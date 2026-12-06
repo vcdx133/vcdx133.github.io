@@ -16,7 +16,7 @@ showComments: false
 
 [![npx_logo](/wp-content/uploads/2015/03/npx_logo.jpg)](/wp-content/uploads/2015/03/npx_logo.jpg) Those of you following Nutanix know that the [NPX program was announced](https://vcdx133.com/2015/03/17/nutanix-platform-expert-vcdx-squared/) earlier this month.  My wife is well on her way to agreeing that I should make an attempt in 2015 or 2016 (touch wood plus a Louis Vuitton).
 
-[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
 From the [blueprint](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf), I have drafted the following **TO-DO List** to start the process:
 

@@ -19,7 +19,7 @@ showComments: false
 
 The essential VCDX study plan for security.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Here is the list (in no particular order, I typed them as they occurred to me):
 

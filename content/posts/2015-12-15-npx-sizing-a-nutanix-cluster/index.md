@@ -17,7 +17,7 @@ featureimage: "feature.jpg"
 
 If you are used to sizing traditional 3-tier infrastructure, you will have to alter your methodology to correctly size a Nutanix Cluster.  The major difference is the selection of the correct appliance hardware and sub-options for the cluster (Vendor, Sockets, Cores, GHz/core, RAM, SSD, HDD, SED, GPU, 1GbE, 10GbE, Rack Units, Power, Cooling) and allow for the correct sizing of the Controller VM (vCPU and RAM) per Node/Host.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
 Nutanix Cluster sizing is complicated and it is easy to get confused and miscalculate.  I use a spreadsheet to collect my requirements of how much I NEED (logical design) and a matching spreadsheet for the physical cluster size of how much I HAVE (physical design).
 

@@ -19,7 +19,7 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
 
 **UPDATE: The VCDX Program has 1 hour telephone defenses for Multi-VCDX candidates.**
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **Multi-VCDX combinations that make sense:**
 

@@ -16,7 +16,7 @@ showComments: true
 
 This is my recommendation for employers who have staff that recently achieved VCDX or Multi-VCDX certification.  This is the culmination of my experiences and thoughts, including the outcome of conversations I have had with like-minded individuals within the industry.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 The road to VCDX and Multi-VCDX is a very long and arduous process.  Countless hours of personal time is spent working towards this goal and employers do need to consider the following for newly certified VCDXs.
 

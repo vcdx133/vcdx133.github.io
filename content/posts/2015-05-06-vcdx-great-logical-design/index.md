@@ -18,7 +18,7 @@ As Enterprise Architects we **instinctively understand** the purpose of the **Co
 
 Note: The VCDX program accepts the referencing of VMware technology in the Logical Design section, as long as the Physical Design section covers the VMware technology software version selection and justification.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **What is the purpose of a Logical Design?**  The Logical Design **captures the vendor agnostic, functional specification** of what you are trying to achieve.  **It should not mention vendor specific technologies**, because you want to be able to give your Conceptual Model and Logical Design to two or more vendors and ask them to produce a Physical Design that matches your requirements.
 

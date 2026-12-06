@@ -17,7 +17,7 @@ showComments: false
 
 This was a multi-stage journey I started in September 2012 with the VMware vSphere 5 ICM course and the subsequent VCP/VCAP exams for VCDX-DCV. Part of that expedition was to provide a roadmap to VCDX, which resulted in the [VCDX Deep-Dive series](https://vcdx133.com/2015/01/27/vcdx-series/). We all have opinions on what works and what does not; this chronicles what worked for me – if it adds value, use it, if not, ignore.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **Phase-1: VCDX-DCV**
 

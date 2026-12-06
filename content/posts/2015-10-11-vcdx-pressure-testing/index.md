@@ -17,7 +17,7 @@ showComments: false
 
 As part of my VCDX mentoring process, I like to conduct “Pressure Testing” sessions to see how the VCDX Candidate reacts to rapid-fire questions, measuring how quickly they can access information and respond intelligently.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 People who are not used to operating under pressure can react strangely – for example, blathering, long periods of silence, speak in mono-syllables, walk out of the room, etc.  As a **VCDX Candidate**, you need to make sure you can operate normally under pressure.  There is only one way to get used to it and that is to practice, practice, practice.  This is where **Study Group** and **T-Skilling** is invaluable.
 

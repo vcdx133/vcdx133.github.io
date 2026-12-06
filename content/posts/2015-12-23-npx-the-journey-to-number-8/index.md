@@ -18,7 +18,7 @@ showComments: true
 
 At VMworld US 2014, **[I first heard rumblings that Nutanix was planning an elite certification](https://vcdx133.com/2014/10/03/the-next-elite-architecture-certification/)** for HCI under the mentorship of [Mark Brunstad](http://twitter.com/markbrunstad).  **My opinion is that HCI is the future of data center infrastructure** and **legacy, three tier infrastructure will eventually die out**, just like Token-Ring and Novell Netware (what is that?).  Right there, I made the promise to myself that I would be one of the first to attempt (and hopefully pass) NPX once it became publicly available.  And who better to align my efforts with than the inventor and leader of the HCI space?
 
-[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
 [When NPX was announced in March 2015,](https://vcdx133.com/2015/03/17/nutanix-platform-expert-vcdx-squared/) I was able to disect the NPX Blueprint and [start to plan my journey to NPX](https://vcdx133.com/2015/03/31/npx-preparation-plan/).  At the time, I had no idea if it would be 2015 or 2016 that I would defend, but I planned the [skills, steps and objectives I would need to complete](https://vcdx133.com/2015/04/20/npx-skills-matrix/) to get there.
 

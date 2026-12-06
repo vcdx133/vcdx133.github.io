@@ -20,7 +20,7 @@ showComments: true
 
 The Panelists are trained to ask questions without giving the answer away.  When you first hear the question, they will appear “vague” and “soft”.  So you need to train yourself to look beyond the generic question and extrapolate the answer from the possibilities contained within.  This includes clarifying the question with the Panel and demonstrating your knowledge.  Always be mindful of point scoring opportunities.  If you do not know the answer, try working through the question out loud and arrive at your answer dynamically.  This proves that you can think on your feet.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 For example: *Panelist asks, “How did FC Switching impact your Storage design?”  You think for a moment and respond with, “Are you referring to the redundant switch fabrics or the single-initiator-multi-target zoning?” The Panelist says, “Yes, I am interested in zoning.” Then you respond, “Because this design is for a Cloud Provider, we could not implement single-initiator-single-target due to the administrative overhead of so many permutations and combinations, therefore I was forced to select Single-Multi.  Single-Multi increases the audience of RSCN broadcasts but it does reduce the operational risk of zoning mistakes.  That is the trade-off.”*
 

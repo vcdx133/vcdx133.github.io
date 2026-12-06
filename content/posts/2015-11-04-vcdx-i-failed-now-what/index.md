@@ -19,7 +19,7 @@ You have recently defended and received the message: **“I regret to inform you
 
 It all depends upon your personal circumstances and what you are trying to achieve.  **What is motivating you?**  Maybe you have moved into R&D or Senior Management and this skill-set is no longer applicable to your career path, ie. **the “juice is not worth the squeeze.”**
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **If your intention is to re-defend then you should consider the following:**
 

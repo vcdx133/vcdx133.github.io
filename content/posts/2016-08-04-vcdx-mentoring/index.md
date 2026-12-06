@@ -16,7 +16,7 @@ showComments: false
 
 I get a lot of requests to mentor VCDX candidates and I am happy to assist, if you demonstrate a genuine drive and enthusiasm to learn and do the work.  I have streamlined my mentoring process to allow the maximum number of VCDX candidates for each defence cycle.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Please make sure you have met the following prerequisites before contacting me, this will save us from wasting our time:
 

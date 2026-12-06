@@ -23,7 +23,7 @@ Consider an artist creating a painting, the artist does not churn out a perfect 
 
 The same process applies here.  Get the “bare bones” on paper and then start fleshing it out.  If the big picture does not make sense, fix it before you move on, otherwise it will mean more work to correct later on.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 [When you rank your Conceptual Model, Logical Design and Physical Design components together](https://vcdx133.com/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/), it should look like a pyramid.
 

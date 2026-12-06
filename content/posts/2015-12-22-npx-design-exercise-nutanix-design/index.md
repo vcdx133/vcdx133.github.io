@@ -25,7 +25,7 @@ The NDR Examiners are playing the role of a “customer”, with minimal trainin
 
 This post is written with an ESXi and AHV focus ([clearly understand what AHV is capable of](https://vcdx133.com/2015/12/16/npx-vsphere-versus-ahv/)), Hyper-V is not covered at all.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
 Some initial pointers:
 

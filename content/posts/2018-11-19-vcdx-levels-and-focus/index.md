@@ -16,7 +16,7 @@ showComments: false
 
 There are levels to this game. There is a significant amount of effort that goes into achieving your first VCDX, but I would argue that the level of effort and skill required for multi-VCDX is significantly more than the first. In addition, the amount of time for multi-VCDX is approximately 9-12 months of effort per track and it takes a laser focus to concentrate on the task at hand and ignore the “noise” around you.
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Let me explain. Take the beginning of my VCDX journey for example, my core skills were server virtualization and physical networking: [VCDX – My Journey](https://vcdx133.com/2015/03/11/vcdx-my-journey/). So it comes as no surprise that I completed VCDX-DCV (2014) and VCDX-NV (2015) in fairly quick succession. [I was already very OCD with my VCDX documentation](https://vcdx133.com/2015/10/14/vcdx-submission-breakdown/), so I was very confident when I submitted for VCDX-NV, I would pass (this was before the 60min remote session was introduced in 2016).
 

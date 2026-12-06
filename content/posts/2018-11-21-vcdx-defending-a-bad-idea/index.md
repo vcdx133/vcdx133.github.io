@@ -15,7 +15,7 @@ showComments: false
 
 When defending VCDX is it easy to let your ego take control and force you to defend a bad idea. This post explains how to recognize that and recover from it.
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Indicators that you are defending a bad idea:
 

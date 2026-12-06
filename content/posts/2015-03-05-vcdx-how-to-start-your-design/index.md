@@ -16,7 +16,7 @@ showComments: false
 
 When you start your first architecture design project, it will likely be **very organic and unstructured** and will **focus on physical technology**, where you will **“add tech, for the sake of coolness”**.  In the back of your mind, **you will have some requirements**, but you will not use them to **measure success** (ie. *were my business requirements met and is my design the simplest it can be?*).  Your **supporting documentation will probably be non-existent** and you will be **lucky to have an implementation plan**.  This certainly was true for me when I began my VCDX journey.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 So how do you make the **leap to “VCDX-level” Architecture Design?**  ***Through hard work and a lot of pain and suffering!*** However, there are some things you can do to make the transformation easier:
 

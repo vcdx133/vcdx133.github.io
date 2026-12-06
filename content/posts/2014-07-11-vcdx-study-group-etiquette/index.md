@@ -19,7 +19,7 @@ It is commonly known that the best way to increase your chances of achieving the
 
 With that being said, the Study Group is a symbiotic relationship where each participant is expected to contribute to the group and give as much as he or she receives.  There are no free rides.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Here is a list of common courtesies when participating in a Study Group that will ensure all attendees gain from the experience:
 
