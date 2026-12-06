@@ -76,7 +76,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [vCAC 6: Limitations on concurrent VM provisioning activities](https://www.viktorious.nl/2014/12/16/vcac-6-limitations-concurrent-vm-provisioning-activities/)
 - [Heads up! vCAC critical remote privilege escalation vulnerability](https://www.viktorious.nl/2014/12/09/heads-vcac-critical-remote-privilege-escalation-vulnerability/)
 - [Exploring the SRM vCO plugin and why you need it for vCAC DR](https://www.viktorious.nl/2014/11/04/exploring-srm-vco-plugin-need-vcac-dr/)
-- [vCAC 6.1 gotcha: IaaS installation fails with password &gt;8 characters](https://www.viktorious.nl/2014/09/30/maximum-9-characters-administratorvsphere-local/)
+- [vCAC 6.1 gotcha: IaaS installation fails with password >8 characters](https://www.viktorious.nl/2014/09/30/maximum-9-characters-administratorvsphere-local/)
 - [vCAC: The importance of vCO error handling in vCAC workflow stubs](https://www.viktorious.nl/2014/07/09/importance-vco-error-handling-vcac-machinedisposing-stub/)
 - [vCAC: Prevent tenants to become inaccessible due to expiring SSO internal password](https://www.viktorious.nl/2014/06/10/vcac-prevent-tenants-become-inaccessible-due-expiring-sso-internal-password/)
 - [How to edit the vCAC 6 appliance database](https://www.viktorious.nl/2014/02/19/how-edit-vcac-6-appliance-database/)

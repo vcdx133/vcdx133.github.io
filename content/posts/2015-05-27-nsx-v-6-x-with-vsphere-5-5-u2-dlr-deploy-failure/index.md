@@ -24,7 +24,7 @@ This post is applicable to those building a simplified, version specific VCIX-NV
 2. NSX Manager installed and integrated with vCenter Server, IP Pool configured, one NSX Controller installed, Host prepared, Logical Network prepared, Logical Switches configured.
 3. Complete the DLR deploy process.
 4. DLR Control VM is deployed and powered on.
-5. NSX Edge Install status is ***“Waiting for vShield Edge Virtual Machine &lt;DLR name&gt; initialization”.***
+5. NSX Edge Install status is ***“Waiting for vShield Edge Virtual Machine &lt;DLR name> initialization”.***
 6. From the DLR Control VM console, the ***“show configuration”*** command displays a **null** configuration.
 7. After 10 minutes the DLR Control VM is deleted and the NSX-v DLR object is removed from inventory.
 8. NSX Manager log shows the message **“Timeout while waiting for Edge initialization.  It may happen if edge vm failed to boot because of resource constraint or failed to communicate with edge vm.  Please refer to log for details”**.
@@ -36,7 +36,7 @@ This post is applicable to those building a simplified, version specific VCIX-NV
 1. Download the latest ESXi patches manually or via VUM.
 2. Power off the NSX Manager and NSX Controller VMs.
 3. Place the ESXi Host in maintenance mode.
-4. Upgrade the ESXi 5.5 U2 host from Build **2403361** to **2638301** using VUM or the command **“esxcli software vib install -d “&lt;path&gt;”**.
+4. Upgrade the ESXi 5.5 U2 host from Build **2403361** to **2638301** using VUM or the command **“esxcli software vib install -d “&lt;path>”**.
 5. Reboot ESXi.
 6. Exit maintenance mode on the ESXi host.
 7. Power on the NSX Manager and NSX Controller VMs.

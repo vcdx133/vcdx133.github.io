@@ -19,7 +19,7 @@ When defending VCDX is it easy to let your ego take control and force you to def
 
 Indicators that you are defending a bad idea:
 
-- The VCDX panel will ask questions like, “Are you sure about that?”, “Could you please explain the risks around that design decision?” and “Are you telling me that &lt;insert bad idea&gt; would work?”
+- The VCDX panel will ask questions like, “Are you sure about that?”, “Could you please explain the risks around that design decision?” and “Are you telling me that &lt;insert bad idea> would work?”
 - You will have that sinking feeling in your stomach that you have made a big mistake, but you are stubborn and have to try and convince the panel that it was the correct path to follow.
 - You can see that the panel remains unconvinced by your arguments.
 - You feel like you have gone down a rabbit hole and have been talking for way too long.

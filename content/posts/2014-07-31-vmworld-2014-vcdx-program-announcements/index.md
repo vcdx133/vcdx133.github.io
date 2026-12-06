@@ -21,7 +21,7 @@ showComments: false
 With [John Arrasjid’s](http://twitter.com/vcdx001) permission, I talked about this during the [“VCDX Prep” vBrownbag EMEA Podcast](http://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/) in May 2014.  Following on from that podcast, be expecting more information on the following during VMworld 2014:
 
 1. **VCAP/VCDX Boot Camps** – 8 hours, will include *NV track* *(NSX), launch by* *VMworld* *2014* (Free)
-2. **New book -&gt; “Art** **of Infrastructure Design, A Practical Guide for IT** **Architects”** – Q4 2014 (By John Arrasjid & co.)
+2. **New book -> “Art** **of Infrastructure Design, A Practical Guide for IT** **Architects”** – Q4 2014 (By John Arrasjid & co.)
 3. **VCDX Mentor** **Program** – 3 month program, 4 hours per month (Free – 32 VCDX Volunteers)
 4. **Update to Design Workshops** – 3-4 Hours, now using VCDX design methodology (Conferences & Events – Cloud, vSphere, SRM etc.)
 5. **Infrastructure** **Design** **Workshop** – 1-2 Days, offered at VMworld 2014 (Fee based) – Professional Level Class

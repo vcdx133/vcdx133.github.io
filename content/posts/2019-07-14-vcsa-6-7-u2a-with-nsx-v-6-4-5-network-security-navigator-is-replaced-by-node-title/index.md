@@ -21,7 +21,7 @@ This post is applicable to customers using VMware vCenter Server Appliance (vCSA
 **Problem:**
 
 1. vCenter Server Appliance 6.7 Update 2a deployed and in use with NSX-v 6.4.5.
-2. Login to vSphere Client: **https:// &lt;IP Address or hostname of vCenter Server&gt;**
+2. Login to vSphere Client: **https:// &lt;IP Address or hostname of vCenter Server>**
 3. In the vSphere Client UI, the Network & Security Navigator is replaced by {{node.title}}. Access this page from the Network & Security object.
 4. Login to the vSphere Web Client and verify the Network & Security Navigator functions correctly.
 

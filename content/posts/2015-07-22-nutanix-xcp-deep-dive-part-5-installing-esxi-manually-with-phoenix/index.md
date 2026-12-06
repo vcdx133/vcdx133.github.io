@@ -82,7 +82,7 @@ BIOS Screenshots:
 
 **Connecting to IPMI**
 
-1. From your Laptop open a Web browser and access the IPMI address of Node A (http:// &lt;IPMI IP address&gt;/).
+1. From your Laptop open a Web browser and access the IPMI address of Node A (http:// &lt;IPMI IP address>/).
 2. At the Nutanix IPMI login screen, use the credentials **“ADMIN/ADMIN”** and press **“Login”**.
 3. Select the **“Remote Control”** icon on the toolbar, press the **“Console Redirection”** object and then press the **“Launch Console”** button.
 4. Accept the Java security warnings and wait for the Console window to open.  You may have to try different browsers and Java versions to get this working – it can be painful.
@@ -151,7 +151,7 @@ During this manual install process, everything is configured with DHCP.  Even i
 5. Edit the file: **“/etc/sysconfig/network-scripts/netconf/ifcfg-eth0”** and modify/add “**BOOTPROTO=”none”**“, “**NETMASK=”N.N.N.N”**“, “**IPADDR=”N.N.N.N”**“, “**GATEWAY=”N.N.N.N”**” to the correct IP Address settings of the CVM.
 6. You now have an unconfigured Nutanix node with static IP addresses that is ready to be joined to a Nutanix cluster.
 7. Repeat steps 2 to 6 for Nodes B and C.
-8. Note: within a functioning cluster you can make these changes by using the **URL http:// &lt;IPv6 LinkLocal&gt;:2100/cluster\_init.html** from **your Web browser.**
+8. Note: within a functioning cluster you can make these changes by using the **URL http:// &lt;IPv6 LinkLocal>:2100/cluster\_init.html** from **your Web browser.**
 
 Nutanix CVM Screenshots:
 
@@ -161,10 +161,10 @@ Nutanix CVM Screenshots:
 
 1. From the vSphere Client, open the console to the CVM and login with the credentials “nutanix/nutanix/4u”.
 2. Run the command **“cluster status”** and verify that the cluster is unconfigured.
-3. Run the command **“cluster -s &lt;Node\_A\_CVM\_eth0\_IP&gt;,&lt;Node\_B\_CVM\_eth0\_IP&gt;,&lt;Node\_C\_CVM\_eth0\_IP&gt; create”** to create the cluster
-4. Run the command **“ncli cluster add-to-name-servers servers=&lt;DNS\_IP&gt;”** to configure DNS.
-5. Run the command **“ncli cluster add-to-ntp-servers servers=&lt;NTP\_IP&gt;”** to configure NTP.
-6. Run the command **“ncli cluster set-external-ip-address external-ip-address=&lt;CLUSTER\_IP&gt;”** to configure the Cluster IP address.
+3. Run the command **“cluster -s &lt;Node\_A\_CVM\_eth0\_IP>,&lt;Node\_B\_CVM\_eth0\_IP>,&lt;Node\_C\_CVM\_eth0\_IP> create”** to create the cluster
+4. Run the command **“ncli cluster add-to-name-servers servers=&lt;DNS\_IP>”** to configure DNS.
+5. Run the command **“ncli cluster add-to-ntp-servers servers=&lt;NTP\_IP>”** to configure NTP.
+6. Run the command **“ncli cluster set-external-ip-address external-ip-address=&lt;CLUSTER\_IP>”** to configure the Cluster IP address.
 7. Run the command **“cluster status”** and verify that the cluster has been created.
 8. You now can access the Prism UI and continue configuring the Storage Pool and Container(s) for the cluster.
 

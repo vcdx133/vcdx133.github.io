@@ -46,7 +46,7 @@ This post covers how to provision a LUN (less than 239GB) for vSphere on an EMC 
 
 **Create the “LUN” – TDEV (Thin Device)**
 
-1. Open a Web Browser and connect to the Unisphere for VMAX GUI: http://&lt;IP Address&gt;:8443/univmax/
+1. Open a Web Browser and connect to the Unisphere for VMAX GUI: http://&lt;IP Address>:8443/univmax/
 2. Login as administrator (default login “smc”).
 3. Select the Symmetrix VMAX to be configured.
 4. Press the “Storage” icon and then the “Volumes” object.

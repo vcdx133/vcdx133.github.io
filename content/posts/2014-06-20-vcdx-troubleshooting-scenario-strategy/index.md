@@ -57,28 +57,28 @@ It is also worth being able to describe the vSphere stack as described in this [
 **Compute & Availability (5min)**
 
 - Extract the Compute & Availability Blueprint from the Panelists (basic block diagram – similar to the [Design scenario examples](/2014/06/16/vcdx-design-scenario-strategy/)).
-- Investigate: VM -&gt; Scheduler/Malloc, vSphere HA, vSphere DRS/DPM, Resource Pools, Reservations, Limits.
+- Investigate: VM -> Scheduler/Malloc, vSphere HA, vSphere DRS/DPM, Resource Pools, Reservations, Limits.
 - Resolve: If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Compute & Availability stack analysis, select the next silo and move on.
 
 **Storage (5min)**
 
 - Extract the Storage Blueprint from the Panelists (basic block diagram – similar to the [Design scenario examples](/2014/06/16/vcdx-design-scenario-strategy/)).
-- Investigate: VM -&gt; VMM -&gt; NMP (FC/FCoE/iSCSI) -&gt; SIOC (iSCSI/NFS) -&gt; SDRS -&gt; Datastore -&gt; HBA (FC/FCoE) -&gt; SAN SW -&gt; Storage Array -&gt; Spindles.
+- Investigate: VM -> VMM -> NMP (FC/FCoE/iSCSI) -> SIOC (iSCSI/NFS) -> SDRS -> Datastore -> HBA (FC/FCoE) -> SAN SW -> Storage Array -> Spindles.
 - Resolve: If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Storage stack analysis, select the next silo and move on.
 
 **Network (5min)**
 
 - Extract the Network Blueprint from the Panelists (basic block diagram – similar to the [Design scenario examples](/2014/06/16/vcdx-design-scenario-strategy/)).
-- Investigate: VM -&gt; VMM -&gt; vSwitch -&gt; NIOC -&gt; vmnic -&gt; Access SW -&gt; Core SW -&gt; Router/Firewall.
+- Investigate: VM -> VMM -> vSwitch -> NIOC -> vmnic -> Access SW -> Core SW -> Router/Firewall.
 - Resolve: If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Network stack analysis, select the next silo and move on.
 
 **Virtual Infrastructure Management (Datacenter) (5min)**
 
 - Extract the vCenter Blueprint from the Panelists (basic block diagram – similar to the [Design scenario examples](/2014/06/16/vcdx-design-scenario-strategy/)).
-- Investigate (Datacenter): vSphere Client/Browser -&gt; Web Client/vCenter -&gt; Inventory Service -&gt; SSO Service -&gt; Database.
+- Investigate (Datacenter): vSphere Client/Browser -> Web Client/vCenter -> Inventory Service -> SSO Service -> Database.
 - Resolve: If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Virtual Infrastructure Management (Data Center) stack analysis, select the next silo and move on.
 

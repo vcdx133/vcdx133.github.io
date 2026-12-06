@@ -20,7 +20,7 @@ VMware Virtual SAN version 6.1 has been announced.  This is the third evolution
 **In a nutshell (more detail below):**
 
 - **2-node Cluster Size supported** (perfect for ROBO, Labs)
-- **Stretched Cluster supported** (Synchronous Metro Cluster &lt;5ms RTT over &gt;10Gb/s with a Witness Appliance, continue to use vSphere Replication for Asynchronous)
+- **Stretched Cluster supported** (Synchronous Metro Cluster <5ms RTT over >10Gb/s with a Witness Appliance, continue to use vSphere Replication for Asynchronous)
 - **Enhanced Replication:** 5 min RPO with vSphere Replication (VSAN 6.x only)
 - **New SSD Hardware options:** Intel NVMe & Diablo Ultra DIMM
 - **Support for SMP-FT:** RPO/RTO=0 (with separate fault domains for further protection, but not stretched)

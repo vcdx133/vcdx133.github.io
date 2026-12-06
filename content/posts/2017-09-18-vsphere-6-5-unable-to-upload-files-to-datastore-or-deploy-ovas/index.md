@@ -27,7 +27,7 @@ This post is applicable to customers using VMware vCenter Server 6.5.
 
 **Solution:**
 
-1. Open the URL of the vCenter Server: **https://&lt;IP Address or hostname of vCenter Server&gt;**
+1. Open the URL of the vCenter Server: **https://&lt;IP Address or hostname of vCenter Server>**
 2. Note that the browser marks the SSL URL as **“Not Secure”**.
 3. On the **“Getting Started”** page, select the “**Download trusted root CA certificates”** from the bottom right hand corner of the page.
 4. Decompress the downloaded ZIP file and browse to the OS folder applicable to your desktop. In this example it is Windows.

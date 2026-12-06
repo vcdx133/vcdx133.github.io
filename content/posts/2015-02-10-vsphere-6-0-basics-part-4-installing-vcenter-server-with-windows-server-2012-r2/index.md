@@ -38,7 +38,7 @@ This post has been constructed using the vSphere 6.0 Release Candidate (RC – B
 **Prerequisites**
 
 - [Customised Windows Server 2012 R2 server Operating System (for vSphere 5.5, but applicable to vSphere 6.0 also)](https://vcdx133.com/2014/07/26/vcenter-5-5-upgrade-with-windows-server-2012-r2-part-2-os-build/)
-- Install this patch: [support.microsoft.com/kb/2897602](http://support.microsoft.com/kb/2897602) (otherwise the installation will fail with the message **“Error in appending hostname/ip &lt;name&gt; to Cert.”**)
+- Install this patch: [support.microsoft.com/kb/2897602](http://support.microsoft.com/kb/2897602) (otherwise the installation will fail with the message **“Error in appending hostname/ip &lt;name> to Cert.”**)
 - Ensure that the Windows Server VM has 8GB of RAM allocated.
 - Ensure that the Windows Server C Drive has 17GB of space free (the common application data directory requires 11GB if you are installing to a separate application drive).
 - Ensure that the System Name is a FQDN and that the Server IP Address is static (if you use DHCP, make sure the IP Address is reserved).

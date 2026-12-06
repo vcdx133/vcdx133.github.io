@@ -51,9 +51,9 @@ PowerCLI is an interface from VMware that integrates vCenter with Windows PowerS
 
 Open the PowerCLI icon (Run as Administrator) and you can execute commands manually, run scripts manually or automate your scripts with Task Scheduler (see below).  For example:
 
-1. Type **“Connect-VI &lt;vCenter IP&gt;”**, and you will connect to your vCenter server.
+1. Type **“Connect-VI &lt;vCenter IP>”**, and you will connect to your vCenter server.
 2. Type “**Get-VM”** and every VM in the vCenter Inventory is listed.
-3. If you have a script, go to the script location and execute it by typing **“.\&lt;scriptname&gt;.PS1”**.
+3. If you have a script, go to the script location and execute it by typing **“.\&lt;scriptname>.PS1”**.
 
 [![PowerShell](/wp-content/uploads/2014/07/powershell.jpg)](/wp-content/uploads/2014/07/powershell.jpg)
 

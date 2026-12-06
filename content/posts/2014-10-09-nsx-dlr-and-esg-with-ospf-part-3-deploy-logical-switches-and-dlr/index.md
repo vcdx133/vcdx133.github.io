@@ -77,7 +77,7 @@ Note: some of the configuration information in these screenshots does not match 
 19. In the “6 Ready to complete” screen, press the “Finish” button.
 20. In the “NSX Edges” window, wait for the “Logical Router” “Status” to change from “Busy” to “Deployed”.
 21. To view the progress of the “Logical Router” deployment, select the “Task Console” object from the “Home” location.
-22. To view the “Logical Router” virtual appliance within vCenter, select the “VMs and Templates” tab and locate the “&lt;LDR-Name&gt;-0” virtual appliance.  You can open the console to login as “admin” once the deployment process has finished.
+22. To view the “Logical Router” virtual appliance within vCenter, select the “VMs and Templates” tab and locate the “&lt;LDR-Name>-0” virtual appliance.  You can open the console to login as “admin” once the deployment process has finished.
 23. From the VM Summary tab, you can see that the LDR is deployed with the default VM Hardware resources of 1 vCPU, 512MB RAM and 500MB Hard Disk.  Also note that only a single Console session can exist concurrently and vSphere Infrastructure Navigator has no visibility of the LDR.
 24. You have completed the “Logical Router” deployment process.
 25. You are now ready to begin the ESG deployment in [Part 4](https://vcdx133.com/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/).

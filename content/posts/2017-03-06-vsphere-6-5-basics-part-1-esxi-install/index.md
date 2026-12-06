@@ -69,7 +69,7 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 
 **Connect to the ESXi 6.5 Embedded Host Client**
 
-1. Open a browser and enter the URL of the ESXi host (https://&lt;IP Address&gt;/).
+1. Open a browser and enter the URL of the ESXi host (https://&lt;IP Address>/).
 2. Accept any SSL Certificate exceptions.
 3. Enter the credentials (username “root” and the password configured during the installation process).
 4. The Navigator screen should be presented with the Host, Manage and Monitor options.

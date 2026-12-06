@@ -31,11 +31,11 @@ Check out other blog sites to get an idea of the appearance you want your blog s
 
 You will have to modify all of these settings to achieve your Blog site design:
 
-1. Dashboard – Administrator control panel. Access it from ***https\://blogname.wordpress.com/wp-admin/***.
+1. Dashboard – Administrator control panel. Access it from `https://blogname.wordpress.com/wp-admin/`.
 
 [![WordPress_Dashboard](/wp-content/uploads/2014/07/wordpress_dashboard.jpg)](/wp-content/uploads/2014/07/wordpress_dashboard.jpg)
 
-2. Domain name – you can stick with the free ***blogname.wordpress.com*** URL or register your own domain name through WordPress (approximately US$25/year).
+2. Domain name – you can stick with the free `blogname.wordpress.com` URL or register your own domain name through WordPress (approximately US$25/year).
 
 3. Theme – this is the equivalent of a Microsoft Word template, it defines the appearance of your blog (font, colours, layout).  You have to select a free (limited options) or paid (fully customisable) Theme.  Configure it from: **Dashboard, Appearance, Themes**.
 
@@ -64,13 +64,13 @@ You will have to modify all of these settings to achieve your Blog site design:
 15. Widgets – Allows you to display custom information to one side of your home-page (eg. Blog Roll, Recent Posts, Most Popular Articles, etc.).  Configure it from: **Dashboard, Appearance, Widgets**.  Most common Widgets:
 
 - “Search” Widget
-- “About” Widget – “Text” Widget that is customised with an image (uploaded media) and a reference eg. “***&lt;a target=”\_blank” href=”mailto:me@here.com”&gt;&lt;IMG src=”https://blogname.files.wordpress.com/2014/06/image.jpg”&gt;&lt;/a&gt;  &lt;a target=”\_blank” href=”http://www.linkedin.com/pub/profile”&gt;&lt;IMG src=”https://blogname.files.wordpress.com/2014/06/image.jpg”&gt;&lt;/a&gt;&#8221;***
+- “About” Widget – “Text” Widget that is customised with an image (uploaded media) and a reference eg. “`<a target=”_blank” href=”mailto:me@here.com”><IMG src=”https://blogname.files.wordpress.com/2014/06/image.jpg”></a>  <a target=”_blank” href=”http://www.linkedin.com/pub/profile”><IMG src=”https://blogname.files.wordpress.com/2014/06/image.jpg”></a>`”
 - “Recent” Posts Widget
 - “Blog-Roll” Widget – “Links” Widget that is customised by “Link Category”.
 - “Most Popular Posts” Widget
 - “Archives” Widget
 - “Follow Blog” Widget
-- “Visitor Count” Widget – “Text” Widget that is customised with a html reference from a 3rd party analytics site eg. Clustrmaps.com “**&lt;a href=”http://www2.clustrmaps.com/user/&lt;CODE&gt;”&gt;&lt;img src=”<http://www2.clustrmaps.com/stats/maps-no_clusters/blogname.com-thumb.jpg&#8221>; alt=”Locations of visitors to this page” /&gt;** **&lt;/a&gt;**“
+- “Visitor Count” Widget – “Text” Widget that is customised with a html reference from a 3rd party analytics site eg. Clustrmaps.com “`<a href=”http://www2.clustrmaps.com/user/<CODE>”><img src=”http://www2.clustrmaps.com/stats/maps-no_clusters/blogname.com-thumb.jpg” alt=”Locations of visitors to this page” /> </a>`“
 - “Twitter” Widget – Customised with a “Widget ID” that you setup on your Twitter account (via Twitter, Settings, Widget).
 - “Tag Cloud” Widget – – Most common tags increase in font size, allowing the reader to see what you most commonly blog about.
 

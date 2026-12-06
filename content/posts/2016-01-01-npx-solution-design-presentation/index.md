@@ -33,7 +33,7 @@ On the eve of my NPX defence, I spent 5 hours reorganising my presentation to se
 - Slide 2 – Project Overview – Who the customer is and a 15 second solution overview
 - Slide 3 – Design process you followed
 - Slide 4 – Project Implementation process you followed
-- Slides 5 to 7 – Conceptual Model –&gt; Requirements/Constraints/Assumptions/Risks (only the most important/unique that shaped your design)
+- Slides 5 to 7 – Conceptual Model –> Requirements/Constraints/Assumptions/Risks (only the most important/unique that shaped your design)
 
 **B. Conceptual/Logical Design Elements**
 

@@ -45,7 +45,7 @@ You will no longer need the separate VUM servers, this functionality is built in
 - You have an Ephemeral Portgroup (with vDS – vSS does not support this) configured on the destination ESXi host for the vCenter Server Appliance to connect to.
 - Functioning NTP and DNS servers with existing populated FQDN for the source vCSA.
 - Temporary IP Address for the target vCSA instance to use during the migration.
-- If the same vCenter Server or ESXi host is to be used, a new VM name to use (eg. If you are using vc.&lt;domain&gt; then consider using vc65.&lt;domain&gt;). This can be reclaimed during the cleanup process.
+- If the same vCenter Server or ESXi host is to be used, a new VM name to use (eg. If you are using vc.&lt;domain> then consider using vc65.&lt;domain>). This can be reclaimed during the cleanup process.
 - You have temporary access to an account that has the ability to add machines to AD.
 
 **Install the vCenter Server Migration Assistant**
@@ -84,7 +84,7 @@ You will no longer need the separate VUM servers, this functionality is built in
 
 **Migrate to vCSA 6.5 (Stage 2)**
 
-1. Open a browser that can connect to the vCSA instance and enter the vCSA URL (https://&lt;Temp IP Address&gt;:5480/) recorded in Stage 1. If you clicked “Continue” at the end of Stage 1, the installer will connect automatically and jump to step 5.
+1. Open a browser that can connect to the vCSA instance and enter the vCSA URL (https://&lt;Temp IP Address>:5480/) recorded in Stage 1. If you clicked “Continue” at the end of Stage 1, the installer will connect automatically and jump to step 5.
 2. Accept any SSL Certificate exceptions.
 3. On the **Getting Started** page, press the “Set up vCenter Server Appliance” icon.
 4. Enter the root password configured during the installation process.
@@ -97,7 +97,7 @@ You will no longer need the separate VUM servers, this functionality is built in
 11. Press **“OK”** to the source vCenter Server Shutdown Warning.
 12. The three stage process of upgrading/migrating to the vCenter Server Appliance 6.5 will begin.  Be patient, this takes 45 minutes or more.
 13. When the message **“Complete”** appears with the three green ticks for each stage, record the **vSphere Web Client** and **Appliance Getting Started Page** hyperlinks and then press “Close”.
-14. Open another tab of the browser and enter the URL of the vSphere Web Client (https://&lt;IP Address&gt;:443/vsphere-client/).
+14. Open another tab of the browser and enter the URL of the vSphere Web Client (https://&lt;IP Address>:443/vsphere-client/).
 15. Enter the original SSO Administrator credentials and press “Login”.
 16. The vSphere Web Client will open to the **“Home”** screen.
 17. Verify that all of the services that depend upon vCenter Server are functioning correctly. If all is well, execute the Cleanup process tasks below, otherwise consider the Rollback process below.
@@ -118,6 +118,6 @@ You will no longer need the separate VUM servers, this functionality is built in
 1. Verify the upgrade was completely successful and all services that rely on vCSA 6.5 are correctly functioning.
 2. Delete the vCenter Server 6.0 on Windows VM.
 3. If applicable, delete the VUM server VM(s).
-4. Change the name of the vCSA 6.5 instance to match the system hostname (eg. from vc65.&lt;domain&gt; to vc.&lt;domain&gt;).
+4. Change the name of the vCSA 6.5 instance to match the system hostname (eg. from vc65.&lt;domain> to vc.&lt;domain>).
 5. Perform a storage vMotion to another Datastore. This will change the name of the VM Folder and VM files back to the system name. If you want to use the original Datastore, storage vMotion the vCSA appliance back to the original Datastore.
 6. If you do not have a second Datastore, you can power off the vCSA instance and rename the Folder and VM files manually, but you will also have to edit the VMX file accordingly (advanced task).

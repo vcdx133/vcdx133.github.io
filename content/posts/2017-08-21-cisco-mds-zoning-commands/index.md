@@ -23,7 +23,7 @@ I normally prepare the command set using a text editor and QA the configuration 
 - SSH into the MDS A as “admin”
 - Type **“Configure Terminal”**
 - Type **“device-alias database”**
-- Type **“device-alias name &lt;device name&gt; pwwn &lt;wwn&gt;”**
+- Type **“device-alias name &lt;device name> pwwn &lt;wwn>”**
 - Repeat for each new device you want to zone.
 - Type **“exit”**
 - Type **“device-alias commit”**
@@ -31,19 +31,19 @@ I normally prepare the command set using a text editor and QA the configuration 
 
 **Step-2 – Define Zone Names**
 
-- Type **“zone name &lt;HOSTNAME-HBA#\_ARRAYNAME-SP#-PORT#&gt; vsan &lt;VSAN#&gt;”**
-- Type **“member device-alias &lt;device name HOSTNAME-HBA#&gt;”**
-- Type **“member device-alias &lt;device name ARRAYNAME-SP#-PORT#&gt;”**
+- Type **“zone name &lt;HOSTNAME-HBA#\_ARRAYNAME-SP#-PORT#> vsan &lt;VSAN#>”**
+- Type **“member device-alias &lt;device name HOSTNAME-HBA#>”**
+- Type **“member device-alias &lt;device name ARRAYNAME-SP#-PORT#>”**
 - Repeat for each new Initiator and Target pair you want to zone.
 - Remember to do the same on MDS B.
 
 **Step-3 – Add Zone Names to the Zone Set**
 
-- Type **“zoneset name &lt;FABRIC NAME&gt; vsan &lt;VSAN#&gt;”**
-- Type **“member &lt;HOSTNAME-HBA#\_ARRAYNAME-SP#-PORT#&gt;”**
+- Type **“zoneset name &lt;FABRIC NAME> vsan &lt;VSAN#>”**
+- Type **“member &lt;HOSTNAME-HBA#\_ARRAYNAME-SP#-PORT#>”**
 - Repeat for each new zone defined in Step 2.
 - Type **“exit”**
-- Type **“zoneset activate name &lt;FABRIC NAME&gt; vsan &lt;VSAN#&gt;”**
+- Type **“zoneset activate name &lt;FABRIC NAME> vsan &lt;VSAN#>”**
 - Type **“Control-Z”** to exit configuration mode.
 - Type **“copy running-config startup-config”** to save the configuration.
 - Remember to do the same on MDS B.

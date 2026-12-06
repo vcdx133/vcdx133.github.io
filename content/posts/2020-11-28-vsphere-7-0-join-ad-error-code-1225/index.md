@@ -18,7 +18,7 @@ This post is applicable to customers using VMware vSphere 7.0 trying to join AD 
 
 **Problem:**
 
-1. When trying to join AD from vCenter Server 7.0 via the vSphere Client, the error message “lcm client exception: Error trying to join AD, error code [1225], user [xyz], domain [xyz], orgUnit [xyz]” is reported. When using the “/opt/likewise/bin/domainjoin-cli join &lt;domain&gt; &lt;user&gt;” command, the error message “ERROR\_CONNECTION\_REFUSED code 0x4c9” is reported. The same domainjoin-cli message is also reported by ESXi. Note that 1225 is 0x4c9 in hexadecimal.
+1. When trying to join AD from vCenter Server 7.0 via the vSphere Client, the error message “lcm client exception: Error trying to join AD, error code [1225], user [xyz], domain [xyz], orgUnit [xyz]” is reported. When using the “/opt/likewise/bin/domainjoin-cli join &lt;domain> &lt;user>” command, the error message “ERROR\_CONNECTION\_REFUSED code 0x4c9” is reported. The same domainjoin-cli message is also reported by ESXi. Note that 1225 is 0x4c9 in hexadecimal.
 
 **Solution:**
 

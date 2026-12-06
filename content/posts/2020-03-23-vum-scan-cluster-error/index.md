@@ -18,7 +18,7 @@ This post is applicable to customers using VMware vCenter Server Appliance (vCSA
 
 1. vCenter Server Appliance 6.7 Update 3d with vSphere Update Manager configured to scan a cluster of ESXi hosts. DNS is fully configured and functioning correctly for ESXi and vCSA.
 2. The Check Compliance action from the vSphere Client returns the error message: **“There are errors during the scan operation. Check the events and log files for details.”**
-3. In the **/var/log/vmware/vmware-updatemgr/vum-server/vmware-vum-server-log4cpp.log** file of the vCSA instance, there are **“HostUpdateDepotManager”** ERROR messages with **“http://&lt;vcsa url&gt;:9048/vum/repository/hostupdate/vmw/vmw-ESXi-6.7.0-metadata.zip – Name or service not known”** listed.
+3. In the **/var/log/vmware/vmware-updatemgr/vum-server/vmware-vum-server-log4cpp.log** file of the vCSA instance, there are **“HostUpdateDepotManager”** ERROR messages with **“http://&lt;vcsa url>:9048/vum/repository/hostupdate/vmw/vmw-ESXi-6.7.0-metadata.zip – Name or service not known”** listed.
 
 **Solution:**
 

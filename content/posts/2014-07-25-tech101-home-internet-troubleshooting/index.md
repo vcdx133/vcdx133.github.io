@@ -94,7 +94,7 @@ If DHCP is not configured/enabled, then Manual IP addressing may be configured, 
 
 [![ISP_TS_7](/wp-content/uploads/2014/07/isp_ts_7.jpg)](/wp-content/uploads/2014/07/isp_ts_7.jpg)
 
-**B.** In the Terminal window type *“ping &lt;Default Gateway or Router IP Address&gt;”*.  For example, *“ping 192.168.2.1”* or *“ping 10.211.55.1”* (from screenshots above).
+**B.** In the Terminal window type *“ping &lt;Default Gateway or Router IP Address>”*.  For example, *“ping 192.168.2.1”* or *“ping 10.211.55.1”* (from screenshots above).
 
 **PASS:** Reply responses are received from your Modem.  ***ACTION: Proceed to Step 4.***
 
@@ -108,7 +108,7 @@ Google web servers allow ping responses.  Not all web sites allow this.  The G
 
 These IP addresses are current as of September 2013, however they can change.  To find the latest, merely type “nslookup” and then “google.com” and the web servers for Google will be listed.  You need a working Internet connection for this.
 
-**A.** In the Terminal window type *“ping &lt;Google web server IP from the paragraph above&gt;”*.  For example, *“ping 173.194.34.68”*
+**A.** In the Terminal window type *“ping &lt;Google web server IP from the paragraph above>”*.  For example, *“ping 173.194.34.68”*
 
 **PASS:** Reply responses are received from your Google IP.  ***ACTION: Proceed to Step 5***
 
@@ -148,7 +148,7 @@ These IP addresses are current as of September 2013, however they can change.  
 
 **OBJECTIVE:** The most difficult connectivity problems to solve are intermittent issues within your network, the ISP network or the remote site you are trying to access.  The service will “flap”, sometimes working, sometimes not, without any apparent rhyme or reason.  Reliability testing isolates this type of behavior.
 
-**A.** In your Terminal window type *“ping –t &lt;Name of site you are having trouble with&gt;”* for Windows 7, *“ping &lt;Name of site you are having trouble with&gt;”* for OS X.
+**A.** In your Terminal window type *“ping –t &lt;Name of site you are having trouble with>”* for Windows 7, *“ping &lt;Name of site you are having trouble with>”* for OS X.
 
 **B.** Let this run for hours or days until the problem is fixed.  When you are not able to access the resource, check this ping response time to see if it is reachable or not.
 

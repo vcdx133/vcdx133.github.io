@@ -58,7 +58,7 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 
 **Reintegrate vCenter 5.5 with CBM Version 2.5.1.0**
 
-1. Launch the vCenter Chargeback Manager homepage and login as “admin”: http://&lt;CBM IP Address&gt;:8080/cbmui.
+1. Launch the vCenter Chargeback Manager homepage and login as “admin”: http://&lt;CBM IP Address>:8080/cbmui.
 2. Select the “Settings” tab and then press the “vCenter Servers” button.
 3. Select the vCenter 5.1 server that has been upgraded to 5.5 and press the “Edit” button.
 4. Update the “Database URL” and click “Save”.

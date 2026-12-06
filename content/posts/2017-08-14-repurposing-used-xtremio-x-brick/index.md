@@ -104,18 +104,18 @@ The IP Schema of the X-Brick solution is not very well documented. The closest I
 
 **Step 3 – Login to the XMS management interface and discover the X-Brick cluster**
 
-- Once the XMS software install process has completed, you can access the XMS UI by opening a browser and entering https://&lt;XMS IP address&gt; from your JumpBox/Laptop. Download the Java applet and launch it. Accept any Java warnings and login as “admin” (get default password from [Dell-EMC support](https://support.emc.com)). This is an unconfigured XMS instance, there are no clusters added to it yet.
+- Once the XMS software install process has completed, you can access the XMS UI by opening a browser and entering https://&lt;XMS IP address> from your JumpBox/Laptop. Download the Java applet and launch it. Accept any Java warnings and login as “admin” (get default password from [Dell-EMC support](https://support.emc.com)). This is an unconfigured XMS instance, there are no clusters added to it yet.
 - Open Putty and SSH to the XMS IP address and login with “xmsadmin” and then with username “tech” (get default password from [Dell-EMC support](https://support.emc.com)).
-- Use the command **“add-cluster sc-mgr-host=”&lt;either SC IP Address&gt;” force”** and your X-Brick cluster will be discovered and added to the XMS Management UI.
+- Use the command **“add-cluster sc-mgr-host=”&lt;either SC IP Address>” force”** and your X-Brick cluster will be discovered and added to the XMS Management UI.
 - Another option is to use the “11. Recover XMS” option from the previous section.
-- Access the XMS Management UI (Java) and verify the cluster is available and alarm free. You may have to start the cluster by executing the command **“start-cluster cluster-id=&lt;cluster-name&gt; force”**.
+- Access the XMS Management UI (Java) and verify the cluster is available and alarm free. You may have to start the cluster by executing the command **“start-cluster cluster-id=&lt;cluster-name> force”**.
 
 [![](/wp-content/uploads/2017/08/xms-2.jpeg)](/wp-content/uploads/2017/08/xms-2.jpeg)[![](/wp-content/uploads/2017/08/xms-3.jpeg)](/wp-content/uploads/2017/08/xms-3.jpeg)[![](/wp-content/uploads/2017/08/xms-4.jpeg)](/wp-content/uploads/2017/08/xms-4.jpeg)[![](/wp-content/uploads/2017/08/xms-5.jpeg)](/wp-content/uploads/2017/08/xms-5.jpeg)
 
 **Step 4 – Use the XMS management interface to reconfigure the X-Brick to match your environment**
 
 - Open Putty and SSH to the XMS IP address and login with “xmsadmin” and then with username “tech” (get default password from [Dell-EMC support](https://support.emc.com)).
-- Use the command **“modify-ip-addresses sc-ip-list=[sc-id=1 sc-ip-sn=”&lt;new SC1 IP/24&gt;”,sc-id=2 sc-ip-sn=”&lt;new SC2 IP/24&gt;”]”** to set the Storage Controller Management interface to the desired schema. For example, you have the XtremIO with the 192.168.0.0/24 schema and now I want to change it to 10.10.1.0/24, which is my production storage management network.
+- Use the command **“modify-ip-addresses sc-ip-list=[sc-id=1 sc-ip-sn=”&lt;new SC1 IP/24>”,sc-id=2 sc-ip-sn=”&lt;new SC2 IP/24>”]”** to set the Storage Controller Management interface to the desired schema. For example, you have the XtremIO with the 192.168.0.0/24 schema and now I want to change it to 10.10.1.0/24, which is my production storage management network.
 - The storage controllers will not be available to the XMS. The next step is to modify the IP address of the XMS to match.
 - I had problems with using the same command (with **xms-ip-sn**) to change the XMS ip address. So I had to use the console menu from step 3.
 - Open the console of the XMS Virtual Appliance and login as “xinstall” (get default password from [Dell-EMC support](https://support.emc.com)).

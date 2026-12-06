@@ -61,7 +61,7 @@ A diagram to clarify things:
 18. In the “7 Ready to complete” screen, press the “Finish” button.
 19. In the “NSX Edges” window, wait for the “NSX Edge” “Status” to change from “Busy” to “Deployed”.
 20. To view the progress of the “NSX Edge” deployment, select the “Task Console” object from the “Home” location.
-21. To view the “NSX Edge” virtual appliance within vCenter, select the “VMs and Templates” tab and locate the “&lt;Edge-Name&gt;-0” virtual appliance.  You can open the console to login as “admin” once the deployment process has finished.
+21. To view the “NSX Edge” virtual appliance within vCenter, select the “VMs and Templates” tab and locate the “&lt;Edge-Name>-0” virtual appliance.  You can open the console to login as “admin” once the deployment process has finished.
 22. From the VM Summary tab, you can see that the ESG is deployed with the default VM Hardware resources of 1 vCPU, 512MB RAM and 500MB Hard Disk.  Also note that only a single Console session can exist concurrently and vSphere Infrastructure Navigator has no visibility of the ESG.
 23. You have completed the “NSX Edge” deployment process.
 24. You are now ready to begin the OSPF Configuration in [Part 5](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/).

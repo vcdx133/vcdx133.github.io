@@ -56,8 +56,8 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 4. In the VMware vSphere 5.5 vCenter Installer window, select “vCenter Single Sign-On” from the “Custom Install” and press “Install”.
 5. Select “Next”.
 6. Accept the licence agreement and select “Next”.
-7. Make sure the “Host name” is displayed, “FQDN” is displayed, “IP Address” is displayed, “Machine is joined to &lt;domain&gt;” has a green tick and “DNS resolution is successful” has a green tick.
-8. Make sure “Add &lt;domain&gt; as a native Active Directory identity source” is ticked and then press “Next”.
+7. Make sure the “Host name” is displayed, “FQDN” is displayed, “IP Address” is displayed, “Machine is joined to &lt;domain>” has a green tick and “DNS resolution is successful” has a green tick.
+8. Make sure “Add &lt;domain> as a native Active Directory identity source” is ticked and then press “Next”.
 9. Select “vCenter Single Sign-On for your first vCenter Server” is selected and press “Next”.
 10. Create the password for “administrator@vsphere.local”.  It should be complex, with upper case, lower case, numerals and one special character (recommend “!”, this is because in SSO 5.1 other special characters caused the SSO scripts to fail – not sure if this is true for 5.5).  **WARNING: record this password in a safe place, it is the master key to your entire vCenter infrastructure.**
 11. Enter the “Site name” and press “Next”.

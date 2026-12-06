@@ -128,7 +128,7 @@ Assuming you have the Cisco SG200/300 series as your LAN switch, here are some s
 
 *Login*
 
-1. URL: http: //&lt;Management IP of SG200/300 – default 192.168.1.254&gt; – Login: “cisco”/”cisco”
+1. URL: http: //&lt;Management IP of SG200/300 – default 192.168.1.254> – Login: “cisco”/”cisco”
 
 [![cisco_sg200_login](/wp-content/uploads/2015/06/cisco_sg200_login.jpg)](/wp-content/uploads/2015/06/cisco_sg200_login.jpg)
 

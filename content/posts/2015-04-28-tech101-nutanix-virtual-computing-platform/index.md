@@ -63,7 +63,7 @@ It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the
 - One-Click Upgrades of NOS and Hypervisor (rolling upgrade)
 - Data Protection Cloud Connect (to AWS)
 - Data At Rest Encryption
-- Metro Availability (&lt;5ms RTT)
+- Metro Availability (<5ms RTT)
 - Deduplication
 - Compression
 - Data Tiering

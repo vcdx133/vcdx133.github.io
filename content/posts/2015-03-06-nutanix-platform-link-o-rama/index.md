@@ -101,7 +101,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [VMware Host Isolation Response in a Nutanix Environment #NoSAN by Josh Odgers](http://www.joshodgers.com/2013/08/07/vmware-host-isolation-response-in-a-nutanix-environment-nosan/)
 - [Storage DRS and Nutanix – To use, or not to use, that is the question? by Josh Odgers](http://www.joshodgers.com/2013/07/02/storage-drs-and-nutanix-to-use-or-not-to-use-that-is-the-question/)
 - [Fight the FUD: vCenter on VDS on Nutanix NFS Datastore – Not a problem! by Josh Odgers](http://www.joshodgers.com/2014/11/26/fight-the-fud-vcenter-on-vds-on-nutanix-nfs-datastore-not-a-problem/)
-- [How to Architect a VSA , Nutanix or VSAN solution for &gt;=N+1 availability by Josh Odgers](http://www.joshodgers.com/2014/10/21/how-to-architect-a-vsa-nutanix-or-vsan-solution-for-n1-availability/)
+- [How to Architect a VSA , Nutanix or VSAN solution for >=N+1 availability by Josh Odgers](http://www.joshodgers.com/2014/10/21/how-to-architect-a-vsa-nutanix-or-vsan-solution-for-n1-availability/)
 - [Rule of Thumb: Sizing for Storage Performance in the new world by Josh Odgers](http://www.joshodgers.com/2014/09/25/rule-of-thumb-sizing-for-storage-performance-in-the-new-world/)
 - [Microsoft Exchange on Nutanix Best Practice Guide by Josh Odgers](http://www.joshodgers.com/2014/09/28/microsoft-exchange-on-nutanix-best-practice-guide/)
 - [Can I use my existing SAN/NAS storage with Nutanix? by Josh Odgers](http://www.joshodgers.com/2014/09/22/can-i-use-my-existing-sannas-storage-with-nutanix/)

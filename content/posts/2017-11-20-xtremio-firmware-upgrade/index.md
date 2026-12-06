@@ -46,9 +46,9 @@ Recently I upgraded the XtremIO X-Brick in the RoundTower DemoLab to a later ver
 - Use the command **“show-clusters”** to get the current status of the clusters. They should be connected.
 - Use the command **“show-storage-controllers”** to get the current status of the storage controllers. They should be healthy and connected.
 - Use the command **“show-storage-controllers-info”** to get the detailed status of the storage controllers.
-- Use the command ‘**run-script script=”&lt;script name&gt;”‘** to execute the XtremIO System Health Check script. All tests should pass.
-- Use the command ‘**upgrade-xms package=”&lt;package name&gt;”‘** to upgrade the XMS (approximately 20min).
-- Use the command ‘**upgrade-cluster cluster-id=&lt;id&gt; package=”&lt;package name&gt;”‘** to upgrade the X-Brick (approximately 40min per X-Brick).
+- Use the command ‘**run-script script=”&lt;script name>”‘** to execute the XtremIO System Health Check script. All tests should pass.
+- Use the command ‘**upgrade-xms package=”&lt;package name>”‘** to upgrade the XMS (approximately 20min).
+- Use the command ‘**upgrade-cluster cluster-id=&lt;id> package=”&lt;package name>”‘** to upgrade the X-Brick (approximately 40min per X-Brick).
 - Execute the previous show commands again and verify the upgrade was successful and all components are healthy and connected.
 - The upgrade has completed.
 

@@ -41,7 +41,7 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 
 I tried to reregister the original vIN instance with no success, I am sure there is some procedure for this, but I could not find it.  So redeploy was the only option left.
 
-1. Open a Web browser and connect to the vCenter extension manager: **“https://&lt;vCenter IP Address&gt;/mob”**
+1. Open a Web browser and connect to the vCenter extension manager: **“https://&lt;vCenter IP Address>/mob”**
 2. Login as an administrator and select “UnregisterExtension”.
 3. Enter “com.vmware.vadm.ngc51” and press “Unregister”.
 4. Then enter “com.vmware.vadm” and press “Unregister”.

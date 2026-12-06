@@ -29,7 +29,7 @@ The slide deck should be something like:
 - Slide 1 – Title Slide – Who you are – What you are doing here
 - Slide 2 – Project Overview – Who the customer is
 - Slide 3 – Design Process you followed
-- Slides 4 and 5 – Conceptual Model –&gt; Requirements/Constraints/Assumptions/Risks (only the most important/unique that shaped your design)
+- Slides 4 and 5 – Conceptual Model –> Requirements/Constraints/Assumptions/Risks (only the most important/unique that shaped your design)
 - Slides 6 to 20 – Highlight slides that map from Slides 4 and 5 to the Logical/Physical Design
 - Slide 21 – Deep Dive Title Slide
 - Slides 22 to 60 – Deep Dive slides that elaborate on the Highlight slides

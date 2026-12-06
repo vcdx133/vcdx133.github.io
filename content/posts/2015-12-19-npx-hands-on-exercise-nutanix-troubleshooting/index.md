@@ -72,37 +72,37 @@ It is also worth being able to describe the vSphere stack (if applicable, otherw
 
 **Compute, Performance & Availability (5min)**
 
-- **Investigate (ESXi):** VM -&gt; Scheduler/Malloc, vSphere HA, vSphere DRS, Resource Pools, Reservations, Limits.
-- **Investigate (AHV):** VM -&gt; Scheduler/Malloc, VM-HA.
+- **Investigate (ESXi):** VM -> Scheduler/Malloc, vSphere HA, vSphere DRS, Resource Pools, Reservations, Limits.
+- **Investigate (AHV):** VM -> Scheduler/Malloc, VM-HA.
 - **Resolve:** If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Compute, Performance & Availability stack analysis, **select the next silo and move on.**
 
 **Storage (5min)**
 
-- **Investigate (ESXi):** VM -&gt; VMM/Acropolis Vol. API -&gt; NFS/iSCSI -&gt; Datastores -&gt; CVM -&gt; Containers/Volume Groups/vDisks -&gt; SCSI HBA (DAS) -&gt; SSD/HDD, Active Working Set.
-- **Investigate (AHV):** VM -&gt; iSCSI Initiator/Acropolis Vol. API -&gt; AHV iSCSI Redirector -&gt; CVM -&gt; Volume Groups -&gt; vDisks -&gt; SCSI HBA (DAS) -&gt; SSD/HDD, Active Working Set.
+- **Investigate (ESXi):** VM -> VMM/Acropolis Vol. API -> NFS/iSCSI -> Datastores -> CVM -> Containers/Volume Groups/vDisks -> SCSI HBA (DAS) -> SSD/HDD, Active Working Set.
+- **Investigate (AHV):** VM -> iSCSI Initiator/Acropolis Vol. API -> AHV iSCSI Redirector -> CVM -> Volume Groups -> vDisks -> SCSI HBA (DAS) -> SSD/HDD, Active Working Set.
 - **Investigate (CVM):** [Controller VM sizing](/2015/12/18/npx-controller-vm-sizing/).
 - **Resolve:** If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Storage stack analysis, **select the next silo and move on.**
 
 **Network (5min)**
 
-- **Investigate (ESXi):** VM -&gt; VMM -&gt; vSwitch -&gt; NIOC -&gt; vmnic -&gt; Access SW -&gt; Core SW -&gt; Router/Firewall (Legacy Switch Topology).
-- **Investigate (AHV):** VM -&gt; QEMU -&gt; Tap -&gt; Bridge (IPAM/VXLAN/OpenFlow/Acropolis Master) -&gt; Bond -&gt; Uplink -&gt; Leaf SW -&gt; Spine SW -&gt; Border Leaf SW -&gt; Router/Firewall (Leaf/Spine Topology).
+- **Investigate (ESXi):** VM -> VMM -> vSwitch -> NIOC -> vmnic -> Access SW -> Core SW -> Router/Firewall (Legacy Switch Topology).
+- **Investigate (AHV):** VM -> QEMU -> Tap -> Bridge (IPAM/VXLAN/OpenFlow/Acropolis Master) -> Bond -> Uplink -> Leaf SW -> Spine SW -> Border Leaf SW -> Router/Firewall (Leaf/Spine Topology).
 - **Resolve:** If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Network stack analysis, **select the next silo and move on.**
 
 **Virtual Infrastructure Management (5min)**
 
-- **Investigate (ESXi):** vSphere Client/Browser -&gt; Web Client/vCenter -&gt; Inventory Service -&gt; SSO Service -&gt; Database.
+- **Investigate (ESXi):** vSphere Client/Browser -> Web Client/vCenter -> Inventory Service -> SSO Service -> Database.
 - **Investigate (AHV):** Prism Central, Acropolis Master, LDAP Integration.
 - **Resolve:** If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Virtual Infrastructure Management stack analysis, **select the next silo and move on.**
 
 **Data Protection (5min)**
 
-- **Investigate (ESXi):** Async DR/Metro/Cloud Connect -&gt; Protection Domain -&gt; Configuration Group -&gt; Remote Sites -&gt; Inter-Site Connectivity.
-- **Investigate (AHV):** Async DR/Cloud Connect -&gt; Protection Domain -&gt; Configuration Group -&gt; Remote Sites -&gt; Inter-Site Connectivity.
+- **Investigate (ESXi):** Async DR/Metro/Cloud Connect -> Protection Domain -> Configuration Group -> Remote Sites -> Inter-Site Connectivity.
+- **Investigate (AHV):** Async DR/Cloud Connect -> Protection Domain -> Configuration Group -> Remote Sites -> Inter-Site Connectivity.
 - **Resolve:** If you find settings that could be misconfigured, suggest a change, explain why and continue to move through the stack.
 - Once you have finished the Data Protection analysis, **select the next silo and move on.**
 
@@ -124,7 +124,7 @@ If you request information/tests/tool output, make sure you can explain how to a
 - **Nutanix Container Configuration:** Replication Factor, Performance-tier/Capacity-tier Deduplication, Inline/Post Compression, Erasure Coding, Mounted Hosts, Whitelist.
 - **Nutanix Cluster Check:** ncc health\_checks run\_all.
 - **Only execute on a Non-Production Cluster – Nutanix Diagnostics:** diagnostics.py – -display\_latency\_stats – -run\_iperf run.
-- **CVM Detailed UI Interface:** http:// &lt;CVM IP&gt;:&lt;port&gt;, where port = 2009 (Stargate), 2010 (Curator), 2011 (Chronos), 2016 (Pithos), 2020 (Cerebro), 2030 (Acropolis – make sure iptables is modified to allow access from outside network).
+- **CVM Detailed UI Interface:** http:// &lt;CVM IP>:&lt;port>, where port = 2009 (Stargate), 2010 (Curator), 2011 (Chronos), 2016 (Pithos), 2020 (Cerebro), 2030 (Acropolis – make sure iptables is modified to allow access from outside network).
 - **Other interfaces:** PowerShell Commandlets, REST API, nCLI client, IPMI, BIOS, Node Console/KVM.
 
 **Nutanix AHV**
@@ -153,7 +153,7 @@ If you request information/tests/tool output, make sure you can explain how to a
 - **Vpxd.log** – Main vCenter server logs.
 - **Vpxd-profiler.log, profiler.log, scoreboard.log** – Profiled metrics for operations performed in vCenter.
 - **Cim-diag.log, vws.log** – Common Information Model monitoring information.
-- **Drmdump\** – Actions by DRS.
+- **Drmdump** – Actions by DRS.
 
 **esxtop**
 
@@ -167,9 +167,9 @@ If you request information/tests/tool output, make sure you can explain how to a
 - **MEM:SWR/s:1:** Host actively reading from swap.
 - **MEM:SWW/s:1:** Host actively writing to swap.
 - **MEM:CACHEUSD:1:** Host has compressed memory.
-- **MEM:ZIP/S:&gt;0:** Host is actively compressing memory.
-- **MEM:UNZIP/S:&gt;0:** Host is actively accessing compressed memory.
-- **MEM:N%L:&lt;80:** VM experiences poor NUMA locality.
+- **MEM:ZIP/S:>0:** Host is actively compressing memory.
+- **MEM:UNZIP/S:>0:** Host is actively accessing compressed memory.
+- **MEM:N%L:<80:** VM experiences poor NUMA locality.
 - **NETWORK:%DRPTX/RX:1:** Dropped packets received or transmitted, hardware overworked.
 - **DISK:DAVG:25:** Disk latency caused by array.
 - **DISK:KAVG:2:** Disk latency caused by kernel.

@@ -94,7 +94,7 @@ A diagram to clarify things:
 
 The external router or firewall that is terminating the external network requires a “Static” route for the “10.x.x.x/255.0.0.0” networks created within NSX.  This is required for return traffic from the external router/firewall to make its way back into the NSX eco-system.  The instructions below describe adding a static route to the Huawei LTE 4G Router.
 
-1. Login to the Huawei LTE 4G Router management interface with URL: http://&lt;Gateway IP Address&gt; and the default credentials “admin/admin”.
+1. Login to the Huawei LTE 4G Router management interface with URL: http://&lt;Gateway IP Address> and the default credentials “admin/admin”.
 2. Select the “LAN” tab and then the “Static Routing” object.
 3. Then press the “Add” button.
 4. In the “Add Static Route” window, enter the “Destination IP Address” (eg. “10.0.0.0”), the “Subnet Mask” (eg. “255.0.0.0”), the “Router IP Address” (this is the IP Address from the ESG Uplink Interface) and then press the “Submit” button.
@@ -110,8 +110,8 @@ The external router or firewall that is terminating the external network require
 4. Enter the command **“show ip ospf neighbor”** and press “Enter”.  Verify that the “Neighbor” “State” is “Full/BDR”.
 5. Enter the command **“show ip route”** and press “Enter”.  Verify that the default route **“0.0.0.0”** is listed with **“O” (OSPF derived)** and **“E2” (OSPF External Type 2)**.
 6. Before you run the next command, open a Console session via the C# client to the DLR virtual appliance.  [This is because the ping exit **“Control-C”** sequence is not recognised from the Web Client.](https://vcdx133.com/2014/10/07/nsx-console-ping-forever/)
-7. Enter the command **“ping &lt;external network Gateway IP Address&gt;”** and verify that ICMP responses are received.  Press **“Control-C”** to exit ping.
-8. Enter the command **“ping &lt;Google IP Address&gt;”** and verify that ICMP responses are received.  Press **“Control-C”** to exit ping.  You can find the Google IP Address with the command “nslookup google.com” from “Terminal” (OS X) or “CMD”/”PowerShell” (Windows 7).
+7. Enter the command **“ping &lt;external network Gateway IP Address>”** and verify that ICMP responses are received.  Press **“Control-C”** to exit ping.
+8. Enter the command **“ping &lt;Google IP Address>”** and verify that ICMP responses are received.  Press **“Control-C”** to exit ping.  You can find the Google IP Address with the command “nslookup google.com” from “Terminal” (OS X) or “CMD”/”PowerShell” (Windows 7).
 9. If ping responses are not received for this test, then test ping from the External Network Router/Firewall (eg. ping 10.0.0.1 – LDR Internal Interface Gateway IP)
 
 [![dlr_check_ospf_1](/wp-content/uploads/2014/10/dlr_check_ospf_1.jpg)](/wp-content/uploads/2014/10/dlr_check_ospf_1.jpg) [![dlr_check_ospf_2](/wp-content/uploads/2014/10/dlr_check_ospf_2.jpg)](/wp-content/uploads/2014/10/dlr_check_ospf_2.jpg) [![dlr_check_ospf_3](/wp-content/uploads/2014/10/dlr_check_ospf_3.jpg)](/wp-content/uploads/2014/10/dlr_check_ospf_3.jpg) [![dlr_check_ospf_4](/wp-content/uploads/2014/10/dlr_check_ospf_4.jpg)](/wp-content/uploads/2014/10/dlr_check_ospf_4.jpg)[![4G_Router_Ping_Test_1](/wp-content/uploads/2014/10/4g_router_ping_test_1.jpg)](/wp-content/uploads/2014/10/4g_router_ping_test_1.jpg)
