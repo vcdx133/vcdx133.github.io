@@ -19,7 +19,7 @@ This is the **VMware NSX for vSphere Troubleshooting Deep Dive**.  I have aggre
 
 You do not have access to an NSX-v lab environment and you want to practice these commands? Use [HOL-SDC-1425 – VMware NSX Advanced](http://labs.hol.vmware.com/HOL/catalogs/).
 
-This post will be updated with additional information as part of the [NSX Link-O-Rama](http://wp.me/p4znjP-FA).  If you have content to contribute, post a comment below.
+This post will be updated with additional information as part of the [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/).  If you have content to contribute, post a comment below.
 
 **NSX-v Component Overview**
 
@@ -212,7 +212,7 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 
 **Additional Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
 - [VMware Education will be releasing their VMware NSX Troubleshooting and Operations course soon](http://mylearn.vmware.com/mgrreg/courses.cfm?ui=www_edu&a=one&id_subject=61125?src=vmw_so_vex_rvand_772)
 - [NSX vSphere Troubleshooting by Sebastien Braun](http://www.yet.org/2014/09/nsxv-troubleshooting/)
 - [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](http://lostdomain.org/vcix-nv-study-guide/)

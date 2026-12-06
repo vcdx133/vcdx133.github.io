@@ -19,9 +19,9 @@ featureimage: "feature.jpg"
 
 As a VCDX Mentor and NPX Panelist, I review many designs. During a recent review I saw an interesting twist to the design documentation that could be of benefit to all VCDX and NPX candidates.
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 80 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-For each design decision made, the candidate had a “note” at the end of the justification that provided an “alternative” or “Plan B” design decision (including the justification) if the driving requirement or constraint was removed. To those of you that have read my previous [VCDX Deep-Dive blog posts](http://wp.me/p4znjP-SO), this could sound like the “Requirements Conflict” field in a design decision, which is only used when a conflict exists. The “alternative” design decision field would be completed for each and every design decision.
+For each design decision made, the candidate had a “note” at the end of the justification that provided an “alternative” or “Plan B” design decision (including the justification) if the driving requirement or constraint was removed. To those of you that have read my previous [VCDX Deep-Dive blog posts](https://vcdx133.com/2015/01/27/vcdx-series/), this could sound like the “Requirements Conflict” field in a design decision, which is only used when a conflict exists. The “alternative” design decision field would be completed for each and every design decision.
 
 *Why was this helpful to me as a reviewer?* It meant that the candidate was able to demonstrate additional expertise and depth of knowledge through the submission documentation. Which means that the candidate would have additional time during the defence to spend time scoring in other areas of the blueprint.
 

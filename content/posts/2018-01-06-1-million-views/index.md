@@ -19,15 +19,15 @@ I noticed yesterday that I hit one million views at [vcdx133.com](/) after 3 yea
 
 My most popular all time posts are:
 
-1. [vSphere 6.0 Basics – Part 4 – vCenter Server Install with Windows Server 2012 R2](http://wp.me/p4znjP-Eh)
-2. [vSphere 6.0 Basics – Part 3 – vCenter Server Appliance Install](http://wp.me/p4znjP-GA)
-3. [vSphere 6.0 Basics – Part 1 – ESXi Install](http://wp.me/p4znjP-GC)
+1. [vSphere 6.0 Basics – Part 4 – vCenter Server Install with Windows Server 2012 R2](https://vcdx133.com/2015/02/10/vsphere-6-0-basics-part-4-installing-vcenter-server-with-windows-server-2012-r2/)
+2. [vSphere 6.0 Basics – Part 3 – vCenter Server Appliance Install](https://vcdx133.com/2015/02/06/vsphere-6-0-basics-part-3-vcenter-server-appliance-install/)
+3. [vSphere 6.0 Basics – Part 1 – ESXi Install](https://vcdx133.com/2015/02/04/vsphere-6-0-basics-part-1-esxi-install/)
 
 My most popular deep-dive series are:
 
-1. [VCDX Deep-Dive Series](https://wp.me/p4znjP-SO)
-2. [Nutanix XCP Deep-Dive Series](https://wp.me/p4znjP-1fr)
-3. [Cisco UCS Configuration Guide for vSphere](https://wp.me/p4znjP-67)
+1. [VCDX Deep-Dive Series](https://vcdx133.com/2015/01/27/vcdx-series/)
+2. [Nutanix XCP Deep-Dive Series](https://vcdx133.com/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
+3. [Cisco UCS Configuration Guide for vSphere](https://vcdx133.com/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)
 
 Over the past 3 years I have had the honour of being ranked in the [Top vBlog](http://thevpad.com/) hosted by [vSphere-Land.com](http://vsphere-land.com):
 

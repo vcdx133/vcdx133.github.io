@@ -33,5 +33,5 @@ I have spent a lot of time in the past year writing blog posts and developing my
 
 **Additional References**
 
-- [Tech101 – Successful Blogging](http://wp.me/p4znjP-1v)
-- [Tech101 – Ads with Hosted WordPress](http://wp.me/p4znjP-SL)
+- [Tech101 – Successful Blogging](https://vcdx133.com/2014/07/22/tech101-successful-blogging/)
+- [Tech101 – Ads with Hosted WordPress](https://vcdx133.com/2015/01/29/tech101-ads-with-hosted-wordpress/)

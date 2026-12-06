@@ -24,9 +24,9 @@ Once you have submitted your NPX document set, you have 60 days to get ready for
 
 The questions you should be asking yourself are, **“How do I prepare myself for the day of the defence?”** and **“How do I get through this massive amount of material?”**
 
-[The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-The diagram below shows a pyramid, where the apex is the day of the defence (D-Day).  You can see that the first 30 days are critical in completing a significant amount of work in each area to ensure that you peak on day 60 (D-Day).  You should already have an [NPX Skills Matrix](http://wp.me/p4znjP-19g) that you have been using to measure and monitor your progress.
+The diagram below shows a pyramid, where the apex is the day of the defence (D-Day).  You can see that the first 30 days are critical in completing a significant amount of work in each area to ensure that you peak on day 60 (D-Day).  You should already have an [NPX Skills Matrix](https://vcdx133.com/2015/04/20/npx-skills-matrix/) that you have been using to measure and monitor your progress.
 
 Rather than complete each area before moving onto the next, I have found it much more effective to spend 1 or 2 days on each area before rotating to the next.  This keeps things fresh and interesting during the countdown to D-Day and protects you from burning out or losing interest.
 

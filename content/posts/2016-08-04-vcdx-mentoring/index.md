@@ -16,7 +16,7 @@ showComments: false
 
 I get a lot of requests to mentor VCDX candidates and I am happy to assist, if you demonstrate a genuine drive and enthusiasm to learn and do the work.  I have streamlined my mentoring process to allow the maximum number of VCDX candidates for each defence cycle.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Please make sure you have met the following prerequisites before contacting me, this will save us from wasting our time:
 
@@ -26,9 +26,9 @@ Please make sure you have met the following prerequisites before contacting me, 
 - Do you have a suitable project in mind?
 - Are you prepared to create your own content from scratch (avoiding the use of vendor templates)?
 - Have you carved out time in your schedule every day to make this happen within a few months?
-- Have you read my [VCDX Deep-Dive series](http://wp.me/p4znjP-SO) and understand what is required from you to complete this journey (pre and post submission)?
+- Have you read my [VCDX Deep-Dive series](https://vcdx133.com/2015/01/27/vcdx-series/) and understand what is required from you to complete this journey (pre and post submission)?
 
-[This is the scope of our Mentor/Mentee relationship:](http://wp.me/p4znjP-11e)
+[This is the scope of our Mentor/Mentee relationship:](https://vcdx133.com/2015/02/26/so-you-wanna-be-a-fighter/)
 
 - The effort that is expended is completely yours, you will do all of the work.
 - I will make sure you are not heading in the wrong direction.

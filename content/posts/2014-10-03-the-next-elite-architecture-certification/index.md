@@ -45,10 +45,10 @@ The **caveats to my prediction** are:
 
 **Related links:**
 
-- [Rise of the Super Architect](http://wp.me/p4znjP-ew)
-- [VCDX-NV Explained](http://wp.me/p4znjP-ti)
-- [Next track – VCDX-SAA](http://wp.me/p4znjP-p4)
-- [VMworld 2014 – VCDX Program Announcements](http://wp.me/p4znjP-my)
-- [VMworld 2014 – VCDX Academy, Game On!](http://wp.me/p4znjP-nC)
-- [VMware Education – VCDX-NV, but no VCAPs](http://wp.me/p4znjP-2)
-- [20 Part VCDX Preparation series](http://wp.me/p4znjP-dN)
+- [Rise of the Super Architect](https://vcdx133.com/2014/07/15/rise-of-the-super-architect/)
+- [VCDX-NV Explained](https://vcdx133.com/2014/09/02/vcdx-nv-explained/)
+- [Next track – VCDX-SAA](https://vcdx133.com/2014/08/15/next-track-vcdx-saa/)
+- [VMworld 2014 – VCDX Program Announcements](https://vcdx133.com/2014/07/31/vmworld-2014-vcdx-program-announcements/)
+- [VMworld 2014 – VCDX Academy, Game On!](https://vcdx133.com/2014/08/06/vmworld-2014-vcdx-academy-game-on/)
+- [VMware Education – VCDX-NV, but no VCAPs](https://vcdx133.com/2014/08/02/vmware-education-vcdx-nv-but-no-vcaps/)
+- [20 Part VCDX Preparation series](https://vcdx133.com/2014/07/11/vcdx-supporting-documentation/)

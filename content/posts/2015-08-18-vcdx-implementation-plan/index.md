@@ -18,7 +18,7 @@ featureimage: "feature.jpg"
 
 Every VCDX submission requires an Implementation Plan.  This post covers the standard activities that should be included and how to align your Project Schedule with the VCDX programme.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 A standard, **Project Schedule “101”** looks like this:
 

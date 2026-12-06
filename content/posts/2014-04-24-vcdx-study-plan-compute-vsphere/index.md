@@ -20,7 +20,7 @@ showComments: false
 
 I was not going to bother with this final Study Plan post, since all VCDX candidates should know this as their first port of call, however I wanted to provide a complete set of “VCDX Study Plan” posts.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Here is the Compute list (in no particular order, I typed them as they occurred to me):
 

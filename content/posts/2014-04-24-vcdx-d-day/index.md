@@ -18,7 +18,7 @@ showComments: true
 
 Loads of cash, months of effort and planning, hundreds of hours of preparation is now culminating in a two hour session before “THE PANEL.”  This is it, “DO OR DIE.”  It is easy to freak yourself out at this stage.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 If you have prepared properly with your Study Group, Mocks, VCDX Mentoring, immersing yourself in Blogs, Books and Podcasts, then you have nothing to worry about.  Just keep cool and do not let your nerves get the better of you.  Right now, you are your biggest enemy.
 

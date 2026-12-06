@@ -19,8 +19,8 @@ This is part 1 of the vSphere 6.7 Basics, detailing the installation and initial
 
 This is a 4 part series, describing the installation basics of vSphere 6.7:
 
-1. [vSphere 6.7 Basics – Part 1 – ESXi Install](https://wp.me/p4znjP-2cO)
-2. [vSphere 6.7 Basics – Part 2 – vCenter Server Appliance Install](https://wp.me/p4znjP-2gy)
+1. [vSphere 6.7 Basics – Part 1 – ESXi Install](https://vcdx133.com/2019/03/09/vsphere-6-7-basics-part-1-esxi-install/)
+2. [vSphere 6.7 Basics – Part 2 – vCenter Server Appliance Install](https://vcdx133.com/2019/03/17/vsphere-6-7-basics-part-2-vcenter-server-appliance-install/)
 3. vSphere 6.7 Basics – Part 3 – Upgrade vCSA 6.5 to vCSA 6.7
 4. vSphere 6.7 Basics – Part 4 – Build a vCenter HA cluster
 

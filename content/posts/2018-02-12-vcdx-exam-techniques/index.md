@@ -20,7 +20,7 @@ featureimage: "feature.jpg"
 
 Everyone who submits for VCDX must have the associated Professional and Advanced VMware exams for that track completed as part of the prerequisites for each VCDX track. This post covers the mind-set and techniques for taking exams of Associate, Professional and Advanced-level certifications in general.
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 80 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Here are the techniques I use for these type of tests, which work for me:
 

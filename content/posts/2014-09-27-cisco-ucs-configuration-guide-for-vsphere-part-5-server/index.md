@@ -26,14 +26,14 @@ This is part 5 of the Cisco UCS Configuration Guide, covering the creation of Ci
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 
-- [Cisco UCS Configuration Guide – Part 1 – Overview](http://wp.me/p4znjP-67)
-- [Cisco UCS Configuration Guide – Part 2 – Equipment](http://wp.me/p4znjP-aM)
-- [Cisco UCS Configuration Guide – Part 3 – LAN](http://wp.me/p4znjP-aO)
-- [Cisco UCS Configuration Guide – Part 4 – SAN](http://wp.me/p4znjP-aQ)
-- [Cisco UCS Configuration Guide – Part 5 – Server](http://wp.me/p4znjP-aS)
-- [Cisco UCS Configuration Guide – Part 6 – Admin](http://wp.me/p4znjP-b3)
-- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](http://wp.me/p4znjP-9Y)
-- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](http://wp.me/p4znjP-1TB)
+- [Cisco UCS Configuration Guide – Part 1 – Overview](https://vcdx133.com/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)
+- [Cisco UCS Configuration Guide – Part 2 – Equipment](https://vcdx133.com/2014/06/27/cisco-ucs-configuration-guide-for-vsphere-part-2-equipment/)
+- [Cisco UCS Configuration Guide – Part 3 – LAN](https://vcdx133.com/2014/07/18/cisco-ucs-configuration-guide-for-vsphere-part-3-lan/)
+- [Cisco UCS Configuration Guide – Part 4 – SAN](https://vcdx133.com/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/)
+- [Cisco UCS Configuration Guide – Part 5 – Server](https://vcdx133.com/2014/09/27/cisco-ucs-configuration-guide-for-vsphere-part-5-server/)
+- [Cisco UCS Configuration Guide – Part 6 – Admin](https://vcdx133.com/2014/09/29/cisco-ucs-configuration-guide-for-vsphere-part-6-admin/)
+- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](https://vcdx133.com/2014/08/06/cisco-ucs-configuration-guide-for-vsphere-part-7-firmware-upgrade/)
+- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](https://vcdx133.com/2018/01/22/cisco-ucs-configuration-guide-part-8-esxi-driver-upgrade/)
 
 The UCS Manager Server configuration has four areas: Server Profiles, Server Profiles Templates, Policies and Pools.  The diagram below shows the breakdown of those areas.
 
@@ -161,7 +161,7 @@ The previous parts of this configuration guide focused upon equipment, network a
 
 [![Cisco_UCS_Server_Create_SP_KVM_4](/wp-content/uploads/2014/09/cisco_ucs_server_create_sp_kvm_4.jpg)](/wp-content/uploads/2014/09/cisco_ucs_server_create_sp_kvm_4.jpg)
 
-5. [Follow this process to install ESXi on the host (based upon the upgrade process, but very much the same as the install process).](http://wp.me/p4znjP-pd)
+5. [Follow this process to install ESXi on the host (based upon the upgrade process, but very much the same as the install process).](https://vcdx133.com/2014/08/16/vcenter-5-5-upgrade-with-windows-server-2012-r2-part-11-upgrading-esxi/)
 
 6. Once ESXi has been installed and configured, it can be added to vCenter and loaded with Virtual Machines.
 

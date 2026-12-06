@@ -19,11 +19,11 @@ This is part 2 of the vCD Installation guide, describing the installation of the
 
 This is part of a five post series describing the steps to install and configure the various components of **vCloud Director 5.1**:
 
-- [vCD Installation Guide – Part 1 – Preparation](http://wp.me/p4znjP-yP)
-- [vCD Installation Guide – Part 2 – vCNS](http://wp.me/p4znjP-yU)
-- [vCD Installation Guide – Part 3 – SQL Server 2012](http://wp.me/p4znjP-yW)
-- [vCD Installation Guide – Part 4 – RHELS 6.3](http://wp.me/p4znjP-yZ)
-- [vCD Installation Guide – Part 5 – Application](http://wp.me/p4znjP-z1)
+- [vCD Installation Guide – Part 1 – Preparation](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-1-preparation/)
+- [vCD Installation Guide – Part 2 – vCNS](https://vcdx133.com/2014/09/20/vcd-installation-guide-part-2-vcns/)
+- [vCD Installation Guide – Part 3 – SQL Server 2012](https://vcdx133.com/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
+- [vCD Installation Guide – Part 4 – RHELS 6.3](https://vcdx133.com/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
+- [vCD Installation Guide – Part 5 – Application](https://vcdx133.com/2014/10/01/vcd-installation-guide-part-5-application/)
 
 **Prerequisites**
 
@@ -64,7 +64,7 @@ This is part of a five post series describing the steps to install and configure
 
 [![vCNS_Config_1](/wp-content/uploads/2014/09/vcns_config_1.jpg)](/wp-content/uploads/2014/09/vcns_config_1.jpg) [![vCNS_Config_2](/wp-content/uploads/2014/09/vcns_config_2.jpg)](/wp-content/uploads/2014/09/vcns_config_2.jpg) [![vCNS_Config_3](/wp-content/uploads/2014/09/vcns_config_3.jpg)](/wp-content/uploads/2014/09/vcns_config_3.jpg) [![vCNS_Config_4](/wp-content/uploads/2014/09/vcns_config_4.jpg)](/wp-content/uploads/2014/09/vcns_config_4.jpg) [![vCNS_Config_5](/wp-content/uploads/2014/09/vcns_config_5.jpg)](/wp-content/uploads/2014/09/vcns_config_5.jpg) [![vCNS_Config_6](/wp-content/uploads/2014/09/vcns_config_6.jpg)](/wp-content/uploads/2014/09/vcns_config_6.jpg) [![vCNS_Config_7](/wp-content/uploads/2014/09/vcns_config_7.jpg)](/wp-content/uploads/2014/09/vcns_config_7.jpg) [![vCNS_Config_8](/wp-content/uploads/2014/09/vcns_config_8.jpg)](/wp-content/uploads/2014/09/vcns_config_8.jpg) [![vCNS_Config_9](/wp-content/uploads/2014/09/vcns_config_9.jpg)](/wp-content/uploads/2014/09/vcns_config_9.jpg) [![vCNS_Config_10](/wp-content/uploads/2014/09/vcns_config_10.jpg)](/wp-content/uploads/2014/09/vcns_config_10.jpg) [![vCNS_Config_11](/wp-content/uploads/2014/09/vcns_config_11.jpg)](/wp-content/uploads/2014/09/vcns_config_11.jpg) [![vCNS_Config_12](/wp-content/uploads/2014/09/vcns_config_12.jpg)](/wp-content/uploads/2014/09/vcns_config_12.jpg)
 
-You are now ready to being the vCD Database server OS and Database build with [part 3](http://wp.me/p4znjP-yW).
+You are now ready to being the vCD Database server OS and Database build with [part 3](https://vcdx133.com/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/).
 
 **Other Resources**
 

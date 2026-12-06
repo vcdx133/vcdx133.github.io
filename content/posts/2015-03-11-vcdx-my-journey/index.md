@@ -14,7 +14,7 @@ wp_id: 3845
 showComments: false
 ---
 
-I deliberately did not write my **“VCDX journey”** story last year, since there are a plethora of blogs with the same message *(read the blueprint, it is about the journey, everything is under NDA, etc.)*.  Instead I started the [**VCDX Deep-Dive Series to shed an “NDA-compliant” light onto the process**](http://wp.me/p4znjP-SO) and now 12 months later I am posting this **unique spin on my “journeyman” story**.
+I deliberately did not write my **“VCDX journey”** story last year, since there are a plethora of blogs with the same message *(read the blueprint, it is about the journey, everything is under NDA, etc.)*.  Instead I started the [**VCDX Deep-Dive Series to shed an “NDA-compliant” light onto the process**](https://vcdx133.com/2015/01/27/vcdx-series/) and now 12 months later I am posting this **unique spin on my “journeyman” story**.
 
 **VCDX Candidate – First Attempt**
 
@@ -43,7 +43,7 @@ What made a big difference this time was:
 - Joined a VCDX Study Group with [Gregg Robertson](http://twitter.com/greggrobertson5) and [Bobby Stampfle](http://twitter.com/bobbyfantast1c), who also defended in Frimley.
 - As soon as I submitted my design, I did not stop and continued preparing.
 
-On a side note, I firmly believe that mentoring has value, it is very important that the vCommunity provide guidance to individuals that have the energy and drive to become Enterprise Architects.  [It is about **training hard and smart**, the responsibility of a mentor is **not to “gift” knowledge for free**, but to make sure that the mentee is **heading in the right direction and not in circles**.](http://wp.me/p4znjP-11e)
+On a side note, I firmly believe that mentoring has value, it is very important that the vCommunity provide guidance to individuals that have the energy and drive to become Enterprise Architects.  [It is about **training hard and smart**, the responsibility of a mentor is **not to “gift” knowledge for free**, but to make sure that the mentee is **heading in the right direction and not in circles**.](https://vcdx133.com/2015/02/26/so-you-wanna-be-a-fighter/)
 
 [Matt](http://twitter.com/vcloudmatt) was a great help in reviewing my design, he provided a list of comments that forced me to validate the inconsistencies before I submitted.
 
@@ -55,15 +55,15 @@ On the 7th of April I defended in Frimley and walked out of the building knowing
 
 **VCDX-133 – 1 year later**
 
-Similar to a “single style” black-belt in MMA, achieving your VCDX is **merely the beginning, not the end**.  [This really opened doors for me and has also given me the **rocket-fuel** to push the envelope and follow my dreams.](http://wp.me/p4znjP-Qk)
+Similar to a “single style” black-belt in MMA, achieving your VCDX is **merely the beginning, not the end**.  [This really opened doors for me and has also given me the **rocket-fuel** to push the envelope and follow my dreams.](https://vcdx133.com/2014/12/31/2014-what-a-year/)
 
 I think that the Infrastructure Architecture Design world is about to open up and become quasi-mainstream.  This will be great for the industry, since there is definitely a shortage of skills for Enterprise Architecture and Strategy.  With the SDDC, the physical world has simplified, but the software systems that comprise the modern data center are very complicated.  You really have to know what you are doing, and recognise that the design, implementation and test phases are the most critical, because if you have an unvalidated, bad design, it will haunt you for years.
 
 Here are some of the indicators of Infrastructure Architecture Design maturity:
 
-- [Nutanix are working on their expert design track which will take infrastructure design to the next level.](http://wp.me/p4znjP-DK)
+- [Nutanix are working on their expert design track which will take infrastructure design to the next level.](https://vcdx133.com/2014/10/03/the-next-elite-architecture-certification/)
 - VMware have four VCDX tracks and [Cisco have the CCDE and CCAr programs](http://www.cisco.com/web/learning/certifications/index.html).
-- [John Arrasjid and co. are writing the first book in their “Art of Infrastructure Design” series.](http://wp.me/p4znjP-13h)
+- [John Arrasjid and co. are writing the first book in their “Art of Infrastructure Design” series.](https://vcdx133.com/2015/03/04/vbrownbag-vcdx-series-art-of-infrastructure-design/)
 - [Russ White and co. wrote the book “The Art of Network Architecture”.](http://www.amazon.com/Art-Network-Architecture-Business-Driven-Networking/dp/1587143755/ref=la_B001IYVAHY_1_1?s=books&ie=UTF8&qid=1425991078&sr=1-1)
 - [Zachman Framework](http://zachman.com) and [TOGAF standard](http://opengroup.org/)
 - Some colleges and universities are offering coursework, eg. [Tufts University](http://www.cs.tufts.edu/~couch/)

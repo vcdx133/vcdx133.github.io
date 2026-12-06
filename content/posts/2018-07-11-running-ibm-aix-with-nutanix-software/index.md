@@ -16,7 +16,7 @@ wp_id: 8542
 showComments: false
 ---
 
-[![](/wp-content/uploads/2018/07/aix.jpg)](/wp-content/uploads/2018/07/aix.jpg)[![](/wp-content/uploads/2017/05/untitled.jpg)](/wp-content/uploads/2017/05/untitled.jpg) Earlier this year IBM announced that AIX is supported on the Nutanix platform. [This is in addition to the 2017 announcement of PowerLinux being initially supported.](https://wp.me/p4znjP-1PA)
+[![](/wp-content/uploads/2018/07/aix.jpg)](/wp-content/uploads/2018/07/aix.jpg)[![](/wp-content/uploads/2017/05/untitled.jpg)](/wp-content/uploads/2017/05/untitled.jpg) Earlier this year IBM announced that AIX is supported on the Nutanix platform. [This is in addition to the 2017 announcement of PowerLinux being initially supported.](https://vcdx133.com/2017/05/16/nutanix-partners-with-ibm-for-non-x86-hci/)
 
 What does this mean if you are a customer, particularly in finance? You finally have a web-scale platform that you can use to consolidate all of your legacy and cloud-native applications onto. Those vertically-scaled mission critical applications running on AIX and PowerLinux finally have a modern platform that aligns with your x86 workloads. Strategically, this makes the Nutanix platform a great choice if you need a stepping stone for non-x86 to x86 application refactoring (assuming your applications fit on the scale-out POWER8 CS hardware and do not require the POWER8 E8XX big iron).
 

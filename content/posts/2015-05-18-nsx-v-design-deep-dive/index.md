@@ -18,7 +18,7 @@ showComments: true
 
 This is the **VMware NSX for vSphere Design Deep Dive**.  I have aggregated all of the design considerations I could find that need to be assessed in a VMware NSX-v architecture design.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the **Additional Resources section** at the end.
 
-This post will be updated with additional information as part of the [NSX Link-O-Rama](http://wp.me/p4znjP-FA).  If you have content to contribute, post a comment below.
+This post will be updated with additional information as part of the [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/).  If you have content to contribute, post a comment below.
 
 I have separated the design decisions into the areas specified by the VCDX-NV blueprint.
 
@@ -120,7 +120,7 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 
 **Additional Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
 - [VMware Education will be releasing their **VMware NSX Design and Deploy** course soon](http://mylearn.vmware.com/mgrreg/courses.cfm?ui=www_edu&a=one&id_subject=61127?src=vmw_so_vex_rvand_772)
 - [VMware NSX for vSphere (NSX-V) Network Virtualization Design Guide Version 2.1](https://communities.vmware.com/servlet/JiveServlet/previewBody/27683-102-3-37383/NSXvSphereDesignGuidev2.1.pdf?src=vmw_so_vex_rvand_772)
 - [Pluralsight course “NSX configuration and administration” & “Network Services” by Jason Nash](http://www.pluralsight.com/author/jason-nash)

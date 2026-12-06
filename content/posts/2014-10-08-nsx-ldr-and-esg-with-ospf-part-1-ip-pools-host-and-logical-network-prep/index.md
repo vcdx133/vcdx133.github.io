@@ -32,11 +32,11 @@ This is a series of posts describing the setup of VMware NSX with the Distribute
 
 This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](http://wp.me/p4znjP-H2)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](http://wp.me/p4znjP-Ht)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](http://wp.me/p4znjP-Ie)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](http://wp.me/p4znjP-Jf)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](http://wp.me/p4znjP-JP)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](https://vcdx133.com/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](https://vcdx133.com/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **Overview**
 
@@ -53,7 +53,7 @@ This configuration uses the following NSX features:
 - DLR DHCP Relay for VMs to an external DHCP server
 - Edge Services Gateway to connect the LDR to the outside world
 
-NSX features **not used** (will be explored in later posts – otherwise visit the [NSX Link-O-Rama](http://wp.me/p4znjP-FA) for content from other sources):
+NSX features **not used** (will be explored in later posts – otherwise visit the [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/) for content from other sources):
 
 - ESG DHCP Services
 - Micro-Segmentation
@@ -63,12 +63,12 @@ NSX features **not used** (will be explored in later posts – otherwise visit t
 - Edge Services Gateway features (LB, NAT, Firewall, IPSec, SSL VPN)
 - Distributed Firewall, Spoof Guard, Service Definitions, Service Composer, Data Security, Flow Monitoring
 
-[The physical lab I am running on is described here.](http://wp.me/p4znjP-75)
+[The physical lab I am running on is described here.](https://vcdx133.com/2014/05/23/baby-dragon-triplets-vsan-home-lab/)
 
 **Prerequisites**
 
 1. You know what you are doing and have the ability to make changes to vCenter, Active Directory, DNS, etc. (directly or indirectly).
-2. You have a fully functioning vSphere environment with NSX Manager (as per the [NSX Manager – 3 Part series](http://wp.me/p4znjP-Eq)).
+2. You have a fully functioning vSphere environment with NSX Manager (as per the [NSX Manager – 3 Part series](https://vcdx133.com/2014/10/05/nsx-manager-part-1-deploy-ova/)).
 3. You are building this configuration for a lab environment and are content to use the “minimum” configuration methodology described here.
 4. Have an External DHCP server that can be use to test DLR DHCP Relay.
 
@@ -109,10 +109,10 @@ IP Pools are required to build the NSX Controller and VXLAN Networking (part of 
 8. Select “Transport Zones” and press the green “+” sign.
 9. In the “New Transport Zone” window, enter the “Name”, “Description”, “Replication Mode” as “Unicast”, select the “Cluster” and then press “OK”.
 10. In the “Transport Zones” window, the “Transport Zone” should be listed.
-11. You are now ready to begin the NSX Controller deployment in [Part 2](http://wp.me/p4znjP-Ht).
+11. You are now ready to begin the NSX Controller deployment in [Part 2](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/).
 
 [![nsx_logical_network_prep_1](/wp-content/uploads/2014/10/nsx_logical_network_prep_1.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_1.jpg) [![nsx_logical_network_prep_2](/wp-content/uploads/2014/10/nsx_logical_network_prep_2.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_2.jpg) [![nsx_logical_network_prep_3](/wp-content/uploads/2014/10/nsx_logical_network_prep_3.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_3.jpg) [![nsx_logical_network_prep_4](/wp-content/uploads/2014/10/nsx_logical_network_prep_4.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_4.jpg) [![nsx_logical_network_prep_5](/wp-content/uploads/2014/10/nsx_logical_network_prep_5.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_5.jpg) [![nsx_logical_network_prep_6](/wp-content/uploads/2014/10/nsx_logical_network_prep_6.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_6.jpg) [![nsx_logical_network_prep_7](/wp-content/uploads/2014/10/nsx_logical_network_prep_7.jpg)](/wp-content/uploads/2014/10/nsx_logical_network_prep_7.jpg)
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)

@@ -19,13 +19,13 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-The NPX Design Review (NDR) has a 30 minute “Hands-on Exercise” where the NDR Examiners present an issue with a live system that you need to resolve.  This post is an enhancement of the [troubleshooting strategy I developed for VCDX](http://wp.me/p4znjP-9s) and tailored for NPX and Nutanix XCP troubleshooting.
+The NPX Design Review (NDR) has a 30 minute “Hands-on Exercise” where the NDR Examiners present an issue with a live system that you need to resolve.  This post is an enhancement of the [troubleshooting strategy I developed for VCDX](https://vcdx133.com/2014/06/20/vcdx-troubleshooting-scenario-strategy/) and tailored for NPX and Nutanix XCP troubleshooting.
 
 The NDR Examiners are the only ones with access to the live environment, so you need to talk them through what interfaces and screens to access.  They are playing the role of a “customer”, with minimal training and knowledge of the platform, and the NPX candidate is the “expert” driving the resolution.
 
 This post is written with an ESXi and AHV focus, Hyper-V is not covered at all.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
+[The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Some initial pointers:
 
@@ -40,7 +40,7 @@ Some initial pointers:
 - **R****eact to their answers if something does not make sense.**
 - Each scenario has **additional hidden bonus points**; the Examiners are following a script where you need to ferret out the information by asking the correct questions.
 - **Reason out loud**, you cannot be graded on your thought process if you are silent.
-- Be **mindful of the 30 minute timer**, **stick to your strategy** and **be wary of the “Rabbit Hole”** – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.  Practice standing whilst presenting with the [NPX timer](http://wp.me/p4znjP-1tC) running on a tablet.
+- Be **mindful of the 30 minute timer**, **stick to your strategy** and **be wary of the “Rabbit Hole”** – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.  Practice standing whilst presenting with the [NPX timer](https://vcdx133.com/2015/12/13/npx-mock-timer/) running on a tablet.
 
 [![NPX_Hands_on_Exercise](/wp-content/uploads/2015/12/npx_hands_on_exercise3.jpg)](/wp-content/uploads/2015/12/npx_hands_on_exercise3.jpg)
 
@@ -180,7 +180,7 @@ If you request information/tests/tool output, make sure you can explain how to a
 
 **Additional Resources:**
 
-- [VCDX – Troubleshooting Scenario Strategy](http://wp.me/p4znjP-9s)
+- [VCDX – Troubleshooting Scenario Strategy](https://vcdx133.com/2014/06/20/vcdx-troubleshooting-scenario-strategy/)
 - [Josh Odgers](http://www.joshodgers.com/2014/03/10/vcdx-defence-essentials-part-3-preparing-for-the-troubleshooting-scenario/) VCDX Defence Essentials – Part 3- Preparing for the Troubleshooting Scenario
 - [Wahl Network](https://web.archive.org/web/20151223094216/http://wahlnetwork.com/2014/06/16/using-sphere-elimination-troubleshooting/) – Using Sphere Elimination for Troubleshooting
 - [Kepner-Tregoe Method of Root Cause Analysis](http://www.kepner-tregoe.com/training-workshops/our-workshops/root-cause-analysis/)

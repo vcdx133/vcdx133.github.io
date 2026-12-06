@@ -22,12 +22,12 @@ This is part 4 of the Information Technology Transformation series, defining **t
 
 This is a six part series describing **Information Technology Transformation** within a struggling company:
 
-- [IT Transformation – Part 1 – The 90-Day Plan](http://wp.me/p4znjP-Lp)
-- [IT Transformation – Part 2 – The “A-Team”](http://wp.me/p4znjP-Lq)
-- [IT Transformation – Part 3 – The Baseline](http://wp.me/p4znjP-Lt)
-- [IT Transformation – Part 4 – The Target Architecture](http://wp.me/p4znjP-Nu)
-- [IT Transformation – Part 5 – The Five Year Strategy](http://wp.me/p4znjP-Lx)
-- [IT Transformation – Part 6 – Communication](http://wp.me/p4znjP-Lz)
+- [IT Transformation – Part 1 – The 90-Day Plan](https://vcdx133.com/2014/10/24/it-transformation-part-1-the-90-day-plan/)
+- [IT Transformation – Part 2 – The “A-Team”](https://vcdx133.com/2014/10/25/it-transformation-part-2-the-a-team/)
+- [IT Transformation – Part 3 – The Baseline](https://vcdx133.com/2014/10/31/it-transformation-part-3-the-baseline/)
+- [IT Transformation – Part 4 – The Target Architecture](https://vcdx133.com/2014/11/07/it-transformation-part-4-the-target-architecture-2/)
+- [IT Transformation – Part 5 – The Five Year Strategy](https://vcdx133.com/2014/11/19/it-transformation-part-5-the-five-year-strategy/)
+- [IT Transformation – Part 6 – Communication](https://vcdx133.com/2014/11/25/it-transformation-part-6-communication/)
 
 The **Target Architecture** must meet the business requirements of your customers and you need to document it in the most efficient manner possible.
 
@@ -58,7 +58,7 @@ One of my favourite Nutanix quotes: **“Complex is competent, simple is genius�
 
 **Defining and Documenting the Target Architecture**
 
-I have been in the design and architecture business for 10 years now, and I got used to delivering lengthy tomes that when printed, looked impressive and weighty.  [My VCDX certification and mentoring journey has forced me to rethink architecture design and documentation](http://wp.me/p4znjP-5).  Where my standard enterprise architecture was typically 500 pages, I now believe using a spreadsheet is enough to document an architecture (when complemented with the “Architecture Posters” below).  The reason is that long, detailed documents are rarely read and whilst impressive, do not really add value.
+I have been in the design and architecture business for 10 years now, and I got used to delivering lengthy tomes that when printed, looked impressive and weighty.  [My VCDX certification and mentoring journey has forced me to rethink architecture design and documentation](https://vcdx133.com/2014/04/24/vcdx-recipe-for-success/).  Where my standard enterprise architecture was typically 500 pages, I now believe using a spreadsheet is enough to document an architecture (when complemented with the “Architecture Posters” below).  The reason is that long, detailed documents are rarely read and whilst impressive, do not really add value.
 
 Brevity is your friend.  By providing a reference architecture in a spreadsheet, this is enough to get the job done and increases the probability of your audience reading and understanding what you are trying to achieve.
 
@@ -99,11 +99,11 @@ These documents need to be updated yearly, otherwise they become outdated and lo
 
 **Other Resources**
 
-- [New Company, New Job: Empty Your Cup](http://wp.me/p4znjP-sp)
-- [Rise of the Super Architect](http://wp.me/p4znjP-ew)
+- [New Company, New Job: Empty Your Cup](https://vcdx133.com/2014/10/17/new-company-new-job-empty-your-cup/)
+- [Rise of the Super Architect](https://vcdx133.com/2014/07/15/rise-of-the-super-architect/)
 - [Evolution of the Super Administrator](http://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/)
-- [Enterprise Architecture – Do you have one?](http://wp.me/p4znjP-t)
-- [Promoting Cloud Automation within your Organisation](http://wp.me/p4znjP-p)
-- [Data Center Facility Strategy](http://wp.me/p4znjP-X)
-- [Evolution of Storage – What is your strategy?](http://wp.me/p4znjP-11)
+- [Enterprise Architecture – Do you have one?](https://vcdx133.com/2014/04/24/enterprise-it-architecture-do-you-have-one/)
+- [Promoting Cloud Automation within your Organisation](https://vcdx133.com/2014/04/24/promoting-cloud-automation-within-your-organisation/)
+- [Data Center Facility Strategy](https://vcdx133.com/2014/04/25/data-center-facility-strategy/)
+- [Evolution of Storage – What is your strategy?](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/)
 - [vBrownbag TechTalk at VMworld 2014 US – “Application Transformations”](http://www.youtube.com/watch?v=3bVJ8EyqStA)

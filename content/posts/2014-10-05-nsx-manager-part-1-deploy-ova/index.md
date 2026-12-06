@@ -23,17 +23,17 @@ This is part 1 of the NSX Manager Installation guide, describing the deployment 
 
 This is the first post of a three part series describing the steps to install and configure VMware NSX Manager:
 
-- [NSX Manager – Part 1 – Deploy OVA](http://wp.me/p4znjP-Eq)
-- [NSX Manager – Part 2 – Upgrade to 6.1](http://wp.me/p4znjP-Es)
-- [NSX Manager – Part 3 – Configure](http://wp.me/p4znjP-Eu)
+- [NSX Manager – Part 1 – Deploy OVA](https://vcdx133.com/2014/10/05/nsx-manager-part-1-deploy-ova/)
+- [NSX Manager – Part 2 – Upgrade to 6.1](https://vcdx133.com/2014/10/05/nsx-manager-part-2-upgrade-to-6-1/)
+- [NSX Manager – Part 3 – Configure](https://vcdx133.com/2014/10/05/nsx-manager-part-3-configure/)
 
 Then you can move onto this five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](http://wp.me/p4znjP-H2)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](http://wp.me/p4znjP-Ht)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](http://wp.me/p4znjP-Ie)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](http://wp.me/p4znjP-Jf)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](http://wp.me/p4znjP-JP)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](https://vcdx133.com/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](https://vcdx133.com/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](https://vcdx133.com/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](https://vcdx133.com/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 The NSX Manager installation has the following components (NSX Controllers, NSX Logical Distributed Routers, NSX Edge Services Gateways and NSX Logical Switches are deliberately excluded for simplicity):
 
@@ -75,10 +75,10 @@ The NSX Manager installation has the following components (NSX Controllers, NSX 
 12. In the “2e Customise template” window, enter the “NTP Server list” and then press the “Next” button.  You could “Enable SSH” for lab experimentation.
 13. In the “Ready to complete” window, review the configuration, select “Power on after deployment” and then press “Finish”.
 14. After the NSX Manager OVA file has deployed, vCenter Server will power it on.
-15. You are now ready to begin the upgrade with [Part 2](http://wp.me/p4znjP-Es).
+15. You are now ready to begin the upgrade with [Part 2](https://vcdx133.com/2014/10/05/nsx-manager-part-2-upgrade-to-6-1/).
 
 [![nsx_manager_ova_1](/wp-content/uploads/2014/10/nsx_manager_ova_1.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_1.jpg) [![nsx_manager_ova_2](/wp-content/uploads/2014/10/nsx_manager_ova_2.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_2.jpg) [![nsx_manager_ova_3](/wp-content/uploads/2014/10/nsx_manager_ova_3.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_3.jpg) [![nsx_manager_ova_4](/wp-content/uploads/2014/10/nsx_manager_ova_4.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_4.jpg) [![nsx_manager_ova_5](/wp-content/uploads/2014/10/nsx_manager_ova_5.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_5.jpg) [![nsx_manager_ova_6](/wp-content/uploads/2014/10/nsx_manager_ova_6.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_6.jpg) [![nsx_manager_ova_7](/wp-content/uploads/2014/10/nsx_manager_ova_7.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_7.jpg) [![nsx_manager_ova_8](/wp-content/uploads/2014/10/nsx_manager_ova_8.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_8.jpg) [![nsx_manager_ova_9](/wp-content/uploads/2014/10/nsx_manager_ova_9.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_9.jpg) [![nsx_manager_ova_10](/wp-content/uploads/2014/10/nsx_manager_ova_10.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_10.jpg) [![nsx_manager_ova_11](/wp-content/uploads/2014/10/nsx_manager_ova_11.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_11.jpg) [![nsx_manager_ova_12](/wp-content/uploads/2014/10/nsx_manager_ova_12.jpg)](/wp-content/uploads/2014/10/nsx_manager_ova_12.jpg)
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)

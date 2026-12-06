@@ -16,7 +16,7 @@ wp_id: 1781
 showComments: false
 ---
 
-From talking to the NSX experts yesterday at [“Meet the Experts”](http://wp.me/p4znjP-oh), I learned that the most popular use case for NSX is “micro segmentation” within the enterprise, moving firewall filtering between VMs to “ESXi as a service”.  **“I thought vCNS does that?”**, I hear you ask.  Well, vCNS vShield App is actually a separate virtual appliance, instead NSX provides this functionality as a service within the ESXi kernel, which provides greater scalability and improved performance for large scale enterprise and service providers.
+From talking to the NSX experts yesterday at [“Meet the Experts”](https://vcdx133.com/2014/08/25/vmworld-us-2014-10th-annual-tam-day/), I learned that the most popular use case for NSX is “micro segmentation” within the enterprise, moving firewall filtering between VMs to “ESXi as a service”.  **“I thought vCNS does that?”**, I hear you ask.  Well, vCNS vShield App is actually a separate virtual appliance, instead NSX provides this functionality as a service within the ESXi kernel, which provides greater scalability and improved performance for large scale enterprise and service providers.
 
 **The clock is ticking, register for VMworld EU 2014, plan your travel and reserve your sessions:**
 

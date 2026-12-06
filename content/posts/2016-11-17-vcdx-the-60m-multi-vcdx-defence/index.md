@@ -17,7 +17,7 @@ showComments: false
 
 The 60 minute “remote defence” was added as a requirement for Multi-VCDX in early 2016. This was added to protect the integrity of the Multi-VCDX certification. This post is based upon my preparation and observations for the VCDX-CMA track I defended recently. Parts of this post could also be applied to VCDX candidates that are defending for the second time remotely.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 In my opinion, I think this requirement is a good evolution of the program, it further validates that the Multi-VCDX candidate actually participated in the project, authored the submission and has the skills and knowledge necessary to meet the requirements of the track blueprint.
 

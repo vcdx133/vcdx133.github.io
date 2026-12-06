@@ -21,7 +21,7 @@ showComments: false
 
 So you have passed the VCDX – What are you going to do now?  Is that it?  You have reached this point and now your journey is over?  I think not, the journey has just begun.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Achieving the VCDX makes you realise just how much you do not know.  Start planning your next certification or technology silo that you want to master.  Working in Information Technology is all about change, the industry never stops evolving.  If you do not like the state of flux, then you are in the wrong field.
 

@@ -19,12 +19,12 @@ This is part 1 of the vSphere 6.0 Basics, detailing the installation and initial
 
 This is a 6 part series, describing the installation basics of vSphere 6.0:
 
-1. [vSphere 6.0 Basics – Part 1 – ESXi Install](http://wp.me/p4znjP-GC)
-2. [vSphere 6.0 Basics – Part 2 – vSphere Client Install](http://wp.me/p4znjP-VF)
-3. [vSphere 6.0 Basics – Part 3 – vCenter Server Appliance Install](http://wp.me/p4znjP-GA)
-4. [vSphere 6.0 Basics – Part 4 – vCenter Server Install with Windows Server 2012 R2](http://wp.me/p4znjP-Eh)
-5. [vSphere 6.0 Basics – Part 5 – vSphere Update Manager](http://wp.me/p4znjP-VK)
-6. [vSphere 6.0 Basics – Part 6 – vSphere Authentication Proxy](http://wp.me/p4znjP-VL)
+1. [vSphere 6.0 Basics – Part 1 – ESXi Install](https://vcdx133.com/2015/02/04/vsphere-6-0-basics-part-1-esxi-install/)
+2. [vSphere 6.0 Basics – Part 2 – vSphere Client Install](https://vcdx133.com/2015/02/05/vsphere-6-0-basics-part-2-vsphere-client-install/)
+3. [vSphere 6.0 Basics – Part 3 – vCenter Server Appliance Install](https://vcdx133.com/2015/02/06/vsphere-6-0-basics-part-3-vcenter-server-appliance-install/)
+4. [vSphere 6.0 Basics – Part 4 – vCenter Server Install with Windows Server 2012 R2](https://vcdx133.com/2015/02/10/vsphere-6-0-basics-part-4-installing-vcenter-server-with-windows-server-2012-r2/)
+5. [vSphere 6.0 Basics – Part 5 – vSphere Update Manager](https://vcdx133.com/2015/02/11/vsphere-6-0-basics-part-5-installing-vsphere-update-manager/)
+6. [vSphere 6.0 Basics – Part 6 – vSphere Authentication Proxy](https://vcdx133.com/2015/02/12/vsphere-6-0-basics-part-6-installing-vsphere-authentication-proxy/)
 
 This post has been constructed using the vSphere 6.0 Release Candidate (RC – Build 2159203)
 

@@ -19,7 +19,7 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
 
 **UPDATE: The VCDX Program has 1 hour telephone defenses for Multi-VCDX candidates.**
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **Multi-VCDX combinations that make sense:**
 
@@ -39,7 +39,7 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
 
 **Your documentation must be tight and flawless.**  If you expect to submit VCDX “candidate-level” documentation (which can vary greatly between people), think again.  **Why do you ask?**  Because with Multi-VCDX, there is only a 1-hr panel defense and thus your design submission must be exemplary!
 
-[This post covers the statistics of my various VCDX and NPX submissions for comparison.](http://wp.me/p4znjP-1r6)  You will not see many differences in my metrics as a VCDX candidate versus Multi-VCDX/NPX, since I am quite OCD about my documentation.  But it gives you an idea of what you should be bringing to the table.
+[This post covers the statistics of my various VCDX and NPX submissions for comparison.](https://vcdx133.com/2015/10/14/vcdx-submission-breakdown/)  You will not see many differences in my metrics as a VCDX candidate versus Multi-VCDX/NPX, since I am quite OCD about my documentation.  But it gives you an idea of what you should be bringing to the table.
 
 **Strategy for Success**
 
@@ -48,12 +48,12 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
   - Make sure you all **agree upon a documentation standard** and follow a strict set of rules regarding document structure, format and change control.
   - **One person should be responsible** for compiling the master copy and maintaining it until submission.
   - Use a **DropBox/OneDrive shared folder for collaboration** and each team member has a separate “work folder” with their name on it.
-- [Use an efficient document structure (files, chapters, references, etc.).](http://wp.me/p4znjP-l)
+- [Use an efficient document structure (files, chapters, references, etc.).](https://vcdx133.com/2014/04/24/vcdx-the-submission/)
 - Check your work for spelling, grammar and the correct use of the English language.  If you are a non-native English speaker, get someone who is to review your work before submission.  Bad English gives me a headache!
-- [Be very regimented and number every design decision.](http://wp.me/p4znjP-d0)  Make sure every design decision has a requirements reference, justification, impact and risk field (use tables for best results).
-- [Avoid the pitfalls of bad design.](http://wp.me/p4znjP-1a8)
-- [Create a great logical design.](http://wp.me/p4znjP-1b1)
-- [Use “Solution Metrics” to validate that the business requirements are being met and include it with your submission.](http://wp.me/p4znjP-d0)
-- [Extensive and exquisitely detailed supporting documentation.](http://wp.me/p4znjP-dN)  Make sure you fully cover the [implementation](http://wp.me/p4znjP-1m2), configuration, testing and operation of your solution.
+- [Be very regimented and number every design decision.](https://vcdx133.com/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/)  Make sure every design decision has a requirements reference, justification, impact and risk field (use tables for best results).
+- [Avoid the pitfalls of bad design.](https://vcdx133.com/2015/04/22/vcdx-bad-design/)
+- [Create a great logical design.](https://vcdx133.com/2015/05/06/vcdx-great-logical-design/)
+- [Use “Solution Metrics” to validate that the business requirements are being met and include it with your submission.](https://vcdx133.com/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/)
+- [Extensive and exquisitely detailed supporting documentation.](https://vcdx133.com/2014/07/11/vcdx-supporting-documentation/)  Make sure you fully cover the [implementation](https://vcdx133.com/2015/08/18/vcdx-implementation-plan/), configuration, testing and operation of your solution.
 - You do not have to cover every product within the solution, but you **must cover the “core product” of the submission** and any “**core product” touch-points** to the rest of the solution (eg. CMA – vCD or Aria Automation, NV – NSX-T, DTM – Horizon View, DCV – vSphere).
 - During your documentation review, ask yourself, **“Could I give this document pack to a moderately skilled team and would they successfully build and operate this solution without contacting me?”** If the answer is yes, then you are ready to go.

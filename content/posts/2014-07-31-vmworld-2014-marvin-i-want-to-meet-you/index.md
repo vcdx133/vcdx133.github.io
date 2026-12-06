@@ -45,7 +45,7 @@ Very exciting stuff, I cannot wait to meet **“Marvin”** and am very interest
 - What is on the Roadmap?
 - What edge does VMCI have over the rest of the market (HP, IBM, Fujitsu, Cisco, Nutanix, Dell, SimPlivity, etc.)?
 
-Here is my recent post on [“The Evolution of Storage – What is your strategy”](http://wp.me/p4znjP-11), which ties in nicely.
+Here is my recent post on [“The Evolution of Storage – What is your strategy”](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/), which ties in nicely.
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 

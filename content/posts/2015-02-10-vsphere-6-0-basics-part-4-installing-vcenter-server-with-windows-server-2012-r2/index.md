@@ -20,16 +20,16 @@ This is part 4 of the vSphere 6.0 Basics, detailing the installation of vCenter 
 
 This is a 6 part series, describing the installation basics of vSphere 6.0:
 
-1. [vSphere 6.0 Basics – Part 1 – ESXi Install](http://wp.me/p4znjP-GC)
-2. [vSphere 6.0 Basics – Part 2 – vSphere Client Install](http://wp.me/p4znjP-VF)
-3. [vSphere 6.0 Basics – Part 3 – vCenter Server Appliance Install](http://wp.me/p4znjP-GA)
-4. [vSphere 6.0 Basics – Part 4 – vCenter Server Install with Windows Server 2012 R2](http://wp.me/p4znjP-Eh)
-5. [vSphere 6.0 Basics – Part 5 – vSphere Update Manager](http://wp.me/p4znjP-VK)
-6. [vSphere 6.0 Basics – Part 6 – vSphere Authentication Proxy](http://wp.me/p4znjP-VL)
+1. [vSphere 6.0 Basics – Part 1 – ESXi Install](https://vcdx133.com/2015/02/04/vsphere-6-0-basics-part-1-esxi-install/)
+2. [vSphere 6.0 Basics – Part 2 – vSphere Client Install](https://vcdx133.com/2015/02/05/vsphere-6-0-basics-part-2-vsphere-client-install/)
+3. [vSphere 6.0 Basics – Part 3 – vCenter Server Appliance Install](https://vcdx133.com/2015/02/06/vsphere-6-0-basics-part-3-vcenter-server-appliance-install/)
+4. [vSphere 6.0 Basics – Part 4 – vCenter Server Install with Windows Server 2012 R2](https://vcdx133.com/2015/02/10/vsphere-6-0-basics-part-4-installing-vcenter-server-with-windows-server-2012-r2/)
+5. [vSphere 6.0 Basics – Part 5 – vSphere Update Manager](https://vcdx133.com/2015/02/11/vsphere-6-0-basics-part-5-installing-vsphere-update-manager/)
+6. [vSphere 6.0 Basics – Part 6 – vSphere Authentication Proxy](https://vcdx133.com/2015/02/12/vsphere-6-0-basics-part-6-installing-vsphere-authentication-proxy/)
 
 This post has been constructed using the vSphere 6.0 Release Candidate (RC – Build 2172336)
 
-[The vCenter Server installation process is now much simpler compared to previous versions](http://wp.me/p4znjP-gn):
+[The vCenter Server installation process is now much simpler compared to previous versions](https://vcdx133.com/2014/07/26/vcenter-5-5-upgrade-with-windows-server-2012-r2-part-3-vcenter-install/):
 
 - Web Client, SSO, Inventory Service, Auto Deploy and ESXi Dump Collector are now rolled into the single, embedded Platform Services Controller (PSC) with vCenter Server.
 - Design decision – PSC and vCenter server need to decide if your deployment will be embedded or separate (this post assumes embedded).
@@ -37,7 +37,7 @@ This post has been constructed using the vSphere 6.0 Release Candidate (RC – B
 
 **Prerequisites**
 
-- [Customised Windows Server 2012 R2 server Operating System (for vSphere 5.5, but applicable to vSphere 6.0 also)](http://wp.me/p4znjP-gl)
+- [Customised Windows Server 2012 R2 server Operating System (for vSphere 5.5, but applicable to vSphere 6.0 also)](https://vcdx133.com/2014/07/26/vcenter-5-5-upgrade-with-windows-server-2012-r2-part-2-os-build/)
 - Install this patch: [support.microsoft.com/kb/2897602](http://support.microsoft.com/kb/2897602) (otherwise the installation will fail with the message **“Error in appending hostname/ip &lt;name&gt; to Cert.”**)
 - Ensure that the Windows Server VM has 8GB of RAM allocated.
 - Ensure that the Windows Server C Drive has 17GB of space free (the common application data directory requires 11GB if you are installing to a separate application drive).

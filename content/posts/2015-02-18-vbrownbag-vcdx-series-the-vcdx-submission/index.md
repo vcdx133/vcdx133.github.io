@@ -14,6 +14,6 @@ wp_id: 3890
 showComments: false
 ---
 
-Last night we had the second [vBrownbag VCDX session “What is required in a #VCDX Submission”](http://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/) with [Gregg Robertson](http://twitter.com/greggrobertson5) and [myself](http://twitter.com/vcdx133).  [The first session of the series is here.](http://wp.me/p4znjP-RZ)
+Last night we had the second [vBrownbag VCDX session “What is required in a #VCDX Submission”](http://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/) with [Gregg Robertson](http://twitter.com/greggrobertson5) and [myself](http://twitter.com/vcdx133).  [The first session of the series is here.](https://vcdx133.com/2015/01/29/vbrownbag-vcdx-series/)
 
 During March 2015, the VCDX series will be completed with a two part “Art of Infrastructure Design” session with [John Arrasjid](http://twitter.com/vcdx001) and [Mark Gabryjelski](http://twitter.com/markgabbs).  Follow [@vBrownbagEMEA](http://twitter.com/vbrownbagemea) and [@vBrownbag](http://twitter.com/vbrownbag) to be updated on the latest vBrownbag sessions.

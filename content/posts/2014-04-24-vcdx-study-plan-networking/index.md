@@ -17,9 +17,9 @@ wp_id: 7
 showComments: true
 ---
 
-In a previous [blog](http://wp.me/p4znjP-5) I talked about “T-skilling” being a major requirement for the VCDX.  Below are some of the things that you need to be knowledgeable about in the Networking stack.
+In a previous [blog](https://vcdx133.com/2014/04/24/vcdx-recipe-for-success/) I talked about “T-skilling” being a major requirement for the VCDX.  Below are some of the things that you need to be knowledgeable about in the Networking stack.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Wherever you work, there will be the “Network guy”; if you do not already know him, break out of your operational silo and talk to him, he can help you with the list below.  Remember, you are not expected to be an expert on every component of networking, but you are required to be minimally competent in this area.  You need to be able to translate customer requirements into a logical and physical network design and then communicate/discuss/collaborate effectively with the Networking “Subject Matter Experts” to make your design a reality.
 
