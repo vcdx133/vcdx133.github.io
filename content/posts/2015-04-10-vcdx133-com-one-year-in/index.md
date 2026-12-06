@@ -28,10 +28,10 @@ featureimage: "feature.jpg"
 - **Best day of the week** (for traffic): Tuesday
 - **Worst days of the week** (for traffic): Saturday and Sunday
 - **Worst months** (for traffic): November and December
-- **Most Popular Posts:** [Cisco UCS Configuration Guide for vSphere](http://wp.me/p4znjP-67), [EMC Symmetrix VMAX – Provisioning a LUN](/2014/09/09/emc-symmetrix-vmax-provisioning-a-lun/), [NSX Link-O-Rama](http://wp.me/p4znjP-FA), [vSphere 6.0 Basics](http://wp.me/p4znjP-GA)
-- **Deep Dive subjects:** [VCDX](http://wp.me/p4znjP-SO), [Architecture Design & Strategy](/category/architecture-design-strategy/)
-- **Configuration Guide subjects:** [Cisco UCS](http://wp.me/p4znjP-67), [vSphere 5.5](http://wp.me/p4znjP-gh), [vSphere 6.0](http://wp.me/p4znjP-GA)
-- **Link-O-Rama subjects:** [VMware NSX](http://wp.me/p4znjP-FA), [Nutanix NPX](http://wp.me/p4znjP-14t)
+- **Most Popular Posts:** [Cisco UCS Configuration Guide for vSphere](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/), [EMC Symmetrix VMAX – Provisioning a LUN](/2014/09/09/emc-symmetrix-vmax-provisioning-a-lun/), [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/), [vSphere 6.0 Basics](/2015/02/06/vsphere-6-0-basics-part-3-vcenter-server-appliance-install/)
+- **Deep Dive subjects:** [VCDX](/2015/01/27/vcdx-series/), [Architecture Design & Strategy](/category/architecture-design-strategy/)
+- **Configuration Guide subjects:** [Cisco UCS](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/), [vSphere 5.5](/2014/07/26/vcenter-5-5-upgrade-with-windows-server-2012-r2-part-1-preparation/), [vSphere 6.0](/2015/02/06/vsphere-6-0-basics-part-3-vcenter-server-appliance-install/)
+- **Link-O-Rama subjects:** [VMware NSX](/2014/10/05/nsx-link-o-rama/), [Nutanix NPX](/2015/03/06/nutanix-platform-link-o-rama/)
 
 Initially my posts were about Architecture Design and VCDX Deep Dives and I did not understand why my traffic was not increasing.  A vBlogger friend suggested writing How-To configuration guides as well because the audience for Deep Dives is very small and immediately my traffic doubled.  The majority of the audience for virtualisation blogs are looking for information to help them in their jobs RIGHT NOW.  They want information that is easy to understand and implement.
 
@@ -57,8 +57,8 @@ Insights on getting started and increasing your readership:
 
 Additional Resources:
 
-- [Tech101 – Successful Blogging](http://wp.me/p4znjP-1v)
-- [Tech101 – Ads with Hosted WordPress](http://wp.me/p4znjP-SL)
-- [Tech101 – Easy To Read Blogs](http://wp.me/p4znjP-11U)
-- [#TopvBlog2015 Analysis Part 1](http://wp.me/p4znjP-175)
+- [Tech101 – Successful Blogging](/2014/07/22/tech101-successful-blogging/)
+- [Tech101 – Ads with Hosted WordPress](/2015/01/29/tech101-ads-with-hosted-wordpress/)
+- [Tech101 – Easy To Read Blogs](/2015/02/25/tech101-easy-to-read-blogs/)
+- [#TopvBlog2015 Analysis Part 1](/2015/04/02/topvblog2015-analysis-part-1/)
 - #TopvBlog2015 Analysis Part 2

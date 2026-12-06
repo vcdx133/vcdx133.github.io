@@ -24,14 +24,14 @@ This post describes the procedure for the end-to-end upgrade of the firmware for
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 
-- [Cisco UCS Configuration Guide – Part 1 – Overview](http://wp.me/p4znjP-67)
-- [Cisco UCS Configuration Guide – Part 2 – Equipment](http://wp.me/p4znjP-aM)
-- [Cisco UCS Configuration Guide – Part 3 – LAN](http://wp.me/p4znjP-aO)
-- [Cisco UCS Configuration Guide – Part 4 – SAN](http://wp.me/p4znjP-aQ)
-- [Cisco UCS Configuration Guide – Part 5 – Server](http://wp.me/p4znjP-aS)
-- [Cisco UCS Configuration Guide – Part 6 – Admin](http://wp.me/p4znjP-b3)
-- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](http://wp.me/p4znjP-9Y)
-- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](http://wp.me/p4znjP-1TB)
+- [Cisco UCS Configuration Guide – Part 1 – Overview](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)
+- [Cisco UCS Configuration Guide – Part 2 – Equipment](/2014/06/27/cisco-ucs-configuration-guide-for-vsphere-part-2-equipment/)
+- [Cisco UCS Configuration Guide – Part 3 – LAN](/2014/07/18/cisco-ucs-configuration-guide-for-vsphere-part-3-lan/)
+- [Cisco UCS Configuration Guide – Part 4 – SAN](/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/)
+- [Cisco UCS Configuration Guide – Part 5 – Server](/2014/09/27/cisco-ucs-configuration-guide-for-vsphere-part-5-server/)
+- [Cisco UCS Configuration Guide – Part 6 – Admin](/2014/09/29/cisco-ucs-configuration-guide-for-vsphere-part-6-admin/)
+- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](/2014/08/06/cisco-ucs-configuration-guide-for-vsphere-part-7-firmware-upgrade/)
+- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](/2018/01/22/cisco-ucs-configuration-guide-part-8-esxi-driver-upgrade/)
 
 **Overview**
 

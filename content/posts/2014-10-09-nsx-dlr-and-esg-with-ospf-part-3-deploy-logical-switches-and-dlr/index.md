@@ -23,11 +23,11 @@ This is part 3 of the NSX Distributed Logical Router (DLR) and Edge Services Gat
 
 This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](http://wp.me/p4znjP-H2)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](http://wp.me/p4znjP-Ht)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](http://wp.me/p4znjP-Ie)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](http://wp.me/p4znjP-Jf)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](http://wp.me/p4znjP-JP)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **What are we trying to do in this section?**
 
@@ -80,7 +80,7 @@ Note: some of the configuration information in these screenshots does not match 
 22. To view the “Logical Router” virtual appliance within vCenter, select the “VMs and Templates” tab and locate the “&lt;LDR-Name&gt;-0” virtual appliance.  You can open the console to login as “admin” once the deployment process has finished.
 23. From the VM Summary tab, you can see that the LDR is deployed with the default VM Hardware resources of 1 vCPU, 512MB RAM and 500MB Hard Disk.  Also note that only a single Console session can exist concurrently and vSphere Infrastructure Navigator has no visibility of the LDR.
 24. You have completed the “Logical Router” deployment process.
-25. You are now ready to begin the ESG deployment in [Part 4](http://wp.me/p4znjP-Jf).
+25. You are now ready to begin the ESG deployment in [Part 4](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/).
 
 Note: some of the configuration information in these screenshots does not match the diagram above.  The screenshots are provided for context.
 
@@ -88,4 +88,4 @@ Note: some of the configuration information in these screenshots does not match 
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)

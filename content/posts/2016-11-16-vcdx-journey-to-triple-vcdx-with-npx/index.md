@@ -15,13 +15,13 @@ wp_id: 6121
 showComments: false
 ---
 
-This was a multi-stage journey I started in September 2012 with the VMware vSphere 5 ICM course and the subsequent VCP/VCAP exams for VCDX-DCV. Part of that expedition was to provide a roadmap to VCDX, which resulted in the [VCDX Deep-Dive series](http://wp.me/p4znjP-SO). We all have opinions on what works and what does not; this chronicles what worked for me – if it adds value, use it, if not, ignore.
+This was a multi-stage journey I started in September 2012 with the VMware vSphere 5 ICM course and the subsequent VCP/VCAP exams for VCDX-DCV. Part of that expedition was to provide a roadmap to VCDX, which resulted in the [VCDX Deep-Dive series](/2015/01/27/vcdx-series/). We all have opinions on what works and what does not; this chronicles what worked for me – if it adds value, use it, if not, ignore.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 **Phase-1: VCDX-DCV**
 
-[This was a tough journey where I learned a lot through making many mistakes.](http://wp.me/p4znjP-101)
+[This was a tough journey where I learned a lot through making many mistakes.](/2015/03/11/vcdx-my-journey/)
 
 **Phase-2: Double VCDX (NV)**
 
@@ -29,7 +29,7 @@ This was a relatively painless path, the VCIX-NV exam was available and I put in
 
 **Phase-3: NPX**
 
-[I managed to squeeze NPX into the fourth quarter of 2015.](http://wp.me/p4znjP-1vb)
+[I managed to squeeze NPX into the fourth quarter of 2015.](/2015/12/23/npx-the-journey-to-number-8/)
 
 **Phase-4: Triple VCDX (CMA)**
 

@@ -25,7 +25,7 @@ featureimage: "feature.jpg"
 
 I have mentored quite a few VCDX candidates over the past year and the biggest weakness I see (and I was no different) is how Recoverability impacts Availability.  In particular, the relationship of SLAs to BC/DR and Backup/Recovery.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 The first thing to clearly understand, is what are you protecting against and what Availability level are you committing to deliver?  Every design decision you make must relate back to the answers of those two questions.
 

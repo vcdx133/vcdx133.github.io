@@ -79,4 +79,4 @@ There are a **number of things that can be done to mitigate this risk** until VM
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)

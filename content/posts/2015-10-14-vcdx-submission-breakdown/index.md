@@ -16,11 +16,11 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert program](http://wp.me/p4znjP-10W).  I was reflecting on how my design skills have evolved over the last three years and wondered how that translated into actual metrics.  So I went through my last four major design submissions and came up with the following figures.
+Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert program](/2015/03/17/nutanix-platform-expert-vcdx-squared/).  I was reflecting on how my design skills have evolved over the last three years and wondered how that translated into actual metrics.  So I went through my last four major design submissions and came up with the following figures.
 
 **Update – I have added the VCDX-CMA statistics from my joint submission with [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), and [Andrea Siviero](https://twitter.com/asivix). And my VCDX-DTM statistics for my joint submission with Wayne Conrad, NPX#13.**
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 [![](/wp-content/uploads/2015/10/stats.jpeg)](/wp-content/uploads/2015/10/stats.jpeg)
 
@@ -29,7 +29,7 @@ Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert pro
 - **Update – Detailed Test Plan and SOPs –** For my VCDX-CMA joint submission (with [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), and [Andrea Siviero](https://twitter.com/asivix)), we took the time to produce a complete set of detailed tests and procedures for the vRealize Suite.
 - **Brevity** – My readership is comprised of experts, so there is no need to explain the technology.  Provide the justification for each decision made, the impact and any associated risks.
 - **Structure and Referencing** – Every Requirement, Constraint, Assumption, Design Decision, Risk, Implementation Task, Configuration Setting, Test and Procedure has a unique reference code.  This makes the design very easy to read and cross-reference (very important for Solution Metrics point below).
-- **Logical Design** – [Vendor-agnostic design decisions.](http://wp.me/p4znjP-1b1)  I only talk about the function of the technology and leave the vendor selection for the Physical Design.
+- **Logical Design** – [Vendor-agnostic design decisions.](/2015/05/06/vcdx-great-logical-design/)  I only talk about the function of the technology and leave the vendor selection for the Physical Design.
 - **Risks** – Every technology decision you make has Pros and Cons, you need to fully understand the Risks that your design decisions have and then mitigate them.  There is no such thing as a risk-free design, you need to make sure that the Pros and Cons of the solution align with the Business Requirements of your Customer.
 - **Page Count** – Rather than include every document related to the solution, just include the URLs pertinent to the scope of the design.  You can also summarise lengthy internal documents (not available on the Internet) as an Appendix in your design submission (in your own words).
 - **Scope** – My designs cover all areas of the blueprint, however when it comes to the supporting documentation, I only address the actual technology area (eg. vSphere, NSX) and any touch points it has with the rest of the solution (eg. vROps, Enterprise services such as: SMTP, LDAP, NTP, Syslog).  In my Bill of Materials, I provide the list of “Enterprise Services” that I am expecting to consume and provide them in the Implementation Plan as Prerequisite Tasks that must be completed before we can begin.

@@ -23,17 +23,17 @@ This is part 3 of the NSX Manager Installation guide, describing the initial con
 
 This is the third post of a three part series describing the steps to install and configure VMware NSX Manager:
 
-- [NSX Manager – Part 1 – Deploy OVA](http://wp.me/p4znjP-Eq)
-- [NSX Manager – Part 2 – Upgrade to 6.1](http://wp.me/p4znjP-Es)
-- [NSX Manager – Part 3 – Configure](http://wp.me/p4znjP-Eu)
+- [NSX Manager – Part 1 – Deploy OVA](/2014/10/05/nsx-manager-part-1-deploy-ova/)
+- [NSX Manager – Part 2 – Upgrade to 6.1](/2014/10/05/nsx-manager-part-2-upgrade-to-6-1/)
+- [NSX Manager – Part 3 – Configure](/2014/10/05/nsx-manager-part-3-configure/)
 
 Then you can move onto this five part series describing the steps to deploy DLR and ESG with OSPF:
 
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](http://wp.me/p4znjP-H2)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](http://wp.me/p4znjP-Ht)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](http://wp.me/p4znjP-Ie)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](http://wp.me/p4znjP-Jf)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](http://wp.me/p4znjP-JP)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & DLR](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **Configure the NSX Manager Virtual Appliance to Integrate with vCenter Server 5.5**
 
@@ -68,4 +68,4 @@ Then you can move onto this five part series describing the steps to deploy DLR 
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
+- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)

@@ -16,7 +16,7 @@ showComments: false
 
 Your presentation should be no more than 60 slides.  No two presentations are the same, it should be tailored to help YOU speak and deliver a continuous flow of information.  So do not stress if your Study Group members have different content/formats to yourself.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 You must deliver your presentation in such a way that demonstrates subject mastery with the Decision Reason and the Basic, Advanced and Expert details on each subject.  Josh Odgers’ [blog](http://www.joshodgers.com/2014/03/05/vcdx-defence-essentials-part-1-preparing-for-the-design-defence/) has a good write-up on this.
 

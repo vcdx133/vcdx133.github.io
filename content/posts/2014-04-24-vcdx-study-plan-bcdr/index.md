@@ -19,7 +19,7 @@ showComments: false
 
 Business Continuity and Disaster Recovery will be the weakest point for most VCDX candidates; I know it was for me, I flopped miserably during my first VCDX attempt.  So make it your strongest point, become a Disaster Recovery guru.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 You may already have this addressed in your VCDX design.  If so, collect all of the Recoverability and Availability requirements with your design decisions and then map these to an A3 diagram to ensure that it all fits together.  Run through the scenarios you are protecting against and validate them.  You will be surprised at the inconsistencies you will expose.
 

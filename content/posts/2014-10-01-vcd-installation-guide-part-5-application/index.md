@@ -21,11 +21,11 @@ This is part 5 of the vCD Installation guide, describing the installation of the
 
 This is a five part series describing the steps to install and configure the components of vCloud Director 5.1:
 
-- [vCD Installation Guide – Part 1 – Preparation](http://wp.me/p4znjP-yP)
-- [vCD Installation Guide – Part 2 – vCNS](http://wp.me/p4znjP-yU)
-- [vCD Installation Guide – Part 3 – SQL Server 2012](http://wp.me/p4znjP-yW)
-- [vCD Installation Guide – Part 4 – RHELS 6.3](http://wp.me/p4znjP-yZ)
-- [vCD Installation Guide – Part 5 – Application](http://wp.me/p4znjP-z1)
+- [vCD Installation Guide – Part 1 – Preparation](/2014/09/20/vcd-installation-guide-part-1-preparation/)
+- [vCD Installation Guide – Part 2 – vCNS](/2014/09/20/vcd-installation-guide-part-2-vcns/)
+- [vCD Installation Guide – Part 3 – SQL Server 2012](/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
+- [vCD Installation Guide – Part 4 – RHELS 6.3](/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
+- [vCD Installation Guide – Part 5 – Application](/2014/10/01/vcd-installation-guide-part-5-application/)
 
 **Installing the vCloud Director 5.1 Application Binary**
 

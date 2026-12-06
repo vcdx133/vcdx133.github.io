@@ -21,11 +21,11 @@ This is part 3 of the vCD Installation guide, describing the installation of the
 
 This is a five part series describing the steps to install and configure the components of vCloud Director 5.1:
 
-- [vCD Installation Guide – Part 1 – Preparation](http://wp.me/p4znjP-yP)
-- [vCD Installation Guide – Part 2 – vCNS](http://wp.me/p4znjP-yU)
-- [vCD Installation Guide – Part 3 – SQL Server 2012](http://wp.me/p4znjP-yW)
-- [vCD Installation Guide – Part 4 – RHELS 6.3](http://wp.me/p4znjP-yZ)
-- [vCD Installation Guide – Part 5 – Application](http://wp.me/p4znjP-z1)
+- [vCD Installation Guide – Part 1 – Preparation](/2014/09/20/vcd-installation-guide-part-1-preparation/)
+- [vCD Installation Guide – Part 2 – vCNS](/2014/09/20/vcd-installation-guide-part-2-vcns/)
+- [vCD Installation Guide – Part 3 – SQL Server 2012](/2014/09/27/vcd-installation-guide-part-3-sql-server-2012/)
+- [vCD Installation Guide – Part 4 – RHELS 6.3](/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/)
+- [vCD Installation Guide – Part 5 – Application](/2014/10/01/vcd-installation-guide-part-5-application/)
 
 **Installing Windows Server 2012 R2 Data Center Edition with GUI**
 
@@ -94,7 +94,7 @@ This is a five part series describing the steps to install and configure the com
 
 [![SQL_Server_2012_Config_1](/wp-content/uploads/2014/09/sql_server_2012_config_1.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_1.jpg) [![SQL_Server_2012_Config_2](/wp-content/uploads/2014/09/sql_server_2012_config_2.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_2.jpg) [![SQL_Server_2012_Config_3](/wp-content/uploads/2014/09/sql_server_2012_config_3.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_3.jpg) [![SQL_Server_2012_Config_4](/wp-content/uploads/2014/09/sql_server_2012_config_4.jpg)](/wp-content/uploads/2014/09/sql_server_2012_config_4.jpg)
 
-You are now ready to begin with the vCD Application RHEL Server build in [Part 4](http://wp.me/p4znjP-yZ).
+You are now ready to begin with the vCD Application RHEL Server build in [Part 4](/2014/09/30/vcd-installation-guide-part-4-rhels-6-3/).
 
 **Other Resources**
 

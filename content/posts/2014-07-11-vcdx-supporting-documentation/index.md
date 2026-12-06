@@ -20,7 +20,7 @@ featureimage: "feature.jpg"
 
 Once you have finished your design documents, you then have to prepare the supporting documentation.  The length of this task is very often underestimated by aspiring candidates, who either rush the job to make the submission and possibly have their application rejected due to incompleteness or miss their submission date.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 I was planning on writing this post in the coming weeks, but a Twitter discussion with [Michael Webster](http://twitter.com/vcdxnz001) and [Will Huber](http://twitter.com/huberw) preempted it.
 
@@ -35,7 +35,7 @@ The term “Supporting Documentation” refers to the following documents/sectio
 - Test Plan
 - Standard Operating Procedures
 
-Assuming you have [validated that your design meets your Customer’s Requirements](http://wp.me/p4znjP-d0), you now have to ensure that your supporting documentation will allow the design to be implemented, configured, tested and operated successfully.  This is where we separate the men from the boys, so much effort has gone into the design process, you then need to marshal your resources and push through the creation of the supporting documentation.
+Assuming you have [validated that your design meets your Customer’s Requirements](/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/), you now have to ensure that your supporting documentation will allow the design to be implemented, configured, tested and operated successfully.  This is where we separate the men from the boys, so much effort has gone into the design process, you then need to marshal your resources and push through the creation of the supporting documentation.
 
 The strategy is very simple, create a linked list that maps from each physical design decision to the Implementation Plan, Configuration Guide, Test Plan and the SOPs.  This is summarised in the diagram below:
 

@@ -78,7 +78,7 @@ It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the
 
 **Additional Resources**
 
-- [Evolution of Storage – What is your strategy?](http://wp.me/p4znjP-11)
+- [Evolution of Storage – What is your strategy?](/2014/05/13/evolution-of-storage-what-is-your-strategy/)
 - [The Nutanix Bible by Steven Poitras](https://web.archive.org/web/20150427203848/http://stevenpoitras.com/the-nutanix-bible/)
 - [NutanixIndex.com by Andre Leibovici](http://nutanixindex.com)
-- [NPX Link-O-Rama](http://wp.me/p4znjP-14t)
+- [NPX Link-O-Rama](/2015/03/06/nutanix-platform-link-o-rama/)

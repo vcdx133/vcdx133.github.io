@@ -23,9 +23,9 @@ Consider an artist creating a painting, the artist does not churn out a perfect 
 
 The same process applies here.  Get the “bare bones” on paper and then start fleshing it out.  If the big picture does not make sense, fix it before you move on, otherwise it will mean more work to correct later on.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
-[When you rank your Conceptual Model, Logical Design and Physical Design components together](http://wp.me/p4znjP-d0), it should look like a pyramid.
+[When you rank your Conceptual Model, Logical Design and Physical Design components together](/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/), it should look like a pyramid.
 
 [![VCDX_proportion_balance_1](/wp-content/uploads/2015/07/vcdx_proportion_balance_1.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_1.jpg)
 
@@ -35,7 +35,7 @@ In my experience, you should have similar quantities for an Enterprise-level Dat
 - **Customer Requirements** – **10 to 20**
 - **Design Constraints** – **5 to 10**
 - **Design Assumptions** – **5 to 10**
-- [**Logical Design**](http://wp.me/p4znjP-1b1) **– 50 to 60**
+- [**Logical Design**](/2015/05/06/vcdx-great-logical-design/) **– 50 to 60**
 - **Physical Design – 100 to 120**
 
 NOTE: The Business Goals section is not specifically required in the VCDX Blueprint, however it is something that I have added to my methodology since it is important and significant.  Following the VCDX Blueprint, your Business Goals can be blended into the Customer Requirements section.
@@ -44,7 +44,7 @@ NOTE: The Business Goals section is not specifically required in the VCDX Bluepr
 
 **“The Inverted Pyramid”** – you have hundreds of Business Goals, Customer Requirements, Design Constraints and Design Assumptions in the Conceptual Model, but only a few Logical and Physical Design Decisions.  There is no way this design will meet the requirements of your customer.
 
-[![VCDX_proportion_balance_3](/wp-content/uploads/2015/07/vcdx_proportion_balance_3.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_3.jpg)**“The Rectangle”** – each layer has a 1:1 relationship between your Conceptual Model, Logical and Physical Design.  [You could create a design with hundreds of artifacts at every level, but it will not scale and be very difficult to read, understand and update.](http://wp.me/p4znjP-1a8)
+[![VCDX_proportion_balance_3](/wp-content/uploads/2015/07/vcdx_proportion_balance_3.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_3.jpg)**“The Rectangle”** – each layer has a 1:1 relationship between your Conceptual Model, Logical and Physical Design.  [You could create a design with hundreds of artifacts at every level, but it will not scale and be very difficult to read, understand and update.](/2015/04/22/vcdx-bad-design/)
 
 [![VCDX_proportion_balance_3](/wp-content/uploads/2015/07/vcdx_proportion_balance_31.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_31.jpg)
 

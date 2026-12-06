@@ -19,7 +19,7 @@ showComments: false
 
 This is the **VMware vRealize Automation Design Deep-Dive**.  I have aggregated all of the design considerations that [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), [Andrea Siviero, VCDX#240](https://twitter.com/asivix) and [myself](https://twitter.com/vcdx133) needed to answer for our VMware vRealize Automation architecture design.  Brevity and bullet-points are used to keep the information concise and readable.
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 80 posts)](/2015/01/27/vcdx-series/)
 
 I have separated the design decisions into the areas specified by the [VCDX7-CMA blueprint](https://mylearn.vmware.com/lcms/web/portals/certification/VCDX_Blueprints/VCDX7-CMA-Design-Defense-Blueprint.pdf). Be aware that [VCDX7-CMA](https://mylearn.vmware.com/lcms/web/portals/certification/VCDX_Blueprints/VCDX7-CMA-Design-Defense-Blueprint.pdf) allows for vCD, vRA and vIO, but the design logic of this article follows a VMware SDDC solution selection (vRealize Suite, vSphere, NSX-v).
 

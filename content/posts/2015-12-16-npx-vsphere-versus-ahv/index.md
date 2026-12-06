@@ -20,7 +20,7 @@ showComments: true
 
 If you are familiar with **VMware vSphere**, you can use this feature comparison to understand what the **Nutanix Acropolis Hypervisor** and **Acropolis Management Framework** is capable of in **Acropolis-base software version (AOS) 4.5**.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
+[The NPX Link-O-Rama is a great resource for all things NPX](/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](/2015/01/27/vcdx-series/)
 
 If you are looking for a supported, stable, basic hypervisor and you want to avoid the virtualisation tax, then Acropolis is worth considering.  Nutanix is just getting started with Acropolis, so you can rest assured that the feature set will continue to rapidly evolve.
 

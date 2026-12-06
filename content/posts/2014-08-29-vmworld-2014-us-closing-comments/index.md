@@ -23,9 +23,9 @@ This was my first time at VMworld US and I was impressed with the level of plann
 - **Hands On Labs** – 10,000 labs were taken this year.  They just get better and better.
 - **Sessions** – lot of cool content was presented this year.
 - **[Thursday’s General Session](http://www.vmworld.com/community/conference/us/learn/general-sessions?src=vmw_so_vex_rvand_772)** was very interesting and informative.
-- [**Announcements**](http://wp.me/p4znjP-bM) about [EVO:RAIL](http://www.yellow-bricks.com/2014/08/25/introducing-vmware-evo-rail-new-hyper-converged-offering/) and Open Stack support within vSphere.
+- [**Announcements**](/2014/08/25/vmworld-us-2014-keynote-announcements/) about [EVO:RAIL](http://www.yellow-bricks.com/2014/08/25/introducing-vmware-evo-rail-new-hyper-converged-offering/) and Open Stack support within vSphere.
 - **Solutions Exchange** – loads of new technology out there.
-- **[TAM Day](http://wp.me/p4znjP-oh)** was fantastic.
+- **[TAM Day](/2014/08/25/vmworld-us-2014-10th-annual-tam-day/)** was fantastic.
 
 Some things that could have been better thought out:
 

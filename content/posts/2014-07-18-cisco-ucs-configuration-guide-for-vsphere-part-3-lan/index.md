@@ -27,14 +27,14 @@ This is part 3 of the Cisco UCS Configuration Guide.  This post is broken into 
 
 Eight part series, describing how to configure a Cisco UCS from start to finish for a vSphere deployment:
 
-- [Cisco UCS Configuration Guide – Part 1 – Overview](http://wp.me/p4znjP-67)
-- [Cisco UCS Configuration Guide – Part 2 – Equipment](http://wp.me/p4znjP-aM)
-- [Cisco UCS Configuration Guide – Part 3 – LAN](http://wp.me/p4znjP-aO)
-- [Cisco UCS Configuration Guide – Part 4 – SAN](http://wp.me/p4znjP-aQ)
-- [Cisco UCS Configuration Guide – Part 5 – Server](http://wp.me/p4znjP-aS)
-- [Cisco UCS Configuration Guide – Part 6 – Admin](http://wp.me/p4znjP-b3)
-- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](http://wp.me/p4znjP-9Y)
-- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](http://wp.me/p4znjP-1TB)
+- [Cisco UCS Configuration Guide – Part 1 – Overview](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)
+- [Cisco UCS Configuration Guide – Part 2 – Equipment](/2014/06/27/cisco-ucs-configuration-guide-for-vsphere-part-2-equipment/)
+- [Cisco UCS Configuration Guide – Part 3 – LAN](/2014/07/18/cisco-ucs-configuration-guide-for-vsphere-part-3-lan/)
+- [Cisco UCS Configuration Guide – Part 4 – SAN](/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/)
+- [Cisco UCS Configuration Guide – Part 5 – Server](/2014/09/27/cisco-ucs-configuration-guide-for-vsphere-part-5-server/)
+- [Cisco UCS Configuration Guide – Part 6 – Admin](/2014/09/29/cisco-ucs-configuration-guide-for-vsphere-part-6-admin/)
+- [Cisco UCS Configuration Guide – Part 7 – Firmware Upgrade](/2014/08/06/cisco-ucs-configuration-guide-for-vsphere-part-7-firmware-upgrade/)
+- [Cisco UCS Configuration Guide – Part 8 – ESXi Driver Upgrade](/2018/01/22/cisco-ucs-configuration-guide-part-8-esxi-driver-upgrade/)
 
 The UCS Manager LAN configuration has five areas: LAN Cloud, Appliances, Internal LAN, Pools and Policies.  The diagram below shows the breakdown of those areas.
 
@@ -44,8 +44,8 @@ The UCS Manager LAN configuration has five areas: LAN Cloud, Appliances, Interna
 
 Before you begin, you will need the following:
 
-- Installed, connected and powered-on Cisco UCS system as described in [Part 1](http://wp.me/p4znjP-67) and [Part 2](http://wp.me/p4znjP-aM).
-- Be connected to the Cisco UCS Manager GUI as described in [Part 2](http://wp.me/p4znjP-aM).
+- Installed, connected and powered-on Cisco UCS system as described in [Part 1](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/) and [Part 2](/2014/06/27/cisco-ucs-configuration-guide-for-vsphere-part-2-equipment/).
+- Be connected to the Cisco UCS Manager GUI as described in [Part 2](/2014/06/27/cisco-ucs-configuration-guide-for-vsphere-part-2-equipment/).
 
 The first step is to configure the physical links to the UCS Chassis I/O Modules, Core LAN Switches and SAN Switches:
 
@@ -174,4 +174,4 @@ Example UCS Manager Fabric Interconnect “LAN – vNIC Templates” Screenshot:
 
 [![UCS_LAN_vNIC_Templates_VLANs_Config](/wp-content/uploads/2014/06/ucs_lan_vnic_templates_vlans_config.jpg)](/wp-content/uploads/2014/06/ucs_lan_vnic_templates_vlans_config.jpg)
 
-17.This completes the LAN Policy configuration, proceed to [Part 4 to configure the SAN policies](http://wp.me/p4znjP-aQ).
+17.This completes the LAN Policy configuration, proceed to [Part 4 to configure the SAN policies](/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/).

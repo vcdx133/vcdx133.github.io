@@ -34,7 +34,7 @@ showComments: false
 - Depending upon success, VMware Education expects to offer this course quarterly in multiple regions.
 - Prerequisite for students: MUST have a design.
 
-So if you are a VCDX Candidate who wants to maximise their chances of success, sign up!  I also recently [blogged about other VCDX Program announcements](http://wp.me/p4znjP-my).
+So if you are a VCDX Candidate who wants to maximise their chances of success, sign up!  I also recently [blogged about other VCDX Program announcements](/2014/07/31/vmworld-2014-vcdx-program-announcements/).
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 

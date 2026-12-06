@@ -41,7 +41,7 @@ The two images below illustrate the behaviour for the NSX Edge Services Gateway 
 
 Short answer to the question, only the **NSX Controller with the command format “ping &lt;IP Address/Hostname&gt; &lt;Desired Count&gt;”**.  The NSX Manager, Edge Services Gateway and Logical Distributed Router only support “ping &lt;IP Address/Hostname&gt;” or “ping ip &lt;IP Address/Hostname&gt;” or “ping ipv6 &lt;IP Address/Hostname&gt;”.  So use the Mozilla browser with the vSphere Web Client for the “Control-C” exit sequence to work.
 
-**VMware: It would be nice to have command consistency across all NSX virtual appliances.  [I have only scratched the surface, what else am I going to find when I deep dive?](http://wp.me/p4znjP-Ew)**
+**VMware: It would be nice to have command consistency across all NSX virtual appliances.  [I have only scratched the surface, what else am I going to find when I deep dive?](/2014/10/05/nsxvcnsvcd-unplanned-reset-operational-risk/)**
 
 As an honourable mention, RHELS 6.3 does support the command **“ping &lt;IP Address/Hostname&gt; -c &lt;Desired Count&gt;”**.
 
@@ -49,6 +49,6 @@ As an honourable mention, RHELS 6.3 does support the command **“ping &lt;IP Ad
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
-- [NSX Manager – Deploy, Upgrade and Configure – 3 Part series](http://wp.me/p4znjP-Eq)
-- [NSX/vCNS/vCD – “Unplanned Reset” Operational Risk](http://wp.me/p4znjP-Ew)
+- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
+- [NSX Manager – Deploy, Upgrade and Configure – 3 Part series](/2014/10/05/nsx-manager-part-1-deploy-ova/)
+- [NSX/vCNS/vCD – “Unplanned Reset” Operational Risk](/2014/10/05/nsxvcnsvcd-unplanned-reset-operational-risk/)

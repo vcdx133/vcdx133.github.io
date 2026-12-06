@@ -24,8 +24,8 @@ VMware Unified Hybrid Cloud has been announced.
 - Support for vCloud Air Catalog and Content Library
 - Support for Layer 2 Networking Extension, Encrypted Connectivity, WAN Optimisation and Intelligent Networking
 - Support for Workload Portability: Replication-based Migration & Cross Cloud vMotion
-- [Includes features from SRM 6.1](http://wp.me/p4znjP-1oa)
-- [Includes features from VAIO](http://wp.me/p4znjP-1oc)
+- [Includes features from SRM 6.1](/2015/08/31/vmworld-2015-announcement-srm-6-1/)
+- [Includes features from VAIO](/2015/08/31/vmworld-2015-announcement-vsphere-apis-for-io-filtering/)
 - [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_unified_hybrid_cloud_announcement.pdf)
 
 **Screenshots:**

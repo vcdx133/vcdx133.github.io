@@ -35,7 +35,7 @@ When VMware acquired Nicira and developed the first version of NSX (4.x), they w
 
 - NSX is revolutionary and will change how we implement networks in the Data Center.
 - This **“Kid Gloves”** routine is getting very old, very fast.
-- Does NSX use the same testing program and methodology as vSphere?  Because it seems incomplete, I have had NSX running for just a few days in my lab and already I have found [weaknesses](http://wp.me/p4znjP-Ew) and [inconsistencies](http://wp.me/p4znjP-GM).
+- Does NSX use the same testing program and methodology as vSphere?  Because it seems incomplete, I have had NSX running for just a few days in my lab and already I have found [weaknesses](/2014/10/05/nsxvcnsvcd-unplanned-reset-operational-risk/) and [inconsistencies](/2014/10/07/nsx-console-ping-forever/).
 - If I was deploying NSX into my Production network, I would hold off until a later release.
 
 **VMware: Take off the “Kid Gloves” and allow NSX to be free-range.**  Open the NSX “Evaluation” to everyone.  With your next major release of NSX, go with an NDA free, public beta.  Allow NSX to evolve into the foundation product of network virtualisation.  The more people that play with NSX, the more robust it will become.
@@ -44,7 +44,7 @@ When VMware acquired Nicira and developed the first version of NSX (4.x), they w
 
 **Other Resources**
 
-- [NSX Link-O-Rama](http://wp.me/p4znjP-FA)
-- [NSX Manager – Deploy, Upgrade and Configure – 3 Part series](http://wp.me/p4znjP-Eq)
-- [NSX/vCNS/vCD – “Unplanned Reset” Operational Risk](http://wp.me/p4znjP-Ew)
-- [NSX Console – Ping Forever?](http://wp.me/p4znjP-GM)
+- [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/)
+- [NSX Manager – Deploy, Upgrade and Configure – 3 Part series](/2014/10/05/nsx-manager-part-1-deploy-ova/)
+- [NSX/vCNS/vCD – “Unplanned Reset” Operational Risk](/2014/10/05/nsxvcnsvcd-unplanned-reset-operational-risk/)
+- [NSX Console – Ping Forever?](/2014/10/07/nsx-console-ping-forever/)

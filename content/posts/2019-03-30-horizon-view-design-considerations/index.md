@@ -19,7 +19,7 @@ showComments: false
 
 This is the **VMware Horizon View Design Deep-Dive**.  I have aggregated all of the design considerations that [Wayne Conrad](https://twitter.com/wjconrad) and [myself](https://twitter.com/vcdx133) needed to answer for our VMware Horizon View architecture design.  Brevity and bullet-points are used to keep the information concise and readable. They are phrased as questions the architect needs to answer.
 
-[List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 80 posts)](/2015/01/27/vcdx-series/)
 
 I have separated the design considerations into the areas specified by the [VCDX-DTM blueprint](https://web.archive.org/web/20230127190201/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcdx-desktop-defense-blueprint-v1-4.pdf). This was before the new [VCDX-DTM 2019](https://web.archive.org/web/20230926081828/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcdx-dtm-2019-design-defense-blueprint.pdf) blueprint was released, which has been re-organized to include new components and areas.
 

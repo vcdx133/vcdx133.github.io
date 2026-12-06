@@ -24,7 +24,7 @@ The lessons learned:
 - Training program for existing staff – spread the word and get everyone on board. You will have a lot of staff who do not understand virtualisation (but think they do) and will resist it due to half-baked ideas and misconceptions – Educate them.
 - Recruit new staff (Permanent-hire) who have the necessary skills to complement your existing team.
 - Use Professional Services (project-based) and Resident Engineers (operations-based) for the first few years.  Reduce your operational risk by employing the services of experts: plan for success and knowledge transfer.
-- Approved Enterprise IT Architecture – if you do not have this, get one.  Follow this [action plan](http://wp.me/p4znjP-t).
+- Approved Enterprise IT Architecture – if you do not have this, get one.  Follow this [action plan](/2014/04/24/enterprise-it-architecture-do-you-have-one/).
 - VCDX-level design that complies with your Enterprise IT Architecture, pay special attention to Disaster Recovery.
 - Phased approach – Rome was not built in a day!  Technically you could implement cloud automation on Day 1, however it is going to take time for your people to catch up and get used to a new operational paradigm.  Suggested project phases:
 

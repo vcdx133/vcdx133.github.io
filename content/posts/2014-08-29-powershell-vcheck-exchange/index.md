@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-Previously I have blogged about [PowerCLI](http://wp.me/p4znjP-ka).  This additional post describes how to use [vCheck for Exchange](http://www.virtu-al.net/vcheck-pluginsheaders/vcheck/) with Exchange 2010.
+Previously I have blogged about [PowerCLI](/2014/07/30/powercli-how-do-i-use-it/).  This additional post describes how to use [vCheck for Exchange](http://www.virtu-al.net/vcheck-pluginsheaders/vcheck/) with Exchange 2010.
 
 **What is vCheck for Exchange and how should I use it?**
 

@@ -18,9 +18,9 @@ wp_id: 818
 showComments: false
 ---
 
-One of the requirements for the [VCDX submission](http://wp.me/p4znjP-l) is a set of Logical and Physical Design Blueprints.  As the name suggests, the Blueprint collates all of the pertinent information from each technology silo of the Architecture Design into one document.  I have heard of candidates not using a separate set of broadsheets and still being accepted, however my advice is take the time and effort to prepare the A3 diagrams.
+One of the requirements for the [VCDX submission](/2014/04/24/vcdx-the-submission/) is a set of Logical and Physical Design Blueprints.  As the name suggests, the Blueprint collates all of the pertinent information from each technology silo of the Architecture Design into one document.  I have heard of candidates not using a separate set of broadsheets and still being accepted, however my advice is take the time and effort to prepare the A3 diagrams.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 When I first attempted the VCDX, I searched high and low for sample Blueprints that I could get ideas from with no real success.  There are some limited examples in the vSphere Design Workshop student manual and the VCDX Boot Camp book.
 

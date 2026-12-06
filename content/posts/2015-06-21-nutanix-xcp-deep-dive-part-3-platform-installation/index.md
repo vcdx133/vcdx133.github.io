@@ -20,23 +20,23 @@ This is Part 3 of the Nutanix XCP Deep-Dive, covering the platform installation 
 
 This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
 
-- [Nutanix XCP Deep-Dive – Part 1 – Overview](http://wp.me/p4znjP-1fr)
-- [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](http://wp.me/p4znjP-1fy)
-- [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](http://wp.me/p4znjP-1fS)
-- [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](http://wp.me/p4znjP-1h3)
-- [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](http://wp.me/p4znjP-1iT)
+- [Nutanix XCP Deep-Dive – Part 1 – Overview](/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
+- [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](/2015/06/19/nutanix-xcp-deep-dive-part-2-hardware-architecture/)
+- [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
+- [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
+- [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
 - Nutanix XCP Deep-Dive – Part 6 – Installing ESXi with Foundation
 - Nutanix XCP Deep-Dive – Part 7 – Installing AHV Manually
 - Nutanix XCP Deep-Dive – Part 8 – Installing AHV with Foundation
 - Nutanix XCP Deep-Dive – Part 9 – Installing Hyper-V Manually with Phoenix
 - Nutanix XCP Deep-Dive – Part 10 – Installing Hyper-V with Foundation
 - Nutanix XCP Deep-Dive – Part 11 – Benchmark Performance Testing
-- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](http://wp.me/p4znjP-1um)
-- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](http://wp.me/p4znjP-1vE)
+- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
 - Nutanix XCP Deep-Dive – Part 14 – Hyper-V Design Considerations
 - Nutanix XCP Deep-Dive – Part 15 – Data Center Facility Design Considerations
-- [Nutanix XCP Deep-Dive – Part 16 – The Risks](http://wp.me/p4znjP-1kv)
-- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](http://wp.me/p4znjP-1hN)
+- [Nutanix XCP Deep-Dive – Part 16 – The Risks](/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
+- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
 - Nutanix XCP Deep-Dive – Part 18 – more to come as the series evolves (Cloud Connect to AWS and Azure, Prism Central, APIs, Metro, DR, etc.)
 
 **Physical Installation**
@@ -127,4 +127,4 @@ BEWARE – You do not want this “Spaghetti Rack”:
 
 - [The Nutanix Bible by Steven Poitras](https://web.archive.org/web/20150626014159/http://stevenpoitras.com/the-nutanix-bible/)
 - [NutanixIndex.com by Andre Leibovici](http://nutanixindex.com)
-- [NPX Link-O-Rama](http://wp.me/p4znjP-14t)
+- [NPX Link-O-Rama](/2015/03/06/nutanix-platform-link-o-rama/)

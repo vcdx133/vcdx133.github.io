@@ -31,7 +31,7 @@ This is an aggregration of resources for VMware NSX.
 
 **NSX Design**
 
-- [NSX-v – Design Deep Dive by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-1am)
+- [NSX-v – Design Deep Dive by Rene van den Bedem (@vcdx133)](/2015/05/18/nsx-v-design-deep-dive/)
 - [Reference Design: Deploying NSX with Cisco UCS and Nexus 9000 Infrastructure by VMware](https://communities.vmware.com/docs/DOC-29373?src=vmw_so_vex_rvand_772)
 - [VMware Brocade Network Virtualization Technical Paper by VMware](https://communities.vmware.com/docs/DOC-28347?src=vmw_so_vex_rvand_772)
 - [Network Virtualization with Dell Infrastructure and VMware Reference Architecture by VMware](https://communities.vmware.com/docs/DOC-27684?src=vmw_so_vex_rvand_772)
@@ -56,8 +56,8 @@ This is an aggregration of resources for VMware NSX.
 
 **NSX Troubleshooting**
 
-- [NSX-v – Troubleshooting Deep Dive by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-1bW)
-- [NSX-v 6.x with vSphere 5.5 U2 DLR deploy failure by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-1dy)
+- [NSX-v – Troubleshooting Deep Dive by Rene van den Bedem (@vcdx133)](/2015/05/14/nsx-v-troubleshooting-deep-dive/)
+- [NSX-v 6.x with vSphere 5.5 U2 DLR deploy failure by Rene van den Bedem (@vcdx133)](/2015/05/27/nsx-v-6-x-with-vsphere-5-5-u2-dlr-deploy-failure/)
 - [NSX Distributed Firewall Deep Dive by Roie Ben Haim](http://www.routetocloud.com/2015/04/nsx-distributed-firewall-deep-dive/)
 - [Troubleshooting VMware NSX on Software Gone Wild by ipSpace](http://blog.ipspace.net/2015/01/troubleshooting-vmware-nsx-on-software.html)
 - [NSX-v Troubleshooting L2 Connectivity by Roie Ben Haim](http://www.routetocloud.com/2014/12/nsx-v-troubleshooting-connectivity-in-l2-segment/)
@@ -68,8 +68,8 @@ This is an aggregration of resources for VMware NSX.
 - [NSX vSphere Troubleshooting by Sebastien Braun](http://www.yet.org/2014/09/nsxv-troubleshooting/)
 - [NSX-V Troubleshooting registration to vCenter by Roie Ben Haim](http://www.routetocloud.com/2014/11/nsx-v-troubleshooting-registration-to-vcenter/)
 - [Troubleshooting NSX-V Controller by Roie Ben Haim](http://www.routetocloud.com/2014/11/troubleshooting-nsx-v-controller/)
-- [NSX/vCNS/vCD – “Unplanned Reset” Operational Risk by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Ew)
-- [NSX Console – Ping Forever by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-GM)
+- [NSX/vCNS/vCD – “Unplanned Reset” Operational Risk by Rene van den Bedem (@vcdx133)](/2014/10/05/nsxvcnsvcd-unplanned-reset-operational-risk/)
+- [NSX Console – Ping Forever by Rene van den Bedem (@vcdx133)](/2014/10/07/nsx-console-ping-forever/)
 - [How UCS QOS System Class can affect VMware NSX VXLANs by Brian Ragazzi](https://brianragazzi.wordpress.com/2014/11/24/how-ucs-qos-system-class-can-affect-vmware-nsx-vxlans/)
 
 **VMware – Office of the CTO**
@@ -118,10 +118,10 @@ This is an aggregration of resources for VMware NSX.
 
 **NSX Education & Certification Resources**
 
-- [VCIX-NV Exam Recap by Rene van den Bedem (@vcdx133) **– NEW!**](http://wp.me/p4znjP-1cD)
+- [VCIX-NV Exam Recap by Rene van den Bedem (@vcdx133) **– NEW!**](/2015/05/16/vcix-nv-exam-recap/)
 - [VMware Education – NSX Training and Certification](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=48389&ui=www_edu?src=vmw_so_vex_rvand_772)
 - [VMware Certified Implementation Expert – Network Virtualisation Blueprint (VCIX-NX)](https://mylearn.vmware.com/lcms/web/portals/certification/VCIX_Blueprints/VCIX-NV-Exam-Blueprint-Guide-v1_4.pdf?src=vmw_so_vex_rvand_772)
-- [VCDX Preparation series (50+ posts)](http://wp.me/p4znjP-SO)
+- [VCDX Preparation series (50+ posts)](/2015/01/27/vcdx-series/)
 - [What is VMware NSX? by ipSpace](http://blog.ipspace.net/2013/08/what-is-vmware-nsx.html)
 - [Layer-2 and Layer-3 Switching in VMware NSX by ipSpace](http://blog.ipspace.net/2013/11/layer-2-and-layer-3-switching-in-vmware.html)
 - [Routing Protocols on NSX Edge Services Router by ipSpace](http://blog.ipspace.net/2013/08/routing-protocols-on-nsx-edge-services.html)
@@ -129,8 +129,8 @@ This is an aggregration of resources for VMware NSX.
 - [VMware Virtual Network: Stuck Between the Past and the Future by ipSpace](http://blog.ipspace.net/2014/01/vmware-virtual-network-stuck-between.html)
 - [Overlay Virtual Networking Solutions Overview by ipSpace](http://blog.ipspace.net/2013/12/overlay-virtual-networking-solutions.html)
 - [Overlay Networks and QoS FUD by ipSpace](http://blog.ipspace.net/2013/09/overlay-networks-and-qos-fud.html)
-- [VCDX-NV Explained](http://wp.me/p4znjP-ti)
-- [VMware Education – VCDX-NV, but no VCAPs](http://wp.me/p4znjP-2)
+- [VCDX-NV Explained](/2014/09/02/vcdx-nv-explained/)
+- [VMware Education – VCDX-NV, but no VCAPs](/2014/08/02/vmware-education-vcdx-nv-but-no-vcaps/)
 - [NSX Certification Path by Andrea Mauro](http://vinfrastructure.it/2014/07/nsx-certification-path/)
 - [vBrownbag](http://vbrownbag.com) VCP-NV Preparation series – [Part 1 by Frank Büchsel](http://professionalvmware.com/2014/09/4869/), [Part 2 by Ross Wynne](http://professionalvmware.com/2014/09/vbrownbag-follow-up-vmware-vcp-nv-objective-2-with-ross-wynne-rosswynne/), [Part 3 by Rene van den Bedem,](http://professionalvmware.com/2014/09/vbrownbag-follow-up-vmware-vcp-nv-objective-3-with-rene-van-den-bedem-vcdx133/) [Part 4 by Paul McSharry](http://professionalvmware.com/2014/10/vbrownbag-follow-up-vmware-vcp-nv-objective-4-with-paul-mcsharry-pmcsharry/) , [Part 5 by Todd Simmons](http://professionalvmware.com/2015/01/vbrownbag-vcp-nv-follow-up-objective-5-with-todd-simmons-trainingrev/), [Part 6 by Paul McSharry](http://professionalvmware.com/2015/01/vbrownbag-vcp-nv-follow-up-objective-6-with-paul-mcsharry-pmcsharry/), [Part 7 by Manfred Hofer](http://professionalvmware.com/2015/01/vbrownbag-vcp-nv-follow-up-objective-7-with-manfred-hofer-fred-vbrain/) , [Part 8 by Lawrence Cohan](http://professionalvmware.com/2014/12/vbrownbag-vcp-nv-follow-up-objective-8-with-lawrence-kohan-lawrencekohan/) and Part 9 by Frank Büchsel (coming soon)
 - [VCP-NV experience by Ross Wynne](http://www.wynner.eu)
@@ -195,14 +195,14 @@ This is an aggregration of resources for VMware NSX.
 
 **NSX Series by Rene Van Den Bedem (@vcdx133)**
 
-- [NSX Manager – Part 1 – Deploy OVA by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Eq)
-- [NSX Manager – Part 2 – Upgrade to 6.1 by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Es)
-- [NSX Manager – Part 3 – Configure by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Eu)
-- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-H2)
-- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Ht)
-- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & LDR by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Ie)
-- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-Jf)
-- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-JP)
+- [NSX Manager – Part 1 – Deploy OVA by Rene van den Bedem (@vcdx133)](/2014/10/05/nsx-manager-part-1-deploy-ova/)
+- [NSX Manager – Part 2 – Upgrade to 6.1 by Rene van den Bedem (@vcdx133)](/2014/10/05/nsx-manager-part-2-upgrade-to-6-1/)
+- [NSX Manager – Part 3 – Configure by Rene van den Bedem (@vcdx133)](/2014/10/05/nsx-manager-part-3-configure/)
+- [NSX DLR and ESG with OSPF – Part 1 – IP Pools, Host and Logical Network Prep by Rene van den Bedem (@vcdx133)](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-1-ip-pools-host-and-logical-network-prep/)
+- [NSX DLR and ESG with OSPF – Part 2 – Deploy Controller by Rene van den Bedem (@vcdx133)](/2014/10/08/nsx-ldr-and-esg-with-ospf-part-2-deploy-controller/)
+- [NSX DLR and ESG with OSPF – Part 3 – Deploy Logical Switches & LDR by Rene van den Bedem (@vcdx133)](/2014/10/09/nsx-dlr-and-esg-with-ospf-part-3-deploy-logical-switches-and-dlr/)
+- [NSX DLR and ESG with OSPF – Part 4 – Deploy ESG by Rene van den Bedem (@vcdx133)](/2014/10/10/nsx-dlr-and-esg-with-ospf-part-4-deploy-esg/)
+- [NSX DLR and ESG with OSPF – Part 5 – Configure OSPF by Rene van den Bedem (@vcdx133)](/2014/10/11/nsx-dlr-and-esg-with-ospf-part-5-configure-ospf/)
 
 **Personal Blogs**
 
@@ -376,7 +376,7 @@ This is an aggregration of resources for VMware NSX.
 
 **Personal Blogs (Non-Technical)**
 
-- [Treating NSX with “Kid Gloves”? by Rene van den Bedem (@vcdx133)](http://wp.me/p4znjP-GY)
+- [Treating NSX with “Kid Gloves”? by Rene van den Bedem (@vcdx133)](/2014/10/07/treating-nsx-with-kid-gloves/)
 - [The NSX Roadblock by Anthony Spiteri](http://anthonyspiteri.net/nsx-roadblock/)
 - [Follow Up: The NSX Roadblock by Anthony Spiteri](http://anthonyspiteri.net/follow-nsx-roadblock/)
 - [VXLAN – Good and better ways of extracting simplicity by Telecom Occasionally](http://telecomoccasionally.wordpress.com/2012/12/09/good-and-better-ways-of-extracting-simplicity/)

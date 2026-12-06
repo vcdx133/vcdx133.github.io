@@ -21,8 +21,8 @@ Some stats on **VCDX133.COM**:
 - *[Posted 154 articles in 11 months with 101K views](https://web.archive.org/web/20150315005738/http://www.running-system.com/virtualization-blogs-2014-numbers/)*
 - Registered for **“Best New Blog”** and **“Best Independent Blog”** categories
 - Most popular posts:
-  1. [**NSX Link-O-Rama**](http://wp.me/p4znjP-FA)
+  1. [**NSX Link-O-Rama**](/2014/10/05/nsx-link-o-rama/)
   2. *[Cisco UCS Config Guide Series (7 posts)](/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)*
-  3. **[VCDX Prep Series (50+ posts)](http://wp.me/p4znjP-SO)**
+  3. **[VCDX Prep Series (50+ posts)](/2015/01/27/vcdx-series/)**
   4. *[EMC Symmetrix VMAX – Provisioning a LUN](/2014/09/09/emc-symmetrix-vmax-provisioning-a-lun/)*
   5. **[IT Transformation Series (6 posts)](/2014/10/24/it-transformation-part-1-the-90-day-plan/)**

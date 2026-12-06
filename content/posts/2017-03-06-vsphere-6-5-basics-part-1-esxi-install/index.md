@@ -19,12 +19,12 @@ This is part 1 of the vSphere 6.5 Basics, detailing the installation and initial
 
 This is a 6 part series, describing the installation basics of vSphere 6.5:
 
-1. [vSphere 6.5 Basics – Part 1 – ESXi Install](http://wp.me/p4znjP-1Im)
-2. [vSphere 6.5 Basics – Part 2 – vCenter Server Appliance Install](http://wp.me/p4znjP-1J8)
-3. [vSphere 6.5 Basics – Part 3 – vCenter Server Install with Windows Server 2016 (with vSphere Update Manager option)](http://wp.me/p4znjP-1LW)
-4. [vSphere 6.5 Basics – Part 4 – Migrate vCenter Server 6.0 on Windows to vCSA 6.5](http://wp.me/p4znjP-1LY)
-5. [vSphere 6.5 Basics – Part 5 – Upgrade vCSA 6.0 to vCSA 6.5](http://wp.me/p4znjP-1M0)
-6. [vSphere 6.5 Basics – Part 6 – Build a vCenter HA cluster](http://wp.me/p4znjP-1Kq)
+1. [vSphere 6.5 Basics – Part 1 – ESXi Install](/2017/03/06/vsphere-6-5-basics-part-1-esxi-install/)
+2. [vSphere 6.5 Basics – Part 2 – vCenter Server Appliance Install](/2017/03/20/vsphere-6-5-basics-part-2-vcenter-server-appliance-install/)
+3. [vSphere 6.5 Basics – Part 3 – vCenter Server Install with Windows Server 2016 (with vSphere Update Manager option)](/2017/04/03/vsphere-6-5-basics-part-3-vcenter-server-install-with-windows-server-2016-with-vum-option/)
+4. [vSphere 6.5 Basics – Part 4 – Migrate vCenter Server 6.0 on Windows to vCSA 6.5](/2017/04/18/vsphere-6-5-basics-part-4-migrate-vcenter-server-6-0-on-windows-to-vcsa-6-5/)
+5. [vSphere 6.5 Basics – Part 5 – Upgrade vCSA 6.0 to vCSA 6.5](/2017/04/17/vsphere-6-5-basics-part-5-upgrade-vcsa-6-0-to-vcsa-6-5/)
+6. [vSphere 6.5 Basics – Part 6 – Build a vCenter HA cluster](/2017/03/21/vsphere-6-5-basics-part-6-build-a-vcenter-ha-cluster/)
 
 [This post has been constructed using the ESXi 6.5.0a (Build 4887370) release.](https://web.archive.org/web/20170318085530/http://pubs.vmware.com/Release_Notes/en/vsphere/65/vsphere-esxi-650a-release-notes.html)
 

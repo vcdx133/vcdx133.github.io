@@ -17,7 +17,7 @@ wp_id: 2
 showComments: true
 ---
 
-[![VCDX-NV](/wp-content/uploads/2014/08/vcdx-nv-e1406976575658.jpg)](/wp-content/uploads/2014/08/vcdx-nv-e1406976575658.jpg) In a previous post I have talked about the expected [VCDX program announcements at VMworld 2014](http://wp.me/p4znjP-my).  There is now a very strong rumour that the first VCDX-NV candidates will be defending their designs next week.  The first batch of **newly minted VCDX-NVs** will likely be celebrated at the **VMworld US – VCDX/vExpert party**.  This was intimated by the [“VCDX-NV” option present in the VCDX/vExpert party registration](/wp-content/uploads/2014/08/vcdx_party.jpg).
+[![VCDX-NV](/wp-content/uploads/2014/08/vcdx-nv-e1406976575658.jpg)](/wp-content/uploads/2014/08/vcdx-nv-e1406976575658.jpg) In a previous post I have talked about the expected [VCDX program announcements at VMworld 2014](/2014/07/31/vmworld-2014-vcdx-program-announcements/).  There is now a very strong rumour that the first VCDX-NV candidates will be defending their designs next week.  The first batch of **newly minted VCDX-NVs** will likely be celebrated at the **VMworld US – VCDX/vExpert party**.  This was intimated by the [“VCDX-NV” option present in the VCDX/vExpert party registration](/wp-content/uploads/2014/08/vcdx_party.jpg).
 
 From reading the [VMware NSX Training and Certification page](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=48389&ui=www_edu#cert), it appears that there will be three levels to the **VMware Network Virtualisation Certification Program**:
 
@@ -27,7 +27,7 @@ From reading the [VMware NSX Training and Certification page](http://mylearn.vmw
 
 Suprisingly, there are no **“VCAP-NV Admin or Design” exams** at the moment, which are currently required for the other VCDX tracks; there is just a straight jump from **Professional** to **Expert**.  *I wonder if you have to complete **VCIX-NV** before you can apply for **VCDX-NV**?*
 
-I am sure the entire VMware community is very eager to review the **blueprints** for these new certifications.  It will be very interesting to see how vSphere administrators who have been traditionally weak on networking will beef up their skills for the NV track.  I have already noticed an increase in CCNA and CCNP study posts amongst VMware bloggers.  The [“Rise of the Super Architect”](http://wp.me/p4znjP-ew) has begun.
+I am sure the entire VMware community is very eager to review the **blueprints** for these new certifications.  It will be very interesting to see how vSphere administrators who have been traditionally weak on networking will beef up their skills for the NV track.  I have already noticed an increase in CCNA and CCNP study posts amongst VMware bloggers.  The [“Rise of the Super Architect”](/2014/07/15/rise-of-the-super-architect/) has begun.
 
 Currently, VMware Education have the **“NSX 6.0: Install, Configure and Manage”** course available, with the **“NSX Fast Track”**, “**NSX Integration and Design Best Practices”** and **“NSX Troubleshooting Workshop”** courses announced and on the way.
 

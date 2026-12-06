@@ -17,7 +17,7 @@ showComments: false
 
 In the last month I have been involved in a few VCDX mocks. One of the things I have been explaining to VCDX candidates is the importance of being knowledgeable about modern infrastructure design and being able to articulate the business value.
 
-[List of articles in my VCDX Deep-Dive series (more than 90 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 90 posts)](/2015/01/27/vcdx-series/)
 
 The way the VCDX blueprints are written, you are encouraged to design a “Build Your Own” solution, which is the antithesis of cloud and the SDDC. Which leads to VCDX candidates following the “BYO” route without considering and understanding how automation, cloud and the self-driving SDDC functions and adds value to a customer.
 
@@ -27,7 +27,7 @@ What “modern” VMware solutions am I referring to? Solutions such as the enti
 
 In my opinion, here are some suggestions on how you can weave this into your VCDX submission and the panel defense:
 
-- [Use the alternate design decision methodology in your VCDX submission to demonstrate your knowledge about a modern VMware design.](https://wp.me/p4znjP-22T)
+- [Use the alternate design decision methodology in your VCDX submission to demonstrate your knowledge about a modern VMware design.](/2017/11/27/vcdx-enhanced-design-decisions/)
 - As you are presenting your design to the panel, explain how a constraint stopped you from using a modern VMware solution, but elaborate on how it would work if that constraint was removed.
 - Design a hybrid topology, where the public cloud technology is a data center extension or disaster recovery service, but keep the on-site component as “BYO” (the part that aligns to your VCDX track – e.g. DCV is vSphere).
 - During the Design Scenario, blend modern VMware solution design elements into your talk track.

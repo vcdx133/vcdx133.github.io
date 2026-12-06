@@ -17,7 +17,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[You have been blogging for a good while](http://wp.me/p4znjP-1v) and a vendor contacts you about advertising from your blog site.  What do you do?  Well, if you are using **“Hosted WordPress”**, then you cannot use BuySellAds.com.  You will have to manage it yourself.  Here is how to do it.
+[You have been blogging for a good while](/2014/07/22/tech101-successful-blogging/) and a vendor contacts you about advertising from your blog site.  What do you do?  Well, if you are using **“Hosted WordPress”**, then you cannot use BuySellAds.com.  You will have to manage it yourself.  Here is how to do it.
 
 1. Open the **WordPress Dashboard** – **Administrator control panel**.  Access it from ***https\://blogname.wordpress.com/wp-admin/***.
 

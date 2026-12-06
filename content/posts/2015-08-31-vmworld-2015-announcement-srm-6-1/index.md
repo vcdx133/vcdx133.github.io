@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-VMware Site Recovery Manager version 6.1 has been announced.  [It fits under the umbrella of VMware Unified Hybrid Cloud, however deserves a post on its own.](http://wp.me/p4znjP-1ml)
+VMware Site Recovery Manager version 6.1 has been announced.  [It fits under the umbrella of VMware Unified Hybrid Cloud, however deserves a post on its own.](/2015/08/31/vmworld-2015-announcement-vmware-unified-hybrid-cloud/)
 
 **In a nutshell (more detail below):**
 

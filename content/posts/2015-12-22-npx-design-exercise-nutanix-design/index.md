@@ -19,13 +19,13 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-The NPX Design Review (NDR) has a 60 minute “Design Exercise” where the NDR Examiners present a design scenario with a set of business requirements and constraints that you need to address.  This post is an enhancement of the [design strategy I developed for VCDX](http://wp.me/p4znjP-9a) and tailored for NPX and Nutanix XCP design.
+The NPX Design Review (NDR) has a 60 minute “Design Exercise” where the NDR Examiners present a design scenario with a set of business requirements and constraints that you need to address.  This post is an enhancement of the [design strategy I developed for VCDX](/2014/06/16/vcdx-design-scenario-strategy/) and tailored for NPX and Nutanix XCP design.
 
 The NDR Examiners are playing the role of a “customer”, with minimal training and knowledge of the platform, and the NPX candidate is the “expert” driving the logical design for the solution.
 
-This post is written with an ESXi and AHV focus ([clearly understand what AHV is capable of](http://wp.me/p4znjP-16y)), Hyper-V is not covered at all.
+This post is written with an ESXi and AHV focus ([clearly understand what AHV is capable of](/2015/12/16/npx-vsphere-versus-ahv/)), Hyper-V is not covered at all.
 
-[The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
+[The NPX Link-O-Rama is a great resource for all things NPX](/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](/2015/01/27/vcdx-series/)
 
 Some initial pointers:
 
@@ -42,7 +42,7 @@ Some initial pointers:
 - **Speak out loud,** you cannot score points if you are silent.
 - Sixty minutes is not enough time to build any kind of complete design, you just need to **demonstrate your ability to extract information** from the customer and **begin the process of laying the foundation.**
 - Be **mindful of the 60 minute timer**, **stick to your strategy** and **be wary of the “Rabbit Hole”** – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.
-- **Practice, practice, practice.**  This is an important part of the defence, you should have mocked this scenario with your Study Group at least 6 times before D-Day.  Practice standing whilst presenting with the [NPX timer](http://wp.me/p4znjP-1tC) running on a tablet.
+- **Practice, practice, practice.**  This is an important part of the defence, you should have mocked this scenario with your Study Group at least 6 times before D-Day.  Practice standing whilst presenting with the [NPX timer](/2015/12/13/npx-mock-timer/) running on a tablet.
 
 [![NPX_Design_Exercise](/wp-content/uploads/2015/12/npx_design_exercise.jpg)](/wp-content/uploads/2015/12/npx_design_exercise.jpg)
 
@@ -57,12 +57,12 @@ Some initial pointers:
 - Is there a long-term strategy for this project?
 - What is the availability of the design?
 - Is it a multi-site solution with BC/DR?  If yes, how does the SLA translate to RPO, WRT, RTO and MTD?
-- NOTE: [Clearly understand the impact of Recoverability upon Availability.](http://wp.me/p4znjP-To)
-- NOTE: Here is an exhaustive list of [ESXi](http://wp.me/p4znjP-1um) and [AHV](http://wp.me/p4znjP-1vE) design considerations with Nutanix.
+- NOTE: [Clearly understand the impact of Recoverability upon Availability.](/2015/01/28/vcdx-availability-explained/)
+- NOTE: Here is an exhaustive list of [ESXi](/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/) and [AHV](/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/) design considerations with Nutanix.
 
 **Compute (11-20min)**
 
-My previous blog post on [Sizing a Nutanix Cluster](http://wp.me/p4znjP-1tM) covers this in detail.  Other possible questions to consider:
+My previous blog post on [Sizing a Nutanix Cluster](/2015/12/15/npx-sizing-a-nutanix-cluster/) covers this in detail.  Other possible questions to consider:
 
 - PCIe/USB dongles required as part of the P2V process that will invalidate the use of Nutanix infrastructure?
 - Make sure you account for VM overhead, CVM sizing and Hypervisor overhead in your calculations.
@@ -73,7 +73,7 @@ My previous blog post on [Sizing a Nutanix Cluster](http://wp.me/p4znjP-1tM) cov
 Possible questions to consider:
 
 - V2V from an existing Non-Nutanix Cluster with FC, FCoE, iSCSI, NFS or VSAN?  What would the migration plan be?
-- [Understand Controller VM Sizing](http://wp.me/p4znjP-1u3)
+- [Understand Controller VM Sizing](/2015/12/18/npx-controller-vm-sizing/)
 - Tiers of Storage? Hybrid or Flash Nodes? Limits of Nutanix clusters?
 - Peak IOPS, IO sizes, etc.
 - Possible Calculation 1 – Peak storage capacity required?
@@ -121,7 +121,7 @@ You may have time to ask about:
 - Security – AV, Firewalls, Compliance/Governance, etc.
 - Backup/Restore
 - BC/DR
-- [Web-Scale Migration Plan](http://wp.me/p4znjP-1sE)
+- [Web-Scale Migration Plan](/2015/11/12/web-scale-and-cloud-native-design-considerations/)
 
 **Additional Resources:**
 

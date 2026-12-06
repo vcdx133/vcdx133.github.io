@@ -14,16 +14,16 @@ wp_id: 4269
 showComments: false
 ---
 
-[![npx_logo](/wp-content/uploads/2015/03/npx_logo.jpg)](/wp-content/uploads/2015/03/npx_logo.jpg) Those of you following Nutanix know that the [NPX program was announced](http://wp.me/p4znjP-10W) earlier this month.  My wife is well on her way to agreeing that I should make an attempt in 2015 or 2016 (touch wood plus a Louis Vuitton).
+[![npx_logo](/wp-content/uploads/2015/03/npx_logo.jpg)](/wp-content/uploads/2015/03/npx_logo.jpg) Those of you following Nutanix know that the [NPX program was announced](/2015/03/17/nutanix-platform-expert-vcdx-squared/) earlier this month.  My wife is well on her way to agreeing that I should make an attempt in 2015 or 2016 (touch wood plus a Louis Vuitton).
 
-[The NPX Link-O-Rama is a great resource for all things NPX](http://wp.me/p4znjP-14t), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](http://wp.me/p4znjP-SO)
+[The NPX Link-O-Rama is a great resource for all things NPX](/2015/03/06/nutanix-platform-link-o-rama/), including [this applicable list of articles in my VCDX Deep-Dive series (more than 70 posts).](/2015/01/27/vcdx-series/)
 
 From the [blueprint](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf), I have drafted the following **TO-DO List** to start the process:
 
 - I have enrolled in the Nutanix **nu.school Online Plus** training course for US$495
 - In the next month I will sit the **NPP and NSS exams**
 - Currently immersing myself in **DevOps and Kanban**
-- [Deep diving into the Nutanix related design guides and blog posts](http://wp.me/p4znjP-14t)
+- [Deep diving into the Nutanix related design guides and blog posts](/2015/03/06/nutanix-platform-link-o-rama/)
 - Deep dive into **3rd Generation Web services** (like Pivotal Cloud Foundry)
 - Deep dive into **Virtual Machine design and performance** (particularly for large Exchange Servers, Java Platforms, Oracle DBs and SQL Server DBs)
 - Deep dive into the **Public Cloud offerings** of AWS, vCloud Air, Azure, etc.

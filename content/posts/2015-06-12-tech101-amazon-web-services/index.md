@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-As part of my [NPX preparation](http://wp.me/p4znjP-14t) ([AWS Certified Solutions Architect – Professional](http://aws.amazon.com/certification/certified-solutions-architect-professional/) is one of the recommended qualifications) and my [RapidMatter GitHub project](/2015/05/31/rapid-matter-enterprise-architecture-design-as-a-service/) (will run from AWS), I have been delving into the world of Amazon Web Services.  **One statement: “Wow!”**  I can see why they are the world leader in Public Cloud services.
+As part of my [NPX preparation](/2015/03/06/nutanix-platform-link-o-rama/) ([AWS Certified Solutions Architect – Professional](http://aws.amazon.com/certification/certified-solutions-architect-professional/) is one of the recommended qualifications) and my [RapidMatter GitHub project](/2015/05/31/rapid-matter-enterprise-architecture-design-as-a-service/) (will run from AWS), I have been delving into the world of Amazon Web Services.  **One statement: “Wow!”**  I can see why they are the world leader in Public Cloud services.
 
 Here is the cool thing, as an Enterprise/Cloud Architect you have a **MASSIVE library of services (40+ at time of writing)** that you can use to develop Cloud-based solutions for your customers.  As you read through the list below, you will see the **fundamental building blocks for every solution**.  By having this service matrix, **you do not have to reinvent the wheel**; it already exists and is ready to go.  Thus, you can focus on making sure your customer requirements are being met with **elegant and innovative designs**.
 

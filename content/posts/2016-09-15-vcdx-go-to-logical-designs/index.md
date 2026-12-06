@@ -15,9 +15,9 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-As an Enterprise Architect, whether you are getting ready for the [VCDX Design Scenario](http://wp.me/p4znjP-9a) portion of your VCDX defence or improving your “on the fly” consulting skills in client meetings, it makes a lot of sense to have a standard set of “Go-To” logical design templates that you can rely upon when white boarding.
+As an Enterprise Architect, whether you are getting ready for the [VCDX Design Scenario](/2014/06/16/vcdx-design-scenario-strategy/) portion of your VCDX defence or improving your “on the fly” consulting skills in client meetings, it makes a lot of sense to have a standard set of “Go-To” logical design templates that you can rely upon when white boarding.
 
-[List of articles in my VCDX Deep-Dive series (more than 70 posts)](http://wp.me/p4znjP-SO)
+[List of articles in my VCDX Deep-Dive series (more than 70 posts)](/2015/01/27/vcdx-series/)
 
 In my opinion, you should be able to draw a functional representation of the following technology silos:
 

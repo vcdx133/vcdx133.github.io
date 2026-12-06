@@ -23,7 +23,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![XTremIO](/wp-content/uploads/2014/09/xtremio.jpg)](/wp-content/uploads/2014/09/xtremio.jpg) This post covers how to provision a LUN for vSphere on an EMC XtremIO brick.  Compared to [provisioning the same on an EMC Symmetrix VMAX](http://wp.me/p4znjP-ok), it is very, very simple.
+[![XTremIO](/wp-content/uploads/2014/09/xtremio.jpg)](/wp-content/uploads/2014/09/xtremio.jpg) This post covers how to provision a LUN for vSphere on an EMC XtremIO brick.  Compared to [provisioning the same on an EMC Symmetrix VMAX](/2014/09/09/emc-symmetrix-vmax-provisioning-a-lun/), it is very, very simple.
 
 **Summary**
 
@@ -80,8 +80,8 @@ featureimage: "feature.jpg"
 
 **Additional Resources**
 
-- [EMC XtremIO – Performance Testing](http://wp.me/p4znjP-xF)
-- [EMC XtremIO – Dedupe: Replace a VMAX?](http://wp.me/p4znjP-y6)
+- [EMC XtremIO – Performance Testing](/2014/09/15/emc-extremio-performance-testing/)
+- [EMC XtremIO – Dedupe: Replace a VMAX?](/2014/09/16/emc-xtremio-dedupe-replace-a-vmax/)
 - [Pluralsight EMC XtremIO Implementation Training by Jason Nash](http://pluralsight.com/training/Courses/TableOfContents/emc-xtremio-implementation)
 - [XtremIO: The Out of the Box Experience by Jason Nash](https://web.archive.org/web/20141006072042/http://jasonnash.com/2014/03/31/xtremio-the-out-of-the-box-experience/)
 - [XtremIO Gotcha by Andrew Dauncey](http://www.theoddangryshot.com/2014/09/xtremio-gotcha.html)
