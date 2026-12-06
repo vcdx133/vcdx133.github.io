@@ -6,6 +6,9 @@ timeZone = "America/New_York"
 enableRobotsTXT = true
 summaryLength = 30
 defaultContentLanguage = "en"
+# A post goes live at its front-matter date, interpreted in America/New_York
+# when the timestamp has no offset. Future posts are omitted until then.
+# .github/workflows/hugo.yml rebuilds every 30 minutes so they appear on schedule.
 buildFuture = false
 
 [pagination]
