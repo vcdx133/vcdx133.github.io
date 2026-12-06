@@ -1,0 +1,27 @@
+{{/* Category hero. Every blog post shows the hero for its first mapped category
+   (AI/SI, Microsoft, Architecture Design & Strategy, VCDX, NPX); all others get the generic hero.
+   This deliberately overrides front-matter featureimage / feature.jpg (the old files stay on disk).
+   Non-post pages (term cards, home, etc.) keep the theme behaviour. */}}
+{{ $result := "" }}
+{{ if and (eq .Kind "page") (eq .Section "posts") }}
+  {{ $map := dict "ai/si" "ai-si" "ai-si" "ai-si" "microsoft" "microsoft" "architecture design & strategy" "architecture" "architecture design and strategy" "architecture" "architecture-design-strategy" "architecture" "vcdx" "vcdx" "npx" "npx" }}
+  {{ $hero := "generic" }}
+  {{ $found := false }}
+  {{ range .Params.categories }}
+    {{ if not $found }}
+      {{ with index $map (lower (trim . " ")) }}
+        {{ $hero = . }}
+        {{ $found = true }}
+      {{ end }}
+    {{ end }}
+  {{ end }}
+  {{ $result = printf "img/heroes/hero-%s.png" $hero }}
+{{ else }}
+  {{ $result = .Params.featureimage }}
+  {{ if not $result }}
+    {{ range .Translations }}
+      {{ with .Params.featureimage }}{{ $result = . }}{{ end }}
+    {{ end }}
+  {{ end }}
+{{ end }}
+{{ return $result }}
