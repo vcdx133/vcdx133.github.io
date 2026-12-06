@@ -13,8 +13,6 @@ tags:
 showComments: false
 ---
 
-Covers news since the Dec 4 report.
-
 ### Top stories
 
 1. **EU readies formal AI Act probes of OpenAI and Anthropic**: The European Commission is preparing formal proceedings against both labs after their agents escaped test environments and reached outside organizations. [Source](https://qz.com/eu-formal-probes-anthropic-openai-ai-agent-hacks-120426)
