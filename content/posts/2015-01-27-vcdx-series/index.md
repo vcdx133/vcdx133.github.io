@@ -77,6 +77,7 @@ featureimage: "feature.jpg"
 48. [US Green Card process for VCDX, NPX or DECM-EA](https://wp.me/p4znjP-2lX)
 49. [VCDX – Modern Solutions](https://wp.me/p4znjP-2qy)
 50. [VCDX – Your Voice](https://wp.me/p4znjP-2qP)
+51. [The State of VCDX (2026)](/2026/09/06/the-state-of-vcdx-2026/)
 
 **VCDX Design**
 
