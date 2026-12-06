@@ -17,7 +17,7 @@ showComments: true
 
 This is my take on the career and skill development blogs that were recently posted by [Duncan Epping](http://www.yellow-bricks.com/2015/02/24/how-do-i-get-to-the-next-level/), [Jonathon Frappier](https://web.archive.org/web/20150315063930/http://www.virtxpert.com/getting-to-the-next-level-and-have-a-life/) and [Chris Colotti](http://www.chriscolotti.us/vmware/vcdx/how-are-your-vcdx-related-communication-skills/).
 
-For those of you who follow the UFC, in particular, “The Ultimate Fighter”, **[UFC President, Dana White](http://twitter.com/danawhite),** is famous for the line **“So you wanna be a fighter?  Well, you gotta fight!”** (paraphrased sans expletives).  [**The same is true in our “vWorld”.**](/2014/08/25/is-vrealize-another-vram/)
+For those of you who follow the UFC, in particular, “The Ultimate Fighter”, **[UFC President, Dana White](http://twitter.com/danawhite),** is famous for the line **“So you wanna be a fighter?  Well, you gotta fight!”** (paraphrased sans expletives).  **The same is true in our “vWorld”.**
 
 Dana is also known for another quote: **“Leave everything in there [the cage]!”** (paraphrased sans expletives).  If you commit to this path then **make sure you contribute the time necessary to succeed**, if you have other responsibilities **or excuses** that get in the way, then **maybe this journey is not for you**.
 

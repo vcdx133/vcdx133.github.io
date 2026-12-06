@@ -1,9 +1,11 @@
 ---
-title: "2015 – Kaboom!"
+title: "2015 Year in Review"
 date: "2015-12-31T09:47:19+03:00"
 lastmod: "2017-09-07T08:30:18-04:00"
-slug: "2015-kaboom"
-url: "/2015/12/31/2015-kaboom/"
+slug: "2015-year-in-review"
+url: "/2015/12/31/2015-year-in-review/"
+aliases:
+  - /2015/12/31/2015-kaboom/
 description: "I thought 2014 was big, now 2015 has exceeded all expectations: First non-Nutanix person to be awarded NPX Awarded Double VCDX with the NV and DCV tracks Voted #37 in the Top vBlog 2015 Continued blogging (91 posts, 386K views)"
 categories:
   - "Architecture Design & Strategy"
