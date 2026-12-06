@@ -1,7 +1,7 @@
 ---
 title: "US Green Card process for VCDX, NPX or DECM-EA"
 date: "2019-11-23T14:02:41-05:00"
-lastmod: "2022-12-11T13:39:37-05:00"
+lastmod: "2026-12-06"
 slug: "us-green-card-process-for-vcdx-npx-or-decm-ea"
 url: "/2019/11/23/us-green-card-process-for-vcdx-npx-or-decm-ea/"
 description: "I moved to the US in 2016 on an E3 work visa (similar to a H1B visa but linked to an Australian/US trade agreement, renew every 2 years). In 2017, I started the Green Card process by submitting the I-140 to qualify and then the I-485 once it was approved. This post documents my experience … Continue"
@@ -17,6 +17,8 @@ tags:
 wp_id: 9049
 showComments: false
 ---
+
+> **Disclaimer:** This post describes my personal experience and is not legal advice. U.S. immigration rules, processes and fees change often, so check current USCIS guidance and consult a qualified immigration attorney before acting on anything here.
 
 [I moved to the US in 2016 on an E3 work visa (similar to a H1B visa but linked to an Australian/US trade agreement, renew every 2 years).](/2016/03/18/us-e3-visa-process-for-aussies/) In 2017, I started the Green Card process by submitting the I-140 to qualify and then the I-485 once it was approved. This post documents my experience and the steps I followed, which may be different for your situation and circumstances.
 
