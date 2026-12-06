@@ -61,4 +61,4 @@ Additional Resources:
 - [Tech101 – Ads with Hosted WordPress](http://wp.me/p4znjP-SL)
 - [Tech101 – Easy To Read Blogs](http://wp.me/p4znjP-11U)
 - [#TopvBlog2015 Analysis Part 1](http://wp.me/p4znjP-175)
-- [#TopvBlog2015 Analysis Part 2](http://wp.me/p4znjP-17C)
+- #TopvBlog2015 Analysis Part 2
