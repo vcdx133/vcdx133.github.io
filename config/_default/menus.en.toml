@@ -11,6 +11,10 @@
   pageRef = "tags"
   weight = 30
 [[main]]
+  name = "VCDX Series"
+  url = "/2015/01/27/vcdx-series/"
+  weight = 35
+[[main]]
   name = "Events"
   url = "/events/"
   weight = 40
