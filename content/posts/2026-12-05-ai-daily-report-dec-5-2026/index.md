@@ -1,5 +1,5 @@
 ---
-title: "AI daily report – Dec 5, 2026"
+title: "AI daily Dec 5, 2026"
 date: "2026-12-05T08:00:00-05:00"
 lastmod: "2026-12-05T08:00:00-05:00"
 slug: "ai-daily-report-dec-5-2026"
