@@ -1,8 +1,8 @@
 {{/* Approved category heroes take precedence over featureimage / feature.jpg.
-   Precedence: Microsoft > NPX > VCDX > Generic.
+   Precedence: Microsoft > NPX > VCDX > AI/SI > Generic.
    Generic is only used when the post has none of AI/SI, Microsoft,
    Architecture Design & Strategy, VCDX or NPX.
-   AI/SI and Architecture posts (without a higher-precedence category) keep the theme behaviour. */}}
+   Architecture posts (without a higher-precedence category) keep the theme behaviour. */}}
 {{ $result := "" }}
 {{ if and (eq .Kind "page") (eq .Section "posts") }}
   {{ $hasMS := false }}
@@ -24,7 +24,9 @@
     {{ $result = "img/heroes/hero-npx.png" }}
   {{ else if $hasVCDX }}
     {{ $result = "img/heroes/hero-vcdx.png" }}
-  {{ else if not (or $hasAISI $hasArch) }}
+  {{ else if $hasAISI }}
+    {{ $result = "img/heroes/hero-ai-si.png" }}
+  {{ else if not $hasArch }}
     {{ $result = "img/heroes/hero-generic.png" }}
   {{ end }}
 {{ end }}

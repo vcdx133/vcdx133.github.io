@@ -76,7 +76,7 @@
   {{ $forcedHero := "" }}
   {{ if and (eq .Kind "page") (eq .Section "posts") }}
     {{ $fi := partial "functions/feature-image.html" . }}
-    {{ if or (eq $fi "img/heroes/hero-microsoft.png") (eq $fi "img/heroes/hero-npx.png") (eq $fi "img/heroes/hero-vcdx.png") (eq $fi "img/heroes/hero-generic.png") }}
+    {{ if or (eq $fi "img/heroes/hero-microsoft.png") (eq $fi "img/heroes/hero-npx.png") (eq $fi "img/heroes/hero-vcdx.png") (eq $fi "img/heroes/hero-ai-si.png") (eq $fi "img/heroes/hero-generic.png") }}
       {{ $forcedHero = $fi }}
     {{ end }}
   {{ end }}
