@@ -4,8 +4,7 @@ date: "2026-12-05T08:00:00-05:00"
 lastmod: "2026-12-05T08:00:00-05:00"
 slug: "ai-daily-report-dec-5-2026"
 url: "/2026/12/05/ai-daily-report-dec-5-2026/"
-description: "Covers news since the Dec 4 report."
-summary: "Covers news since the Dec 4 report."
+description: "Top stories: EU readies formal AI Act probes of OpenAI and Anthropic; Nvidia delays its 10-Q filing; Cognition raises $3B+ at a $78B valuation; Alibaba open-weights Qwen4-35B-A3B; MiniMax unveils M4."
 categories:
   - "AI/SI"
 tags:
