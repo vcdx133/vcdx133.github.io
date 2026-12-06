@@ -19,6 +19,10 @@
   url = "/2015/03/06/nutanix-platform-link-o-rama/"
   weight = 37
 [[main]]
+  name = "TNDG"
+  url = "/2019/04/23/the-nutanix-design-guide/"
+  weight = 38
+[[main]]
   name = "Events"
   url = "/events/"
   weight = 40
