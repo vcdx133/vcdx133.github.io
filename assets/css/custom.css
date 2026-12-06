@@ -41,3 +41,8 @@ img.logo { border-radius: 9999px; }
   pointer-events: none;
   z-index: 20;
 }
+
+/* Let the post author icon row wrap beside the avatar */
+.author > div {
+  min-width: 0;
+}
