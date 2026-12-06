@@ -1,7 +1,7 @@
 ---
 title: "VCF daily Dec 6, 2026"
-date: "2026-12-06T13:30:00-05:00"
-lastmod: "2026-12-06T13:30:00-05:00"
+date: "2026-12-06T11:25:00-05:00"
+lastmod: "2026-12-06T11:25:00-05:00"
 slug: "vcf-daily-dec-6-2026"
 url: "/2026/12/06/vcf-daily-dec-6-2026/"
 categories:
