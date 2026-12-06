@@ -19,7 +19,7 @@ featureimage: "feature.jpg"
 
 [![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [You have been blogging for a good while](http://wp.me/p4znjP-1v) and a vendor contacts you about advertising from your blog site.  What do you do?  Well, if you are using **“Hosted WordPress”**, then you cannot use BuySellAds.com.  You will have to manage it yourself.  Here is how to do it.
 
-1. Open the **WordPress Dashboard** – **Administrator control panel**.  Access it from ***<https://blogname.wordpress.com/wp-admin/>***.
+1. Open the **WordPress Dashboard** – **Administrator control panel**.  Access it from ***https\://blogname.wordpress.com/wp-admin/***.
 
 2. Access the **“Widgets”** menu from **Dashboard, Appearance, Widgets**
 

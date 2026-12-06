@@ -31,12 +31,12 @@ I am sure the entire VMware community is very eager to review the **blueprints**
 
 Currently, VMware Education have the **“NSX 6.0: Install, Configure and Manage”** course available, with the **“NSX Fast Track”**, “**NSX Integration and Design Best Practices”** and **“NSX Troubleshooting Workshop”** courses announced and on the way.
 
-Furthermore, the VMware community has been frustrated by the lack of access to the NSX 6.0 binaries for home lab testing.  This will soon be rectified for vExperts, where [Eric Nielsen announced on VMware Communities Roundtable Podcast #289 that vExperts would be added to the “NSX approved list in the near future”](http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc).
+Furthermore, the VMware community has been frustrated by the lack of access to the NSX 6.0 binaries for home lab testing.  This will soon be rectified for vExperts, where [Eric Nielsen announced on VMware Communities Roundtable Podcast #289 that vExperts would be added to the “NSX approved list in the near future”](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc).
 
 **Other Resources**
 
-- [Wahl Networks – VMware To Offer Hands-On Expert Level Certification for NSX](http://wahlnetwork.com/2014/04/15/vmware-offer-hands-expert-level-certification-nsx/)
-- [Jason Nash – Thoughts on VMware’s Expert-Level Certification Plan](http://jasonnash.com/2014/04/15/thoughts-on-vmwares-expert-level-certification-plan/)
+- [Wahl Networks – VMware To Offer Hands-On Expert Level Certification for NSX](https://web.archive.org/web/20140821155941/http://wahlnetwork.com/2014/04/15/vmware-offer-hands-expert-level-certification-nsx/)
+- [Jason Nash – Thoughts on VMware’s Expert-Level Certification Plan](https://web.archive.org/web/20140826054813/http://jasonnash.com/2014/04/15/thoughts-on-vmwares-expert-level-certification-plan/)
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 

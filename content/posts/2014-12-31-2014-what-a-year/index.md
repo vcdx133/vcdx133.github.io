@@ -23,6 +23,6 @@ showComments: false
 - [Moved to the largest service provider in the Middle East as Chief Architect](https://www.linkedin.com/pub/rene-van-den-bedem/72/134/27)
 - [Presented at VMworld US](/events/) (official session and vBrownbag TechTalks)
 - Sponsored the [Virtual Design Master](http://www.youtube.com/watch?v=qMlQ_Uz_nHo) competition
-- [Mentored three VCDX candidates](https://docs.google.com/spreadsheets/d/17SIxiivigfDPMrsNH8ZvcbBiALWFlw457IM2PM9iQ-U/edit?pli=1#gid=2075788219)
+- Mentored three VCDX candidates
 
 Thank you to all that supported me, I could not have done it without you!

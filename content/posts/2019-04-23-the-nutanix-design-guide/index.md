@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-Since October last year, [RoundTower Technologies](https://twitter.com/RoundTowerTech) has been collaborating with [Nutanix](https://twitter.com/nutanix) on the First Edition of “The Nutanix Design Guide”. This book was written to explain the “Why?” of Nutanix and to present a 40,000ft view of the Nutanix Enterprise Cloud eco-system. This book has something for everyone, even if you have just been introduced to Nutanix or are an experienced Nutant. At 264 pages, this tome has a pleasing weight, when held in your hand.
+Since October last year, [RoundTower Technologies](https://web.archive.org/web/20200125021228/https://twitter.com/RoundTowerTech) has been collaborating with [Nutanix](https://twitter.com/nutanix) on the First Edition of “The Nutanix Design Guide”. This book was written to explain the “Why?” of Nutanix and to present a 40,000ft view of the Nutanix Enterprise Cloud eco-system. This book has something for everyone, even if you have just been introduced to Nutanix or are an experienced Nutant. At 264 pages, this tome has a pleasing weight, when held in your hand.
 
 It was a community effort, with [Angelo Luciani](https://twitter.com/angeloluciani) and myself as co-editors/co-authors and 15 other Nutants authoring content (including 6 NPXs) to complete the final book. [Dheeraj Pandey](https://twitter.com/dheeraj) was also kind enough to write the Foreword. We are incredibly proud of the final product which included hundreds of hours of collective effort. Listen to this [Nutanix Podcast Episode](https://soundcloud.com/nutanixnext/the-nutanix-design-guide-book-at-next) to hear more.
 

@@ -11,7 +11,7 @@
   "parent": 0,
   "author": "John Beranek (@jberanek)",
   "date": "2019-03-04T08:57:42-05:00",
-  "content": "<p>According to <a href=\"https://kb.vmware.com/s/article/57829\" rel=\"nofollow ugc\">https://kb.vmware.com/s/article/57829</a> this fix appears to be wrong &#8211; /storage/archive is *meant* to fill up</p>\n"
+  "content": "<p>According to <a href=\"https://web.archive.org/web/20200527011853/https://kb.vmware.com/s/article/57829\" rel=\"nofollow ugc\">https://kb.vmware.com/s/article/57829</a> this fix appears to be wrong &#8211; /storage/archive is *meant* to fill up</p>\n"
  },
  {
   "id": 56705,

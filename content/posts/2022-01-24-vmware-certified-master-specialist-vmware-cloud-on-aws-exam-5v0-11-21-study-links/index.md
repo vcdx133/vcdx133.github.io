@@ -15,7 +15,7 @@ wp_id: 9608
 showComments: false
 ---
 
-I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](https://www.vmware.com/education-services/certification/vmware-cloud-on-aws.html) recently and these are the study links I used:
+I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](https://web.archive.org/web/20211019234414/https://www.vmware.com/education-services/certification/vmware-cloud-on-aws.html) recently and these are the study links I used:
 
 - [VMware Cloud on AWS Homepage](https://www.vmware.com/products/vmc-on-aws.html)
 - [VMware Cloud on AWS TechZone](https://vmc.techzone.vmware.com/vmware-cloud-aws)
@@ -30,5 +30,5 @@ I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](ht
 - NOTE: The VMware Cloud on AWS service is comprised of a broad range of VMware products. It would be beneficial to have a good understanding of VMware vSphere, VMware NSX-T, VMware vSAN, VMware HCX and VMware SRM.
 - NOTE: VMware Cloud on AWS can also leverage the vRealize Cloud suite of products (vROps Cloud, vRLI Cloud, vRNI Cloud, vRA Cloud); make sure you understand the vRealize Cloud suite.
 - NOTE: Not many people have access to the VMware Cloud on AWS service, however, if you can sign up for an AWS-led VMware Cloud on AWS Immersion Day, VMware partner-led training or VMware-led training, it will give you the best chance of passing this exam.
-- NOTE: [The sample questions listed in the exam blueprint are an accurate representation of the actual exam.](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-master-specialist-vmware-cloud-on-aws-2021-exam-preparation-guide.pdf)
+- NOTE: The sample questions listed in the exam blueprint are an accurate representation of the actual exam.
 - NOTE: This exam is 2 hours 10 minutes long and it should be an adequate amount of time to fully read and review each of the 65 questions. Time management is important and using the Flag Question feature of the test platform is the best way to maintain your momentum by answering the questions you are completely sure of and then circling back later to the ones that require more thought (these are the ones you flag).

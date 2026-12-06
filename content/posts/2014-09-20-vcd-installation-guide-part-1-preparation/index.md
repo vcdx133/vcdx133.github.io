@@ -46,7 +46,7 @@ The vCloud Infrastructure layer has the following components (vApp, Org vDC, Pro
 **Preparation & Planning**
 
 1. The build process takes approximately 4 hours.
-2. Download the Binaries for [Windows Server 2012 R2](http://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2012-r2), [SQL Server 2012](http://www.microsoft.com/en-us/evalcenter/evaluate-sql-server-2012-sp1), [RHELS 6.3](https://access.redhat.com/products/red-hat-enterprise-linux/evaluation), [VMware vCloud Director 5.1.3](http://www.vmware.com/go/try-vcloud-director?src=vmw_so_vex_rvand_772), [vCNS 5.1.4](http://www.vmware.com/go/try-cns?src=vmw_so_vex_rvand_772) and [libXdmcp-1.1.1 (free)](http://www.rpmfind.net/linux/rpm2html/search.php?query=libxdmcp&submit=Search+...&system=&arch=).
+2. Download the Binaries for [Windows Server 2012 R2](http://www.microsoft.com/en-us/evalcenter/evaluate-windows-server-2012-r2), [SQL Server 2012](https://web.archive.org/web/20140912151335/http://www.microsoft.com/en-us/evalcenter/evaluate-sql-server-2012-sp1), [RHELS 6.3](https://access.redhat.com/products/red-hat-enterprise-linux/evaluation), VMware vCloud Director 5.1.3, vCNS 5.1.4 and [libXdmcp-1.1.1 (free)](http://www.rpmfind.net/linux/rpm2html/search.php?query=libxdmcp&submit=Search+...&system=&arch=).
 3. Copy the ISO images to a repository that is accessible to the ESXi Hosts where you will build vCD 5.1.
 4. Also download and familiarise yourself with [WinSCP](http://winscp.net), it will be used to copy the vCD bin file and libXdmcp RPM package to RHELS.
 5. Source the associated licence keys for the downloaded software, which is normally provided if you register and download the evaluation versions of the software above.
@@ -65,4 +65,4 @@ You are now ready to begin the build with [Part 2](http://wp.me/p4znjP-yU).
 - [Pluralsight courses “vCloud Director 5.1 – Install and Configure” and “vCloud Director 5.1 – Manage & Monitor” by Chris Wahl](http://pluralsight.com/training/Authors/Details/chris-wahl)
 - [vCloud Director 101 series by David Hill](http://www.davidhill.co/2012/02/vmware-vcloud-director-101-overview-part-1/)
 - [vCloud Director Journey series by Mike Laverick](http://www.mikelaverick.com/cloud-journal-archive/)
-- [vCloud Director Installation Guide by Brian Smith](http://bsmith9999.blogspot.com/2012/09/buildinstall-vmware-vcloud-51-on-rhel-62.html)
+- [vCloud Director Installation Guide by Brian Smith](https://web.archive.org/web/20141215050950/http://bsmith9999.blogspot.com/2012/09/buildinstall-vmware-vcloud-51-on-rhel-62.html)

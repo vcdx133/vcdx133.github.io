@@ -47,7 +47,7 @@ I tried to reregister the original vIN instance with no success, I am sure there
 4. Then enter “com.vmware.vadm” and press “Unregister”.
 5. Refresh the “ExtensionManager” screen and verify the “vadm” entries are gone.
 6. Within vCenter, power off and delete the vCenter 5.1 Virtual Appliance.
-7. This process is also describe in [VMware KB 1025360](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1025360).
+7. This process is also describe in [VMware KB 1025360](https://web.archive.org/web/20140505032753/http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1025360).
 
 [![vcenter_extension_mgr_1](/wp-content/uploads/2014/08/vcenter_extension_mgr_1.jpg)](/wp-content/uploads/2014/08/vcenter_extension_mgr_1.jpg) [![vcenter_extension_mgr_2.](/wp-content/uploads/2014/08/vcenter_extension_mgr_2.jpg)](/wp-content/uploads/2014/08/vcenter_extension_mgr_2.jpg)
 

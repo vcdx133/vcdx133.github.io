@@ -24,10 +24,10 @@ showComments: true
 **Jump to October 2014:**
 
 - [VMware has established a 100+ customer base for NSX over the past year](http://www.crn.com/news/networking/300073488/vmware-claims-over-150-nsx-customers-brings-sdn-tech-to-channel.htm)
-- [NSX Version 6.1.1 has been released](https://www.vmware.com/support/nsx/doc/releasenotes_nsx_vsphere_611.html?src=vmw_so_vex_rvand_772)
+- [NSX Version 6.1.1 has been released](https://web.archive.org/web/20230131014032/https://www.vmware.com/support/nsx/doc/releasenotes_nsx_vsphere_611.html?src=vmw_so_vex_rvand_772)
 - [NSX training courses are available](http://mylearn.vmware.com/mgrreg/index.cfm?src=vmw_so_vex_rvand_772)
 - [The Network Virtualisation track has been announced and the VCP-NV exam is available](http://mylearn.vmware.com/mgrreg/index.cfm?src=vmw_so_vex_rvand_772)
-- [The first VCDX-NV program has been boot-strapped and the first 39 VCDX-NVs minted](http://blogs.vmware.com/education/2014/08/congratulations-newest-vcdxs-double-vcdxs-network-virtualization.html?src=vmw_so_vex_rvand_772)
+- [The first VCDX-NV program has been boot-strapped and the first 39 VCDX-NVs minted](https://web.archive.org/web/20140928233046/http://blogs.vmware.com/education/2014/08/congratulations-newest-vcdxs-double-vcdxs-network-virtualization.html)
 - Customers cannot download NSX 6.1.1 for “Evaluation”
 - vExperts and VCDXs cannot access NSX 6.1.1
 

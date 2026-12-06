@@ -80,7 +80,7 @@ This configuration guide will get VSAN working with the minimum of fuss.  You c
 2. Connect the SSD and SATA drives to the YELLOW Serial ATA connectors
 3. Configure the BIOS (procedure below)
 4. Install ESXi 5.1 U1 (Build 1065491) from your Flash Drive.  Prepare the flash drive with [UNetbootin](http://unetbootin.sourceforge.net).  Make sure you use the “Shift-O” option and add the “formatwithmbr” option, since this motherboard does not support booting from GPT partitions.  Also make sure your ESXi flash drive is plugged into a USB 2.0 slot, not 3.0.
-5. Format the SSD to copy the ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) to SSD ([or present it via a URL](http://pubs.vmware.com/vsphere-50/index.jsp?topic=%2Fcom.vmware.vcli.ref.doc_50%2Fesxcli_software.html))
+5. Format the SSD to copy the ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) to SSD ([or present it via a URL](https://web.archive.org/web/20140527000346/http://pubs.vmware.com/vsphere-50/index.jsp?topic=%2Fcom.vmware.vcli.ref.doc_50%2Fesxcli_software.html))
 6. Enable SSH on each host and upgrade the ESXi version from 5.1 t0 5.5 vsanbeta with the command “esxcli software vib update –depot=/vmfs/volumes/&lt;name&gt;/update-from-esxi5.5-vsanbetaref.zip”.
 7. End result: three Baby Dragons running with ESXi 5.5 vsanbeta, configured with management IPs that you can ping from the PC (Workstation, Fusion, Parallels) where you will initially deploy vCSA to configure VSAN.  If you do not have a PC with this capability, then you will need to install an additional SSD or SATA drive that will become your vCSA staging area (not included in the BoM).
 8. Deploy vCSA, give it an IP and make sure you enable Synchronise Time from VMTools (otherwise the DB init process will fail).
@@ -121,7 +121,7 @@ Host Factory Default Procedure:
 
 **Future Additions**
 
-- Additional SSDs to test [VMware vFRC](http://www.vmware.com/products/vsphere/features-flash) and [PernixData FVP](http://www.pernixdata.com/products) with Shared Storage (iSCSI)
+- Additional SSDs to test [VMware vFRC](https://web.archive.org/web/20140525183711/http://www.vmware.com/products/vsphere/features-flash) and [PernixData FVP](http://www.pernixdata.com/products) with Shared Storage (iSCSI)
 - QNAP TS-569 Pro NAS (iSCSI/NFS)
 - Motherboard has 3 PCIe 3.0 slots, 4 PCIe 2.0 slots and room for 6 drives.  So you can add additional Network and Storage hardware that supports PCIe and Serial ATA.
 - The Motherboard, Power Supply and Tower Case have space for additional fans if you increase the cooling load of the Tower.
@@ -145,7 +145,7 @@ vSphere Web Client Cluster Summary (note the high RAM utilisation due to VSAN)
 
 **Other Home Lab resources**
 
-- Adult Dragon home labs: [Michael Webster](http://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](http://www.davidklee.net/2012/06/26/details-on-my-home-lab/), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
+- Adult Dragon home labs: [Michael Webster](http://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](https://web.archive.org/web/20140527102053/http://www.davidklee.net/2012/06/26/details-on-my-home-lab/), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
 - Junior Dragon home labs: [Frank Denneman](http://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](http://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](http://gosddc.com/homelab/), [Craig Kilborn](http://vmfocus.com/lab/)
-- Baby Dragon home labs: [Erik Bussink](http://www.bussink.ch/?p=1450), [Eric Shanks](http://theithollow.com/2013/04/new-baby-dragon-home-lab/), [Chris Wahl](http://wahlnetwork.com/2012/03/13/building-esxi-5-whitebox-home-lab-servers/), [Brian Suhr](http://www.virtualizetips.com/2012/10/22/building-new-whitebox-servers-for-vmware-home-lab/), [Phillip Jaenke](http://www.rootwyrm.com/2011/09/better-than-ever-its-the-babydragon-ii/), [William Lam](http://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](http://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
+- Baby Dragon home labs: [Erik Bussink](http://www.bussink.ch/?p=1450), [Eric Shanks](https://web.archive.org/web/20140427010005/http://theithollow.com/2013/04/new-baby-dragon-home-lab/), [Chris Wahl](https://web.archive.org/web/20140515053437/http://wahlnetwork.com/2012/03/13/building-esxi-5-whitebox-home-lab-servers/), [Brian Suhr](https://web.archive.org/web/20140527001650/http://www.virtualizetips.com/2012/10/22/building-new-whitebox-servers-for-vmware-home-lab/), [Phillip Jaenke](https://web.archive.org/web/20140527065507/http://www.rootwyrm.com/2011/09/better-than-ever-its-the-babydragon-ii/), [William Lam](http://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](http://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
 - Configuration Guides: [Erik Bussink](http://www.bussink.ch/?p=1123), [Florian Grehl](http://www.virten.net/2013/12/vsan-lab-with-vmware-workstation-10/), [Cormac Hogan](http://cormachogan.com/vsan/), [Duncan Epping](http://www.yellow-bricks.com/virtual-san/), [Rawlinson Rivera](http://www.punchingclouds.com)

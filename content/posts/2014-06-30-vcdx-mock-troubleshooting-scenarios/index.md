@@ -24,4 +24,4 @@ Here they are in PDF format:
 - [VCDX Mock Troubleshooting Scenario 1](/wp-content/uploads/2014/06/vcdx-mock-troubleshooting-scenario-1.pdf)
 - [VCDX Mock Troubleshooting Scenario 2](/wp-content/uploads/2014/06/vcdx-mock-troubleshooting-scenario-2.pdf)
 
-There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication and via [Frank Büchsel](http://fbuechsel.eu/2014/09/08/vcdx-troubleshooting-mock-scenarios/).
+There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication and via [Frank Büchsel](https://web.archive.org/web/20141129205411/http://fbuechsel.eu/2014/09/08/vcdx-troubleshooting-mock-scenarios/).

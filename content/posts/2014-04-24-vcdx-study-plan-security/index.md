@@ -66,7 +66,7 @@ Resources you may want to consider:
 - [VMware Free Compliance Checkers for VCM](https://my.vmware.com/web/vmware/evalcenter?p=compliance-chk)
 - Mike Foley’s [blog](http://blogs.vmware.com/vsphere/author/mfoley)
 - Security blog launch [point](http://www.gfi.com/blog/15-great-security-blogs-to-check-out/)
-- Another Security blog [collation](http://ddosattackprotection.org/blog/cyber-security-blogs/)
+- Another Security blog [collation](https://web.archive.org/web/20140422211726/http://ddosattackprotection.org/blog/cyber-security-blogs/)
 
 Validate these scenarios:
 

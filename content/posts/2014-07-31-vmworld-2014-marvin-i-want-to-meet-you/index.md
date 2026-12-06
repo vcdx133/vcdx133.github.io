@@ -27,7 +27,7 @@ showComments: false
 
 Very exciting stuff, I cannot wait to meet **“Marvin”** and am very interested in hearing about VMware’s first foray into the hardware arena.  Some of the questions I have:
 
-- What does this mean for VCE? – [Brian Suhr had an interesting “War of the Roses” post](http://www.virtualizetips.com/2014/05/22/vce-caught-middle-war-roses/).
+- What does this mean for VCE? – [Brian Suhr had an interesting “War of the Roses” post](https://web.archive.org/web/20140703183411/http://www.virtualizetips.com/2014/05/22/vce-caught-middle-war-roses/).
 - What does it look like?  How has it been “VMware” branded?
 - Hyper-converged VSAN only (JBOD), or can I use shared storage (FC, FCoE, iSCSI, NAS) as well?
 - Rack mount and Blade servers?

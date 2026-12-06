@@ -18,12 +18,12 @@ The following announcements where made at VMworld EU 2019 last week. VMware cont
 **In a nutshell:**
 
 - [VMworld EU 2019 session recordings are available.](https://github.com/lamw/vmworld2019-session-urls/blob/master/vmworld-eu-vmc-playback-urls.md)
-- [Workspace ONE “Day Zero” enhancements for users.](https://www.vmware.com/products/workspace-one.html)
-- [Workspace ONE Zero Trust Security model.](https://www.vmware.com/products/workspace-one/device-security.html)
+- [Workspace ONE “Day Zero” enhancements for users.](https://web.archive.org/web/20191112131242/https://www.vmware.com/products/workspace-one.html)
+- [Workspace ONE Zero Trust Security model.](https://web.archive.org/web/20191115210900/https://www.vmware.com/products/workspace-one/device-security.html)
 - [Workspace ONE integration with Microsoft Endpoint Manager.](https://blogs.vmware.com/euc/2019/11/workspace-one-microsoft-endpoint-manager.html)
 - [Tanzu improvements.](https://cloud.vmware.com/tanzu)
-- [Project Maestro: Cloud Orchestrator for Cloud Service Providers.](https://www.vmware.com/products/project-maestro.html)
-- [Cloud Director service (vCD SaaS) added to VMC.](https://www.vmware.com/products/vcloud-director.html)
+- [Project Maestro: Cloud Orchestrator for Cloud Service Providers.](https://web.archive.org/web/20191112131623/https://www.vmware.com/products/project-maestro.html)
+- [Cloud Director service (vCD SaaS) added to VMC.](https://web.archive.org/web/20191116010820/https://www.vmware.com/products/vcloud-director.html)
 - [NSX Distributed IDS/IPS.](https://blogs.vmware.com/networkvirtualization/2019/11/extending-intrinsic-security.html)
 - [vROps Cloud Beta announced, sign up here.](https://cloud.vmware.com/vrealize-operations-cloud)
 - [Project Magna (Self-Driving Data Center with AI/ML engine) Beta announced, sign up here.](https://www.vmware.com/products/magna.html)

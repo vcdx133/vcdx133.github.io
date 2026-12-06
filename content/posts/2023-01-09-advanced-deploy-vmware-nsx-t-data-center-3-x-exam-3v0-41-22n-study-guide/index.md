@@ -14,11 +14,11 @@ wp_id: 9790
 showComments: false
 ---
 
-I took the [Advanced Deploy VMware NSX-T Data Center 3.x Exam](https://www.vmware.com/learning/certification/vcap-nv-deploy-3x-exam.html) recently and these are my recommendations on preparing for this exam. This was a fun exam and I liked the fact that it provides brief objectives in each question and you are responsible for making sure all of the prerequisite settings are met before you can complete the primary task. This truly validates your advanced level of skill with NSX-T Data Center.
+I took the [Advanced Deploy VMware NSX-T Data Center 3.x Exam](https://web.archive.org/web/20230209083840/https://www.vmware.com/learning/certification/vcap-nv-deploy-3x-exam.html) recently and these are my recommendations on preparing for this exam. This was a fun exam and I liked the fact that it provides brief objectives in each question and you are responsible for making sure all of the prerequisite settings are met before you can complete the primary task. This truly validates your advanced level of skill with NSX-T Data Center.
 
 This is a configuration based exam which uses the VMware Learning Platform (VLP), which has a very similar feel to the VMware Hands-On Labs. [Use VMware Hands On Lab 2225 NSX-T Advanced Networking as a preparation tool to experience the user interface.](https://labs.hol.vmware.com/HOL/catalogs/catalog/1936)
 
-NSX-T Data Center is a swiss-army knife of networking and security functionality, so you need to spend the time to prepare, because there are so many use-cases you can be asked to build. [Use the exam blueprint as a tracking tool for monitoring your readiness.](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcap-nv-deploy-exam-guide.pdf)
+NSX-T Data Center is a swiss-army knife of networking and security functionality, so you need to spend the time to prepare, because there are so many use-cases you can be asked to build. [Use the exam blueprint as a tracking tool for monitoring your readiness.](https://web.archive.org/web/20231027180758/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcap-nv-deploy-exam-guide.pdf)
 
 This exam has 16 Questions that need to be completed within 205 minutes. Which really is 195 minutes, because when you first connect to VLP, the environment takes 10 minutes to deploy and become available and the clock is running while you wait. However, you can use that time to browse through the questions in the lab and plan your strategy.
 

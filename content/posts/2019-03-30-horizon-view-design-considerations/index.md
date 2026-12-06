@@ -21,7 +21,7 @@ This is the **VMware Horizon View Design Deep-Dive**.  I have aggregated all of
 
 [List of articles in my VCDX Deep-Dive series (more than 80 posts)](http://wp.me/p4znjP-SO)
 
-I have separated the design considerations into the areas specified by the [VCDX-DTM blueprint](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcdx-desktop-defense-blueprint-v1-4.pdf). This was before the new [VCDX-DTM 2019](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcdx-dtm-2019-design-defense-blueprint.pdf) blueprint was released, which has been re-organized to include new components and areas.
+I have separated the design considerations into the areas specified by the [VCDX-DTM blueprint](https://web.archive.org/web/20230127190201/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcdx-desktop-defense-blueprint-v1-4.pdf). This was before the new [VCDX-DTM 2019](https://web.archive.org/web/20230926081828/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-vcdx-dtm-2019-design-defense-blueprint.pdf) blueprint was released, which has been re-organized to include new components and areas.
 
 ***Business Goals/Problems***
 

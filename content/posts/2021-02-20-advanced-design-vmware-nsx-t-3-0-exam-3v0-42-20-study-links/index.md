@@ -15,7 +15,7 @@ wp_id: 9508
 showComments: true
 ---
 
-I took the [Advanced Design VMware NSX-T 3.0 Exam](https://www.vmware.com/education-services/certification/vcap-nv-design-3-0-exam.html) recently and these are the study links I used:
+I took the [Advanced Design VMware NSX-T 3.0 Exam](https://web.archive.org/web/20210125022227/https://www.vmware.com/education-services/certification/vcap-nv-design-3-0-exam.html) recently and these are the study links I used:
 
 - [NSX-T 3.0 Reference Design Guide](https://nsx.techzone.vmware.com/resource/nsx-t-reference-design-guide-3-0)
 - [NSX-T 3.0 Data Center Installation Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/installation/GUID-3E0C4CEC-D593-4395-84C4-150CD6285963.html)
@@ -31,7 +31,7 @@ I took the [Advanced Design VMware NSX-T 3.0 Exam](https://www.vmware.com/educat
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
 - [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
-- [Visualizing the Conceptual Model for IT Architecture](https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
+- [Visualizing the Conceptual Model for IT Architecture](https://web.archive.org/web/20210226155212/https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
 - NOTE: Digging into customizing NSX-T for NFV has value also.
 - NOTE: If you only have time to read one PDF, then the NSX-T 3.0 Reference Design Guide is the one to focus upon.

@@ -89,11 +89,11 @@ There is no “VADP” for PowerVM, so Backup/Recovery is implemented with agent
 
 As usual, IBM have loads of good documentation, but you have to plough through a lot of Redbooks/Whitepapers/Forums to find what you want:
 
-- [Good overview to start with](http://www.redbooks.ibm.com/Abstracts/sg247590.html?Open)
+- [Good overview to start with](https://web.archive.org/web/20140406160155/http://www.redbooks.ibm.com/Abstracts/sg247590.html?Open)
 - I[BM PowerVM Best Practices](https://www.redbooks.ibm.com/Redbooks.nsf/RedbookAbstracts/sg248062.html?Open)
 - [vSphere to PowerVM comparision page](http://virtualization.findthebest.com/compare/1-27/VMware-vSphere-Enterprise-Plus-vs-IBM-PowerVM-Enterprise-Edition)
 - [Server Virtualisation with PowerVM jump site](http://www-03.ibm.com/systems/power/software/virtualization/resources.html) (Redbooks, Videos, Whitepapers, Forums, Wikis, etc.)
-- [IBM System p & PowerVM software site](http://www14.software.ibm.com/webapp/download/home.jsp?pgel=lnav)
+- [IBM System p & PowerVM software site](https://web.archive.org/web/20140323021746/http://www14.software.ibm.com/webapp/download/home.jsp?pgel=lnav)
 
 **Summary**
 

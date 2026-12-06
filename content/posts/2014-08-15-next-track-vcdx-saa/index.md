@@ -20,4 +20,4 @@ showComments: false
 
 There is also the hint of a management track for VCDX (probably include the vC Ops suite) and that the Implementation Expert exams (VCIX) will be developed for Data Center, Cloud and Desktop; possibly replacing the VCAP framework.  The certification space of VMware Education is in a state of flux, changes are “a-happening”.
 
-Furthermore, there was a great VCDX discussion with John Arrasjid on the [VMware Community Roundtable Podcast](http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) (Episode #291) a few days ago, have a listen on [iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2).
+Furthermore, there was a great VCDX discussion with John Arrasjid on the [VMware Community Roundtable Podcast](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) (Episode #291) a few days ago, have a listen on [iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2).

@@ -72,7 +72,7 @@ It maybe the lowest CAPEX, but has the highest OPEX and highest risk, in my opin
 
 And if I was to take the OpenStack route, then I would also have to use OpenCompute and OpenDayLight, because if reducing cost is my driving requirement, then do not be a lightweight – “in for a penny, in for a pound”.
 
-With companies like [Platform9](http://platform9.com) and products like [HP’s Helion](http://hp.com/go/helion), the “Open” game is changing.  So who knows what **SDDC 2.0** will look like in the next 3 years?
+With companies like [Platform9](http://platform9.com) and products like HP’s Helion, the “Open” game is changing.  So who knows what **SDDC 2.0** will look like in the next 3 years?
 
 **Why not Hybrid Cloud?**
 

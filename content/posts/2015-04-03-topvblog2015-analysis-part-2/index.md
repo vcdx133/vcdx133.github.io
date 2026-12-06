@@ -24,7 +24,7 @@ From a Top vBlog scoring perspective, the question is **how do you identify and 
 
 I created the following metrics with information available from the Internet:
 
-1. **Number of posts during 2014** – sourced from [Andreas Lesslhumer at running-system.com](http://www.running-system.com/virtualization-blogs-2014-numbers/)
+1. **Number of posts during 2014** – sourced from [Andreas Lesslhumer at running-system.com](https://web.archive.org/web/20150409044927/http://www.running-system.com/virtualization-blogs-2014-numbers/)
 2. **Views per month** – collected from Buysellads.com
 3. **Published Author** – search of Amazon.com
 4. **UPDATE! VCDX** – from the [VCDX Directory](http://vcdx.vmware.com/?src=vmw_so_vex_rvand_772), suggested by [Andrea Mauro](http://twitter.com/Andrea_Mauro)

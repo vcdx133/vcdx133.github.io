@@ -13,10 +13,10 @@ wp_id: 9524
 showComments: true
 ---
 
-I took the [Advanced Design VMware Cloud Management & Automation 2021 Exam](https://www.vmware.com/education-services/certification/vcap-cma-design-exam-21.html) recently and these are the study links I used:
+I took the [Advanced Design VMware Cloud Management & Automation 2021 Exam](https://web.archive.org/web/20210418020403/https://www.vmware.com/education-services/certification/vcap-cma-design-exam-21.html) recently and these are the study links I used:
 
 - [VMware Architecture and Design for Cloud Operations and Automation with VVD 6.2](https://docs.vmware.com/en/VMware-Validated-Design/6.2/vmware-validated-design-62-sddc-cloud-operations-and-automation-design.pdf)
-- [VMware vRealize Suite and vCloud Suite Licensing & Features](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/whitepaper/vrealize-suite-licensing-pricing-packaging.pdf)
+- [VMware vRealize Suite and vCloud Suite Licensing & Features](https://web.archive.org/web/20210510085234/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/whitepaper/vrealize-suite-licensing-pricing-packaging.pdf)
 - [VMware Validated Design 6.2 Release Notes](https://docs.vmware.com/en/VMware-Validated-Design/6.2/rn/vmware-validated-design-62-release-notes.html)
 - [VMware vRealize Operations Cloud Release Notes](https://docs.vmware.com/en/VMware-vRealize-Operations-Cloud/services/rn/vRealize-Operations-Manager-Cloud.html)
 - [VMware vRealize Log Insight Cloud Release Notes](https://docs.vmware.com/en/VMware-vRealize-Log-Insight-Cloud/services/rn/vRealize-Log-Insight-Cloud.html)
@@ -28,5 +28,5 @@ I took the [Advanced Design VMware Cloud Management & Automation 2021 Exam](http
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
 - [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
-- [Visualizing the Conceptual Model for IT Architecture](https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
+- [Visualizing the Conceptual Model for IT Architecture](https://web.archive.org/web/20210506222517/https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.

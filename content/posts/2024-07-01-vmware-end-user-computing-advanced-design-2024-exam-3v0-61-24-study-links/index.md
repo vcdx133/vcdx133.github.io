@@ -13,11 +13,11 @@ wp_id: 9932
 showComments: false
 ---
 
-I took the [VMware End-User Computing Advanced Design 2024 Exam](https://www.vmware.com/learning/certification/vcap-euc-design-exam.html) recently.
+I took the [VMware End-User Computing Advanced Design 2024 Exam](https://web.archive.org/web/20240713121939/https://www.vmware.com/learning/certification/vcap-euc-design-exam.html) recently.
 
 It took me two tries to pass this exam. It was one of the most poorly constructed exams I have seen from VMware. I suspect with the Broadcom acquisition, this exam build was rushed. I did not see the usual polish and quality that VMware is known for. Examples include, substandard grammar, bad spelling, obtuse and confusing questions. If I was not motivated by upgrading my VCDX-EUC certification to 2024, I would not have bothered with the resit.
 
-In addition, [Objective 3.3 of the blueprint](https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-3v0-61.24-vcap-euc-design-exam-guide.pdf) did not appear in any of the questions I saw. Frankly, that part of the blueprint did not make any sense to me.
+In addition, [Objective 3.3 of the blueprint](https://web.archive.org/web/20240611001202/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/certification/vmw-3v0-61.24-vcap-euc-design-exam-guide.pdf) did not appear in any of the questions I saw. Frankly, that part of the blueprint did not make any sense to me.
 
 Reserve some patience for the Broadcom/VMware/Omnissa link clicking extravaganza to find URLs that actually work. Obviously Omnissa is a newly spun-off company from Broadcom for the EUC portfolio, and there are many questions that need to be answered:
 
@@ -46,5 +46,5 @@ These are the study links I used (all links worked at time of publishing):
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
 - [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
-- [Visualizing the Conceptual Model for IT Architecture](https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
+- [Visualizing the Conceptual Model for IT Architecture](https://web.archive.org/web/20230323050540/https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.

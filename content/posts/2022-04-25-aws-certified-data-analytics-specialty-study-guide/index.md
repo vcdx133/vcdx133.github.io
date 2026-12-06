@@ -18,7 +18,7 @@ I took the AWS Certified Data Analytics Learning – Specialty exam recently and
 /wp:post-content
 wp:list
 
-- [A Cloud Guru AWS Certified Data Analytics Specialty Course (including practice exam & labs)](https://acloudguru.com/course/aws-certified-data-analytics-specialty)
+- [A Cloud Guru AWS Certified Data Analytics Specialty Course (including practice exam & labs)](https://web.archive.org/web/20220808042238/https://acloudguru.com/course/aws-certified-data-analytics-specialty)
 - [Official AWS Certified Data Analytics Specialty Practice Exam](https://www.aws.training/certification)
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)

@@ -14,7 +14,7 @@ wp_id: 7556
 showComments: false
 ---
 
-[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [VMware Skyline was announced at VMworld US 2017](https://www.vmware.com/support/services/skyline.html), however it did not get much press. I was listening to the [VMware Communities Roundtable podcast](http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) from this week, where Skyline was the subject. I was impressed with the vision of Skyline to be a pro-active and predictive support platform for VMware customers.
+[![](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg)](/wp-content/uploads/2017/09/vcdx133-v21-e1504645726122.jpg) [VMware Skyline was announced at VMworld US 2017](https://www.vmware.com/support/services/skyline.html), however it did not get much press. I was listening to the [VMware Communities Roundtable podcast](https://web.archive.org/web/20170810200244/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) from this week, where Skyline was the subject. I was impressed with the vision of Skyline to be a pro-active and predictive support platform for VMware customers.
 
 What caught my attention, was the intention to leverage analytics and a VVD rules engine to notify customers if they are straying from the flock from a configuration and design perspective. Skyline is deployed as a virtual appliance (Skyline Collector) which securely feeds information and logs back to the VMware mothership.
 
@@ -24,5 +24,5 @@ Obviously, customers will have to be comfortable with VMware having a continuous
 
 **Additional Resources**
 
-- [VMware Communities Roundtable podcast Episode #403](http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc)
+- [VMware Communities Roundtable podcast Episode #403](https://web.archive.org/web/20170810200244/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc)
 - [VMware Skyline Product page](https://www.vmware.com/support/services/skyline.html)

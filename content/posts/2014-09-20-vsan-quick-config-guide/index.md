@@ -55,7 +55,7 @@ featureimage: "feature.jpg"
 
 **Additional Resources**
 
-- [VMware vSphere 5.5 Documentation “Working with Virtual SAN”](http://pubs.vmware.com/vsphere-55/index.jsp?topic=%2Fcom.vmware.vsphere.storage.doc%2FGUID-CE1FB67B-CB88-4AAC-9668-7A406CA443AA.html?src=vmw_so_vex_rvand_772)
+- [VMware vSphere 5.5 Documentation “Working with Virtual SAN”](https://web.archive.org/web/20150710014158/http://pubs.vmware.com/vsphere-55/index.jsp?topic=%2Fcom.vmware.vsphere.storage.doc%2FGUID-CE1FB67B-CB88-4AAC-9668-7A406CA443AA.html?src=vmw_so_vex_rvand_772)
 - [Rawlinson Rivera VSAN collection](http://www.punchingclouds.com/author/admin/)
 - [Cormac Hogan VSAN collection](http://cormachogan.com/vsan/)
 - [Duncan Epping VSAN collection](http://www.yellow-bricks.com/virtual-san/)

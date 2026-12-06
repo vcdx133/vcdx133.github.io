@@ -44,7 +44,7 @@ With a **solution for Linux Operating Systems to ignore the “Control-Alt-Delet
 
 **VMware Workstation** has a “Control-Alt-Delete” **ignore setting** (**“mks.CtlAltDel.ignore”**) that is **not available in vSphere 5.x**:
 
-- [KB 1595 describing the solution for VMware Workstation](http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1595)
+- [KB 1595 describing the solution for VMware Workstation](https://web.archive.org/web/20150118165623/http://kb.vmware.com/selfservice/microsites/search.do?language=en_US&cmd=displayKC&externalId=1595)
 
 As a Customer of VMware, I have opened a ticket with GSS and also contacted GSS employees who I know via Twitter to investigate.  It is too early to tell yet, but it appears that this feature has been scheduled but never implemented in vSphere 5.x.
 

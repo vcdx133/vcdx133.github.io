@@ -31,6 +31,6 @@ My most popular deep-dive series are:
 
 Over the past 3 years I have had the honour of being ranked in the [Top vBlog](http://thevpad.com/) hosted by [vSphere-Land.com](http://vsphere-land.com):
 
-1. [Voted #11 in the Top vBlog 2017](http://vsphere-land.com/news/top-vblog-2017-top-25-category-results.html)
-2. [Voted #19 in the Top vBlog 2016](http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
+1. [Voted #11 in the Top vBlog 2017](https://web.archive.org/web/20180222122623/http://vsphere-land.com/news/top-vblog-2017-top-25-category-results.html)
+2. [Voted #19 in the Top vBlog 2016](https://web.archive.org/web/20170904012423/http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
 3. [Voted #37 in the Top vBlog 2015](http://vsphere-land.com/news/top-vblog-2015-full-results.html)

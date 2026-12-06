@@ -18,7 +18,7 @@ I took the AWS Certified Machine Learning – Specialty exam recently and these 
 /wp:post-content
 wp:list
 
-- [A Cloud Guru AWS Certified Machine Learning Specialty Course (including practice exam & labs)](https://acloudguru.com/course/aws-certified-machine-learning-specialty)
+- [A Cloud Guru AWS Certified Machine Learning Specialty Course (including practice exam & labs)](https://web.archive.org/web/20220129071903/https://acloudguru.com/course/aws-certified-machine-learning-specialty)
 - [Official AWS Certified Machine Learning Specialty Practice Exam](https://www.aws.training/certification)
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)

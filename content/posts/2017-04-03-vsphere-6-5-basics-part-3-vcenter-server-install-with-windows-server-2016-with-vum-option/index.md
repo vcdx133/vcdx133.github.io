@@ -29,7 +29,7 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 5. [vSphere 6.5 Basics – Part 5 – Upgrade vCSA 6.0 to vCSA 6.5](http://wp.me/p4znjP-1M0)
 6. [vSphere 6.5 Basics – Part 6 – Build a vCenter HA cluster](http://wp.me/p4znjP-1Kq)
 
-[This post has been constructed using the vCenter Server 6.5.0a (Build 4944578) release.](http://pubs.vmware.com/Release_Notes/en/vsphere/65/vsphere-vcenter-server-650a-release-notes.html)
+[This post has been constructed using the vCenter Server 6.5.0a (Build 4944578) release.](https://web.archive.org/web/20170505095443/http://pubs.vmware.com/Release_Notes/en/vsphere/65/vsphere-vcenter-server-650a-release-notes.html)
 
 WARNING – VMware will be deprecating support for vCenter Server for Windows in future releases, seriously consider using the vCenter Server Appliance instead. vCenter HA is only supported with vCSA.
 

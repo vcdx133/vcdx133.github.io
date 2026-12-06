@@ -107,6 +107,6 @@ The **Nutanix hardware, software, binaries and licences** you will need to start
 
 **Other Resources**
 
-- [The Nutanix Bible by Steven Poitras](http://stevenpoitras.com/the-nutanix-bible/)
+- [The Nutanix Bible by Steven Poitras](https://web.archive.org/web/20150626014159/http://stevenpoitras.com/the-nutanix-bible/)
 - [NutanixIndex.com by Andre Leibovici](http://nutanixindex.com)
 - [NPX Link-O-Rama](http://wp.me/p4znjP-14t)

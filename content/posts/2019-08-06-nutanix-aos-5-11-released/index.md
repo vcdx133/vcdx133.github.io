@@ -42,4 +42,4 @@ This obviously also means that many of the supporting components of the Nutanix 
 - [Download AHV](https://portal.nutanix.com/#/page/static/hypervisorDetails)
 - [AHV Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-AHV-20170830-301:Release-Notes-AHV-20170830-301)
 - [Calm 2.7.0 Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Calm-v270:Release-Notes-Calm-v270)
-- [Nutanix AOS 5.11 Release Blog Post](https://www.nutanix.com/blog/aos-5-11-is-here)
+- [Nutanix AOS 5.11 Release Blog Post](https://web.archive.org/web/20190823154544/https://www.nutanix.com/blog/aos-5-11-is-here)

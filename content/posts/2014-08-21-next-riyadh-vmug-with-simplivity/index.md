@@ -14,7 +14,7 @@ wp_id: 1762
 showComments: true
 ---
 
-[![nologo](/wp-content/uploads/2014/08/nologo.jpg)](/wp-content/uploads/2014/08/nologo.jpg) The next [Saudi VMUG](http://twitter.com/saudivmug) will be held on the 16th of September 2014 at the Marriott Hotel, Riyadh, Saudi Arabia.  This event will be sponsored by [SimpliVity](http://simplivity.com) who will hold a 75 minute session about their technology.  Look forward to seeing you there!
+[![nologo](/wp-content/uploads/2014/08/nologo.jpg)](/wp-content/uploads/2014/08/nologo.jpg) The next [Saudi VMUG](http://twitter.com/saudivmug) will be held on the 16th of September 2014 at the Marriott Hotel, Riyadh, Saudi Arabia.  This event will be sponsored by [SimpliVity](https://web.archive.org/web/20140814062823/http://simplivity.com) who will hold a 75 minute session about their technology.  Look forward to seeing you there!
 
 **Location:** Marriott Hotel
 

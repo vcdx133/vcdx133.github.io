@@ -43,7 +43,7 @@ featureimage: "feature.jpg"
 - Must prove **mastery of two hypervisors** (candidate choices: **vSphere, KVM or Hyper-V**)
 - Must be a **Nutanix Platform Professional (NPP)**
 - Recommend being a **Nutanix Support Specialist (NSS)**
-- **RECOMMENDED Primary Skill Benchmark (select one):** [Microsoft MCM/MCSM/MCA/MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [Cisco CCAr/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [CCC PCSA](http://www.cloudcredential.org/certifications/pcsa/), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [VCDX](http://mylearn.vmware.com/portals/certification/) (with [TOGAF](http://www.opengroup.org/subjectareas/enterprise/togaf) or [Zachman](http://zachman.com) in some cases) –  **Check matrix below.**
+- **RECOMMENDED Primary Skill Benchmark (select one):** [Microsoft MCM/MCSM/MCA/MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [Cisco CCAr/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [CCC PCSA](https://web.archive.org/web/20150319203136/http://www.cloudcredential.org/certifications/pcsa/), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [VCDX](http://mylearn.vmware.com/portals/certification/) (with [TOGAF](http://www.opengroup.org/subjectareas/enterprise/togaf) or [Zachman](http://zachman.com) in some cases) –  **Check matrix below.**
 - **RECOMMENDED Secondary Skill Benchmark (select one):** [VCDX-NV, VCAPs/VCIX](http://mylearn.vmware.com/portals/certification/), [Microsoft MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [CCIE/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [Citrix CCIA](http://training.citrix.com/cms/education/certification/), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [AWS CSA-P](http://aws.amazon.com/certification/) – **Check matrix below.**
 - **NPX Program Application** – VCDX-DCV style Design Submission **PLUS:**
   - *1st* *Hypervisor choice*
@@ -98,9 +98,9 @@ Nutanix will start the process of minting the first NPX’s in Q3 2015 and the f
 
 - [Questions to npx@nutanix.com](mailto:npx@nutanix.com)
 - [NPX Home Page](http://go.nutanix.com/npx-application.html)
-- [NPX Program Forum](http://next.nutanix.com/t5/Nutanix-Platform-Expert-NPX/bd-p/NutanixPlatformExpert)
+- [NPX Program Forum](https://web.archive.org/web/20150326013405/http://next.nutanix.com/t5/Nutanix-Platform-Expert-NPX/bd-p/NutanixPlatformExpert)
 - [NPX Design Review Preparation Guide (Blueprint)](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf)
 - [NPX Link-O-Rama](http://wp.me/p4znjP-14t)
 - [Phd. in Architecture Design?](http://wp.me/p4znjP-U6)
 - [The Next Elite Architecture Certification](http://wp.me/p4znjP-DK)
-- [Nutanix .NEXT Community Podcast (Episode #6)](http://next.nutanix.com/t5/Next-Community-Podcast/Mark-Brunstad-Education-and-Certification-Episode-6/ba-p/1587)
+- [Nutanix .NEXT Community Podcast (Episode #6)](https://web.archive.org/web/20150415185151/http://next.nutanix.com/t5/Next-Community-Podcast/Mark-Brunstad-Education-and-Certification-Episode-6/ba-p/1587)

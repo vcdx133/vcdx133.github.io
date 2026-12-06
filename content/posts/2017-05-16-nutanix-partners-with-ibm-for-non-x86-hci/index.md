@@ -43,4 +43,4 @@ This partnership has the following preliminary information:
 - [Press Release](https://www.nutanix.com/press-releases/2017/05/16/ibm-nutanix-launch-hyperconverged-initiative-bring-enterprises-cognitive-era/)
 - [Partnership Page](https://www.nutanix.com/ibm/)
 - [Announcement Blog](https://www.nutanix.com/2017/05/16/liberation-data-center/)
-- [Announcement Infographic](https://www.nutanix.com/wp-content/uploads/2017/05/info_ibm-diagram.svg)
+- [Announcement Infographic](https://web.archive.org/web/20170805042415/https://www.nutanix.com/wp-content/uploads/2017/05/info_ibm-diagram.svg)
