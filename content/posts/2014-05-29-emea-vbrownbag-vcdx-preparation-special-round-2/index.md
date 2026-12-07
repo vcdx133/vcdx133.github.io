@@ -14,6 +14,6 @@ wp_id: 485
 showComments: true
 ---
 
-Last week on the EMEA vBrownbag, [Craig Kilborn](http://vmfocus.com), [Gregg Robertson](http://thesaffageek.co.uk/2014/05/27/vcdx-preparation-special/), [Bobby Stampfle](http://www.anotherdayinit.com) and [myself](http://twitter.com/vcdx133) hosted a [VCDX preparation special podcast](http://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/).
+Last week on the EMEA vBrownbag, [Craig Kilborn](http://vmfocus.com), [Gregg Robertson](http://thesaffageek.co.uk/2014/05/27/vcdx-preparation-special/), [Bobby Stampfle](https://web.archive.org/web/20230519225206/http://www.anotherdayinit.com) and [myself](http://twitter.com/vcdx133) hosted a [VCDX preparation special podcast](http://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/).
 
 We are planning on a second round if there is enough interest.  Just tweet [@vBrownbag](http://twitter.com/vBrownbag) with your suggested discussion item and if we have sufficient feedback, this will set the agenda for another VCDX preparation podcast.

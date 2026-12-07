@@ -15,7 +15,7 @@ wp_id: 6377
 showComments: false
 ---
 
-Over the last month I have been working with my colleagues within RoundTower to build the [“Cut the Noise” podcast](http://cutthenoise.info).  [“Cut the Noise”](http://cutthenoise.info) is the platform that RoundTower uses for providing advice to our customers as their trusted advisors.
+Over the last month I have been working with my colleagues within RoundTower to build the [“Cut the Noise” podcast](https://web.archive.org/web/20180911162413/http://cutthenoise.info).  [“Cut the Noise”](https://web.archive.org/web/20180911162413/http://cutthenoise.info) is the platform that RoundTower uses for providing advice to our customers as their trusted advisors.
 
 This podcast can be streamed from [iTunes](https://web.archive.org/web/20180901143254/https://itunes.apple.com/us/podcast/cut-the-noise!-podcast/id1145868448?mt=2), [SoundCloud](https://soundcloud.com/ctn-podcast), [Google Play](https://play.google.com/music/listen#/sww) and [Stitcher](http://www.stitcher.com/podcast/cut-the-noise-podcast).
 

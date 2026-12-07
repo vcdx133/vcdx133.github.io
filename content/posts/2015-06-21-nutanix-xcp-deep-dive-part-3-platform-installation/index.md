@@ -126,5 +126,5 @@ BEWARE – You do not want this “Spaghetti Rack”:
 **Other Resources**
 
 - [The Nutanix Bible by Steven Poitras](https://web.archive.org/web/20150626014159/http://stevenpoitras.com/the-nutanix-bible/)
-- [NutanixIndex.com by Andre Leibovici](http://nutanixindex.com)
+- [NutanixIndex.com by Andre Leibovici](https://web.archive.org/web/20220331052304/http://nutanixindex.com)
 - [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/)

@@ -14,11 +14,11 @@ wp_id: 6102
 showComments: false
 ---
 
-This post describes the process for an Australian Citizen with a specialty skill-set to obtain the [US E3 Visa](http://canberra.usembassy.gov/e3visa.html).  I applied for mine in Riyadh, Saudi Arabia, using my BSc(Hons) degree, Enterprise Architect experience and qualifications to meet the “specialty skill-set” requirement.
+This post describes the process for an Australian Citizen with a specialty skill-set to obtain the [US E3 Visa](https://web.archive.org/web/20160309212546/http://canberra.usembassy.gov/e3visa.html).  I applied for mine in Riyadh, Saudi Arabia, using my BSc(Hons) degree, Enterprise Architect experience and qualifications to meet the “specialty skill-set” requirement.
 
 **Background**
 
-If you are an Australian with a specialty skill-set, you are entitled to the [E3 Visa to work in the USA](http://canberra.usembassy.gov/e3visa.html).  This is with non-immigrant resident status, where 10,500 are issued annually, renewable every 2 years and you can change employers via a Department of Labour process.
+If you are an Australian with a specialty skill-set, you are entitled to the [E3 Visa to work in the USA](https://web.archive.org/web/20160309212546/http://canberra.usembassy.gov/e3visa.html).  This is with non-immigrant resident status, where 10,500 are issued annually, renewable every 2 years and you can change employers via a Department of Labour process.
 
 This is a lot easier and cheaper than the H1B visa and allows your spouse to work in the US also.
 

@@ -82,7 +82,7 @@ Excellent online resources that I used:
 - [vSphere-Land](http://vsphere-land.com/category/top-10-list) for top 10 links per technology stack
 - [CCAr to CCDE/CCIE comparison](https://web.archive.org/web/20140424105326/http://www.ciscolive.com/global/) – Session BRKCRT-8862 for valuable insights that relate to VCDX, VCAP and VCP (you will have to create an ID – free – and login to search for the session)
 - [Zachman Framework](http://en.wikipedia.org/wiki/Zachman_framework "Zachman Framework") – VCDX/VCAP/CCAr/CCDE architecture/design frameworks are based upon the [Zachman Framework (Corporate site)](http://www.zachman.com) (Whitepaper linked in VCAP Blueprints also)
-- Derek Seaman’s [VCDX Link-O-Rama resource collection](http://vExpert.me/vcdx)
+- Derek Seaman’s VCDX Link-O-Rama resource collection
 
 And last but not least, VMware training ([check the latest course catalog](https://web.archive.org/web/20140411144058/http://www.vmware.com/training)):
 

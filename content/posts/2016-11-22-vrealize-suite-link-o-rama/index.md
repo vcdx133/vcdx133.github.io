@@ -83,7 +83,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 
 **[vRA posts by Grant Orchard](http://grandorchard.com)**
 
-- [The Unofficial vRA Guide (learnvra.com)](http://learnvra.com/)
+- [The Unofficial vRA Guide (learnvra.com)](https://web.archive.org/web/20191210054917/http://learnvra.com/)
 - [The Little Black Book of vCAC](https://web.archive.org/web/20161020012239/https://grantorchard.com/the-little-black-book-of-vcac/)
 - [A Visual Guide to vRA7 Permissions](https://grantorchard.com/vcac/concepts/a-visual-guide-to-vra7-permissions/)
 - [vRA without Windows – The Business Group API](https://grantorchard.com/vcac/concepts/vra-without-windows-business-group-api/)
@@ -167,11 +167,11 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 
 - Coming soon.
 
-[**vRA posts by Michael Rudloff**](http://open902.com/)
+[**vRA posts by Michael Rudloff**](https://web.archive.org/web/20230922183038/http://open902.com/)
 
 - Coming soon.
 
-**[vRA posts by Ben King](http://www.bkdatacentre.com/category/vmware/)**
+**[vRA posts by Ben King](https://web.archive.org/web/20180122171927/http://www.bkdatacentre.com/category/vmware/)**
 
 - Coming soon.
 

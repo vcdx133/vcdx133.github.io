@@ -38,7 +38,7 @@ You must be a VMware Explore pass holder to compete.
 
 What platform is used for Odyssey?
 
-The [VMware Hands on Labs](https://www.vmwarelearningplatform.com/HOL/catalogs/catalog/1416) is used to deliver the Odyssey Challenge lab environments. There is an Odyssey Challenge app that runs and validates that each task is completed (via PowerShell) before you can progress to the next task. Each Round of the competition typically has 3 to 4 tasks that need to be completed to finish the round.
+The VMware Hands on Labs is used to deliver the Odyssey Challenge lab environments. There is an Odyssey Challenge app that runs and validates that each task is completed (via PowerShell) before you can progress to the next task. Each Round of the competition typically has 3 to 4 tasks that need to be completed to finish the round.
 
 What type of tasks do you need to complete?
 
@@ -50,7 +50,7 @@ For Rounds 1, 2, and 3, no. But in Round 4, there was a live audience with VMwar
 
 How can you access Odyssey Challenge now?
 
-VMUG sometimes runs the VMware Odyssey event as a separate competition and the [VMware Hands on Labs has a library of Odyssey Challenges](https://www.vmwarelearningplatform.com/HOL/catalogs/catalog/1416) from previous years that you can access at anytime.
+VMUG sometimes runs the VMware Odyssey event as a separate competition and the VMware Hands on Labs has a library of Odyssey Challenges from previous years that you can access at anytime.
 
 What were the results?
 

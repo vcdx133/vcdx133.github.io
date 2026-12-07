@@ -23,7 +23,7 @@ I took the [Microsoft Certified Azure Network Engineer Associate exam](https://
 - [Microsoft Azure Well-Architected Framework](https://docs.microsoft.com/en-us/azure/architecture/framework/)
 - [Microsoft Azure Cloud Adoption Framework](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/)
 - [Microsoft Azure Assessments](https://docs.microsoft.com/en-us/assessments/)
-- [Microsoft Azure Podcast](https://azpodcast.azurewebsites.net/)
+- [Microsoft Azure Podcast](https://web.archive.org/web/20260606225405/https://azpodcast.azurewebsites.net/)
 - Having a generalist understanding of networking (CCNA level) is necessary to be successful with this certification (e.g. DNS, DHCP, RFC 1918 private networks, public networks – ARIN/RIPE, CIDR subnets, firewall rules, Static and BGP routing, NATing, Load Balancing, IEEE 802.1q VLANs, etc.).
 - I do not have Azure ExpressRoute in my lab, this was the most challenging part of my study. I had to rely upon videos and documentation to learn about the service, where normally I learn by building, breaking and fixing a service.
 - This exam is over 2 hours long and you should have plenty of time to fully read and review each of the 38 questions. Time management is important and using the Flag Question feature of the test platform is the best way to maintain your momentum by answering the questions you are completely sure of and then circling back later to the ones that require more thought (these are the ones you flag). NOTE: Flagging is not supported for all question types (see next point).

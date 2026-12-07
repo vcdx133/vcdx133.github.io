@@ -1,0 +1,19 @@
+# Fail pull requests that introduce active HTML in post markdown.
+name: Content active HTML
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  active-html:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.4.0
+      - name: Reject active HTML in content markdown
+        run: python3 scripts/check-active-html.py

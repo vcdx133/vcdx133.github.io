@@ -119,7 +119,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2018 (5 years)](https://vexpert.vmware.com/directory/1531)
 - [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://web.archive.org/web/20180825084707/http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
 - [Tech Field Day – Storage Field Day 16 Delegate](http://techfieldday.com/event/sfd16/)
-- [Quoted in Nutanix Case Study – RoundTower Relies on Nutanix](https://nutanix.portal.relayware.com/content/EDUCollateral/CS%5FRoundTower%2DFinal.pdf)
+- Quoted in Nutanix Case Study – RoundTower Relies on Nutanix
 - [Nutanix Education – Nutanix Certification Story](https://www.youtube.com/watch?v=GOdc7-OfAnw)
 - [Virtual Design Master 2018 – Master Class Panelist](https://www.youtube.com/watch?v=GXmlwOXFxsY)
 - [Nutanix Education – NPX Certification Profile](https://www.nutanix.com/viewer?type=pdf&path=/content/dam/nutanix/support-and-services/npx-profile-rene-van-den-bedem.pdf)
@@ -200,7 +200,7 @@ showTableOfContents: false
 - [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](http://vimeo.com/96191043)
 - [Cisco Champion 2014](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
 - [VMware vExpert 2014](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
-- [VUPaaS Podcast #20 – Guest](http://vupaas.com/2014/08/12/episode20/)
+- [VUPaaS Podcast #20 – Guest](https://web.archive.org/web/20161029231315/http://vupaas.com/2014/08/12/episode20/)
 - [Virtual Design Master Competition Season 2 – Sponsor](http://www.youtube.com/watch?v=qMlQ_Uz_nHo)
 - [VMware Communities Roundtable Podcast #289 – Guest](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc)
 - VMworld US 2014 – Official Blogger
