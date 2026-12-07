@@ -1,11 +1,13 @@
 {{- if .IsHome -}}
-<script>
-(function () {
+  {{- $map := hugo.Data.wp_ids | jsonify -}}
+  {{- $js := printf `(function () {
   var q = new URLSearchParams(window.location.search);
   var id = q.get("p") || q.get("page_id");
   if (!id) return;
-  var map = {{ hugo.Data.wp_ids | jsonify | safeJS }};
+  var map = %s;
   if (map[id]) window.location.replace(map[id]);
-})();
-</script>
+})();` $map -}}
+  {{- $alg := .Site.Params.fingerprintAlgorithm | default "sha256" -}}
+  {{- $res := $js | resources.FromString "js/wp-redirect.js" | resources.Minify | resources.Fingerprint $alg -}}
+  <script src="{{ $res.RelPermalink }}" integrity="{{ $res.Data.Integrity }}"></script>
 {{- end -}}

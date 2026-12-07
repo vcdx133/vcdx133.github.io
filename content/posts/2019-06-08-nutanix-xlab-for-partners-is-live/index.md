@@ -25,7 +25,7 @@ Up until now, Nutanix Partners could consume Nutanix software in four ways:
 - NFR (Not For Resale) – includes support, heavily discounted software, including NX hardware if needed, available to all partners.
 - MOU (Memorandum of Understanding) – loaner hardware tied to sales objectives for a fixed period of time and must be returned to Nutanix at the end, licensing and support is not included, all partners can apply.
 
-Now we have a fifth option, [XLAB](https://nutanix.portal.relayware.com/?eid=3331):
+Now we have a fifth option, [XLAB](https://web.archive.org/web/20200808200424/https://nutanix.portal.relayware.com/?eid=3331):
 
 - Gives you access to Acropolis Ultimate, Prism Pro, Flow, Calm, Files, Era and Buckets licensing.
 - Depending upon your Partner level, the quantities allowed vary (Master, Scaler or Authorized Distributor).

@@ -44,7 +44,7 @@ As soon as you have answered the question, continue delivering your presentation
 
 Make sure you:
 
-- Practice standing whilst presenting with the [VCDX timer](http://www.definedbysoftware.com/wp-content/uploads/2013/08/timer.html) running on a tablet
+- Practice standing whilst presenting with the [VCDX timer](https://web.archive.org/web/20230602214320/http://www.definedbysoftware.com/wp-content/uploads/2013/08/timer.html) running on a tablet
 - Develop your presentation style; Eliminate any rocking, fidgeting, hand wringing, “umming”, “ahhing” or blathering
 - Use a remote mouse with a laser pointer
 - Get used to checking the timer to see how much time is remaining

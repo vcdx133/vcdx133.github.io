@@ -23,7 +23,7 @@ The following announcements where made at VMworld US 2018 this week.
 - [VMware vRealize Operations 7.0 released.](https://blogs.vmware.com/management/2018/03/self-driving-operations-whats-new-vrealize-operations-6-7.html)
 - [VMware vRealize Log Insight 4.7 released.](https://blogs.vmware.com/management/2018/08/vrealize-log-insight-4-7-september-2018-new-release.html)
 - [VMware vRealize Network Insight 3.9 released.](https://blogs.vmware.com/management/2018/08/vmware-vrealize-network-insight-3-9.html)
-- [VMware NSX-T Data Center 2.3 released.](https://ir.vmware.com/overview/press-releases/press-release-details/2018/VMware-NSX-Helps-Customers-Build-a-Virtual-Cloud-Network-to-Connect-and-Protect-Apps-Data-and-Users-Across-Cloud-Environments/default.aspx)
+- [VMware NSX-T Data Center 2.3 released.](https://web.archive.org/web/20191212154102/https://ir.vmware.com/overview/press-releases/press-release-details/2018/VMware-NSX-Helps-Customers-Build-a-Virtual-Cloud-Network-to-Connect-and-Protect-Apps-Data-and-Users-Across-Cloud-Environments/default.aspx)
 - [VMware Cloud Foundation 3.0 released.](https://blogs.vmware.com/cloud-foundation/2018/08/28/introduction-to-vmware-cloud-foundation-3-0/)
 - VMware Pulse IoT Center 2.0 released.
 - [Amazon RDS will be available to run on vSphere.](https://aws.amazon.com/rds/vmware/)

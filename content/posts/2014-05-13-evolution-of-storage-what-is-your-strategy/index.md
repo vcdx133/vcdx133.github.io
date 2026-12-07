@@ -51,7 +51,7 @@ If you have a substantial investment in SAN storage, then server-side flash acce
 
 [![Traditional Monolithic Storage Array with Host Flash Cache Acceleration](/wp-content/uploads/2014/05/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.jpg)](/wp-content/uploads/2014/05/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.jpg)
 
-Vendors in this space: [VMware vFRC](https://web.archive.org/web/20140525183711/http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://web.archive.org/web/20121028222819/http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
+Vendors in this space: [VMware vFRC](https://web.archive.org/web/20140525183711/http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](https://web.archive.org/web/20160913071309/http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://web.archive.org/web/20121028222819/http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
 
 NOTE: Consider Guest OS Read/Write I/O optimisation software as an alternative, eg. [Condusiv V-locity](http://www.condusiv.com/solutions/storage-solutions/storage-performance/)
 
@@ -71,7 +71,7 @@ Pre-installed, pre-cabled, pre-configured, pre-tested solutions that provide a f
 
 [![Converged Computing](/wp-content/uploads/2014/05/converged-computing.jpg)](/wp-content/uploads/2014/05/converged-computing.jpg)
 
-Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](http://www.dell.com/), etc.
+Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](http://www.dell.com/), etc.
 
 **Hyper-Converged Infrastructure**
 
@@ -83,11 +83,11 @@ Some very interesting Use Cases come to mind for Hyper-converged computing:
 
 - Management, DMZ and PCI/HIPAA compliant clusters ideally require an Air-Gap for compliance and security. We currently get by with logical separation and compensating controls, but every auditor appreciates physical separation.
 - VDI – hyper-convergence and VDI naturally go hand-in-hand, with scale-out growth. Nutanix have a program where they guarantee the design and will provide additional nodes for free if the implemented solution does not meet the design requirements.
-- SMB/Regional Office/Branch Office – traditionally, vSphere server infrastructure deployed at a regional office would be two tower servers and one small SAN node, or for the budget conscious, DAS on a single physical server. Hyper-convergence gives you redundancy at a very low price.  NOTE: alternative for this is [HP Moonshot](http://h17007.www1.hp.com/us/en/enterprise/servers/products/moonshot/index.aspx).
+- SMB/Regional Office/Branch Office – traditionally, vSphere server infrastructure deployed at a regional office would be two tower servers and one small SAN node, or for the budget conscious, DAS on a single physical server. Hyper-convergence gives you redundancy at a very low price.  NOTE: alternative for this is [HP Moonshot](https://web.archive.org/web/20150905120750/http://h17007.www1.hp.com/us/en/enterprise/servers/products/moonshot/index.aspx).
 
 Currently I would not use VMware VSAN for Business Critical Applications since it has only just been released as GA, I would wait until Update 1 or higher is available. However, Nutanix and SimpliVity are considered mature products and suitable for BCA.
 
-Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](http://www.simplivity.com/OmniCube/overview.html), [VMware VSAN](https://web.archive.org/web/20140515202903/http://www.vmware.com/products/virtual-san) (with supported hardware from the [VMware Compatibility Guide](http://www.vmware.com/resources/compatibility/search.php?deviceCategory=vsan)), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), etc.
+Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](https://web.archive.org/web/20140819174609/http://www.simplivity.com/OmniCube/overview.html), [VMware VSAN](https://web.archive.org/web/20140515202903/http://www.vmware.com/products/virtual-san) (with supported hardware from the [VMware Compatibility Guide](http://www.vmware.com/resources/compatibility/search.php?deviceCategory=vsan)), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), etc.
 
 **Possible Strategies:**
 
@@ -106,5 +106,5 @@ Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/pro
 - [Long White Virtual Clouds](http://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
 - [WikiBon](http://wikibon.org/wiki/v/VMware_VSAN_vs_the_Simplicity_of_Hyperconvergence) VMware VSAN versus the simplicity of Hyper Convergence
 - [Yellow-Bricks](http://www.yellow-bricks.com/2013/12/11/re-vmware-vsan-vs-the-simplicity-of-hyperconvergence/) response to some of the statements made in the WikiBon post
-- [Data Center Zombie](http://www.datacenterzombie.com/nutanix-review-nx-3050-series/) Nutanix Platform Review
+- [Data Center Zombie](https://web.archive.org/web/20191020014844/http://www.datacenterzombie.com/nutanix-review-nx-3050-series/) Nutanix Platform Review
 - [DataCenterDan](http://www.datacenterdan.com/1/post/2014/05/vsphere-55-bpperformance01-disk-alignment.html) vSphere 5.5 Performance Best Practices – Disk Alignment
