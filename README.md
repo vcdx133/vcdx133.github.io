@@ -8,7 +8,7 @@ Static rebuild of the WordPress site https://vcdx133.com (403 posts, the Events 
 ```bash
 # Hugo extended 0.171.0 (pinned; vendored Blowfish supports 0.168.0–0.171.0)
 hugo --gc --minify
-bash scripts/postbuild.sh public   # copies RSS to /feed/, /feed/atom/, /category/x/feed/, /tag/x/feed/
+bash scripts/postbuild.sh public   # RSS at /index.xml, /feed/atom/, /category/x/feed/, /tag/x/feed/ as index.xml (GitHub Pages serves that as application/xml; index.html would be text/html)
 hugo server                        # preview at http://localhost:1313/
 ```
 

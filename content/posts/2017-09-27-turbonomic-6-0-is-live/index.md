@@ -25,9 +25,9 @@ featureimage: "feature.jpg"
 - **Increased Level of Detail:** For public cloud and On-site infrastructure.
 - **Flexible Canvas:** New drag and drop canvas for custom dashboards.
 - **Cloud Storage Control:** Allows you choose the correct tier of cloud storage for your workload.
-- **Relational Database Control:** Supports AWS and Azure RDB services***.***
+- **Relational Database Control:** Supports AWS and Azure RDB services.
 - **Suspend or Terminate Unused Instances**: Stops VM sprawl, also integrates with auto-scaling applications.
-- **Total Instance Cost Analytics:** Sum of Compute cost, Licensing Cost (OS), IP Address Cost and Storage Cost***.***
+- **Total Instance Cost Analytics:** Sum of Compute cost, Licensing Cost (OS), IP Address Cost and Storage Cost.
 - **Pre-Paid Capacity (RI) Migration Planning**: Assists you in planning which On-Site workloads qualify for Reserved Instances in the Public Cloud.
 - **Spot Instance Visibility**: Control the world of Spot Instance bidding and cost calculations, removes the need for clunky, inefficient spreadsheets.
 - **Storage Control Improvements**: For On-Site Dell-EMC VPLEX and VMAX2 storage arrays.

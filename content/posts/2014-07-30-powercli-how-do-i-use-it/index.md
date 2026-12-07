@@ -53,7 +53,7 @@ Open the PowerCLI icon (Run as Administrator) and you can execute commands manua
 
 1. Type **“Connect-VI &lt;vCenter IP>”**, and you will connect to your vCenter server.
 2. Type “**Get-VM”** and every VM in the vCenter Inventory is listed.
-3. If you have a script, go to the script location and execute it by typing **“.\&lt;scriptname>.PS1”**.
+3. If you have a script, go to the script location and execute it by typing `.\<scriptname>.PS1`.
 
 [![PowerShell](/wp-content/uploads/2014/07/powershell.jpg)](/wp-content/uploads/2014/07/powershell.jpg)
 
