@@ -103,7 +103,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [Cohesity with VMC on AWS](https://web.archive.org/web/20210117164706/https://kb.vmware.com/s/article/70921)
 - [Rackspace Managed Netapp Cloud Volumes with VMC on AWS](https://web.archive.org/web/20210123151723/https://www.rackspace.com/blog/reduce-costs-of-vmware-cloud-on-aws-for-storage-heavy-workloads)
 - [Faction Cloud Control Volumes with VMC on AWS](https://get.factioninc.com/custom-proposal/?utm_term=%2Bfaction%20%2Bcloud%20%2Bstorage)
-- [Citrix with VMC on AWS](https://citrixready.citrix.com/vmware/vmware-cloud-on-aws.html)
+- [Citrix with VMC on AWS](https://web.archive.org/web/20210128043401/https://citrixready.citrix.com/vmware/vmware-cloud-on-aws.html)
 
 ### VMC on AWS Training & Certification
 

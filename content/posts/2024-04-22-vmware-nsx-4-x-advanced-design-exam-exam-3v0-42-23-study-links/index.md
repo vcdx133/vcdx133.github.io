@@ -16,7 +16,7 @@ wp_id: 9898
 showComments: false
 ---
 
-I took the [VMware NSX 4.X Advanced Design Exam](http://VMware NSX 4.X Advanced Design Exam) recently and these are the study links I used:
+I took the [VMware NSX 4.X Advanced Design Exam](https://docs.broadcom.com/doc/vmw-vcap-nv-design-4x-exam-preparation-guide) recently and these are the study links I used:
 
 - [NSX 4.1 Reference Design Guide](https://communities.vmware.com/t5/VMware-NSX-Documents/VMware-NSX-T-Reference-Design/ta-p/2778093)
 - [NSX 4.1 Quick Start Guide](https://docs.vmware.com/en/VMware-NSX/4.1/quick_start/GUID-78489E7A-1F6F-4317-BD8B-DDF59FEF9860.html)
