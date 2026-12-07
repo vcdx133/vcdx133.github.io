@@ -22,9 +22,9 @@ This post is applicable to customers using the VMware vCenter Server Appliance (
 **Problem:**
 
 1. vCenter Server Appliance 6.7 deployed and in use.
-2. Login to vSphere Client: **https:// &lt;IP Address or hostname of vCenter Server&gt;**
+2. Login to vSphere Client: **https:// &lt;IP Address or hostname of vCenter Server>**
 3. vSphere Client System Configuration reports Node Health is Degraded. Access this page from Administration, Deployment, System Configuration.
-4. Login to vCenter Server Appliance VAMI: **https:// &lt;IP Address or hostname of vCenter Server&gt;:5480**
+4. Login to vCenter Server Appliance VAMI: **https:// &lt;IP Address or hostname of vCenter Server>:5480**
 5. vCenter Server Appliance VAMI Health Status reports an Alert for Storage: **“File system /storage/archive is low on storage space. Increase the size of the disk /storage/archive.”** Access this page from Summary, Health Status.
 6. [VMware has not created an updated KB article explaining how to remediate this particular issue.](https://web.archive.org/web/20190926124441/https://kb.vmware.com/s/article/2145603)
 

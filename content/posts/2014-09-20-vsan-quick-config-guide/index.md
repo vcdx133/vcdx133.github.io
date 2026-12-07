@@ -45,7 +45,7 @@ Five months ago I [built my home lab with VSAN](https://vcdx133.com/2014/05/23/b
 5. Click **“Disk Management”** and verify that the SSD and SATA disks have been claimed.  Verify that each host is **“Connected”** with **“Status”** **“Healthy”**.
 6. Select the **“Storage”** tab and verify that a **“vsanDatastore”** object has been created.
 7. Select the vCenter object and access the **“Storage Providers”** object from the **“Manage”** tab.
-8. Add each host as a Storage Provider with the following URL “**http://&lt;host IP&gt;:8080/version.xml”**, including the ESXi root credentials.
+8. Add each host as a Storage Provider with the following URL “**http://&lt;host IP>:8080/version.xml”**, including the ESXi root credentials.
 9. Access the **“VM Storage Policies”** area and create a new **“VM Storage Policy”**.
 10. Add the following VSAN Rules to your **“Rule-Set(s)”** to create the storage performance/protection policy that you want: **“Flash read cache reservation (%)”, “Number of failures to tolerate”, “Number of disk stripes per object”, “Force provisioning”, “Object space reservation (%)”**.
 11. Then select the **“vsanDatastore”** as the policy target.

@@ -67,7 +67,7 @@ The previous parts of this configuration guide focused upon equipment, network a
 
 [![Cisco_UCS_Server_Create_Maintenance_Policy_1](/wp-content/uploads/2014/09/cisco_ucs_server_create_maintenance_policy_1.jpg)](/wp-content/uploads/2014/09/cisco_ucs_server_create_maintenance_policy_1.jpg)
 
-8. In the “Create Maintenance Policy” window, enter the “Name” and “Description” and set the “Restart Policy” to “User Ack”.    Then press “OK”.  This is very important, since later the “Service Profile Template” will be configured as an “Updating Template”, which means the host will be rebooted automatically unless the “User Ack” option is set.  This means an Administrator is required to “Acknowledge” any profile changes before the host will be rebooted to put them in effect.
+8. In the “Create Maintenance Policy” window, enter the “Name” and “Description” and set the “Restart Policy” to “User Ack”.  Then press “OK”.  This is very important, since later the “Service Profile Template” will be configured as an “Updating Template”, which means the host will be rebooted automatically unless the “User Ack” option is set.  This means an Administrator is required to “Acknowledge” any profile changes before the host will be rebooted to put them in effect.
 
 [![Cisco_UCS_Server_Create_Maintenance_Policy_2](/wp-content/uploads/2014/09/cisco_ucs_server_create_maintenance_policy_2.jpg)](/wp-content/uploads/2014/09/cisco_ucs_server_create_maintenance_policy_2.jpg)
 

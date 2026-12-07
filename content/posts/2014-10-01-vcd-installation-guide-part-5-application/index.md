@@ -53,14 +53,14 @@ This is a five part series describing the steps to install and configure the com
 
 **Complete the “vCloud Director Setup Wizard”**
 
-1. Open a Firefox or IE browser and access the vCloud Director Setup Wizard URL: https://&lt;HTTP Server IP Address&gt;
+1. Open a Firefox or IE browser and access the vCloud Director Setup Wizard URL: https://&lt;HTTP Server IP Address>
 2. In the “Welcome” screen, press the “Next” button.
 3. In the “Licence Agreement” screen, select “Yes, I accept the terms in the licence agreement” and press “Next”.
 4. In the “Licencing” screen, enter the “Licence key” and press “Next”.
 5. In the “Create an Administrator Account” screen, enter the “administrator” “Password”, “Contact info” and press “Next”.
 6. In the “System Settings” screen, enter the “System Name”, “Installation ID” (first vCD Cell – leave as 1) and press “Next”.
 7. In the “Ready to Complete” screen,  press “Finish”.
-8. vCloud Directory is now ready to provision via the URL: https://&lt;HTTP Server IP Address&gt;/cloud
+8. vCloud Directory is now ready to provision via the URL: https://&lt;HTTP Server IP Address>/cloud
 9. **NOTE:** vCloud Director requires a vCenter, Provider VDC, External Network, Network Pool, Organisation, Resources & Catalog for the Organisation before you can start providing cloud services via vCloud Director.
 
 [![vCD_initial_config_1](/wp-content/uploads/2014/10/vcd_initial_config_1.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_1.jpg) [![vCD_initial_config_2](/wp-content/uploads/2014/10/vcd_initial_config_2.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_2.jpg) [![vCD_initial_config_3](/wp-content/uploads/2014/10/vcd_initial_config_3.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_3.jpg) [![vCD_initial_config_4](/wp-content/uploads/2014/10/vcd_initial_config_4.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_4.jpg) [![vCD_initial_config_5](/wp-content/uploads/2014/10/vcd_initial_config_5.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_5.jpg) [![vCD_initial_config_6](/wp-content/uploads/2014/10/vcd_initial_config_6.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_6.jpg) [![vCD_initial_config_7](/wp-content/uploads/2014/10/vcd_initial_config_7.jpg)](/wp-content/uploads/2014/10/vcd_initial_config_7.jpg)

@@ -44,7 +44,7 @@ An external PSC architecture requires a load-balancer in front of the multi-PSC 
 
 1. Access the vSphere Web Client and add a second vNIC to the vCenter Server Appliance by editing the VM Hardware Settings. Select the vCenter HA Portgroup and select Connect. Then press “OK”.
 2. Reboot the vCSA instance.
-3. Access the vCSA Appliance Management console (https://&lt;IP Address&gt;:5480/) and login with the “root” credentials.
+3. Access the vCSA Appliance Management console (https://&lt;IP Address>:5480/) and login with the “root” credentials.
 4. From the Navigator, select “Networking” and then the “Manage” object. Press “Edit” and expand the “nic1” object.
 5. Select “Use the following IPv4 settings:”, enter an IPv4 address from the vCenter HA address space and the IPv4 address Prefix (Class C subnet of 255.255.255.0 has a prefix of 24 bits). The IPv4 Gateway is optional. Then press “OK”.
 6. The “nic0” and “nic1” interfaces should be listed as “Up” and “static”.
@@ -53,7 +53,7 @@ An external PSC architecture requires a load-balancer in front of the multi-PSC 
 
 **Enable vCenter SSH**
 
-1. Access the vCSA Appliance Management console (https://&lt;IP Address&gt;:5480/) and login with the “root” credentials.
+1. Access the vCSA Appliance Management console (https://&lt;IP Address>:5480/) and login with the “root” credentials.
 2. From the Navigator, select “Access” and check that “SSH Login” is “Enabled”.
 3. If not, select “Edit”, tick the “Enable SSH Login” option and then press “OK”.
 

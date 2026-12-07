@@ -65,14 +65,14 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 
 **Controls**
 
-- Use the **&lt;TAB&gt;** key to auto-complete commands
-- Use **? &lt;ENTER&gt;** or **-h &lt;ENTER&gt;** for help
-- Press **&lt;ENTER&gt;** or **&lt;TAB&gt;** twice at the end of a partially completed command to get an option list
+- Use the **&lt;TAB>** key to auto-complete commands
+- Use **? &lt;ENTER>** or **-h &lt;ENTER>** for help
+- Press **&lt;ENTER>** or **&lt;TAB>** twice at the end of a partially completed command to get an option list
 
 **Privileged Mode for NSX Manager and ESG/DLR Control VM**
 
-- Enter privileged mode: ***enable***, enter password (prompt with change from &gt; to #)
-- Exit privileged mode: ***disable*** (prompt will change from # to &gt;)
+- Enter privileged mode: ***enable***, enter password (prompt with change from > to #)
+- Exit privileged mode: ***disable*** (prompt will change from # to >)
 
 **NSX Manager**
 
@@ -83,7 +83,7 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 - Display detailed Logs: ***show manager log reverse***
 - Display filesystem capacity: ***show filesystems***
 - Display running processes: ***show process monitor***
-- Enable Fail-Safe: **https ://&lt;NSX Manager IP FQDN&gt;/api/2.1/failsafemode**, REQUEST BODY: FAIL\_OPEN (VM traffic is allowed if vShield Stateful Firewall is down) – UNVERIFIED
+- Enable Fail-Safe: **https ://&lt;NSX Manager IP FQDN>/api/2.1/failsafemode**, REQUEST BODY: FAIL\_OPEN (VM traffic is allowed if vShield Stateful Firewall is down) – UNVERIFIED
 
 **NSX Controller**
 
@@ -95,28 +95,28 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 - Display DNS servers: ***show network dns-servers***
 - Display NTP servers: ***show network ntp-servers***
 - Display status of NTP servers: ***show network ntp-status***
-- Traceroute: ***traceroute &lt;ip\_address/name&gt;***
-- Ping: ***ping &lt;ip&gt;*** or ping interface adder &lt;ip&gt;
-- TCP Dump: ***watch network interface &lt;int&gt; traffic***
+- Traceroute: ***traceroute &lt;ip\_address/name>***
+- Ping: ***ping &lt;ip>*** or ping interface adder &lt;ip>
+- TCP Dump: ***watch network interface &lt;int> traffic***
 - Verify switch manager and api-provider addresses: listen-ip
 - Display Controller disk space: ***show status***
-- Display system statistics: ***show system statistics &lt;RRD data source&gt;***
-- Display system statistics as a graph: ***show system statistics graph &lt;RRD data source&gt;***
+- Display system statistics: ***show system statistics &lt;RRD data source>***
+- Display system statistics as a graph: ***show system statistics graph &lt;RRD data source>***
 - Compatibility check: ***request system compatibility-report***
 - Display the event history of the Control Cluster: ***show control-cluster history***
 - Display active cluster connections: ***show control-cluster connections***
 - Find the cluster majority leader: ***show control-cluster connections*** (search for “persistence\_server server/2878 Y”)
-- Forcibly resynchronise a faulty controller to the majority leader: ***join control-cluster &lt;majority IP&gt; force***
+- Forcibly resynchronise a faulty controller to the majority leader: ***join control-cluster &lt;majority IP> force***
 - Display the control cluster core statistics: ***show control-cluster core stats***
 - Display active TCP connections: ***show network connections of-type tcp*** (can also specify udp unix)
 - Deployed DLRs and ESGs: ***show control-cluster logical-routers instance all***
-- Detailed information about specific ESG/DLR: ***show control-cluster logical-routers interface-summary &lt;LR-Id 0xA..n&gt;***
-- Detailed information about specific ESG/DLR Interface: ***show control-cluster logical-routers interface &lt;LR-Id 0xA..n&gt; &lt;Interface A..n&gt;***
-- Display routes of DLR: ***show control-cluster logical-routers routes &lt;LR-Id 0xA..n&gt;***
-- Display Logical Switch details: ***show controller-cluster logical-switches vni &lt;Segment ID aka VNI&gt;***
-- Display Logical Switch connection table: ***show controller-cluster logical-switches connection-table &lt;Segment ID aka VNI&gt;***
-- Display Logical Switch VTEP table: ***show control-cluster logical-switches vtep-table &lt;Segment ID aka VNI&gt;***
-- Display Logical Switch MAC table: ***show control-cluster logical-swtiches mac-table &lt;Segment ID aka VNI&gt;***
+- Detailed information about specific ESG/DLR: ***show control-cluster logical-routers interface-summary &lt;LR-Id 0xA..n>***
+- Detailed information about specific ESG/DLR Interface: ***show control-cluster logical-routers interface &lt;LR-Id 0xA..n> &lt;Interface A..n>***
+- Display routes of DLR: ***show control-cluster logical-routers routes &lt;LR-Id 0xA..n>***
+- Display Logical Switch details: ***show controller-cluster logical-switches vni &lt;Segment ID aka VNI>***
+- Display Logical Switch connection table: ***show controller-cluster logical-switches connection-table &lt;Segment ID aka VNI>***
+- Display Logical Switch VTEP table: ***show control-cluster logical-switches vtep-table &lt;Segment ID aka VNI>***
+- Display Logical Switch MAC table: ***show control-cluster logical-swtiches mac-table &lt;Segment ID aka VNI>***
 
 **NSX Edge Services Gateway and DLR Control VM**
 
@@ -140,10 +140,10 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 - Debug OSPF – must view from Console: ***debug ip ospf*** (***no debug ip ospf*** to disable)
 - Debug BGP – must view from Console: ***debug ip bgp*** (***no debug ip bgp*** to disable)
 - Debug ISIS – must view from Console: ***debug isis*** (***no debug isis*** to disable)
-- Debug packets to SSH window: **debug packet display int &lt;vNIC&gt; &lt;Packet Filter&gt;** (no debug to disable) **– NEW!**
+- Debug packets to SSH window: **debug packet display int &lt;vNIC> &lt;Packet Filter>** (no debug to disable) **– NEW!**
 - Display Interfaces: ***show interface***
 - Display ARP table: ***show arp***
-- Display top N firewall flows: ***show firewall flows topN &lt;number&gt;***
+- Display top N firewall flows: ***show firewall flows topN &lt;number>***
 - Display all firewall flows: ***show firewall flows***
 - Get SSL-VPN Configuration: ***show configuration sslvpn-plus***
 - See if SSL-VPN is running: ***show service sslvpn-plus***
@@ -155,8 +155,8 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 - Display LB errors: ***show service loadbalancer error***
 - Display LB monitor: ***show service loadbalancer monitor***
 - Display LB Configuration: ***show configuration loadbalancer***
-- Display LB virtual server status: ***show service loadbalancer virtual &lt;virtual server name&gt;***
-- Display LB server pool status: ***show service loadbalancer pool &lt;pool name&gt;***
+- Display LB virtual server status: ***show service loadbalancer virtual &lt;virtual server name>***
+- Display LB server pool status: ***show service loadbalancer pool &lt;pool name>***
 - Display LB active sessions: ***show service loadbalancer session***
 - Display LB sticky mapping table: ***show service loadbalancer table***
 - Display DHCP status: ***show service dhcp***
@@ -169,35 +169,35 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 
 **ESXi Host**
 
-- Ping a VTEP: **ping ++netstack=vxlan –d –s 1572 –I vmk3 &lt;VTEP IP&gt;**
-- Display VXLAN Inner/Outer MAC and Outer IP information for a VXLAN: ***esxcli network vswitch dvs vmware vxlan network mac –vds-name &lt;VDS&gt; –vxlan-id &lt;Segment ID aka VNI&gt;***
+- Ping a VTEP: **ping ++netstack=vxlan –d –s 1572 –I vmk3 &lt;VTEP IP>**
+- Display VXLAN Inner/Outer MAC and Outer IP information for a VXLAN: ***esxcli network vswitch dvs vmware vxlan network mac –vds-name &lt;VDS> –vxlan-id &lt;Segment ID aka VNI>***
 - Display VXLAN list: ***esxcli network vswitch dvs vmware vxlan network list***
-- Display VXLAN detailed information: ***esxcli network vswitch dvs vmware vxlan network list –vds-name &lt;VDS&gt; –vxlan-id &lt;Segment ID aka VNI&gt;***
-- Display VXLAN MAC list: ***esxcli network vswitch dvs vmware vxlan network mac list –vds-name &lt;VDS&gt; –vxlan-id &lt;Segment ID aka VNI&gt;***
-- Display VXLAN ARP list: ***esxcli network vswitch dvs vmware vxlan network arp list –vds-name &lt;VDS&gt; –vxlan-id &lt;Segment ID aka VNI&gt;***
-- Display VXLAN VTEP list: ***esxcli network vswitch dvs vmware vxlan network vtep list –vds-name &lt;VDS&gt; –vxlan-id &lt;Segment ID aka VNI&gt;***
-- Display VXLAN Port list: ***esxcli network vswitch dvs vmware vxlan network port list –vds-name &lt;VDS&gt; –vxlan-id &lt;Segment ID aka VNI&gt;***
+- Display VXLAN detailed information: ***esxcli network vswitch dvs vmware vxlan network list –vds-name &lt;VDS> –vxlan-id &lt;Segment ID aka VNI>***
+- Display VXLAN MAC list: ***esxcli network vswitch dvs vmware vxlan network mac list –vds-name &lt;VDS> –vxlan-id &lt;Segment ID aka VNI>***
+- Display VXLAN ARP list: ***esxcli network vswitch dvs vmware vxlan network arp list –vds-name &lt;VDS> –vxlan-id &lt;Segment ID aka VNI>***
+- Display VXLAN VTEP list: ***esxcli network vswitch dvs vmware vxlan network vtep list –vds-name &lt;VDS> –vxlan-id &lt;Segment ID aka VNI>***
+- Display VXLAN Port list: ***esxcli network vswitch dvs vmware vxlan network port list –vds-name &lt;VDS> –vxlan-id &lt;Segment ID aka VNI>***
 - Display pNIC list: ***esxcli network nic list***
-- Display pNIC details: ***esxcli network nic get -n &lt;vmnicN&gt;***
-- Display TCP Segmentation Offload (TSO) status: ***esxcli network nic tso get -n &lt;vmnicN&gt;***
-- Display Checksum Segmentation Offload (CSO) status: ***esxcli network nic cso get -n &lt;vmnicN&gt;***
-- Shutdown pNIC: ***esxcli network nic down -n &lt;vmnicN&gt;*** (handy for isolating a LAG to one pNIC)
-- Enable pNIC: ***esxcli network nic up -n &lt;vmnicN&gt;***
+- Display pNIC details: ***esxcli network nic get -n &lt;vmnicN>***
+- Display TCP Segmentation Offload (TSO) status: ***esxcli network nic tso get -n &lt;vmnicN>***
+- Display Checksum Segmentation Offload (CSO) status: ***esxcli network nic cso get -n &lt;vmnicN>***
+- Shutdown pNIC: ***esxcli network nic down -n &lt;vmnicN>*** (handy for isolating a LAG to one pNIC)
+- Enable pNIC: ***esxcli network nic up -n &lt;vmnicN>***
 - Display all VMkernels: ***esxcfg-vmknic -l***
 - Display all VMs on a VDS related to DVPort ID: ***esxcfg-vswitch -l***
 - Display all VMkernel neighbour ARP table: ***esxcli network ip neighbor list***
 - Display controller status: ***net-vdl2 -l***
 - Check ESXi netcpa-worker is connecting to Controller on port 1234: ***esxcli network ip connection list | grep tcp | grep 1234*** (look for ESTABLISHED, SYN\_SENT indicates an issue)
 - Display Distributed Router instances: ***net-vdr –instance -l***
-- Display Distributed Router instance LIF information: ***net-vdr –lif –l &lt;name&gt;***
-- Display Distributed Router instance route information: ***net-vdr –route –l &lt;name&gt;***
-- Display Distributed Router instance bridge information: ***n****et-vdr –bridge –l &lt;name&gt;***
-- Display Distributed Router instance MAC address table information: ***net-vdr –mac-address-table –b &lt;name&gt;***
-- Display Distributed Router instance MAC address information: ***net-vdr –mac -b &lt;name&gt;***
-- Get UUID of a specific VM: ***summarize-dvfilter | grep &lt;VM name&gt;***
+- Display Distributed Router instance LIF information: ***net-vdr –lif –l &lt;name>***
+- Display Distributed Router instance route information: ***net-vdr –route –l &lt;name>***
+- Display Distributed Router instance bridge information: ***n****et-vdr –bridge –l &lt;name>***
+- Display Distributed Router instance MAC address table information: ***net-vdr –mac-address-table –b &lt;name>***
+- Display Distributed Router instance MAC address information: ***net-vdr –mac -b &lt;name>***
+- Get UUID of a specific VM: ***summarize-dvfilter | grep &lt;VM name>***
 - Find filter name for a specific VM UUID: ***vsipioctl getfilters***
-- Look up rules for that filter name: ***vsipioctl getrules –f &lt;filter name&gt;***
-- Look up address lists for that filter name: ***vsipioctl getaddrsets –f &lt;filter name&gt;***
+- Look up rules for that filter name: ***vsipioctl getrules –f &lt;filter name>***
+- Look up address lists for that filter name: ***vsipioctl getaddrsets –f &lt;filter name>***
 - Packet traces that can be imported into Wireshark: ***pktcap-uw -A*** (option list)
 - Installation status of NSX VIBs: ***esxcli software vib remove –vibname esx-vxlan*** or ***esx-vsip*** or ***esx-dvfilter-switch-security***
 - Manually remove NSX VIBs: ***esxcli software vib get –vibname esx-vxlan*** or ***esx-vsip*** or ***esx-dvfilter-switch-security***

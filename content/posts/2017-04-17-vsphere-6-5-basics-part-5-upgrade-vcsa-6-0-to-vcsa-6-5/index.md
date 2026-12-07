@@ -43,7 +43,7 @@ The vCSA upgrade process is not an “in-situ” upgrade, a new vCSA 6.5 instanc
 - You have an Ephemeral Portgroup (with vDS – vSS does not support this) configured on the destination ESXi host for the vCenter Server Appliance to connect to.
 - Functioning NTP and DNS servers with existing populated FQDN for the source vCSA.
 - Temporary IP Address for the target vCSA instance to use during the migration.
-- If the same vCenter Server or ESXi host is to be used, a new VM name to use (eg. If you are using vcsa.&lt;domain&gt; then consider using vcsa65.&lt;domain&gt;). This can be reclaimed during the cleanup process.
+- If the same vCenter Server or ESXi host is to be used, a new VM name to use (eg. If you are using vcsa.&lt;domain> then consider using vcsa65.&lt;domain>). This can be reclaimed during the cleanup process.
 
 **Deploy vCSA to a remote ESXi host (Stage 1)**
 
@@ -71,7 +71,7 @@ The vCSA upgrade process is not an “in-situ” upgrade, a new vCSA 6.5 instanc
 
 **Upgrade vCSA (Stage 2)**
 
-1. Open a browser that can connect to the vCSA instance and enter the vCSA URL (https://&lt;Temp IP Address&gt;:5480/) recorded in Stage 1. If you clicked “Continue” at the end of Stage 1, the installer will connect automatically and jump to step 5.
+1. Open a browser that can connect to the vCSA instance and enter the vCSA URL (https://&lt;Temp IP Address>:5480/) recorded in Stage 1. If you clicked “Continue” at the end of Stage 1, the installer will connect automatically and jump to step 5.
 2. Accept any SSL Certificate exceptions.
 3. On the **Getting Started** page, press the “Set up vCenter Server Appliance” icon.
 4. Enter the root password configured during the installation process.
@@ -83,7 +83,7 @@ The vCSA upgrade process is not an “in-situ” upgrade, a new vCSA 6.5 instanc
 10. Press **“OK”** to the source vCenter Server Shutdown Warning.
 11. The three stage process of upgrading/migrating to the vCenter Server Appliance 6.5 will begin.  Be patient, this takes 45 minutes or more.
 12. When the message **“Complete”** appears with the three green ticks for each stage, record the **vSphere Web Client** and **Appliance Getting Started Page** hyperlinks and then press “Close”.
-13. Open another tab of the browser and enter the URL of the vSphere Web Client (https://&lt;IP Address&gt;:443/vsphere-client/).
+13. Open another tab of the browser and enter the URL of the vSphere Web Client (https://&lt;IP Address>:443/vsphere-client/).
 14. Enter the original SSO Administrator credentials and press “Login”.
 15. The vSphere Web Client will open to the **“Home”** screen.
 16. Verify that all of the services that depend upon vCenter Server are functioning correctly. If all is well, execute the Cleanup process tasks below, otherwise consider the Rollback process below.
@@ -103,6 +103,6 @@ The vCSA upgrade process is not an “in-situ” upgrade, a new vCSA 6.5 instanc
 
 1. Verify the upgrade was completely successful and all services that rely on vCSA 6.5 are correctly functioning.
 2. Delete the vCSA 6.0 instance.
-3. Change the name of the vCSA 6.5 instance to match the system hostname (eg. from vcsa65.&lt;domain&gt; to vcsa.&lt;domain&gt;).
+3. Change the name of the vCSA 6.5 instance to match the system hostname (eg. from vcsa65.&lt;domain> to vcsa.&lt;domain>).
 4. Perform a storage vMotion to another Datastore. This will change the name of the VM Folder and VM files back to the system name. If you want to use the original Datastore, storage vMotion the vCSA instance back to the original Datastore.
 5. If you do not have a second Datastore, you can power off the vCSA instance and rename the Folder and VM files manually, but you will also have to edit the VMX file accordingly (advanced task).

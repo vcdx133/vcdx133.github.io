@@ -63,7 +63,7 @@ If you have used vCSA in vSphere 6.0, the deploy process has now been broken int
 
 **Setup vCSA (Stage 2)**
 
-1. Open a browser that can connect to the vCSA instance and enter the vCSA URL (https://&lt;IP Address&gt;:5480/) recorded in Stage 1. If you clicked “Continue” at the end of Stage 1, the installer will connect automatically and jump to step 5.
+1. Open a browser that can connect to the vCSA instance and enter the vCSA URL (https://&lt;IP Address>:5480/) recorded in Stage 1. If you clicked “Continue” at the end of Stage 1, the installer will connect automatically and jump to step 5.
 2. Accept any SSL Certificate exceptions.
 3. On the **Getting Started** page, press the “Set up vCenter Server Appliance” icon.
 4. Enter the root password configured during the installation process.
@@ -75,7 +75,7 @@ If you have used vCSA in vSphere 6.0, the deploy process has now been broken int
 10. Press **“OK”** to the Install Start Warning.
 11. The process of configuring the vCenter Server Appliance will begin.  Be patient, this takes 30 minutes or more.
 12. When the message **“You have successfully setup this Appliance”** appears, record the **vSphere Web Client** and **Appliance Getting Started Page** hyperlinks and then press “Close”.
-13. Open another tab of the browser and enter the URL of the vSphere Web Client (https://&lt;IP Address&gt;:443/vsphere-client/).
+13. Open another tab of the browser and enter the URL of the vSphere Web Client (https://&lt;IP Address>:443/vsphere-client/).
 14. Enter the Administrator credentials defined earlier and press “Login”.  Note that you may have changed the default **“administrator@vsphere.local”** to something different.  If you want to use **“Windows session authentication”**, you must install the “Enhanced Authentication Plugin” (link at bottom left of screen).
 15. The vSphere Web Client will open to the **“Home”** screen.
 16. NOTE: From the **Appliance Getting Started Page**, you can access the HTML5 vSphere Client, which is partially functional.

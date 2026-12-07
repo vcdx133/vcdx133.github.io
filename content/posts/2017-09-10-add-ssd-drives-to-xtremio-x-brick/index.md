@@ -40,7 +40,7 @@ Recently I added additional SSDs to a Starter XtremIO X-Brick in the RoundTower 
 
 - The XMS UI will be used to track the SSD drives being brought online via the Alerts & Events screen.
 - The SSH session in Step 3 will be used to issue the commands to bring each SSD online. It takes approximately 3 minutes per SSD.
-- Access the XMS UI by opening a browser and entering https://&lt;XMS IP address&gt; from your JumpBox/Laptop. Download the Java applet and launch it. Accept any Java warnings and login as “tech” (get default password from [Dell-EMC support](https://support.emc.com)). This is a configured XMS instance, you should see the X-Brick cluster in the UI.
+- Access the XMS UI by opening a browser and entering https://&lt;XMS IP address> from your JumpBox/Laptop. Download the Java applet and launch it. Accept any Java warnings and login as “tech” (get default password from [Dell-EMC support](https://support.emc.com)). This is a configured XMS instance, you should see the X-Brick cluster in the UI.
 - Select the Inventory pane of the UI, select the Table View and then select the SSD object. The new SSDs should have a **“DPG State”** of **“Not in DPG”** and **“Lifecycle State”** of **“Uninitialized”**. The existing SSDs will be **“In DPG”** and **“Healthy”** respectively.
 - Make a note of the X-Brick ID, the DPG ID and the DPG **“Useful SSD Space”** and **“User Space”**.
 - Keep the XMS UI open with the Alerts & Events window selected. This is how the status of each SSD addition will be tracked.
@@ -52,8 +52,8 @@ Recently I added additional SSDs to a Starter XtremIO X-Brick in the RoundTower 
 - Open Putty and SSH to the XMS IP address and login with “xmsadmin” and then with username “tech” (get default password from [Dell-EMC support](https://support.emc.com)).
 - Use the command **“show-ssds”** to get the SSD list of the X-Brick, including the WWN identifiers. The WWN identifier for each slot will be used in the following steps.
 - Starting from Slot 13, sequentially execute the following commands. Use the X-Brick, DPG and WWN IDs recorded earlier.
-- Use the command **“add-ssd brick-id=”&lt;X-Brick ID&gt;” ssd-uid=”&lt;SSD-WWN&gt;” is-foreign-xtremapp-ssd”** to initialize the SSD in the X-Brick. My use-case had SSDs from another X-Brick, so I had to force the command by using the **“is-foreign-xtremapp-ssd”** flag.
-- Use the command **“assign-ssd dpg-id=”&lt;DPG ID&gt;” ssd-uid=”&lt;SSD-WWN&gt;””** to add the SSD to the Data Protection Group (DPG).
+- Use the command **“add-ssd brick-id=”&lt;X-Brick ID>” ssd-uid=”&lt;SSD-WWN>” is-foreign-xtremapp-ssd”** to initialize the SSD in the X-Brick. My use-case had SSDs from another X-Brick, so I had to force the command by using the **“is-foreign-xtremapp-ssd”** flag.
+- Use the command **“assign-ssd dpg-id=”&lt;DPG ID>” ssd-uid=”&lt;SSD-WWN>””** to add the SSD to the Data Protection Group (DPG).
 - Check the XMS Alerts and Events UI to track the percentage of completion for this task.
 - As each event has completes (it will turn Green with a “Cleared” state), proceed to the next slot, until Slot 24 is reached and completed.
 - Select the Inventory pane of the XMS UI, select the Table View and then select the SSD object. All 25 SSDs should have a **“DPG State”** of **“In DPG”** and a **“Lifecycle State”** of **“Healthy”**.

@@ -39,9 +39,9 @@ This post is applicable to customers using IBM BladeCenter HS22 and HS22V blades
 **Solution:**
 
 1. [Download elxnet driver version **10.0.575.9**.](https://my.vmware.com/web/vmware/details?downloadGroup=DT-ESXI55-EMULEX-ELXNET-1005759&productId=353)
-2. Downgrade the elxnet driver from **10.0.783.13** to **10.0.575.9** using the command **“esxcli software vib install –depot=&lt;path&gt;”**.
+2. Downgrade the elxnet driver from **10.0.783.13** to **10.0.575.9** using the command **“esxcli software vib install –depot=&lt;path>”**.
 3. Reboot ESXi.
-4. The 10Gb interfaces will now carry traffic, test this with **“vmkping &lt;remote IP Address&gt;”**.
+4. The 10Gb interfaces will now carry traffic, test this with **“vmkping &lt;remote IP Address>”**.
 
 **Background:**
 

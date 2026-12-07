@@ -104,7 +104,7 @@ Example UCS Manager Fabric Interconnect “LAN – QoS System Class” Screensho
 
 [![UCS_QoS_System_Class_Config](/wp-content/uploads/2014/06/ucs_qos_system_class_config.jpg)](/wp-content/uploads/2014/06/ucs_qos_system_class_config.jpg)
 
-4. If using the Cisco Nexus family of switches, make sure the following matching QoS policy is configured if you are using Jumbo frames.  You will not have consistent end-to-end MTU without this setting.  End-to-End MTU consistency can be tested from ESXi with the “vmkping -d -s 9000 &lt;IP Address&gt;” command.  Ignore this step if Standard MTU sizes (1500) are used.
+4. If using the Cisco Nexus family of switches, make sure the following matching QoS policy is configured if you are using Jumbo frames.  You will not have consistent end-to-end MTU without this setting.  End-to-End MTU consistency can be tested from ESXi with the “vmkping -d -s 9000 &lt;IP Address>” command.  Ignore this step if Standard MTU sizes (1500) are used.
 
 *policy-map type network-qos jumbo*
 

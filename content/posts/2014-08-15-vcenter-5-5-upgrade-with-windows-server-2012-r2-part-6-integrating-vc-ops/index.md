@@ -44,7 +44,7 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 2. Login as “admin” with the correct password.
 3. Select the “Registration” tab and press the “Update” button of the upgraded vCenter 5.5 server in the “vCenter Server Registration” section.
 4. Re-enter the Registration and Collector passwords and press “Test Connection”.  Accept the new SSL certificate and then press “Apply”.
-5. Open the Web Client to vCenter 5.5: **“https://&lt;vCenter 5.5 Web Client&gt;:9443/vsphere-client/”** and login as an administrator.
+5. Open the Web Client to vCenter 5.5: **“https://&lt;vCenter 5.5 Web Client>:9443/vsphere-client/”** and login as an administrator.
 6. Browse to the Licence Management screen by selecting “Home”, “Administration”, “Licenses” and then the “Solutions” object.
 7. Ensure that “vCenter Operations Manager” has a valid licence key assigned.  If not, assign one using the “Assign License Key” button.
 8. Browse to any host and select the “Monitor” tab and then the “Health” object.  Verify that the vC Ops “Health”, “Workload” and “Faults” badges are visible with a numerical value.

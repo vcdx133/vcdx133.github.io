@@ -37,7 +37,7 @@ This post covers the process of migrating from the Turbonomic openSUSE appliance
 3. Execute the command **“/srv/tomcat6/script/appliance/vmtbackup.sh -o full”**. This will result in the **“vmtbackup.zip”** to be created in the **“/tmp”** directory.
 4. WinSCP into the openSUSE Turbonomic instance with the root credentials and copy **“/tmp/vmtbackup.zip”** to your desktop or JumpBox server. This is necessary because the openSUSE instance will be shutdown to make way for the new CentOS appliance.
 5. Also record the Turbonomic appliance version (verify it is 5.9.1), Hostname (**“hostname”** command), IP address (including netmask and gateway, **“ifconfig -a”** command), NTP servers (**“/etc/chrony.conf”** file), timezone (**“date”** command), DNS servers (**“/etc/resolv.conf“** file) and Domain Name (**“/etc/sysctl.conf”** file).
-6. Also login to the Turbonomic UI (https://&lt;appliance IP address&gt;) and record the SMTP server, Targets, HTTP Proxy, etc.
+6. Also login to the Turbonomic UI (https://&lt;appliance IP address>) and record the SMTP server, Targets, HTTP Proxy, etc.
 7. Shutdown the openSUSE Turbonomic appliance.
 8. Do not delete this appliance, it is required in case of rollback.
 
@@ -50,7 +50,7 @@ This post covers the process of migrating from the Turbonomic openSUSE appliance
 
 **Step 3- Upgrade your Turbonomic CentOS appliance to 5.9.1**
 
-1. Open a flash-enabled web browser to the Turbonomic update page: https://&lt;appliance IP address&gt;/update.html
+1. Open a flash-enabled web browser to the Turbonomic update page: https://&lt;appliance IP address>/update.html
 2. Login with the administrator/vmturbo credentials.
 3. Select “Apply offline update”.
 4. Select the CentOS 5.9.1 upgrade binary and press “Upload”.
@@ -62,13 +62,13 @@ This post covers the process of migrating from the Turbonomic openSUSE appliance
 2. WinSCP into the CentOS Turbonomic instance with the root credentials and copy **“vmtbackup.zip”** from your desktop or JumpBox server to the **“/tmp”** directory of the Turbonomic appliance.
 3. Execute the command **“/srv/tomcat6/script/appliance/vmtrestore.sh -o full”**. This will result in the **“vmtbackup.zip”** configuration to be restored to the Turbonomic appliance.
 4. Verify that the root password has been restored to the unique password from openSUSE.
-5. Login to the Turbonomic UI (https://&lt;appliance IP address&gt;) as administrator with your unique password from openSUSE.
+5. Login to the Turbonomic UI (https://&lt;appliance IP address>) as administrator with your unique password from openSUSE.
 6. Upload the Turbonomic license XML file.
 7. Verify that the SMTP server, Targets, HTTP Proxy, etc. have been restored successfully.
 
 **Step 5 – Upgrade your Turbonomic CentOS appliance to 6.0**
 
-1. Open a flash-enabled web browser to the Turbonomic update page: https://&lt;appliance IP address&gt;/update.html
+1. Open a flash-enabled web browser to the Turbonomic update page: https://&lt;appliance IP address>/update.html
 2. Login with the administrator credentials.
 3. Select “Apply offline update”.
 4. Select the CentOS 6.0 upgrade binary and press “Upload”.
@@ -76,8 +76,8 @@ This post covers the process of migrating from the Turbonomic openSUSE appliance
 
 **Step 6 – Start using the new HTML5 UI**
 
-1. The flash-enabled UI (https://&lt;appliance IP address&gt;) is still available to aid users whilst they transition to the new HTML5 UI.
-2. Start using the HTML5 UI (https://&lt;appliance IP address&gt;). You can switch back to the Classic UI by pressing the button in the lower Right-Hand corner.
+1. The flash-enabled UI (https://&lt;appliance IP address>) is still available to aid users whilst they transition to the new HTML5 UI.
+2. Start using the HTML5 UI (https://&lt;appliance IP address>). You can switch back to the Classic UI by pressing the button in the lower Right-Hand corner.
 3. After a suitable period of time, delete the old openSUSE Turbonomic appliance.
 
 [![](/wp-content/uploads/2017/10/turbonomic-html5-ui.jpeg)](/wp-content/uploads/2017/10/turbonomic-html5-ui.jpeg)

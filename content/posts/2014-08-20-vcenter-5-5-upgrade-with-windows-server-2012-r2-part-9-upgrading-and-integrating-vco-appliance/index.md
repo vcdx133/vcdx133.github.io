@@ -39,8 +39,8 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 
 **Reintegrate vCO Appliance with vCenter 5.5**
 
-1. Connect to the vCO Appliance with a Web Browser: http://&lt;vCO IP Address&gt;/.
-2. Press the “Orchestrator Configuration” link which will connect to http://&lt;vCO IP Address&gt;:8283/.
+1. Connect to the vCO Appliance with a Web Browser: http://&lt;vCO IP Address>/.
+2. Press the “Orchestrator Configuration” link which will connect to http://&lt;vCO IP Address>:8283/.
 3. Login as “vmware” with the correct password.
 4. Select the “Network” object and then the “SSL Trust Manager” tab and delete the “vCenter Server”, “SSO” and “Web Client” SSL certificates.
 5. Enter the new vCenter server URLs for vCenter Server, SSO and vSphere Web Client within the “URL from which to import a certificate” field and press the “Import” button.
@@ -54,8 +54,8 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 **Upgrade vCO Appliance to 5.5**
 
 1. Mount the vCO update ISO image to the CDROM of the vCO Appliance.
-2. Connect to the vCO Appliance with a Web Browser: http://&lt;vCO IP Address&gt;/.
-3. Press the “Appliance Configuration” link which will connect to http://&lt;vCO IP Address&gt;:5480/.
+2. Connect to the vCO Appliance with a Web Browser: http://&lt;vCO IP Address>/.
+3. Press the “Appliance Configuration” link which will connect to http://&lt;vCO IP Address>:5480/.
 4. Login as “root” with the correct password.
 5. Press the “System” tab and check the vCO version under the “Information” object.
 6. Press the “Update” tab and then the “Settings” button and set the “Update Repository” to “Use CDROM Updates” and press “Save Settings”.

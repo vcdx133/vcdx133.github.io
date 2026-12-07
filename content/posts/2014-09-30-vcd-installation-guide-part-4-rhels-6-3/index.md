@@ -82,7 +82,7 @@ The Red Hat OS preparation is quite involved, especially if you are not used to 
 3. At the Linux prompt create a temporary installation repository: **“mkdir install\_files”**
 4. Create a CDROM mount point: **“mkdir /mnt/cdrom”**
 5. Mount the CDROM device to the CDROM mount point: **“mount /dev/dvd /mnt/cdrom”**
-6. Copy the VMware tools package from the CDROM to the installation repository: **“cp /mnt/cdrom/\*.gz /install\_files”**
+6. Copy the VMware tools package from the CDROM to the installation repository: **“cp /mnt/cdrom/*.gz /install\_files”**
 7. Change to the installation repository directory: **“cd /install\_files”**
 8. List the contents of the directory: **“ls -als”**
 9. Decompress the VMware tools package: **“tar -xvf VMwareTools-N.N.N-NNNNNN.tar.gz”**
@@ -91,7 +91,7 @@ The Red Hat OS preparation is quite involved, especially if you are not used to 
 12. Execute the VMware tools installation script: **“./vmware-install.pl”**
 13. Press “Enter” in answer to each script installation question.
 14. Wait for the installation to complete.  Change directory to the root of the file system: **“cd /”**
-15. Clean up the VMware tools source installation files: **“rm -rf /install\_files/vmware-tools-distrib”, “rm /install\_files/\*.gz”**
+15. Clean up the VMware tools source installation files: **“rm -rf /install\_files/vmware-tools-distrib”, “rm /install\_files/*.gz”**
 16. Check vCenter and verify that VMtools is detected and running for the vCD RHELS VM.
 
 [![RHEL_6.3_Config_1](/wp-content/uploads/2014/09/rhel_6-3_config_1.jpg)](/wp-content/uploads/2014/09/rhel_6-3_config_1.jpg) [![RHEL_6.3_Config_2](/wp-content/uploads/2014/09/rhel_6-3_config_2.jpg)](/wp-content/uploads/2014/09/rhel_6-3_config_2.jpg) [![RHEL_6.3_Config_3](/wp-content/uploads/2014/09/rhel_6-3_config_3.jpg)](/wp-content/uploads/2014/09/rhel_6-3_config_3.jpg) [![RHEL_6.3_Config_4](/wp-content/uploads/2014/09/rhel_6-3_config_4.jpg)](/wp-content/uploads/2014/09/rhel_6-3_config_4.jpg)

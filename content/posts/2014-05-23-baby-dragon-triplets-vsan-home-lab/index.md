@@ -37,7 +37,7 @@ Any IT professional who wants to develop their skills when not at work, there ar
 - Reasonably small footprint.
 - Budget – keep the entire build under US$5,000.
 - Be able to deploy vCloud suite, VSAN, NSX, VDI, Orchestration, Directory Services, Virtual Appliances for functional testing and building documentation sets (architecture designs, configuration guides, standard operational procedures).
-- Have the capability for a small amount of performance testing (&gt;=5,000 IOPS @ 4K, 50/50 R/W, 100% Random). [To be confirmed in a later post](/2014/05/30/baby-dragon-triplets-vsan-performance-testing/).
+- Have the capability for a small amount of performance testing (>=5,000 IOPS @ 4K, 50/50 R/W, 100% Random). [To be confirmed in a later post](/2014/05/30/baby-dragon-triplets-vsan-performance-testing/).
 - Have the capacity to build medium size enterprise environments of 50 VMs (vCPU to pCore ratio of 9:1, approx. 2.5TB of storage, approx. 100GB RAM) – **NOTE: need 32GB of RAM per Host and possibly a 4th host to meet this requirement.  The 16GB configuration can support approx. 14 VMs.**
 
 [![VSAN Home Lab Initial](/wp-content/uploads/2014/05/vsan-home-lab-initial.jpg)](/wp-content/uploads/2014/05/vsan-home-lab-initial.jpg)
@@ -81,7 +81,7 @@ This configuration guide will get VSAN working with the minimum of fuss.  You c
 3. Configure the BIOS (procedure below)
 4. Install ESXi 5.1 U1 (Build 1065491) from your Flash Drive.  Prepare the flash drive with [UNetbootin](http://unetbootin.sourceforge.net).  Make sure you use the “Shift-O” option and add the “formatwithmbr” option, since this motherboard does not support booting from GPT partitions.  Also make sure your ESXi flash drive is plugged into a USB 2.0 slot, not 3.0.
 5. Format the SSD to copy the ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) to SSD ([or present it via a URL](https://web.archive.org/web/20140527000346/http://pubs.vmware.com/vsphere-50/index.jsp?topic=%2Fcom.vmware.vcli.ref.doc_50%2Fesxcli_software.html))
-6. Enable SSH on each host and upgrade the ESXi version from 5.1 t0 5.5 vsanbeta with the command “esxcli software vib update –depot=/vmfs/volumes/&lt;name&gt;/update-from-esxi5.5-vsanbetaref.zip”.
+6. Enable SSH on each host and upgrade the ESXi version from 5.1 t0 5.5 vsanbeta with the command “esxcli software vib update –depot=/vmfs/volumes/&lt;name>/update-from-esxi5.5-vsanbetaref.zip”.
 7. End result: three Baby Dragons running with ESXi 5.5 vsanbeta, configured with management IPs that you can ping from the PC (Workstation, Fusion, Parallels) where you will initially deploy vCSA to configure VSAN.  If you do not have a PC with this capability, then you will need to install an additional SSD or SATA drive that will become your vCSA staging area (not included in the BoM).
 8. Deploy vCSA, give it an IP and make sure you enable Synchronise Time from VMTools (otherwise the DB init process will fail).
 9. Login to the vCSA Web Client and create a Datacenter object.

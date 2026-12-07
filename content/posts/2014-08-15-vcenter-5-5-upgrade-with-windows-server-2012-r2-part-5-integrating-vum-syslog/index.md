@@ -118,7 +118,7 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 2. Select each host and press the “Manage” object.  Then “Settings” and the “Advanced System Settings”.
 3. Scroll down to the “Syslog” area.
 4. Set “Syslog.global.logDirUnique” to “True”.
-5. Set “Syslog.global.logHost” to “tcp://&lt;IP Address of vCenter Server&gt;:514”
+5. Set “Syslog.global.logHost” to “tcp://&lt;IP Address of vCenter Server>:514”
 6. Once you have configured each host, browse to the vCenter Repository Directory configured earlier and verify each host has a directory with log files in it.
 
 [![ESXi_Syslog_1](/wp-content/uploads/2014/08/esxi_syslog_1.jpg)](/wp-content/uploads/2014/08/esxi_syslog_1.jpg)

@@ -152,7 +152,7 @@ To install the Cisco UCS you need to:
 31. **“Apply and save the configuration(select ‘no’ if you want to re-enter)? (yes/no):”** appears.  Enter “yes”.  Fabric Interconnect B will then apply the configuration and present a login prompt **“UCSFAB-B login:”**. Login with the admin account to the prompt **“UCSFAB-B#”**.  Configuration OK.
 32. Disconnect the Laptop and serial cable, you do not need it anymore.
 33. From your PC (step 21) make sure you can ping “10.1.1.1”, “10.1.1.2” and “10.1.1.3”.
-34. From this PC open a Java-enabled Browser and enter the URL “<http://10.1.1.1&#8221>; and connect.
+34. From this PC open a Java-enabled Browser and enter the URL “http://10.1.1.1” and connect.
 35. From the Browser click the button “Launch UCS Manager” and accept any Java security warnings.  The Java plugin should download and open automatically with a login prompt.  Enter the “admin” credentials configured in step 7.  You should be presented with the UCS Manager Interface.  The system is now ready for policy configuration.
 
 NOTE – Alternate configuration method: GUI with DHCP server.  Not covered in this guide.

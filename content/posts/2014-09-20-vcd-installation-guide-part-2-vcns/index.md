@@ -48,9 +48,9 @@ This is part of a five post series describing the steps to install and configure
 **Integrate the vCNS Manager with vCenter Server**
 
 1. Access the console of the vCNS Manager virtual appliance and login as **“admin”** with the password defined earlier.
-2. At the **“manager&gt;”** prompt, type **“enable”** and enter the “Privileged Mode” password defined earlier.
+2. At the **“manager>”** prompt, type **“enable”** and enter the “Privileged Mode” password defined earlier.
 3. At the **“manager#”** prompt, type **“setup”** and enter the **“IP Address”, “Subnet Mask”, “Default Gateway”, “Primary DNS”, “DNS Domain Search”** and save the configuration.  Logout and close the console.
-4. Open a Web Browser and access the vCNS Manager admin URL: **http://&lt;IP Address&gt;** and login as **“admin”** with password **“default”**.
+4. Open a Web Browser and access the vCNS Manager admin URL: **http://&lt;IP Address>** and login as **“admin”** with password **“default”**.
 5. In the vCNS Manager administration screen, select the “Host & Cluster” View, the “Settings & Reports” object and then the “Configuration” tab.
 6. Select the “Lookup Service” Edit button and configure the “Lookup Service Host” and enter the “SSO Administrator” master credentials and then press “OK”.
 7. Accept the SSL Security Warning by pressing “OK”.

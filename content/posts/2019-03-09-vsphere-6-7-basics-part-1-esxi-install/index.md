@@ -67,7 +67,7 @@ This post has been constructed using the ESXi 6.7.0 U1 (Build 10302608) release.
 
 **Connect to the ESXi 6.7 Embedded Host Client**
 
-1. Open a browser and enter the URL of the ESXi host (https://&lt;IP Address&gt;/).
+1. Open a browser and enter the URL of the ESXi host (https://&lt;IP Address>/).
 2. Accept any SSL Certificate exceptions.
 3. Enter the credentials (username “root” and the password configured during the installation process).
 4. Enter your CEIP preferences and press OK.

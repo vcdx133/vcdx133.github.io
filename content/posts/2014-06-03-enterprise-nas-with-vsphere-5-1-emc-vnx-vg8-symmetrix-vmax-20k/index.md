@@ -73,7 +73,7 @@ Storage DRS and SIOC must also be considered as described in this [post](/2014/0
 
 **Configuration:** Each NFS volume should be performance optimised with the following command:
 
-*“server\_mount &lt;server name&gt; -option noprefetch,uncached &lt;vol name&gt; &lt;vol path&gt;”*
+*“server\_mount &lt;server name> -option noprefetch,uncached &lt;vol name> &lt;vol path>”*
 
 **Virtual Switches**
 

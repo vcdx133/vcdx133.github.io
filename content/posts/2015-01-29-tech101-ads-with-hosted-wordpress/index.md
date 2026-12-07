@@ -19,7 +19,7 @@ featureimage: "feature.jpg"
 
 [You have been blogging for a good while](https://vcdx133.com/2014/07/22/tech101-successful-blogging/) and a vendor contacts you about advertising from your blog site.  What do you do?  Well, if you are using **“Hosted WordPress”**, then you cannot use BuySellAds.com.  You will have to manage it yourself.  Here is how to do it.
 
-1. Open the **WordPress Dashboard** – **Administrator control panel**.  Access it from ***https\://blogname.wordpress.com/wp-admin/***.
+1. Open the **WordPress Dashboard** – **Administrator control panel**.  Access it from `https://blogname.wordpress.com/wp-admin/`.
 
 2. Access the **“Widgets”** menu from **Dashboard, Appearance, Widgets**
 
@@ -27,7 +27,7 @@ featureimage: "feature.jpg"
 
 3. Add a **“Text”** Widget to your **“Sidebar”** and name it **“Sponsors”** or **“Advertising”**.
 
-4. With the **Advertising URL** and the **Banner URL** provided by your Sponsor, add the following HTML code to the text box: “***&lt;a target=”\_blank” href=”Ad URL”&gt;&lt;IMG src=”Banner URL”&gt;&lt;/a&gt;”***
+4. With the **Advertising URL** and the **Banner URL** provided by your Sponsor, add the following HTML code to the text box: “`<a target=”_blank” href=”Ad URL”><IMG src=”Banner URL”></a>`”
 
 5. Press the “Save” button.
 

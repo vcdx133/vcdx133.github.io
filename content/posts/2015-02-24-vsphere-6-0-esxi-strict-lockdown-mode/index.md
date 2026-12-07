@@ -19,8 +19,8 @@ This post will explore the new ESXi Lockdown feature **“Strict Lockdown Mode�
 
 If **“Strict Lockdown Mode”** is enabled on an ESXi 6.0 host, you will get the following error messages when you try to connect:
 
-- From the **DCUI** – pressing F2 to login will report *“Authentication Denied – Direct console access has been disabled by the administrator of &lt;FQDN&gt;”* .
-- From the **vSphere Client** – pressing the login button will report *“Error Connecting – The vSphere Client could not connect to &lt;IP address/FQDN&gt;.  You do not have permission to login to the server: &lt;IP address/FQDN&gt;”* .
+- From the **DCUI** – pressing F2 to login will report *“Authentication Denied – Direct console access has been disabled by the administrator of &lt;FQDN>”* .
+- From the **vSphere Client** – pressing the login button will report *“Error Connecting – The vSphere Client could not connect to &lt;IP address/FQDN>.  You do not have permission to login to the server: &lt;IP address/FQDN>”* .
 
 [![ESXi_6.0_DCUI_Disabled](/wp-content/uploads/2015/02/esxi_6-0_dcui_disabled.jpg)](/wp-content/uploads/2015/02/esxi_6-0_dcui_disabled.jpg) [![ESXi_6.0_vSphere_Client_Strict_Lockdown_Mode](/wp-content/uploads/2015/02/esxi_6-0_vsphere_client_strict_lockdown_mode.jpg)](/wp-content/uploads/2015/02/esxi_6-0_vsphere_client_strict_lockdown_mode.jpg)
 
