@@ -1,0 +1,139 @@
+{{- /*
+  Home-page /llms.txt (https://llmstxt.org/).
+  This file is chosen ahead of the theme's section-based layouts/_default/llms.txt.
+  Drafts and future-dated posts are left out even if the build passes
+  --buildDrafts or --buildFuture. Permalinks are absolute (site baseURL).
+*/ -}}
+{{- $now := now -}}
+{{- $summary := .Plain | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- if not $summary -}}
+  {{- $summary = site.Params.Author.bio | default site.Params.description | default .Description | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- end -}}
+{{- $author := site.Params.Author.name | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | default "Rene van den Bedem" -}}
+{{- $bio := site.Params.Author.bio | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- $posts := where site.RegularPages "Section" "posts" -}}
+{{- $posts = where $posts "Kind" "page" -}}
+{{- $posts = where $posts "Draft" false -}}
+{{- $posts = where $posts "PublishDate" "<=" $now -}}
+{{- $byCat := dict -}}
+{{- $uncat := slice -}}
+{{- range $posts -}}
+  {{- $page := . -}}
+  {{- $cats := $page.Params.categories -}}
+  {{- if not $cats -}}
+    {{- $uncat = $uncat | append $page -}}
+  {{- else -}}
+    {{- range $cat := $cats -}}
+      {{- $name := $cat | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+      {{- if $name -}}
+        {{- $bucket := index $byCat $name | default slice -}}
+        {{- if not (in $bucket $page) -}}
+          {{- $byCat = merge $byCat (dict $name ($bucket | append $page)) -}}
+        {{- end -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $groups := slice -}}
+{{- range $name, $pages := $byCat -}}
+  {{- $sorted := sort $pages "Title" "asc" -}}
+  {{- $sorted = sort $sorted "PublishDate" "desc" -}}
+  {{- $groups = $groups | append (dict "name" $name "sort" (lower $name) "pages" $sorted) -}}
+{{- end -}}
+{{- $groups = sort $groups "sort" -}}
+{{- $catNames := slice -}}
+{{- range $groups }}{{ $catNames = $catNames | append .name }}{{ end -}}
+{{- $joined := "" -}}
+{{- if eq (len $catNames) 1 -}}
+  {{- $joined = index $catNames 0 -}}
+{{- else if gt (len $catNames) 1 -}}
+  {{- $head := first (sub (len $catNames) 1) $catNames -}}
+  {{- $joined = printf "%s, and %s" (delimit $head ", ") (index $catNames (sub (len $catNames) 1)) -}}
+{{- end -}}
+{{- $intro := printf "%s is the personal site of %s (VCDX133)" site.Title $author -}}
+{{- with $bio }}{{ $intro = printf "%s, %s" $intro . }}{{ end -}}
+{{- if $joined -}}
+  {{- $intro = printf "%s. It publishes posts on %s. Published posts are grouped below by category, newest first." $intro $joined -}}
+{{- else -}}
+  {{- $intro = printf "%s. Published posts are grouped below by category, newest first." $intro -}}
+{{- end -}}
+{{- $about := site.GetPage "/about" | default (site.GetPage "about") -}}
+{{- if not $about -}}
+  {{- range site.Pages -}}
+    {{- $base := "" -}}
+    {{- with .File }}{{ $base = lower .ContentBaseName }}{{ end -}}
+    {{- $isAbout := or (eq (lower .Title) "about") (eq $base "about") (eq .RelPermalink "/about/") (eq .RelPermalink "/about/index.html") -}}
+    {{- if and (not $about) $isAbout (ne .Section "posts") (ne .Kind "taxonomy") (ne .Kind "term") -}}
+      {{- $about = . -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $lines := slice -}}
+{{- $lines = $lines | append (printf "# %s" site.Title) -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append (printf "> %s" $summary) -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append $intro -}}
+{{- range $groups -}}
+  {{- $lines = $lines | append "" -}}
+  {{- $lines = $lines | append (printf "## %s" .name) -}}
+  {{- $lines = $lines | append "" -}}
+  {{- range .pages -}}
+    {{- $title := .Title | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | replaceRE `\]` `\]` | default "Untitled" -}}
+    {{- $desc := partial "llms-note.html" . -}}
+    {{- if $desc -}}
+      {{- $lines = $lines | append (printf "- [%s](%s): %s" $title .Permalink $desc) -}}
+    {{- else -}}
+      {{- $lines = $lines | append (printf "- [%s](%s)" $title .Permalink) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $uncat) 0 -}}
+  {{- $uncat = sort $uncat "Title" "asc" -}}
+  {{- $uncat = sort $uncat "PublishDate" "desc" -}}
+  {{- $lines = $lines | append "" -}}
+  {{- $lines = $lines | append "## Other" -}}
+  {{- $lines = $lines | append "" -}}
+  {{- range $uncat -}}
+    {{- $title := .Title | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | replaceRE `\]` `\]` | default "Untitled" -}}
+    {{- $desc := partial "llms-note.html" . -}}
+    {{- if $desc -}}
+      {{- $lines = $lines | append (printf "- [%s](%s): %s" $title .Permalink $desc) -}}
+    {{- else -}}
+      {{- $lines = $lines | append (printf "- [%s](%s)" $title .Permalink) -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $about -}}
+  {{- $lines = $lines | append "" -}}
+  {{- $lines = $lines | append "## About" -}}
+  {{- $lines = $lines | append "" -}}
+  {{- $title := .Title | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | replaceRE `\]` `\]` | default "About" -}}
+  {{- $desc := partial "llms-note.html" . -}}
+  {{- if $desc -}}
+    {{- $lines = $lines | append (printf "- [%s](%s): %s" $title .Permalink $desc) -}}
+  {{- else -}}
+    {{- $lines = $lines | append (printf "- [%s](%s)" $title .Permalink) -}}
+  {{- end -}}
+{{- end -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append "## Optional" -}}
+{{- $lines = $lines | append "" -}}
+{{- with site.GetPage "/posts" | default (site.GetPage "posts") -}}
+  {{- $note := partial "llms-note.html" . | default "Archive of every published post" -}}
+  {{- $lines = $lines | append (printf "- [Archive](%s): %s" .Permalink $note) -}}
+{{- end -}}
+{{- with site.GetPage "/tags" | default (site.GetPage "tags") -}}
+  {{- $note := partial "llms-note.html" . | default "Tag index" -}}
+  {{- $lines = $lines | append (printf "- [Tags](%s): %s" .Permalink $note) -}}
+{{- end -}}
+{{- with site.Home.OutputFormats.Get "RSS" -}}
+  {{- $lines = $lines | append (printf "- [RSS](%s): Recent posts feed" .Permalink) -}}
+{{- end -}}
+{{- with site.GetPage "/events" | default (site.GetPage "events") -}}
+  {{- $note := partial "llms-note.html" . | default "Community events and publications" -}}
+  {{- $lines = $lines | append (printf "- [Events](%s): %s" .Permalink $note) -}}
+{{- end -}}
+{{- $lines = $lines | append (printf "- [Sitemap](%s): XML sitemap of published pages" ("sitemap.xml" | absURL)) -}}
+{{- delimit $lines "\n" | safeHTML }}
+{{- print "\n" -}}

@@ -30,8 +30,18 @@ buildFuture = false
   baseName = "index"
   path = "feed"
 
+# /llms.txt (https://llmstxt.org/) is plain Markdown, rebuilt from published
+# posts on every hugo run. notAlternative keeps it out of the RSS/JSON
+# alternate links; layouts/partials/head.html already emits rel="describedby".
+[outputFormats.llms]
+  mediaType = "text/plain"
+  baseName = "llms"
+  isPlainText = true
+  notAlternative = true
+  rel = "describedby"
+
 [outputs]
-  home = ["HTML", "RSS", "JSON"]
+  home = ["HTML", "RSS", "JSON", "llms"]
   section = ["HTML", "RSS"]
   taxonomy = ["HTML"]
   term = ["HTML", "RSS"]
