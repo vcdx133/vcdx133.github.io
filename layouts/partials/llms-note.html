@@ -1,0 +1,53 @@
+{{- /*
+  One-line note for an llms.txt link.
+  Prefer the page description (or summary front matter). Otherwise use the
+  first body paragraph, skipping headings, and clip a long fallback so a
+  post without a description cannot spill the whole article onto one line.
+*/ -}}
+{{- $desc := "" -}}
+{{- with .Params.description }}{{ $desc = . }}{{ end -}}
+{{- if not (strings.TrimSpace $desc) }}{{ with .Params.summary }}{{ $desc = . }}{{ end }}{{ end -}}
+{{- if not (strings.TrimSpace $desc) -}}
+  {{- $buf := slice -}}
+  {{- $started := false -}}
+  {{- $stop := false -}}
+  {{- range split .RawContent "\n" -}}
+    {{- if not $stop -}}
+      {{- $line := strings.TrimSpace . -}}
+      {{- if not $started -}}
+        {{- if and $line (not (hasPrefix $line "#")) -}}
+          {{- $started = true -}}
+          {{- $buf = $buf | append $line -}}
+        {{- end -}}
+      {{- else if or (not $line) (hasPrefix $line "#") -}}
+        {{- $stop = true -}}
+      {{- else -}}
+        {{- $buf = $buf | append $line -}}
+      {{- end -}}
+    {{- end -}}
+  {{- end -}}
+  {{- $desc = delimit $buf " " -}}
+{{- end -}}
+{{- /* plainify re-encodes "+" and "&" (&#43; / &amp;); strip tags without it. */ -}}
+{{- $desc = $desc | htmlUnescape | replaceRE `<[^>]+>` "" | htmlUnescape -}}
+{{- $desc = $desc | replaceRE `\[([^\]]+)\]\([^)]*\)` `$1` -}}
+{{- $desc = $desc | replaceRE `\*\*` "" -}}
+{{- $desc = $desc | replaceRE `\s+#\s+` " " -}}
+{{- $desc = $desc | replaceRE `^\d+\.\s+` "" -}}
+{{- $desc = $desc | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- $desc = $desc | replaceRE `\s*(…|\.\.\.)\s*Continue reading.*$` "" | strings.TrimSpace -}}
+{{- if gt (len $desc) 360 -}}
+  {{- $cut := substr $desc 0 360 -}}
+  {{- $sent := findRE `.*[.!?](\s|$)` $cut -}}
+  {{- if and $sent (gt (len (index $sent 0)) 80) -}}
+    {{- $desc = index $sent 0 | strings.TrimSpace -}}
+  {{- else -}}
+    {{- $word := findRE `.*\s` $cut -}}
+    {{- if $word -}}
+      {{- $desc = printf "%s…" (index $word 0 | strings.TrimSpace) -}}
+    {{- else -}}
+      {{- $desc = printf "%s…" $cut -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $desc | safeHTML -}}
