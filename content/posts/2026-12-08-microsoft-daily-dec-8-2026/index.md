@@ -50,4 +50,4 @@ Exchange SE on-premises remains the highest-risk Microsoft asset this week. Veri
 
 ### Outlook
 
-- December Patch Tuesday (Dec 8): watch for a permanent Exchange SE fix for CVE-2026-145693, which Microsoft says will come later.
+- As of this morning, Microsoft said a permanent Exchange SE fix for CVE-2026-145693 would come later, so December Patch Tuesday (Dec 8) may not include it.
