@@ -12,7 +12,7 @@ categories:
 tags:
   - "Cloud"
   - "Technology"
-  - "vcf"
+  - "VCF"
   - "VMware"
 wp_id: 10012
 showComments: false
