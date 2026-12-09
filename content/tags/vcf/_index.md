@@ -1,3 +1,4 @@
 ---
-title: "Vcf"
+title: "VCF"
+slug: "vcf"
 ---
