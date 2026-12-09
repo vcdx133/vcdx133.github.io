@@ -19,6 +19,8 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+
 The VMware Certified Design Expert (original VCDX) program has been retired. Original VCDX has been replaced by the VMware Certified Distinguished Expert (revamped VCDX) program, which was [announced in 2025](https://blogs.vmware.com/cloud-foundation/2025/11/13/the-next-evolution-of-vmware-certified-distinguished-expert-vcdx-certification/). The rest of this article will use **original VCDX** and **revamped VCDX** to distinguish between the old and new.
 
 **Update –** Revamped VCDX was launched on August 15, 2026, and VCDX-VCF Architect credentials were assigned on November 13, 2026, to the first revamped VCDX candidate that passed earlier in the week (VCDX#304) and the original VCDXs that met the VCP/VCAP VCF certification requirements.
