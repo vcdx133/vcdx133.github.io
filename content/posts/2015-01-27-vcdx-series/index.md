@@ -77,7 +77,8 @@ featureimage: "feature.jpg"
 48. [US Green Card process for VCDX, NPX or DECM-EA](https://vcdx133.com/2019/11/23/us-green-card-process-for-vcdx-npx-or-decm-ea/)
 49. [VCDX – Modern Solutions](https://vcdx133.com/2021/01/04/vcdx-modern-solutions/)
 50. [VCDX – Your Voice](https://vcdx133.com/2021/01/03/vcdx-your-voice/)
-51. [The State of VCDX (2026)](/2026/09/06/the-state-of-vcdx-2026/)
+51. [How to Verify Someone is VCDX Certified](https://vcdx133.com/2024/07/27/how-to-verify-someone-is-vcdx-certified/)
+52. [The State of VCDX (2026)](/2026/09/06/the-state-of-vcdx-2026/)
 
 **VCDX Design**
 
