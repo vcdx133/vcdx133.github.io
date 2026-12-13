@@ -8,7 +8,7 @@ on:
   # Rebuild so a post merged early goes live within about 30 minutes of its
   # front-matter date. Hugo is not passed --buildFuture, and buildFuture is false.
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "17,47 * * * *"
   workflow_dispatch:
 
 # Jobs below replace this default. Deploy is the only job that can publish.
