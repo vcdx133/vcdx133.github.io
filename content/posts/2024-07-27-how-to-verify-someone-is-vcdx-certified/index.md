@@ -71,3 +71,5 @@ Using my Credly badges as an example:
 [![](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.20.27.png)](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.20.27.png)
 [![](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.21.54.png)](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.21.54.png)
 [![](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.22.19.png)](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.22.19.png)
+
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
