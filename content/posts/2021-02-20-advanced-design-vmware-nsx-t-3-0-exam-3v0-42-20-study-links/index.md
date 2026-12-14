@@ -30,7 +30,7 @@ I took the [Advanced Design VMware NSX-T 3.0 Exam](https://web.archive.org/web/2
 - [Tuning vCloud NFV 3.2.1 for Data Plane Intensive Workloads](https://docs.vmware.com/en/VMware-vCloud-NFV-OpenStack-Edition/3.3/vmwa-vcloud-nfv-performance-tuning-guide/GUID-2B34AD95-F8F9-4837-9521-D426E2E01B9F.html)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://web.archive.org/web/20210124085337/https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
 - [Visualizing the Conceptual Model for IT Architecture](https://web.archive.org/web/20210226155212/https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
 - NOTE: Digging into customizing NSX-T for NFV has value also.

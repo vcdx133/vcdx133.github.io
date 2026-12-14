@@ -19,7 +19,7 @@ showComments: false
 
 Yesterday I was very lucky to be a guest on the [VMware Communities Roundtable Podcast](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) to talk about my joint VMworld session with [Paul Chambre](http://twitter.com/paulchambre):
 
-- [MGT2240 – Automate Your Cloud’s Configuration and Compliance Audits to Find Unexpected Changes and Save Time – Thursday, 28 Aug, 10:30am to 11:30am.](https://vmworld2014.activeevents.com/connect/sessionDetail.ww?SESSION_ID=2240)
+- MGT2240 – Automate Your Cloud’s Configuration and Compliance Audits to Find Unexpected Changes and Save Time – Thursday, 28 Aug, 10:30am to 11:30am.
 
 If you want to learn about how to use the VMware vCloud Management suite for configuration and compliance audits then sign up!  See you at VMworld.
 
