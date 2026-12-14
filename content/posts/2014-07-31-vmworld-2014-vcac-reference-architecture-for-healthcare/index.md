@@ -20,7 +20,7 @@ showComments: false
 
 [Cleveland Clinic Abu Dhabi](http://www.clevelandclinicabudhabi.ae/en/pages/default.aspx) will be co-presenting their vCAC reference architecture with [Shiv Diddee](https://web.archive.org/web/20231107232559/http://twitter.com/vitman75), VMware MENA TAM Leader, at VMworld.  [Hany Michael](https://web.archive.org/web/20131223204518/http://twitter.com/hany_michael) was the VMware PSO Solutions Architect for this project and is also known for his personal technology blog [hypervizor.com](http://hypervizor.com/).
 
-- [MGT2173 – How a Major Healthcare Provider has Built a Multi-Site Distributed vCloud Automation Center Environment as a Reference Architecture – Wednesday, 27 Aug, 12:3pam to 1:30pm](https://vmworld2014.activeevents.com/connect/sessionDetail.ww?SESSION_ID=2173)
+- MGT2173 – How a Major Healthcare Provider has Built a Multi-Site Distributed vCloud Automation Center Environment as a Reference Architecture – Wednesday, 27 Aug, 12:3pam to 1:30pm
 
 If you want to learn about how vCAC can be applied to the healthcare industry then sign up!  See you at VMworld.
 

@@ -20,7 +20,7 @@ showComments: false
 
 I took the [Advanced Design VMware vSphere 8.0 Exam](https://web.archive.org/web/20230926131518/https://www.vmware.com/learning/certification/vcap-dcv-design-8x-exam.html) at VMware Explore US 2023 (50% event discount) and the VMware Exam Guide did not have active resource hyperlinks for each item in the PDF. Here they are, plus some additional ones I used:
 
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://web.archive.org/web/20230929065017/https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
 - [Visualizing the Conceptual Model for IT Architecture](https://web.archive.org/web/20230323050540/https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
 - NOTE: Understanding the first 2 blog posts is essential to being effective in this exam.
 - [VMware vSphere 8.0 documentation](https://docs.vmware.com/en/VMware-vSphere/index.html)

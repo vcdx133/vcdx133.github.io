@@ -23,7 +23,7 @@ showComments: false
 
 [![Marvin](/wp-content/uploads/2014/07/marvin.jpeg)](/wp-content/uploads/2014/07/marvin.jpeg) A few months ago there was a picture of the **“Marvin”** poster from the “VMware campus” tweeted by [@Cocquyt](http://twitter.com/cocquyt).  In a recent [post by Technodrone](http://technodrone.blogspot.com/2014/07/vmci-revisited-aka-project-marvin.html), [@maishsk](https://twitter.com/maishsk) picked up on the **VMworld VMCI session, aka “Marvin”**:
 
-- [SDDC1767 – Achieve SDDC – Enterprise Grade Elastic IaaS Cloud with VMware Hyper-Converged Infrastructure: A Deep Dive – Monday, 25 Aug, 5pm-6pm](https://vmworld2014.activeevents.com/connect/sessionDetail.ww?SESSION_ID=1767)
+- SDDC1767 – Achieve SDDC – Enterprise Grade Elastic IaaS Cloud with VMware Hyper-Converged Infrastructure: A Deep Dive – Monday, 25 Aug, 5pm-6pm
 
 Very exciting stuff, I cannot wait to meet **“Marvin”** and am very interested in hearing about VMware’s first foray into the hardware arena.  Some of the questions I have:
 

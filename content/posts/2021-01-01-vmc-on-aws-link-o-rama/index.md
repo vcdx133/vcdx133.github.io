@@ -78,7 +78,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [SimonLong.co.uk – Public Cloud Hosted VMware Solution Matrix](https://www.simonlong.co.uk/blog/public-cloud-hosted-vmware-cloud-foundation-services/)
 - [virtuallyGhetto.com](https://www.virtuallyghetto.com/vmware-cloud-on-aws)
 - [ChrisDooks.com](https://web.archive.org/web/20210126080401/https://www.chrisdooks.com/category/vmware/vmc-on-aws/)
-- [VirtualCloudBlog.com](https://virtualcloudblog.com/category/vmware/vmware-cloud/)
+- [VirtualCloudBlog.com](https://web.archive.org/web/20201205215538/https://virtualcloudblog.com/category/vmware/vmware-cloud/)
 - [OracleCloudBlog.com – Public Cloud Hosted VMware Solution Matrix](https://oc-blog.com/2020/12/01/comparing-vmware-solutions-on-aws-azure-gcp-and-oci/)
 - [ESXsi.com](https://web.archive.org/web/20210118174237/https://esxsi.com/category/vmware-cloud-on-aws/)
 - [VirtualRamp.net](https://web.archive.org/web/20230725232826/https://www.virtualramp.net/)

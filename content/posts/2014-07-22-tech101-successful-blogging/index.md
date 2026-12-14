@@ -93,7 +93,7 @@ So you are creating loads of interesting content but only getting 5 views a day?
 - Tweeting your blog posts links with an appropriate hash-tag that will pique the interest of your target audience.  Interested people will click the link and you will start to grow your following.
 - Similar to Twitter, you can also post your blog links to LinkedIn.  If you already have a large number of professional connections within your “industry”, then you already have a target audience to leverage.
 - Pinging creates a “Ping-back” which provides a link to your blog for readers of the popular site you referenced.
-- Contact “blogging aggregators” to see if they will list your blog and stream your RSS feed to their website and Twitter account.  For example, [VMware Planet V12n](http://www.vmwareblogs.com/planet) does an excellent job of this for technology blogging.
+- Contact “blogging aggregators” to see if they will list your blog and stream your RSS feed to their website and Twitter account.  For example, [VMware Planet V12n](https://web.archive.org/web/20140719020129/http://www.vmwareblogs.com/planet) does an excellent job of this for technology blogging.
 - Watch-out for “Blogger” passes to industry events in your area of expertise.  By attending events and blogging about them, you will increase your readership.
 - Present at local forums and industry events.
 - Nominate yourself as a guest for industry podcasts.

@@ -30,7 +30,7 @@ With [John Arrasjid’s](http://twitter.com/vcdx001) permission, I talked about 
 
 John will also be taking the lead on the following VMworld VCDX Panel session with the following industry heavy-weights: [Mostafa Khalil](http://twitter.com/mostafavmw), [Michael “WebScale” Webster](http://twitter.com/vcdxnz001), [Chris McCain](http://twitter.com/hcmccain) & [Mark Gabryjelski](http://twitter.com/markgabbs):
 
-- [SDDC1600 – Art of IT Infrastructure Design: The Way of the VCDX – Panel – Tuesday, 26 Aug, 12:30pm to 1:30pm](https://vmworld2014.activeevents.com/connect/sessionDetail.ww?SESSION_ID=1600)
+- SDDC1600 – Art of IT Infrastructure Design: The Way of the VCDX – Panel – Tuesday, 26 Aug, 12:30pm to 1:30pm
 
 If you want to learn about how the VCDX program is evolving then sign up!  See you at VMworld.
 
