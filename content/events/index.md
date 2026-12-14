@@ -11,6 +11,10 @@ showTableOfContents: false
 
 [Rene van den Bedem](https://www.linkedin.com/in/vcdx133/) has participated in the following community events and publications:
 
+**2027**
+
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2027 (11 years)](https://next.nutanix.com/community-blog-154/celebrating-the-2027-nutanix-technology-champions-46119)
+
 **2026**
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years)](https://next.nutanix.com/community-blog-154/introducing-the-nutanix-technology-champions-for-2026-45110)
