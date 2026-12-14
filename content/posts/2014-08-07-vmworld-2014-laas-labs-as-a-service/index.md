@@ -21,9 +21,9 @@ wp_id: 1510
 showComments: false
 ---
 
-[![HOL](/wp-content/uploads/2014/08/hol.jpg)](/wp-content/uploads/2014/08/hol.jpg) On the latest [VMware Communities Roundtable Podcast](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) podcast (Episode #290), [Dave Rollins](https://web.archive.org/web/20231029080059/http://twitter.com/vmwdave) announced updates to the [Hands-On-Lab](http://labs.hol.vmware.com/HOL/catalogs/) program:
+[![HOL](/wp-content/uploads/2014/08/hol.jpg)](/wp-content/uploads/2014/08/hol.jpg) On the latest [VMware Communities Roundtable Podcast](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) podcast (Episode #290), [Dave Rollins](https://web.archive.org/web/20231029080059/http://twitter.com/vmwdave) announced updates to the [Hands-On-Lab](https://labs.hol.vmware.com/HOL/catalogs/) program:
 
-- [**2013 HOL Catalog**](http://labs.hol.vmware.com/HOL/catalogs/) – Still available on the Internet.
+- [**2013 HOL Catalog**](https://labs.hol.vmware.com/HOL/catalogs/) – Still available on the Internet.
 - **2014 HOL Catalog** – Third round of Beta testing has been completed in readiness for VMworld 2014.
 - **“Labs-in-a-Box”** – The name is a misnomer, it is **NOT a set of HOL binaries for you to setup your own HOL environment.** It is the connection service for volunteer HOL experts in your area to provide “Intstructor Led” services for your HOL event (eg. VMUG); also included is the planning and documentation for co-ordinating the pre-staging of the **LaaS** services within the HOL backend.  It also includes recommendations for the EUC infrastructure and the Internet bandwidth required for a large group of people, ensuring that your HOL event will be a success.
 - **“Lightning Labs”** – 15 to 30 minute labs that give you the “fast-track” on that particular product.  This means you do not have to complete the entire 60-90 minute lab.
@@ -46,4 +46,4 @@ For the best BYOD HOL experience, I have found that Mozilla FireFox is the ideal
 - [VMworld 2014 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Gatherings](http://www.vmworld.com/community/gatherings?src=vmw_so_vex_rvand_772)
-- [VMworld 2014 Spousetivities](http://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
+- [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

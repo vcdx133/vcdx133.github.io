@@ -15,7 +15,7 @@ wp_id: 3059
 showComments: false
 ---
 
-[![veeam_logo_it_just_works](/wp-content/uploads/2014/11/veeam_logo_it_just_works.png)](/wp-content/uploads/2014/11/veeam_logo_it_just_works.png) I am very pleased to announce my third sponsor: [Veeam Software](http://ad.doubleclick.net/jump/N7384.1917026VCDX133/B8071081.112640474;sz=250x250;ord=[timestamp]?).  Veeam Software was founded in 2006 to provide a management eco-system around VMware’s ESX Server.  They have been around for a long time and have [won a multitude of industry awards](http://www.veeam.com/awards.html) during their journey.
+[![veeam_logo_it_just_works](/wp-content/uploads/2014/11/veeam_logo_it_just_works.png)](/wp-content/uploads/2014/11/veeam_logo_it_just_works.png) I am very pleased to announce my third sponsor: [Veeam Software](http://ad.doubleclick.net/jump/N7384.1917026VCDX133/B8071081.112640474;sz=250x250;ord=[timestamp]?).  Veeam Software was founded in 2006 to provide a management eco-system around VMware’s ESX Server.  They have been around for a long time and have [won a multitude of industry awards](https://www.veeam.com/awards.html) during their journey.
 
 As Veeam Software have evolved, they now have the following rich eco-system of products that are worth a look:
 

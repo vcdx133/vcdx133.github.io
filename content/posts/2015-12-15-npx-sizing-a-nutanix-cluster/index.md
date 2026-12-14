@@ -21,7 +21,7 @@ If you are used to sizing traditional 3-tier infrastructure, you will have to al
 
 Nutanix Cluster sizing is complicated and it is easy to get confused and miscalculate.  I use a spreadsheet to collect my requirements of how much I NEED (logical design) and a matching spreadsheet for the physical cluster size of how much I HAVE (physical design).
 
-Nutanix have their [public online sizing tool](http://go.nutanix.com/size-your-datacenter.html) which is sufficient to get started, but not enough for NPX-level designs.  Nutanix employees and partners have an [internal sizing tool](https://services.nutanix.com/#/) that they can use when designing clusters for you.  They also have their design guarantees for correctly sizing EUC solutions.  If in doubt, reach out to your Nutanix account manager for assistance.
+Nutanix have their [public online sizing tool](https://go.nutanix.com/size-your-datacenter.html) which is sufficient to get started, but not enough for NPX-level designs.  Nutanix employees and partners have an [internal sizing tool](https://services.nutanix.com/#/) that they can use when designing clusters for you.  They also have their design guarantees for correctly sizing EUC solutions.  If in doubt, reach out to your Nutanix account manager for assistance.
 
 The sliding scale of appliance selection:
 

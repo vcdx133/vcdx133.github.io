@@ -29,7 +29,7 @@ I have mentored quite a few VCDX candidates over the past year and the biggest w
 
 The first thing to clearly understand, is what are you protecting against and what Availability level are you committing to deliver?  Every design decision you make must relate back to the answers of those two questions.
 
-**UPDATE: The five infrastructure design qualities are: Availability, Manageability, Performance, Recoverability and Security.  This post focuses on understanding how Recoverability impacts Availability.  Thanks to [Matt Vandenbeld](http://twitter.com/vcloudmatt) for highlighting that.**
+**UPDATE: The five infrastructure design qualities are: Availability, Manageability, Performance, Recoverability and Security.  This post focuses on understanding how Recoverability impacts Availability.  Thanks to [Matt Vandenbeld](https://twitter.com/vcloudmatt) for highlighting that.**
 
 Here is a sample diagram that will make sense as you read this article.  You should also build a similar big picture view to fully understand your design.
 

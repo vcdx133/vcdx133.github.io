@@ -45,7 +45,7 @@ You must have one of the following certifications to submit. [CCDE](https://www.
 - [VCIX6-DCV, VCIX6-CMA/VCIX7-CMA or VCIX6-NV](https://www.vmware.com/education-services/certification.html)
 - [CCAr](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/architect/ccar.html)
 - [IBM Certified Architect – Level 2 Expert](https://www-03.ibm.com/services/learning/ites.wss/zz-en?pageType=badges&id=ae968d1f-6173-4669-b065-87d6457504f3)
-- [Open Group Certified Architect (Open CA) – Distinguished](http://www.opengroup.org/certifications/professional/open-ca)
+- [Open Group Certified Architect (Open CA) – Distinguished](https://www.opengroup.org/certifications/professional/open-ca)
 - [HPE Master ASE – Data Center and Cloud Architect V1 or V2](https://certification-learning.hpe.com/TR/certifications)
 
 You must have the following certifications to be awarded DECM-EA if you pass the defense. If you do not have any of these, you will be awarded “DECM-EA Provisional” certification and have one year to achieve the prerequisite certification before being awarded the full “DECM-EA” designation.
@@ -55,7 +55,7 @@ You must have the following certifications to be awarded DECM-EA if you pass the
 - [VCDX6-DCV, VCDX-CMA/VCDX7-CMA or VCDX6-NV](https://www.vmware.com/education-services/certification.html)
 - [CCAr](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/architect/ccar.html)
 - [IBM Certified Architect – Level 2 Expert](https://www-03.ibm.com/services/learning/ites.wss/zz-en?pageType=badges&id=ae968d1f-6173-4669-b065-87d6457504f3)
-- [Open Group Certified Architect (Open CA) – Distinguished](http://www.opengroup.org/certifications/professional/open-ca)
+- [Open Group Certified Architect (Open CA) – Distinguished](https://www.opengroup.org/certifications/professional/open-ca)
 - [HPE Master ASE – Data Center and Cloud Architect V1 or V2](https://certification-learning.hpe.com/TR/certifications)
 
 ***Cost***

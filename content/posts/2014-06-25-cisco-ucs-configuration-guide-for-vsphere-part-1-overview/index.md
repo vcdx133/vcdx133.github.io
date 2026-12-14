@@ -102,5 +102,5 @@ This is a summary of the tasks that need to be completed to bring a Cisco UCS on
 
 - [Cisco UCS Homepage](http://www.cisco.com/c/en/us/products/servers-unified-computing/index.html?referring_site=bodynav)
 - [Data Center Dan has written a series “7 Reasons Why the UCS Rocks”](http://www.datacenterdan.com/blog/7-reasons-cisco-ucs-rocks-1-abstraction)
-- [Brad Hedlund has a lot of Cisco UCS design information](http://bradhedlund.com/2009/07/05/cisco-ucs-vmware-vswitch-design-cisco-10ge-virtual-adapter/)
+- [Brad Hedlund has a lot of Cisco UCS design information](https://bradhedlund.com/2009/07/05/cisco-ucs-vmware-vswitch-design-cisco-10ge-virtual-adapter/)
 - [My post on End-to-End Network QoS for vSphere 5.1 with Cisco UCS and Nexus](/2014/05/02/end-to-end-network-qos-for-vsphere-5-1-with-cisco-ucs-and-nexus/)

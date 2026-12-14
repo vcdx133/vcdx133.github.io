@@ -19,7 +19,7 @@ wp_id: 1394
 showComments: false
 ---
 
-The [vBrownbag TechTalk schedule](http://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/) has just been posted online for VMworld US 2014.  These will be held in the “Hang Space” on the “Community Stage”, which is to your left as you walk through the doors.  It looks like there will be a lot of interesting things going on during the event:
+The [vBrownbag TechTalk schedule](https://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/) has just been posted online for VMworld US 2014.  These will be held in the “Hang Space” on the “Community Stage”, which is to your left as you walk through the doors.  It looks like there will be a lot of interesting things going on during the event:
 
 - vExpert Daily & HP Sessions
 - vBrownbag TechTalks – featuring Rene Van Den Bedem, Julian Wood, Vaughn Stewart, Andrew Nelson, Eric Wright, Shannon Snowden, Brian Trainor, Matt Brender, Anthony Spiteri, Byron Schaller, Fabio Rapposelli, Edward Haletky, Sean Crookston, Sean Massey, Brian Graf, Tim Gleed, David Espejo, James Green, Steve Flanders, Craig Waters, Keith Norbie, Tony Foster, David Klee and Chris Sears
@@ -37,4 +37,4 @@ So if you happen to be in the Hang Space relaxing, keep an eye out for the vario
 - [VMworld 2014 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Gatherings](http://www.vmworld.com/community/gatherings?src=vmw_so_vex_rvand_772)
-- [VMworld 2014 Spousetivities](http://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
+- [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

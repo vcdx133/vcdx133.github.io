@@ -118,7 +118,7 @@ showTableOfContents: false
 - [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](https://web.archive.org/web/20180122001501/https://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2018-Nutanix-Technology-Champions-NTC/ba-p/26328)
 - [Renewed VMware vExpert 2014 – 2018 (5 years)](https://vexpert.vmware.com/directory/1531)
 - [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://web.archive.org/web/20180825084707/http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
-- [Tech Field Day – Storage Field Day 16 Delegate](http://techfieldday.com/event/sfd16/)
+- [Tech Field Day – Storage Field Day 16 Delegate](https://techfieldday.com/event/sfd16/)
 - Quoted in Nutanix Case Study – RoundTower Relies on Nutanix
 - [Nutanix Education – Nutanix Certification Story](https://www.youtube.com/watch?v=GOdc7-OfAnw)
 - [Virtual Design Master 2018 – Master Class Panelist](https://www.youtube.com/watch?v=GXmlwOXFxsY)
@@ -131,7 +131,7 @@ showTableOfContents: false
 **2017**
 
 - [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](https://web.archive.org/web/20161224054457/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2017-Nutanix-Technology-Champions-NTC/ba-p/15978)
-- [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](http://podcast.discoposse.com/e/ep-41-tools-and-strategies-for-advanced-and-rapid-it-learning-with-vcdx133-and-byronschaller/)
+- [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](https://podcast.discoposse.com/e/ep-41-tools-and-strategies-for-advanced-and-rapid-it-learning-with-vcdx133-and-byronschaller/)
 - [Renewed VMware vExpert 2014 – 2017 (4 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [VMware Education & Certification Blog – The Triple VCDXs Interview](https://blogs.vmware.com/professional-services/2017/02/triple-vcdxs-interview-matt-vandenbeld-rene-van-den-bedem-kalen-arndt.html)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](https://greencircle.vmturbo.com/docs/DOC-4507-powered-by-turbonomic-reference-architecture-for-vmware-vsphere)
@@ -139,7 +139,7 @@ showTableOfContents: false
 - [Quoted in SearchVMware Article – VCDX certification price change frustrates prospects](http://searchservervirtualization.techtarget.com/news/450414721/VCDX-certification-price-change-frustrates-prospects)
 - [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](http://events.actualtechmedia.com/register-now/12/data-center-madness-round-1/?pr=74)
 - [Dell-EMC Elect 2017](https://community.emc.com/docs/DOC-57425)
-- [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](http://www.crn.com/news/data-center/300084363/crn-exclusive-turbonomic-svp-jennifer-heard-looks-to-the-channel-as-force-multiplier.htm)
+- [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](https://www.crn.com/news/data-center/300084363/crn-exclusive-turbonomic-svp-jennifer-heard-looks-to-the-channel-as-force-multiplier.htm)
 - [Mentioned in comSpark article – “Every Brick Counts”](http://leadcincinnati.com/comSpark/Every-Brick-Counts/)
 - [Co-authored Turbonomic Technical Poster](https://greencircle.vmturbo.com/docs/DOC-4743-the-turbonomic-poster-quick-links-and-tips-for-your-turbonomic-environment)
 - [Co-presented with @IOGuru and @magander3 the Nutanix .NEXT Conference session AW201 “The Secrets of building Private Cloud with Nutanix”](/wp-content/uploads/2017/11/aw203-the-secrets-to-building-private-clouds-with-nutanix.pdf)
@@ -149,18 +149,18 @@ showTableOfContents: false
 - [Voted #11 in the Top vBlog 2017](https://web.archive.org/web/20170813055803/http://vsphere-land.com/news/top-vblog-2017-top-25-category-results.html)
 - [VMware vExpert vSAN 2017](https://blogs.vmware.com/vmtn/2017/08/vexpert-2017-vsan-announcement.html)
 - [Renewed VMware vExpert NSX 2016 – 2017](https://blogs.vmware.com/vmtn/2017/08/vexpert-nsx-2017-award-announcement.html)
-- [Turbonomic Green Circle Podcast with Eric Wright (Episode 53) – Guest](http://podcast.discoposse.com/e/ep-53-vmworld-2017-us-announcements-recap-with-rene-van-den-bedem-vcdx133/)
+- [Turbonomic Green Circle Podcast with Eric Wright (Episode 53) – Guest](https://podcast.discoposse.com/e/ep-53-vmworld-2017-us-announcements-recap-with-rene-van-den-bedem-vcdx133/)
 - [Technical Reviewer of “IT Architect Series: Designing Risk in IT Infrastructure” By Daemon Behr](https://www.designingrisk.com/)
 - [Technical Reviewer of “IT Architect Series: The Journey: A Guidebook for Anyone Interested in IT Architecture” By Melissa Palmer, VCDX-236](https://itarchitectjourney.com/)
 - [Quoted in CRN Article – Placing The Right Bets: How VC-Funded Companies And The Channel Go Hand-In-Hand](http://www.crn.com/news/channel-programs/300086616/placing-the-right-bets-how-vc-funded-companies-and-the-channel-go-hand-in-hand.htm/pgno/0/2)
 - [Quoted in CRN Article – Solution Providers: Memory, SSD Shortages And Price Hikes Mean ‘Double Trouble For All Of Us’](http://www.crn.com/news/components-peripherals/300087031/solution-providers-memory-ssd-shortages-and-price-hikes-mean-double-trouble-for-all-of-us.htm/pgno/0/1)
-- [Quoted in CRN Article – Turbonomic 5.9 Goes Deep On AWS, Azure, Takes Aim At VMware’s vRealize Platform](http://www.crn.com/news/cloud/300086566/turbonomic-5-9-goes-deep-on-aws-azure-takes-aim-at-vmwares-vrealize-platform.htm)
+- [Quoted in CRN Article – Turbonomic 5.9 Goes Deep On AWS, Azure, Takes Aim At VMware’s vRealize Platform](https://www.crn.com/news/cloud/300086566/turbonomic-5-9-goes-deep-on-aws-azure-takes-aim-at-vmwares-vrealize-platform.htm)
 - [Quoted in CRN Article – Partners: Ghilardi’s Departure Latest Sign That Lenovo’s Data Center Offensive Faces Uphill Battle](http://www.crn.com/news/data-center/300090006/partners-ghilardis-departure-latest-sign-that-lenovos-data-center-offensive-faces-uphill-battle.htm/pgno/0/2)
-- [Quoted in CRN Article – With Latest Platform, Turbonomic Adds Cost Optimization, Storage, Database Management For AWS, Azure](http://www.crn.com/news/cloud/300092826/with-latest-platform-turbonomic-adds-cost-optimization-storage-database-management-for-aws-azure.htm)
+- [Quoted in CRN Article – With Latest Platform, Turbonomic Adds Cost Optimization, Storage, Database Management For AWS, Azure](https://www.crn.com/news/cloud/300092826/with-latest-platform-turbonomic-adds-cost-optimization-storage-database-management-for-aws-azure.htm)
 - [VMware vExpert Cloud 2017](https://blogs.vmware.com/vmtn/2017/10/vexpert-cloud-2017-award-announcement.html)
 - [Exam Content Contributor to VMware Certified Design Expert 7 – Cloud Management & Automation (VCDX7-CMA) exam blueprint](https://mylearn.vmware.com/lcms/web/portals/certification/VCDX_Blueprints/VCDX7-CMA-Design-Defense-Blueprint.pdf)
 - [Quoted in CRN Article – Partners: VMware’s VeloCloud Acquisition Could Put Cisco In ‘Panic Mode’](http://www.crn.com/news/networking/300094961/partners-vmwares-velocloud-acquisition-could-put-cisco-in-panic-mode.htm/pgno/0/1)
-- [Tech Field Day – Storage Field Day 14 Delegate](http://techfieldday.com/event/sfd14/)
+- [Tech Field Day – Storage Field Day 14 Delegate](https://techfieldday.com/event/sfd14/)
 
 **2016**
 
@@ -170,11 +170,11 @@ showTableOfContents: false
 - [Published in PernixData vSphere Pocketbook 3.0](/wp-content/uploads/2017/10/vsphere_pocketbook_3-final.pdf)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](http://itaseries.com/books-in-ita-series/itas-foundation-in-the-art-of-infrastructure-design/)
 - [VMturbo Green Circle Podcast with Eric Wright (Episode 21) – Guest](https://greencircle.vmturbo.com/external-link.jspa?url=http%3A%2F%2Fpodcast.discoposse.com%2Fe%2Fep-20-thinking-like-an-architect-and-mentoring-community-with-rene-van-den-bedem-vcdx133%2F)
-- [VMware vExpert NSX 2016](http://blogs.vmware.com/vmtn/2016/08/vexpert-nsx-2016-award-announcement.html)
+- [VMware vExpert NSX 2016](https://blogs.vmware.com/vmtn/2016/08/vexpert-nsx-2016-award-announcement.html)
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](https://youtu.be/rV0LDLO4uPw?t=3m11s)
-- [SiliconAngle theCube interview with Chris Skinner and myself about the NPX Program](http://siliconangle.com/blog/2016/06/21/top-1-of-it-architects-wanted-top-tier-certification-with-npx-nextconf/)
+- [SiliconAngle theCube interview with Chris Skinner and myself about the NPX Program](https://siliconangle.com/blog/2016/06/21/top-1-of-it-architects-wanted-top-tier-certification-with-npx-nextconf/)
 - [Voted #19 in the Top vBlog 2016](https://web.archive.org/web/20160704094030/http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
-- [Virtual Design Master Competition Season 4 – Judge](http://virtualdesignmaster.io/)
+- [Virtual Design Master Competition Season 4 – Judge](https://virtualdesignmaster.io/)
 - [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](http://bit.ly/2bcYsxF)
 - Co-host of the RoundTower “Cut the Noise” Podcast
 - VMware SDDC PTAB Attendee
@@ -184,34 +184,34 @@ showTableOfContents: false
 - [EMC Elect 2015](https://community.emc.com/community/connect/emc_elect/blog/2015/02/22/the-emc-elect-of-2015--official-list)
 - [Renewed Cisco Champion 2014 – 2015](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
-- [vBrownbag VCDX Panel Discussion](http://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
-- [vBrownbag VCDX session “What is required in a #VCDX Submission”](http://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/)
-- [#vBrownbag #VCDX series – Art of Infrastructure Design](http://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
+- [vBrownbag VCDX Panel Discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
+- [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/)
+- [#vBrownbag #VCDX series – Art of Infrastructure Design](https://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
 - [Voted #37 in the Top vBlog 2015](http://vsphere-land.com/news/top-vblog-2015-full-results.html)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
-- Founder of [RapidMatter.com](http://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
-- [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](http://www.virtualdesignmaster.com/)
+- Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
+- [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](https://www.virtualdesignmaster.com/)
 - [VMworld US 2015 – Official Blogger](http://www.vmworld.com/en/bloggers.html)
 
 **2014**
 
 - [Blogging at “vcdx133.com” since April 2014](/)
-- [Tweeting from @vcdx133 since April 2014](http://twitter.com/vcdx133)
-- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](http://vimeo.com/96191043)
+- [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
+- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://vimeo.com/96191043)
 - [Cisco Champion 2014](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
 - [VMware vExpert 2014](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [VUPaaS Podcast #20 – Guest](https://web.archive.org/web/20161029231315/http://vupaas.com/2014/08/12/episode20/)
-- [Virtual Design Master Competition Season 2 – Sponsor](http://www.youtube.com/watch?v=qMlQ_Uz_nHo)
+- [Virtual Design Master Competition Season 2 – Sponsor](https://www.youtube.com/watch?v=qMlQ_Uz_nHo)
 - [VMware Communities Roundtable Podcast #289 – Guest](https://web.archive.org/web/20140818021128/http://www.talkshoe.com/talkshoe/web/talkCast.jsp?masterId=19367&cmd=tc)
 - VMworld US 2014 – Official Blogger
 - [VMworld US 2014 – Co-Presented Session MGT2240](https://web.archive.org/web/20140819193102/https://vmworld2014.activeevents.com/connect/search.ww#loadSearch-searchPhrase=MGT2240&searchType=session&tc=0&sortBy=&p=)
-- VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](http://www.youtube.com/watch?v=tSP7tZGM8PY) & [“Application Transformations”](http://www.youtube.com/watch?v=3bVJ8EyqStA)
-- vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](http://professionalvmware.com/2014/09/vbrownbag-follow-up-vmware-vcp-nv-objective-3-with-rene-van-den-bedem-vcdx133/)
+- VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](https://www.youtube.com/watch?v=tSP7tZGM8PY) & [“Application Transformations”](https://www.youtube.com/watch?v=3bVJ8EyqStA)
+- vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](https://professionalvmware.com/2014/09/vbrownbag-follow-up-vmware-vcp-nv-objective-3-with-rene-van-den-bedem-vcdx133/)
 - [SearchVMware at TechTarget Podcast with Tom Walat](https://web.archive.org/web/20141112164330/http://searchvmware.techtarget.com/podcast/From-VMware-virtualization-novice-to-VCDX-in-five-years)
-- [vCatchup Podcast with Craig Waters](http://craigwaters.org/2014/12/16/vcatchup-with-rene-van-den-bedem/)
+- [vCatchup Podcast with Craig Waters](https://craigwaters.org/2014/12/16/vcatchup-with-rene-van-den-bedem/)
 
 **2013**
 
 - [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](http://www.eyeofriyadh.com/news/details/vmware-continues-expansion-in-the-middle-east)
-- [VMworld EU 2013 – Reference Customer Video](http://www.youtube.com/watch?v=riip7OxiS1g)
+- [VMworld EU 2013 – Reference Customer Video](https://www.youtube.com/watch?v=riip7OxiS1g)
 - Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award

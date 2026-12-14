@@ -31,4 +31,4 @@ Here is an example for VCDX-NV (Enhanced Design Decision highlighted in green):
 
 [![](/wp-content/uploads/2017/11/untitled.jpeg)](/wp-content/uploads/2017/11/untitled.jpeg)
 
-Thanks to [Anthony Burke](http://twitter.com/pandom_) and [Tim Davis](http://twitter.com/aldtd) for providing feedback on NSX Controller design.
+Thanks to [Anthony Burke](https://twitter.com/pandom_) and [Tim Davis](https://twitter.com/aldtd) for providing feedback on NSX Controller design.

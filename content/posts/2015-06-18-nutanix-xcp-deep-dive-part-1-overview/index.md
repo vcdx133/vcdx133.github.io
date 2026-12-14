@@ -43,7 +43,7 @@ If you have just heard about Hyper-Converged infrastructure and Nutanix, read my
 
 First point, Nutanix has just announced the name change of their **Virtual Computing Platform (VCP)** to **Xtreme Computing Platform (XCP)** with the release of Acropolis and their new “Invisible Infrastructure” paradigm during the Miami .Next 2015 conference.
 
-If you are not a Nutanix Customer, Partner or Employee, it is going to be **very challenging getting your hands** on their technology, KB articles and documentation.  They have released the [Nutanix Community Edition](http://www.nutanix.com/products/community-edition/) to get you started, but it will provide limited value for their Enterprise platform.
+If you are not a Nutanix Customer, Partner or Employee, it is going to be **very challenging getting your hands** on their technology, KB articles and documentation.  They have released the [Nutanix Community Edition](https://www.nutanix.com/products/community-edition/) to get you started, but it will provide limited value for their Enterprise platform.
 
 Nutanix need to update their policies on who can access their binaries, KB articles and documentation.  Particularly if they want non-customers to investigate and become familiar with their technology.  I have been informed they are trying to fix this.  For example:
 
@@ -68,7 +68,7 @@ The [Nutanix documentation (HTML, EPUB or PDF)](https://portal.nutanix.com/#/pag
 
 General observation, **Nutanix documentation is very well written** with an elegant font and format; very easy to read and understand.
 
-The [Nutanix Portal](http://portal.nutanix.com) areas (HTML, EPUB or PDF) you want to checkout (if you have access):
+The [Nutanix Portal](https://portal.nutanix.com) areas (HTML, EPUB or PDF) you want to checkout (if you have access):
 
 - Knowledge Base Articles
 - End of Life Bulletins (& Policy)
@@ -95,12 +95,12 @@ The **Nutanix hardware, software, binaries and licences** you will need to start
 **What can you do to get started:**
 
 - Register for [Nutanix Training](http://www.nutanix.com/services/education/) and get certified (free and paid options)
-- Register for the [Nutanix Next Community](http://next.nutanix.com/) to access Blogs, Activities and Forums
-- Register for the [Nutanix Community Edition](http://www.nutanix.com/products/community-edition/) and deploy it in your lab (nested or physical)
+- Register for the [Nutanix Next Community](https://next.nutanix.com/) to access Blogs, Activities and Forums
+- Register for the [Nutanix Community Edition](https://www.nutanix.com/products/community-edition/) and deploy it in your lab (nested or physical)
 - Contact your local [Nutanix office](http://www.nutanix.com/invisible-infrastructure/) and request a PoC for your company
 - Work with a Nutanix SE to witness and participate in the deployment process in your PoC
 - Become a Nutanix Customer
-- Join a [Nutanix Partner](http://www.nutanix.com/partners/)
+- Join a [Nutanix Partner](https://www.nutanix.com/partners/)
 - [Join Nutanix](http://www.nutanix.com/company/current-openings/)
 
 [![nutanix_portal](/wp-content/uploads/2015/06/nutanix_portal.jpg)](/wp-content/uploads/2015/06/nutanix_portal.jpg)

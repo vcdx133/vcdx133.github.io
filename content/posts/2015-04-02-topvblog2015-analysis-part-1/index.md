@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-You may be aware that the full results of the [**Top vBlog 2015** voting](http://vsphere-land.com/news/top-vblog-2015-full-results.html) by [Eric Siebert](http://twitter.com/ericsiebert) at [vSphere-land.com](http://vsphere-land.com/) are out (sponsored by [Infinio](http://infinio.com/)).  **Part 1 is an analysis of my blog performance** from a statistics perspective, since I have access to all of my blog data.  Part 2 is based upon the Top 25 vBlogs.
+You may be aware that the full results of the [**Top vBlog 2015** voting](http://vsphere-land.com/news/top-vblog-2015-full-results.html) by [Eric Siebert](https://twitter.com/ericsiebert) at [vSphere-land.com](http://vsphere-land.com/) are out (sponsored by [Infinio](http://infinio.com/)).  **Part 1 is an analysis of my blog performance** from a statistics perspective, since I have access to all of my blog data.  Part 2 is based upon the Top 25 vBlogs.
 
 **How did I go?**
 
@@ -40,7 +40,7 @@ The conundrum to ponder: **“How do I get my visitors to vote for me during the
 
 I took some of the earnings from my site and invested it in **advertising VCDX133.COM.**  I had not seen that done before and wanted to see what would happen.
 
-So I advertised with [FrankDenneman.nl](http://frankdenneman.nl), [Yellow-Bricks.com](http://yellow-bricks.com) and [vSphere-land.com](http://vsphere-land.com/) during the Top vBlog campaign.  You may have seen my slightly annoying, branded GIF during that time.  [![output_yvXpeJ](/wp-content/uploads/2015/04/output_yvxpej.gif)](/wp-content/uploads/2015/04/output_yvxpej.gif)  It was originally a JPEG, but I wanted something that drew the eye of the reader.
+So I advertised with [FrankDenneman.nl](https://frankdenneman.nl), [Yellow-Bricks.com](https://yellow-bricks.com) and [vSphere-land.com](http://vsphere-land.com/) during the Top vBlog campaign.  You may have seen my slightly annoying, branded GIF during that time.  [![output_yvXpeJ](/wp-content/uploads/2015/04/output_yvxpej.gif)](/wp-content/uploads/2015/04/output_yvxpej.gif)  It was originally a JPEG, but I wanted something that drew the eye of the reader.
 
 [![frankdenneman.nl](/wp-content/uploads/2015/04/frankdenneman-nl.jpg)](/wp-content/uploads/2015/04/frankdenneman-nl.jpg) [![yellow-bricks](/wp-content/uploads/2015/04/yellow-bricks.jpg)](/wp-content/uploads/2015/04/yellow-bricks.jpg)[![vsphere-land](/wp-content/uploads/2015/04/vsphere-land.jpg)](/wp-content/uploads/2015/04/vsphere-land.jpg)
 

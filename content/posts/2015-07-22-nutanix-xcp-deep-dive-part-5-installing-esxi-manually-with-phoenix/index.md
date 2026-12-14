@@ -177,7 +177,7 @@ You have performed the following:
 3. Installed ESXi on the InnoLite SATADOM (64GB USB Flash Drive plugged into the Node motherboard).
 4. Installed Phoenix – which installed a VIB file (with first boot script) for ESXi on SATADOM and associated CVM files.
 5. The Phoenix installation launches via the script embedded in the VIB when ESXi is first booted and customises ESXi and installs the Controller VM.
-6. [Coincidentally, William Lam has recently written a nice post about how VIBs can be used to run scripts within ESXi, which is what Nutanix are doing here.](http://www.virtuallyghetto.com/2015/07/how-to-creating-a-custom-esxi-vib-to-execute-a-script-once.html)
+6. [Coincidentally, William Lam has recently written a nice post about how VIBs can be used to run scripts within ESXi, which is what Nutanix are doing here.](https://www.virtuallyghetto.com/2015/07/how-to-creating-a-custom-esxi-vib-to-execute-a-script-once.html)
 7. Configured static IP addresses for each ESXi vmk0 and each CVM eth0 interface – this is because the manual install process uses DHCP by default.
 8. Used NCLI to create a Nutanix cluster.
 
@@ -191,7 +191,7 @@ If you connect to ESXi using the vSphere Client, you can see the results of the 
 - NTP configured
 - Virtual Machine Startup/Shutdown enable for CVM
 
-If you run a partition management program like [GParted](http://gparted.org/), you will see the following partitions on each Node:
+If you run a partition management program like [GParted](https://gparted.org/), you will see the following partitions on each Node:
 
 - InnoLite SATADOM fat16 Partitions – where the ESXi boot and CVM (Service VM) files reside
 - SSD ext4 Partitions – where the Nutanix Home, Cassandra, OpLog, Content Cache and Extent Store reside

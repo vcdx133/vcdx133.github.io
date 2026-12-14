@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) [The **Top vBlog 2015 Voting** is about to begin!](http://info.infinio.com/topvblog2015)  Sponsored by [Infinio](http://infinio.com/) and run by [Eric Siebert at vSphere-land.com](http://vsphere-land.com/).  [Registration and nominations are open for another 11 days!](http://www.surveygizmo.com/s3/1998444/Blog-category-nomination-for-2015-vSphere-land-top-blog-voting)  *So if you have a vBlog and are not registered, **DO IT!**  **You have to compete to win!***
+[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) [The **Top vBlog 2015 Voting** is about to begin!](http://info.infinio.com/topvblog2015)  Sponsored by [Infinio](http://infinio.com/) and run by [Eric Siebert at vSphere-land.com](http://vsphere-land.com/).  [Registration and nominations are open for another 11 days!](https://www.surveygizmo.com/s3/1998444/Blog-category-nomination-for-2015-vSphere-land-top-blog-voting)  *So if you have a vBlog and are not registered, **DO IT!**  **You have to compete to win!***
 
 [This year they have some **sweet, commemorative bling** to award in addition to the usual prizes.](https://web.archive.org/web/20150214233116/http://vsphere-land.com/news/sneak-peek-at-top-vblog-2015-blogger-prize.html)
 
@@ -23,7 +23,7 @@ featureimage: "feature.jpg"
 The important dates are:
 
 - **10 Feb 2015** – Registration for [vLaunchpad](http://thevpad.com/) – [if your blog is not listed, register here!](http://thevpad.com/?page_id=56)
-- **10 Feb 2015** – [Nomination for additional categories](http://www.surveygizmo.com/s3/1998444/Blog-category-nomination-for-2015-vSphere-land-top-blog-voting) – **Best New Blog**, *Best Storage Blog*, **Best VDI/EUC Blog**, *Best Scripting Blog*, **Best Independent Blog**, *Best News & Information Website* and **Best Podcast**
+- **10 Feb 2015** – [Nomination for additional categories](https://www.surveygizmo.com/s3/1998444/Blog-category-nomination-for-2015-vSphere-land-top-blog-voting) – **Best New Blog**, *Best Storage Blog*, **Best VDI/EUC Blog**, *Best Scripting Blog*, **Best Independent Blog**, *Best News & Information Website* and **Best Podcast**
 - **27 Feb 2015** – Voting begins
 - **19 Mar 2015** – Results announced live!
 

@@ -38,18 +38,18 @@ This time the **submission was a lot easier**, because I **re-used my design** a
 
 What made a big difference this time was:
 
-- [Matt Vandenbeld](http://twitter.com/vcloudmatt) – Agreed to mentor me as part of the Official VCDX Mentoring Program, which started in Q4 2013.
-- [Michael Webster](http://twitter.com/vcdxnz001) – Agreed to be my unofficial VCDX mentor, which was allowed under the rules of the VCDX program.
-- Joined a VCDX Study Group with [Gregg Robertson](http://twitter.com/greggrobertson5) and [Bobby Stampfle](http://twitter.com/bobbyfantast1c), who also defended in Frimley.
+- [Matt Vandenbeld](https://twitter.com/vcloudmatt) – Agreed to mentor me as part of the Official VCDX Mentoring Program, which started in Q4 2013.
+- [Michael Webster](https://twitter.com/vcdxnz001) – Agreed to be my unofficial VCDX mentor, which was allowed under the rules of the VCDX program.
+- Joined a VCDX Study Group with [Gregg Robertson](https://twitter.com/greggrobertson5) and [Bobby Stampfle](https://twitter.com/bobbyfantast1c), who also defended in Frimley.
 - As soon as I submitted my design, I did not stop and continued preparing.
 
 On a side note, I firmly believe that mentoring has value, it is very important that the vCommunity provide guidance to individuals that have the energy and drive to become Enterprise Architects.  [It is about **training hard and smart**, the responsibility of a mentor is **not to “gift” knowledge for free**, but to make sure that the mentee is **heading in the right direction and not in circles**.](https://vcdx133.com/2015/02/26/so-you-wanna-be-a-fighter/)
 
-[Matt](http://twitter.com/vcloudmatt) was a great help in reviewing my design, he provided a list of comments that forced me to validate the inconsistencies before I submitted.
+[Matt](https://twitter.com/vcloudmatt) was a great help in reviewing my design, he provided a list of comments that forced me to validate the inconsistencies before I submitted.
 
-A big wake-up call was during my first mock defence with [Michael](http://twitter.com/vcdxnz001) in early March 2014, where I was making mistakes and falling well short of the mark.  I talked to my wife about it and **she said, “You do realise this is your final attempt?”**  So I knew it was now or never.  **“VCDX” was definitely a dirty word in my house.**  So I immersed myself in preparation, listening to podcasts, reading VMware Press publications, Blogs, Study Group and mocks with whoever was willing.  I lived and breathed it until the day of the defence.
+A big wake-up call was during my first mock defence with [Michael](https://twitter.com/vcdxnz001) in early March 2014, where I was making mistakes and falling well short of the mark.  I talked to my wife about it and **she said, “You do realise this is your final attempt?”**  So I knew it was now or never.  **“VCDX” was definitely a dirty word in my house.**  So I immersed myself in preparation, listening to podcasts, reading VMware Press publications, Blogs, Study Group and mocks with whoever was willing.  I lived and breathed it until the day of the defence.
 
-**When did I know I was ready?**  About 5 days before my defence date, I had a second and final WebEx mock with [Michael](http://twitter.com/vcdxnz001) and the **difference was “night and day”**.  I was confident and eloquent, I was able to think on my feet and make it happen.  That period of intense study was the **catalyst to forging the skills that I needed to be a true Enterprise Architect**.
+**When did I know I was ready?**  About 5 days before my defence date, I had a second and final WebEx mock with [Michael](https://twitter.com/vcdxnz001) and the **difference was “night and day”**.  I was confident and eloquent, I was able to think on my feet and make it happen.  That period of intense study was the **catalyst to forging the skills that I needed to be a true Enterprise Architect**.
 
 On the 7th of April I defended in Frimley and walked out of the building knowing I had a **very good chance of passing**.  Your **brain still plays tricks** by replaying and reliving the 2 hour period, with the inevitable **“shoulda, coulda, woulda”**.  And on the 10th of April I received the magic email from Mark Brunstad and walked around with a smile on my face for two weeks.
 
@@ -64,9 +64,9 @@ Here are some of the indicators of Infrastructure Architecture Design maturity:
 - [Nutanix are working on their expert design track which will take infrastructure design to the next level.](https://vcdx133.com/2014/10/03/the-next-elite-architecture-certification/)
 - VMware have four VCDX tracks and [Cisco have the CCDE and CCAr programs](http://www.cisco.com/web/learning/certifications/index.html).
 - [John Arrasjid and co. are writing the first book in their “Art of Infrastructure Design” series.](https://vcdx133.com/2015/03/04/vbrownbag-vcdx-series-art-of-infrastructure-design/)
-- [Russ White and co. wrote the book “The Art of Network Architecture”.](http://www.amazon.com/Art-Network-Architecture-Business-Driven-Networking/dp/1587143755/ref=la_B001IYVAHY_1_1?s=books&ie=UTF8&qid=1425991078&sr=1-1)
-- [Zachman Framework](http://zachman.com) and [TOGAF standard](http://opengroup.org/)
-- Some colleges and universities are offering coursework, eg. [Tufts University](http://www.cs.tufts.edu/~couch/)
+- [Russ White and co. wrote the book “The Art of Network Architecture”.](https://www.amazon.com/Art-Network-Architecture-Business-Driven-Networking/dp/1587143755/ref=la_B001IYVAHY_1_1?s=books&ie=UTF8&qid=1425991078&sr=1-1)
+- [Zachman Framework](http://zachman.com) and [TOGAF standard](https://opengroup.org/)
+- Some colleges and universities are offering coursework, eg. [Tufts University](https://www.cs.tufts.edu/~couch/)
 - [LISA USENIX conferences](https://www.usenix.org/conferences/byname/5)
 
 **Lessons Learned**

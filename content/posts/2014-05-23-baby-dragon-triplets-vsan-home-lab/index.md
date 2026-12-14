@@ -46,7 +46,7 @@ Any IT professional who wants to develop their skills when not at work, there ar
 
 [![Home_Lab_BoM](/wp-content/uploads/2014/05/home_lab_bom.jpg)](/wp-content/uploads/2014/05/home_lab_bom.jpg)
 
-**If you are in Riyadh, Saudi Arabia:** Computer Souq, Olaya Street, Riyadh, KSA: [Softland PC Hardware and Accessories](http://www.softland.com.sa) and [Anas AlZaid Trading Company Networks and Wireless](http://www.daleeli.com/en/profile/Anas-Al-Zaid-Trading-Est./152675) (both stores are directly behind the Golden Tulip on the corner of Makkah and King Fahad Roads).
+**If you are in Riyadh, Saudi Arabia:** Computer Souq, Olaya Street, Riyadh, KSA: [Softland PC Hardware and Accessories](http://www.softland.com.sa) and [Anas AlZaid Trading Company Networks and Wireless](https://www.daleeli.com/en/profile/Anas-Al-Zaid-Trading-Est./152675) (both stores are directly behind the Golden Tulip on the corner of Makkah and King Fahad Roads).
 
 Otherwise, you can order similar from [B&H Photo Video](http://www.bhphotovideo.com) in the US, which are very competitive and deliver world-wide (including KSA).
 
@@ -55,10 +55,10 @@ Otherwise, you can order similar from [B&H Photo Video](http://www.bhphotovideo.
 - **Hardware is not listed in the [VMware Compatability Guide](http://www.vmware.com/resources/compatibility/search.php?deviceCategory=vsan).  There is no official support for this hardware configuration with VSAN.**
 - Must use ESXi 5.5 vsanbeta (Build 1439689) – this is because the “AHCI” storage controller driver is [not supported](https://communities.vmware.com/thread/473375?start=0&tstart=0) in ESXi 5.5U1.  It may be fixed in the future, but for now, vsanbeta is the only way to go.  The VSAN beta has finished and the binaries are not publicly available, you will have to source them yourself.
 - You [must install](https://communities.vmware.com/thread/479249) ESXi 5.1 U1 (Build 1065491) and then upgrade it to ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) using esxcli.
-- You must [customise](http://www.v-front.de/2013/11/how-to-make-your-unsupported-sata-ahci.html) the ESXi 5.1 U1 (Build 1065491) image with a driver to support the Intel NIC.  Use [ESXi-Customizer](http://www.v-front.de/2014/01/a-new-version-of-esxi-customizer-and.html).
+- You must [customise](https://www.v-front.de/2013/11/how-to-make-your-unsupported-sata-ahci.html) the ESXi 5.1 U1 (Build 1065491) image with a driver to support the Intel NIC.  Use [ESXi-Customizer](https://www.v-front.de/2014/01/a-new-version-of-esxi-customizer-and.html).
 - The ASUS motherboard BIOS cannot be updated using a flash drive, you must use a CDROM for this task.
 - VSAN is quite RAM hungry (4GB/host), you may have to implement 32GB of RAM per host depending on your workload requirements.
-- 10Gb Thunderbolt adapters are not officially supported, hope to get that working for VSAN communications, would be cool to connect a Thunderbolt NAS box. this way also. The [Mac Mini builds](http://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html) use the Ethernet to Thunderbolt adapter to provide a second Gb Ethernet link.
+- 10Gb Thunderbolt adapters are not officially supported, hope to get that working for VSAN communications, would be cool to connect a Thunderbolt NAS box. this way also. The [Mac Mini builds](https://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html) use the Ethernet to Thunderbolt adapter to provide a second Gb Ethernet link.
 - Unless you buy VMware vCloud suite and VSAN licences, you will have to address the 60 day trial licence expirations.
 
 **Assumptions**
@@ -69,7 +69,7 @@ Otherwise, you can order similar from [B&H Photo Video](http://www.bhphotovideo.
 
 **Alternatives**
 
-1. Go with a 2 Node configuration with a NAS box ([QNAP](http://www.qnap.com/i/en/), [Synology](http://www.synology.com/en-global/)) and implement shared storage instead.
+1. Go with a 2 Node configuration with a NAS box ([QNAP](http://www.qnap.com/i/en/), [Synology](https://www.synology.com/en-global/)) and implement shared storage instead.
 2. Stick with the 3 Node configuration, but load the third node with all of the storage and run it as a [FreeNAS](http://www.freenas.org) box.
 
 **Configuration Guide**
@@ -112,7 +112,7 @@ Host Factory Default Procedure:
 
 1. Access the DCUI of the each host and select the “Reset System Configuration” option.
 2. Shutdown the Host
-3. Remove the ESXi USB flash drive and insert the GParted USB flash drive.  Instructions [here](http://www.yellow-bricks.com/2014/03/12/rebuilding-virtual-san-lab-wipe-disks-first/).
+3. Remove the ESXi USB flash drive and insert the GParted USB flash drive.  Instructions [here](https://www.yellow-bricks.com/2014/03/12/rebuilding-virtual-san-lab-wipe-disks-first/).
 4. Erase all partitions from the VSAN SSD and SATA drives.  Recreate one GPT partition from the Devices menu.
 5. Shutdown the Host
 6. Insert the ESXi USB flash drive and power on the Host
@@ -145,7 +145,7 @@ vSphere Web Client Cluster Summary (note the high RAM utilisation due to VSAN)
 
 **Other Home Lab resources**
 
-- Adult Dragon home labs: [Michael Webster](http://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](https://web.archive.org/web/20140527102053/http://www.davidklee.net/2012/06/26/details-on-my-home-lab/), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
-- Junior Dragon home labs: [Frank Denneman](http://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](http://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](https://web.archive.org/web/20190925172152/http://gosddc.com/homelab/), [Craig Kilborn](http://vmfocus.com/lab/)
-- Baby Dragon home labs: [Erik Bussink](http://www.bussink.ch/?p=1450), [Eric Shanks](https://web.archive.org/web/20140427010005/http://theithollow.com/2013/04/new-baby-dragon-home-lab/), [Chris Wahl](https://web.archive.org/web/20140515053437/http://wahlnetwork.com/2012/03/13/building-esxi-5-whitebox-home-lab-servers/), [Brian Suhr](https://web.archive.org/web/20140527001650/http://www.virtualizetips.com/2012/10/22/building-new-whitebox-servers-for-vmware-home-lab/), [Phillip Jaenke](https://web.archive.org/web/20140527065507/http://www.rootwyrm.com/2011/09/better-than-ever-its-the-babydragon-ii/), [William Lam](http://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](http://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
-- Configuration Guides: [Erik Bussink](http://www.bussink.ch/?p=1123), [Florian Grehl](http://www.virten.net/2013/12/vsan-lab-with-vmware-workstation-10/), [Cormac Hogan](http://cormachogan.com/vsan/), [Duncan Epping](http://www.yellow-bricks.com/virtual-san/), [Rawlinson Rivera](http://www.punchingclouds.com)
+- Adult Dragon home labs: [Michael Webster](https://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](https://web.archive.org/web/20140527102053/http://www.davidklee.net/2012/06/26/details-on-my-home-lab/), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
+- Junior Dragon home labs: [Frank Denneman](https://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](https://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](https://web.archive.org/web/20190925172152/http://gosddc.com/homelab/), [Craig Kilborn](http://vmfocus.com/lab/)
+- Baby Dragon home labs: [Erik Bussink](https://www.bussink.ch/?p=1450), [Eric Shanks](https://web.archive.org/web/20140427010005/http://theithollow.com/2013/04/new-baby-dragon-home-lab/), [Chris Wahl](https://web.archive.org/web/20140515053437/http://wahlnetwork.com/2012/03/13/building-esxi-5-whitebox-home-lab-servers/), [Brian Suhr](https://web.archive.org/web/20140527001650/http://www.virtualizetips.com/2012/10/22/building-new-whitebox-servers-for-vmware-home-lab/), [Phillip Jaenke](https://web.archive.org/web/20140527065507/http://www.rootwyrm.com/2011/09/better-than-ever-its-the-babydragon-ii/), [William Lam](https://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](https://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
+- Configuration Guides: [Erik Bussink](https://www.bussink.ch/?p=1123), [Florian Grehl](https://www.virten.net/2013/12/vsan-lab-with-vmware-workstation-10/), [Cormac Hogan](http://cormachogan.com/vsan/), [Duncan Epping](https://www.yellow-bricks.com/virtual-san/), [Rawlinson Rivera](http://www.punchingclouds.com)

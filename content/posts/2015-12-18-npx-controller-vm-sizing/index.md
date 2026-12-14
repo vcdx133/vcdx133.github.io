@@ -21,7 +21,7 @@ As a customer you can ignore this under the guise of “invisible infrastructure
 
 [The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
-Thank you to [Michael Webster](http://twitter.com/vcdxnz001) and [Jon Kohler](http://twitter.com/jonkohler) for collaborating with me on this post.
+Thank you to [Michael Webster](https://twitter.com/vcdxnz001) and [Jon Kohler](https://twitter.com/jonkohler) for collaborating with me on this post.
 
 The Controller VM has the following vCPU settings and Reservations (ESXi only) assigned during deployment:
 

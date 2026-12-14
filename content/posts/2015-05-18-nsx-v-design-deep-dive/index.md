@@ -31,7 +31,7 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 - VMware vSphere ESXi 5.1 or later (5.1 requires Multi-Cast VXLAN Replication)
 - VMware Tools in all supported VMs for Endpoint and Data Security
 - Limitation of Scale – 1 vCenter to 1 NSX Manager, Multi vCenter/NSX Manager not supported at this time
-- Limitation of Scale – [Configuration Maximums](http://d-fens.ch/2015/02/16/nsx-v-6-1-configuration-maximums/): 12 Clusters per NSX Manager
+- Limitation of Scale – [Configuration Maximums](https://d-fens.ch/2015/02/16/nsx-v-6-1-configuration-maximums/): 12 Clusters per NSX Manager
 - NSX Manager does not support High Availability – have to rely upon vSphere HA
 - Dedicated Layer 2 VLAN for NSX Management (single broadcast domain between NSX Management components)
 - Single Logical Interface (LIF) per Logical Switch or VLAN
@@ -58,7 +58,7 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 10. **NSX Edge Availability:** Standalone, Active/Standby or ECMP?
 11. **Understanding of Traffic Flows:** North/South and East/West
 12. **NTP Master?**
-13. **Impact of NSX-v [Configuration Maximums](http://d-fens.ch/2015/02/16/nsx-v-6-1-configuration-maximums/)**
+13. **Impact of NSX-v [Configuration Maximums](https://d-fens.ch/2015/02/16/nsx-v-6-1-configuration-maximums/)**
 14. **Naming Standard** of NSX components?
 15. **Capacity Planning:** how will your design handle future expansion with respect to configuration maximums and current limitations?
 16. **Future Proofing:** how will your design adapt to new features such as NSX Federation?

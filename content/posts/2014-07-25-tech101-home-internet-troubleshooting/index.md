@@ -124,7 +124,7 @@ These IP addresses are current as of September 2013, however they can change.  
 
 **PASS:** nslookup will respond with “google.com” and IP Addresses.  You have a fully functioning Internet connection.  ***ACTION: Proceed to Step 6.***
 
-**FAIL:** DNS is not working. Until your ISP DNS server responds to DNS queries, you cannot access Internet services by name (eg. <http://www.google.com> and <http://www.microsoft.com> will not be accessible).  ***ACTION:  Call your ISP Technical Support and get them to fix their DNS service.  TECH SUPPORT: Tell them you cannot resolve names with DNS.  Also mention that you have a working WiFi connection to your Modem, with functioning DHCP, pingable Gateway IP and pingable Public IP Addresses.***
+**FAIL:** DNS is not working. Until your ISP DNS server responds to DNS queries, you cannot access Internet services by name (eg. <https://www.google.com> and <https://www.microsoft.com> will not be accessible).  ***ACTION:  Call your ISP Technical Support and get them to fix their DNS service.  TECH SUPPORT: Tell them you cannot resolve names with DNS.  Also mention that you have a working WiFi connection to your Modem, with functioning DHCP, pingable Gateway IP and pingable Public IP Addresses.***
 
 [![ISP_TS_8](/wp-content/uploads/2014/07/isp_ts_8.jpg)](/wp-content/uploads/2014/07/isp_ts_8.jpg)
 
@@ -132,7 +132,7 @@ These IP addresses are current as of September 2013, however they can change.  
 
 **OBJECTIVE:** Everything may be functioning, but a slow Internet connection will cause latency issues.
 
-**A.** Open your web browser and go to <http://www.speedtest.net>.  Select “Begin Test” and let the test run to completion.
+**A.** Open your web browser and go to <https://www.speedtest.net>.  Select “Begin Test” and let the test run to completion.
 
 [![ISP_TS_9](/wp-content/uploads/2014/07/isp_ts_9.jpg)](/wp-content/uploads/2014/07/isp_ts_9.jpg)
 

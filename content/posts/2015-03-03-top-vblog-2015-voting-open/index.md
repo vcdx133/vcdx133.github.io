@@ -13,7 +13,7 @@ wp_id: 4031
 showComments: false
 ---
 
-[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) [The **Top vBlog 2015 Voting** is now open until late March!](http://www.surveygizmo.com/s3/2032977/TopvBlog2015)  Vote for your favourite blogs now.  Sponsored by [Infinio](http://infinio.com/) and run by [Eric Siebert at vSphere-land.com](http://vsphere-land.com/).
+[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) [The **Top vBlog 2015 Voting** is now open until late March!](https://www.surveygizmo.com/s3/2032977/TopvBlog2015)  Vote for your favourite blogs now.  Sponsored by [Infinio](http://infinio.com/) and run by [Eric Siebert at vSphere-land.com](http://vsphere-land.com/).
 
 Some stats on **VCDX133.COM**:
 

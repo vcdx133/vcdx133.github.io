@@ -23,7 +23,7 @@ I have only been blogging for 3 months and I do not consider myself successful o
 
 **Setting up a WordPress Blog site**
 
-There are a number of blog site providers out there, I started with Tumblr which did not meet my needs as a technical blogger, now my preference is [WordPress](http://wordpress.com/) because they have many more customisations and monitoring tools for you to use.  Many long-term and successful bloggers pay a provider to host their sites (greater creative control for advertising and banners) or host it on their own infrastructure.
+There are a number of blog site providers out there, I started with Tumblr which did not meet my needs as a technical blogger, now my preference is [WordPress](https://wordpress.com/) because they have many more customisations and monitoring tools for you to use.  Many long-term and successful bloggers pay a provider to host their sites (greater creative control for advertising and banners) or host it on their own infrastructure.
 
 Check out other blog sites to get an idea of the appearance you want your blog site to have.  A basic WordPress blog site has the following layout:
 
@@ -115,6 +115,6 @@ Whatever your blog interest is, try to write about what is popular and in demand
 
 **Advertising**
 
-After two years your readership is reaching 2,000 views per day, then you can approach “advertisers” to list banner advertising on your blog site.  This allows you to generate income from your efforts.  Example: [BuySellAds.com](http://BuySellAds.com)
+After two years your readership is reaching 2,000 views per day, then you can approach “advertisers” to list banner advertising on your blog site.  This allows you to generate income from your efforts.  Example: [BuySellAds.com](https://BuySellAds.com)
 
-Thanks to [Craig Kilborn](http://twitter.com/craig_kilborn) at [VMFocus.com](http://vmfocus.com) for a lot of these tips.
+Thanks to [Craig Kilborn](https://twitter.com/craig_kilborn) at [VMFocus.com](https://vmfocus.com) for a lot of these tips.

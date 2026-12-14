@@ -21,7 +21,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-PowerCLI is an incredible tool that you can use to automate many of your operational procedures, particularly useful if you are constrained by budget and you are competent in scripting with Windows PowerShell.  This post covers setting up and using PowerCLI, the operational risks entailed, how to use [Virtu-al.net’s vCheck](http://www.virtu-al.net/featured-scripts/vcheck/) script and a “Delete Snapshot, notify by email” script.
+PowerCLI is an incredible tool that you can use to automate many of your operational procedures, particularly useful if you are constrained by budget and you are competent in scripting with Windows PowerShell.  This post covers setting up and using PowerCLI, the operational risks entailed, how to use [Virtu-al.net’s vCheck](https://www.virtu-al.net/featured-scripts/vcheck/) script and a “Delete Snapshot, notify by email” script.
 
 **What is PowerCLI?**
 
@@ -90,7 +90,7 @@ This is the real magic of PowerCLI, using sophisticated scripts with program log
 
 *In my opinion, every organisation that uses vCenter should use vCheck for vSphere, it is free and it works.*  vCheck for vSphere is a set of vSphere health check scripts that you run daily upon your vSphere environment; everything that you could think of is already included and then some, with the results being emailed to you.  Be aware that vCheck currently has four variants: vSphere, vCD Audit, Exchange 2010 and SCVMM.
 
-1. You get vCheck-vSphere from here: [Virtu-al.net’s vCheck](http://www.virtu-al.net/featured-scripts/vcheck/).
+1. You get vCheck-vSphere from here: [Virtu-al.net’s vCheck](https://www.virtu-al.net/featured-scripts/vcheck/).
 2. Unzip the vCheck-vSphere package to your PowerShell scripts directory on your vCenter server.
 3. Open PowerCLI and change directory to vCheck.
 4. You configure vCheck by typing **“.\vCheck.ps1 -config”** and answering the prompts.
@@ -102,7 +102,7 @@ This is the real magic of PowerCLI, using sophisticated scripts with program log
 
 **What is this “Delete Snapshot, Notify by Email” script?**
 
-Snapshots are a great feature of vSphere that allow you to protect yourself during patches and tricky upgrades.  However, the bane of the Snapshot is the Administrator who forgets to cleanup.  Create a policy regarding maximum Snapshot age (pick a number between 3 to 10 days) and then implement this script: [DeleteSnapShotsOlderThan5DaysPS1](/wp-content/uploads/2014/07/deletesnapshotsolderthan5daysps1.doc) (Just rename it from .doc to .PS1).  This script was adapted from [Virtu-al.net’s Snapshot-Reminder script](http://www.virtu-al.net/2009/06/22/powercli-snapreminder/).  I have verified it works on Windows Server 2008 R2 and Windows Server 2012 R2 with vSphere 5.1 and vSphere 5.5.
+Snapshots are a great feature of vSphere that allow you to protect yourself during patches and tricky upgrades.  However, the bane of the Snapshot is the Administrator who forgets to cleanup.  Create a policy regarding maximum Snapshot age (pick a number between 3 to 10 days) and then implement this script: [DeleteSnapShotsOlderThan5DaysPS1](/wp-content/uploads/2014/07/deletesnapshotsolderthan5daysps1.doc) (Just rename it from .doc to .PS1).  This script was adapted from [Virtu-al.net’s Snapshot-Reminder script](https://www.virtu-al.net/2009/06/22/powercli-snapreminder/).  I have verified it works on Windows Server 2008 R2 and Windows Server 2012 R2 with vSphere 5.1 and vSphere 5.5.
 
 This script will be executed on a regular schedule, removing all Snapshots that exceed your policy and then emailing the details to a predefined email address.  You will also need to edit the script to set the vCenter Server IP Address, SMTP Server IP Address and the Snapshot age.
 
@@ -113,11 +113,11 @@ If you are using VADP for Backup/Recovery, make sure this script does not execut
 - [VMware PowerCLI Product Page](https://web.archive.org/web/20140819122526/https://www.vmware.com/support/developer/PowerCLI/)
 - [VMware PowerCLI Blog](http://blogs.vmware.com/PowerCLI/?src=vmw_so_vex_rvand_772)
 - [VMware PowerCLI 5.1 Poster](http://blogs.vmware.com/PowerCLI/files/2012/09/PowerCLI_5_1_Poster.pdf)
-- [VMware vSphere PowerCLI Reference](http://www.amazon.com/dp/0470890797?tag=arnivanlies-20&camp=14573&creative=327641&linkCode=as1&creativeASIN=0470890797&adid=1Z7SWZ0X65ZV4PYEQ2ER&)
-- [VMware Comunity PowerPack](http://www.virtu-al.net/featured-scripts/vmware-powerpack/)
+- [VMware vSphere PowerCLI Reference](https://www.amazon.com/dp/0470890797?tag=arnivanlies-20&camp=14573&creative=327641&linkCode=as1&creativeASIN=0470890797&adid=1Z7SWZ0X65ZV4PYEQ2ER&)
+- [VMware Comunity PowerPack](https://www.virtu-al.net/featured-scripts/vmware-powerpack/)
 - [Arnem Van Lieshout](http://www.van-lieshout.com/category/scripts/powershell/)
-- [Luc Dekens](http://www.lucd.info)
-- [Jonathan Medd](http://www.jonathanmedd.net)
-- [Arne Fokkema](http://ict-freak.nl)
-- [Eric Sloof](http://www.ntpro.nl/blog/categories/10-PowerCLI)
-- [Alan Renouf](http://www.virtu-al.net)
+- [Luc Dekens](https://www.lucd.info)
+- [Jonathan Medd](https://www.jonathanmedd.net)
+- [Arne Fokkema](https://ict-freak.nl)
+- [Eric Sloof](https://www.ntpro.nl/blog/categories/10-PowerCLI)
+- [Alan Renouf](https://www.virtu-al.net)

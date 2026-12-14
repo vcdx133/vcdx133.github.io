@@ -128,4 +128,4 @@ You may have time to ask about:
 
 **Other reference sites:**
 
-- [Josh Odgers](http://www.joshodgers.com/2014/03/08/vcdx-defence-essentials-part-2-preparing-for-the-design-scenario/) VCDX Defence Essentials – Part 2- Preparing for the Design Scenario
+- [Josh Odgers](https://www.joshodgers.com/2014/03/08/vcdx-defence-essentials-part-2-preparing-for-the-design-scenario/) VCDX Defence Essentials – Part 2- Preparing for the Design Scenario

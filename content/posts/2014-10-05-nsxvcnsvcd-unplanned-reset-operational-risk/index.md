@@ -40,7 +40,7 @@ This behaviour has been **around for a very long time**:
 
 With a **solution for Linux Operating Systems to ignore the “Control-Alt-Delete”** key sequence:
 
-- [How to disable control Alt Delete on VMware Linux Guests?](http://www.unixarena.com/2014/05/disable-control-alt-delete-vmware-linux-guests.html)
+- [How to disable control Alt Delete on VMware Linux Guests?](https://www.unixarena.com/2014/05/disable-control-alt-delete-vmware-linux-guests.html)
 
 **VMware Workstation** has a “Control-Alt-Delete” **ignore setting** (**“mks.CtlAltDel.ignore”**) that is **not available in vSphere 5.x**:
 
@@ -75,7 +75,7 @@ There are a **number of things that can be done to mitigate this risk** until VM
 - Education of Linux and Windows Administrators about the dangers of using “Control-Alt-Delete” with Linux VMs and Virtual Appliances
 - Update of operational procedures for Administrators
 - Restrict access to the consoles of vCD RHELS VMs, Linux VMs, vCNS Manager, NSX Manager/Controller Virtual Appliances
-- [Modify the **“/etc/init/control-alt-delete.conf”** file](http://www.unixarena.com/2014/05/disable-control-alt-delete-vmware-linux-guests.html) on all Linux OS VMs and VM Templates to ignore the “Control-Alt-Delete” key sequence, including vCloud Director RHELS 6.x.
+- [Modify the **“/etc/init/control-alt-delete.conf”** file](https://www.unixarena.com/2014/05/disable-control-alt-delete-vmware-linux-guests.html) on all Linux OS VMs and VM Templates to ignore the “Control-Alt-Delete” key sequence, including vCloud Director RHELS 6.x.
 
 **Other Resources**
 

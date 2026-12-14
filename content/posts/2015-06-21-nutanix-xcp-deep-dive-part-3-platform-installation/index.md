@@ -69,7 +69,7 @@ To install the Nutanix XCP you need to:
 
 [![XCP_Install](/wp-content/uploads/2015/06/xcp_install.jpg)](/wp-content/uploads/2015/06/xcp_install.jpg)
 
-Thank you to [Jon Kohler](http://twitter.com/JonKohler) for **Installation Example 1** (5 x Nutanix XCP Blocks – 20 nodes).
+Thank you to [Jon Kohler](https://twitter.com/JonKohler) for **Installation Example 1** (5 x Nutanix XCP Blocks – 20 nodes).
 
 Note the following:
 
@@ -88,7 +88,7 @@ Note the following:
 
 [![nutanix_blocks_front_view](/wp-content/uploads/2015/06/nutanix_blocks_front_view.jpg)](/wp-content/uploads/2015/06/nutanix_blocks_front_view.jpg)[![nutanix_blocks_rear_view_wide](/wp-content/uploads/2015/06/nutanix_blocks_rear_view_wide.jpg)](/wp-content/uploads/2015/06/nutanix_blocks_rear_view_wide.jpg)[![nutanix_blocks_rear_view](/wp-content/uploads/2015/06/nutanix_blocks_rear_view.jpg)](/wp-content/uploads/2015/06/nutanix_blocks_rear_view.jpg)
 
-Thank you to [Jon Kohler](http://twitter.com/JonKohler) for **Installation Example 2** (5 x Nutanix XCP Blocks – 20 nodes).
+Thank you to [Jon Kohler](https://twitter.com/JonKohler) for **Installation Example 2** (5 x Nutanix XCP Blocks – 20 nodes).
 
 Note the following:
 
@@ -106,7 +106,7 @@ Note the following:
 
 [![nutanix_blocks_front_view_b](/wp-content/uploads/2015/06/nutanix_blocks_front_view_b.jpg)](/wp-content/uploads/2015/06/nutanix_blocks_front_view_b.jpg) [![nutanix_blocks_rear_view_b](/wp-content/uploads/2015/06/nutanix_blocks_rear_view_b.jpg)](/wp-content/uploads/2015/06/nutanix_blocks_rear_view_b.jpg)[![nutanix_blocks_switches_b](/wp-content/uploads/2015/06/nutanix_blocks_switches_b.jpg)](/wp-content/uploads/2015/06/nutanix_blocks_switches_b.jpg)
 
-Thank you to [Jon Kohler](http://twitter.com/JonKohler) for **Installation Example 3** (3 x Nutanix XCP NX-6060 Blocks – 6 nodes).
+Thank you to [Jon Kohler](https://twitter.com/JonKohler) for **Installation Example 3** (3 x Nutanix XCP NX-6060 Blocks – 6 nodes).
 
 Note the following:
 

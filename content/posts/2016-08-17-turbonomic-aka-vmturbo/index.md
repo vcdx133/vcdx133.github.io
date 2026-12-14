@@ -12,7 +12,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![turbonomic-lg-black](/wp-content/uploads/2016/08/turbonomic-lg-black.png)](/wp-content/uploads/2016/08/turbonomic-lg-black.png) We all know VMTurbo, they make great solution optimisation software and my friend [Eric Wright](http://twitter.com/discoposse) works there.  Eric is a great vCommunity advocate and was one of the team that created [Virtual Design Master](http://virtualdesignmaster.io).
+[![turbonomic-lg-black](/wp-content/uploads/2016/08/turbonomic-lg-black.png)](/wp-content/uploads/2016/08/turbonomic-lg-black.png) We all know VMTurbo, they make great solution optimisation software and my friend [Eric Wright](https://twitter.com/discoposse) works there.  Eric is a great vCommunity advocate and was one of the team that created [Virtual Design Master](https://virtualdesignmaster.io).
 
 As of today, they have morphed themselves to a new identity, [“Turbonomic”](http://turbonomic.com).  Where did that name come from I hear you ask?
 

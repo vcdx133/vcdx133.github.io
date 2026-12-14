@@ -32,4 +32,4 @@ During the dinner, I will also be providing “Ask the Expert” services, so pl
 **Time:** 6:00 p.m.-10:00 p.m.
 **Location:** Marriott Hotel, Al MA’Ather Street, Al Wazarat District, Riyadh
 
-If you are not a Saudi VMUG Member, register at [vmug.com](http://vmug.com) and join the Saudi Arabia VMUG Workspace, it is free!
+If you are not a Saudi VMUG Member, register at [vmug.com](https://vmug.com) and join the Saudi Arabia VMUG Workspace, it is free!

@@ -21,7 +21,7 @@ This podcast can be streamed from [iTunes](https://web.archive.org/web/201809011
 
 The intention is to release a 30-45 minute podcast episode every month where we have an honest, interesting and transparent conversation with our guests regarding their area of expertise.
 
-[Byron Schaller](http://twitter.com/byronschaller) and [myself](http://twitter.com/vcdx133) host the podcast and our first guest was [Adam Eckerle](http://twitter.com/eck79) from VMware to discuss “all things vCenter Server”.
+[Byron Schaller](https://twitter.com/byronschaller) and [myself](https://twitter.com/vcdx133) host the podcast and our first guest was [Adam Eckerle](https://twitter.com/eck79) from VMware to discuss “all things vCenter Server”.
 
 - Introduction 0:00
 - vCenter Server pain points 2:02

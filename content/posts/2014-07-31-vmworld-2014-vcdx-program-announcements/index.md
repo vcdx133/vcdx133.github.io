@@ -18,7 +18,7 @@ wp_id: 1398
 showComments: false
 ---
 
-With [John Arrasjid’s](http://twitter.com/vcdx001) permission, I talked about this during the [“VCDX Prep” vBrownbag EMEA Podcast](http://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/) in May 2014.  Following on from that podcast, be expecting more information on the following during VMworld 2014:
+With [John Arrasjid’s](https://twitter.com/vcdx001) permission, I talked about this during the [“VCDX Prep” vBrownbag EMEA Podcast](https://professionalvmware.com/2014/05/vbrownbag-follow-up-vcdx-preparation-special/) in May 2014.  Following on from that podcast, be expecting more information on the following during VMworld 2014:
 
 1. **VCAP/VCDX Boot Camps** – 8 hours, will include *NV track* *(NSX), launch by* *VMworld* *2014* (Free)
 2. **New book -> “Art** **of Infrastructure Design, A Practical Guide for IT** **Architects”** – Q4 2014 (By John Arrasjid & co.)
@@ -28,7 +28,7 @@ With [John Arrasjid’s](http://twitter.com/vcdx001) permission, I talked about 
 6. **Infrastructure** **Design Course** – 4-5 days, similar to AcademyX, but without the design requirement (Fee based) – Advanced Level Class
 7. **AcademyX** – 4-5 days, for candidates with a design, launch by VMworld 2014 (Fee based) – Masters-Level Class
 
-John will also be taking the lead on the following VMworld VCDX Panel session with the following industry heavy-weights: [Mostafa Khalil](http://twitter.com/mostafavmw), [Michael “WebScale” Webster](http://twitter.com/vcdxnz001), [Chris McCain](http://twitter.com/hcmccain) & [Mark Gabryjelski](http://twitter.com/markgabbs):
+John will also be taking the lead on the following VMworld VCDX Panel session with the following industry heavy-weights: [Mostafa Khalil](https://twitter.com/mostafavmw), [Michael “WebScale” Webster](https://twitter.com/vcdxnz001), [Chris McCain](https://twitter.com/hcmccain) & [Mark Gabryjelski](https://twitter.com/markgabbs):
 
 - SDDC1600 – Art of IT Infrastructure Design: The Way of the VCDX – Panel – Tuesday, 26 Aug, 12:30pm to 1:30pm
 
@@ -41,4 +41,4 @@ If you want to learn about how the VCDX program is evolving then sign up!  See 
 - [VMworld 2014 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Gatherings](http://www.vmworld.com/community/gatherings?src=vmw_so_vex_rvand_772)
-- [VMworld 2014 Spousetivities](http://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
+- [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

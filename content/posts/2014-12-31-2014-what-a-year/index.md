@@ -22,7 +22,7 @@ I have been a very busy little bee during 2014:
 - [Podcast guest](/events/) (vBrownbag, VMware Communities Roundtable, VUPaaS, SearchVMware & vCatchup)
 - [Moved to the largest service provider in the Middle East as Chief Architect](https://www.linkedin.com/pub/rene-van-den-bedem/72/134/27)
 - [Presented at VMworld US](/events/) (official session and vBrownbag TechTalks)
-- Sponsored the [Virtual Design Master](http://www.youtube.com/watch?v=qMlQ_Uz_nHo) competition
+- Sponsored the [Virtual Design Master](https://www.youtube.com/watch?v=qMlQ_Uz_nHo) competition
 - Mentored three VCDX candidates
 
 Thank you to all that supported me, I could not have done it without you!

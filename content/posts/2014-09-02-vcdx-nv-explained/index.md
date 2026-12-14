@@ -37,7 +37,7 @@ Unlike the VCDX DCV, Cloud and Desktop tracks, all candidates (VCP, CCIE or VCDX
 
 [![VCDX-NV Paths](/wp-content/uploads/2014/09/vcdx-nv-paths.jpg)](/wp-content/uploads/2014/09/vcdx-nv-paths.jpg)
 
-[VCIX-NV](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=50956&ui=www_cert) is still not officially released, with fellow Australian, [Ray Budavari](http://twitter.com/rbudavari), being awarded VCIX-NV #001 at the VMworld US 2014 VCDX/vExpert Party last week.  So aside from the newly minted VCDX-NVs, there will be no more VCDX-NVs being certified until the VCIX-NV program is live.  **In addition, it was confirmed that all newly minted VCDX-NVs were required to pass the beta VCIX-NV lab.**
+[VCIX-NV](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=50956&ui=www_cert) is still not officially released, with fellow Australian, [Ray Budavari](https://twitter.com/rbudavari), being awarded VCIX-NV #001 at the VMworld US 2014 VCDX/vExpert Party last week.  So aside from the newly minted VCDX-NVs, there will be no more VCDX-NVs being certified until the VCIX-NV program is live.  **In addition, it was confirmed that all newly minted VCDX-NVs were required to pass the beta VCIX-NV lab.**
 
 The VCAP exam suite will be phased out over time and replaced with VCIX for each track (DCV, Cloud, Desktop), this is because the VCAP exam never achieved industry respect and creating a CCIE equivalent is expected to correct that.
 

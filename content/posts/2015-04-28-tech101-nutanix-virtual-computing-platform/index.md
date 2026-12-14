@@ -73,8 +73,8 @@ It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the
 **Alternatives**
 
 - Server-Side Flash-Cache Acceleration – [VMware vFRC](https://web.archive.org/web/20140727220403/http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](https://web.archive.org/web/20160913071309/http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://web.archive.org/web/20121028222819/http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
-- Converged Infrastructure Solutions – [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](http://www.dell.com/), etc.
-- Other Hyper-Converged solutions – [VMware EVO:Rail](https://web.archive.org/web/20150422045213/https://www.vmware.com/products/evorail), [Maxta](http://www.maxta.com/), [SimpliVity OmniCube](https://web.archive.org/web/20140819174609/http://www.simplivity.com/OmniCube/overview.html), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), [Pivot3](http://pivot3.com/), etc.
+- Converged Infrastructure Solutions – [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](https://www.dell.com/), etc.
+- Other Hyper-Converged solutions – [VMware EVO:Rail](https://web.archive.org/web/20150422045213/https://www.vmware.com/products/evorail), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](https://web.archive.org/web/20140819174609/http://www.simplivity.com/OmniCube/overview.html), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), [Pivot3](http://pivot3.com/), etc.
 
 **Additional Resources**
 

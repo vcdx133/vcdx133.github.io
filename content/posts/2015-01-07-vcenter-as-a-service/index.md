@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-I was listening to the latest [vSoup podcast (#53)](http://vsoup.net/2015/01/vsoup-filer-swinger-parties-53/) yesterday and it crystallised my thoughts on the availability options of vCenter that I have been ruminating about over the last few months.
+I was listening to the latest [vSoup podcast (#53)](https://vsoup.net/2015/01/vsoup-filer-swinger-parties-53/) yesterday and it crystallised my thoughts on the availability options of vCenter that I have been ruminating about over the last few months.
 
 Those of you who use VMware products extensively know that vSphere is the bedrock of the entire VMware eco-system.  Without the simplicity, reliability and performance of vSphere, it all collapses like a house of cards in a light breeze (read vCAC, vCAD, vCD, NSX, Horizon, Pivotal, etc.).
 
@@ -60,7 +60,7 @@ Which translates into the following **Technical Requirements**:
 
 Additional Resources:
 
-- [What VMware’s EOL of vCenter Server Heartbeat means for availability? by Julian Wood (coincidentally a guest on this vSoup Podcast episode)](http://www.wooditwork.com/2014/06/06/vmwares-eol-vcenter-server-heartbeat-means-availability/)
+- [What VMware’s EOL of vCenter Server Heartbeat means for availability? by Julian Wood (coincidentally a guest on this vSoup Podcast episode)](https://www.wooditwork.com/2014/06/06/vmwares-eol-vcenter-server-heartbeat-means-availability/)
 - [vCenter Server – Solutions to increase the availability by Andrea Mauro](https://web.archive.org/web/20150128052731/http://vinfrastructure.it/vdesign/vcenter-server-solutions-to-increase-the-availability/)
-- [Protecting vCenter Server – HA or Heartbeat? by Duncan Epping](http://www.yellow-bricks.com/2012/09/19/protecting-vcenter-server-ha-or-heartbeat/)
+- [Protecting vCenter Server – HA or Heartbeat? by Duncan Epping](https://www.yellow-bricks.com/2012/09/19/protecting-vcenter-server-ha-or-heartbeat/)
 - [VMware vCenter Server 5.5 Deployment Guide White Paper by Justin King of VMware](https://web.archive.org/web/20150209024901/http://www.vmware.com/files/pdf/vcenter/VMware-vCenter-Server-5.5-Technical-Whitepaper.pdf)

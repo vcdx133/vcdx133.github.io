@@ -47,6 +47,6 @@ Now that we have defined our working relationship, I would be very happy to part
 4. Send me your Architecture Design – Risk Analysis and Appendices as a PDF export.  I will review it and provide comments by email.
 5. You should now contact your trusted reviewers and see if they have the time to review your architecture design.  Make sure you give everyone time to complete this before the submission date.  This includes incorporating reviewer feedback into your design.
 6. Send me your Supporting documentation as a PDF export.  I will review it and provide comments by email.
-7. Assuming you have taken action on all of my feedback, you should now complete the VCDX Application Form and [submit your design to the VCDX Program](http://bit.ly/1Am6xaF).
+7. Assuming you have taken action on all of my feedback, you should now complete the VCDX Application Form and [submit your design to the VCDX Program](https://bit.ly/1Am6xaF).
 8. Send me your Presentation as a PDF export.  I will review it and provide comments by email.
 9. After you have practiced pressure testing and mock defences with your study group and you feel confident and ready for the live panel defence, reach out to me a few weeks before you defend and we can have a few one hour sessions via WebEx (if I have time).
