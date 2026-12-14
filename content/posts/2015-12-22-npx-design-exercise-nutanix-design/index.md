@@ -80,7 +80,7 @@ Possible questions to consider:
 - Possible Calculation 2 – Peak IOPS required?
 - Possible Calculation 3 – Average IO Size?
 - Possible Calculation 4 – Read/Write Ratios?
-- Possible Calculation 5 – Active Working Set per Node?  ([What are the possible methods for calculating this?](http://vmpete.com/2015/11/16/working-set-sizes-in-the-data-center/))
+- Possible Calculation 5 – Active Working Set per Node?  ([What are the possible methods for calculating this?](https://vmpete.com/2015/11/16/working-set-sizes-in-the-data-center/))
 - Storage Pools, Containers, Replication Factor, Deduplication, Compression, Erasure Coding, Acropolis Volumes API?
 
 **Network (31min-40min)**
@@ -125,9 +125,9 @@ You may have time to ask about:
 
 **Additional Resources:**
 
-- [Josh Odgers](http://www.joshodgers.com/2014/03/08/vcdx-defence-essentials-part-2-preparing-for-the-design-scenario/) VCDX Defence Essentials – Part 2- Preparing for the Design Scenario
+- [Josh Odgers](https://www.joshodgers.com/2014/03/08/vcdx-defence-essentials-part-2-preparing-for-the-design-scenario/) VCDX Defence Essentials – Part 2- Preparing for the Design Scenario
 - [Nutanix Acropolis Hypervisor Best Practices Guide](http://go.nutanix.com/acropolis-hypervisor-best-practices-guide.html)
-- [The Nutanix Bible by Steven Poitras](http://nutanixbible.com)
+- [The Nutanix Bible by Steven Poitras](https://nutanixbible.com)
 - [Nutanix Acropolis App Mobility Fabric Guide](https://portal.nutanix.com/#/page/docs/details?targetId=AMF_Guide-Acr_v4_5:AMF_Guide-Acr_v4_5)
 - [Nutanix Acropolis Advanced Administration Guide (need valid support contract)](https://portal.nutanix.com/#/page/docs/details?targetId=Advanced_Admin-Acr_v4_5:Advanced_Admin-Acr_v4_5)
-- [Nutanix Community Edition Homepage](http://www.nutanix.com/products/community-edition/)
+- [Nutanix Community Edition Homepage](https://www.nutanix.com/products/community-edition/)

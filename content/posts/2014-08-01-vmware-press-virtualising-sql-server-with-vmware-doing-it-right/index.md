@@ -17,7 +17,7 @@ wp_id: 1396
 showComments: false
 ---
 
-I have just finished reading [“Virtualising SQL Server with VMware – Doing It Right”](http://www.informit.com/store/virtualizing-sql-server-with-vmware-doing-it-right-9780321927750) by [Michael Corey](http://twitter.com/michael_corey), [Jeff Szastak](http://twitter.com/szastak) and [Michael “WebScale” Webster](http://twitter.com/vcdxnz001).  **What a great read!**  For anyone who has business critical applications that use SQL Server and they want to virtualise with vSphere, this book is for you.
+I have just finished reading [“Virtualising SQL Server with VMware – Doing It Right”](https://www.informit.com/store/virtualizing-sql-server-with-vmware-doing-it-right-9780321927750) by [Michael Corey](https://twitter.com/michael_corey), [Jeff Szastak](https://twitter.com/szastak) and [Michael “WebScale” Webster](https://twitter.com/vcdxnz001).  **What a great read!**  For anyone who has business critical applications that use SQL Server and they want to virtualise with vSphere, this book is for you.
 
 On a personal note, Michael Webster assisted my company in 2013 with a business critical SQL Server 2012 implementation, so I can attest to the efficacy of the methodology and techniques described in this tome.
 

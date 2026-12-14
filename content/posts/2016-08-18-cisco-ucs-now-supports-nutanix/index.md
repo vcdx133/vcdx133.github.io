@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-Today [Nutanix and Cisco have announced their support of the Nutanix Acropolis software solution on the Cisco UCS platform (C-series only)](http://www.nutanix.com/ucs/).  This is not an OEM deal, but a “Meet in the Channel” deal, where the partner is responsible for building and configuring the platform at the customer site.
+Today [Nutanix and Cisco have announced their support of the Nutanix Acropolis software solution on the Cisco UCS platform (C-series only)](https://www.nutanix.com/ucs/).  This is not an OEM deal, but a “Meet in the Channel” deal, where the partner is responsible for building and configuring the platform at the customer site.
 
 The sorry story of Cisco’s foray into the storage market is pretty woeful with Whiptail and Springpath.  It is good to see them making a great storage decision for once.  Albeit, Nutanix is more than Software-Defined Storage now with their Enterprise Cloud vision.
 

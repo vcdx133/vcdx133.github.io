@@ -17,7 +17,7 @@ featureimage: "feature.jpg"
 
 This is the **VMware NSX for vSphere Troubleshooting Deep Dive**.  I have aggregated all of the troubleshooting commands, diagrams and explanations that I could find into this post.  Brevity and bullet-points are used to keep the information concise and readable.  If you want more information on a concept use the Additional Resources section at the end.
 
-You do not have access to an NSX-v lab environment and you want to practice these commands? Use [HOL-SDC-1425 – VMware NSX Advanced](http://labs.hol.vmware.com/HOL/catalogs/).
+You do not have access to an NSX-v lab environment and you want to practice these commands? Use [HOL-SDC-1425 – VMware NSX Advanced](https://labs.hol.vmware.com/HOL/catalogs/).
 
 This post will be updated with additional information as part of the [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/).  If you have content to contribute, post a comment below.
 
@@ -61,7 +61,7 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 - Make sure SSH is enabled on each vSphere and NSX component
 - Use Putty to SSH to NSX Manager, NSX Controllers, ESGs, DLR Controller VMs and ESXi hosts
 - All of these commands have been verified in NSX-v version 6.1.1
-- Do not use a live production environment for experimentation, use [HOL-SDC-1425 – VMware NSX Advanced](http://labs.hol.vmware.com/HOL/catalogs/) instead
+- Do not use a live production environment for experimentation, use [HOL-SDC-1425 – VMware NSX Advanced](https://labs.hol.vmware.com/HOL/catalogs/) instead
 
 **Controls**
 
@@ -215,7 +215,7 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 - [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
 - [VMware Education will be releasing their VMware NSX Troubleshooting and Operations course soon](http://mylearn.vmware.com/mgrreg/courses.cfm?ui=www_edu&a=one&id_subject=61125?src=vmw_so_vex_rvand_772)
 - [NSX vSphere Troubleshooting by Sebastien Braun](http://www.yet.org/2014/09/nsxv-troubleshooting/)
-- [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](http://lostdomain.org/vcix-nv-study-guide/)
+- [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](https://lostdomain.org/vcix-nv-study-guide/)
 - [Troubleshooting NSX-V Controller by Roie Ben Haim](http://www.routetocloud.com/2014/11/troubleshooting-nsx-v-controller/)
 - [NSX-v Troubleshooting L2 Connectivity by Roie Ben Haim](http://www.routetocloud.com/2014/12/nsx-v-troubleshooting-connectivity-in-l2-segment/)
 - [NSX Distributed Firewall Deep Dive by Roie Ben Haim](http://www.routetocloud.com/2015/04/nsx-distributed-firewall-deep-dive/)

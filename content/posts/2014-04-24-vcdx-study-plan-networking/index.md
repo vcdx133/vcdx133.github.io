@@ -55,14 +55,14 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 
 Resources you may want to consider:
 
-- [Brad Hedlund](http://bradhedlund.com/) for NSX, Cisco UCS and Cisco/Dell Networking in general
-- [Ivan Pepelnjack](http://www.ipspace.net/) has a lot of content as well
+- [Brad Hedlund](https://bradhedlund.com/) for NSX, Cisco UCS and Cisco/Dell Networking in general
+- [Ivan Pepelnjack](https://www.ipspace.net/) has a lot of content as well
 - Cisco CCNA/CCNP Training Courses (Instructor-led and DIY with an ebook)
-- [Packet Pushers Podcast](http://packetpushers.net/)
+- [Packet Pushers Podcast](https://packetpushers.net/)
 - Networking for vSphere Administrators, by Christopher Wahl & Steven Pantol
-- [Networking Field Day](http://techfieldday.com/nfd/)
+- [Networking Field Day](https://techfieldday.com/nfd/)
 - [TeleGeography Submarine Cable Map](http://www.telegeography.com/telecom-maps/submarine-cable-map/)
-- “The Art of Network Architecture: Business Driven Design” by [Russ White](http://www.ciscopress.com/store/art-of-network-architecture-business-driven-design-9780133259230)
+- “The Art of Network Architecture: Business Driven Design” by [Russ White](https://www.ciscopress.com/store/art-of-network-architecture-business-driven-design-9780133259230)
 
  Validate these scenarios:
 

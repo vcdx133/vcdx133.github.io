@@ -142,7 +142,7 @@ This will only work for an “Internal” interface that is directly connected t
 4. Verify that IP addresses have been assigned to each VM via DHCP.
 5. Ping each VM from the other and verify ICMP responses.
 6. Ping “google.com” from each and verify ICMP responses.
-7. From the Web browser of each VM, connect to the URL <http://www.vmware.com>
+7. From the Web browser of each VM, connect to the URL <https://www.vmware.com>
 8. Traceroute the other Virtual Machine’s IP address using the **“traceroute”** command and verify two hops are recorded (and vice-versa).  Proving that the DLR is routing from VM to VM.
 9. Configuration and Testing complete!
 

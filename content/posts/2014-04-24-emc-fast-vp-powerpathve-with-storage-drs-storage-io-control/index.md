@@ -112,7 +112,7 @@ Every design needs to be tested before deployment to a Production environment, t
 
 There are many associated risks with each design decision, listed below are some of the less known that I mention with the intent of sharing knowledge:
 
-Risk 1: Every storage solution that uses global caching (mirrored or not) is at risk of over-utilisation if not properly managed (ie. No capacity planning, no operational monitoring = enormous risk), this includes the EMC Symmetrix VMAX 40K.  The mechanisms described in this blog, attempt to minimise that risk and provide an End-to-End Storage QoS design.  However, if a solution is misconfigured after implementation and an I/O intensive workload is placed on the lowest tier of storage and the global cache has frequent forced flushes, then you risk an outage on all of your workloads, because the global cache is common to all tiers of storage.  This risk is credited to [Michael Webster](http://longwhiteclouds.com), who explained it to me.
+Risk 1: Every storage solution that uses global caching (mirrored or not) is at risk of over-utilisation if not properly managed (ie. No capacity planning, no operational monitoring = enormous risk), this includes the EMC Symmetrix VMAX 40K.  The mechanisms described in this blog, attempt to minimise that risk and provide an End-to-End Storage QoS design.  However, if a solution is misconfigured after implementation and an I/O intensive workload is placed on the lowest tier of storage and the global cache has frequent forced flushes, then you risk an outage on all of your workloads, because the global cache is common to all tiers of storage.  This risk is credited to [Michael Webster](https://longwhiteclouds.com), who explained it to me.
 
 Risk 2: If you use SRDF with FAST-VP as part of your Disaster Recovery solution, be aware that your DR site will use cold blocks of storage upon failover, which will mean reduced performance until FAST-VP promotes hot blocks to faster tiers.
 
@@ -128,17 +128,17 @@ Investigate performance increases with VMDirectPath I/O and RDMs.
 
 Related blogs:
 
-- [Michael Webster](http://longwhiteclouds.com/2012/03/15/storage-io-control-with-emc-fast-auto-tiering-is-supported/)
+- [Michael Webster](https://longwhiteclouds.com/2012/03/15/storage-io-control-with-emc-fast-auto-tiering-is-supported/)
 - [Blocks and Bytes](http://blocksandbytes.com/2012/06/15/vblock-tip-vsphere-5-sioc-emc-fast-vp-and-storage-drs/)
 - [Stretch Cloud](http://stretch-cloud.info/2012/07/emc-fast-and-vmware-sdrs-io-metric-redundant-employee/)
-- [Tony Pittman](http://tpittman.wordpress.com/2012/02/07/laying-out-vnx-fast-vp-storage-pools/)
+- [Tony Pittman](https://tpittman.wordpress.com/2012/02/07/laying-out-vnx-fast-vp-storage-pools/)
 - [Virtual Geek](http://virtualgeek.typepad.com/virtual_geek/2010/07/vsphere-41-sioc-and-array-auto-tiering.html)
-- [Josh Odgers](http://www.joshodgers.com/architectural-decisions/)
+- [Josh Odgers](https://www.joshodgers.com/architectural-decisions/)
 - [Cormac Hogan](http://cormachogan.com/?s=sioc&submit=Search)
 
 EMC Documentation:
 
-- [Using EMC Symmetrix Storage in VMware vSphere Environments](http://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CC4QFjAA&url=http%3A%2F%2Fwww.emc.co.uk%2Fcollateral%2Fhardware%2Fsolution-overview%2Fh2529-vmware-esx-svr-w-symmetrix-wp-ldv.pdf&ei=Cl5JU-i5BtDQ7Aau0oHYAw&usg=AFQjCNFtxaMRh3mHedNcngw_V-wV8PTs1w&bvm=bv.64542518,d.ZGU)
-- [UniSphere for VMAX Configuration Guide](http://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0CEAQFjAD&url=http%3A%2F%2Fwww.scribd.com%2Fdoc%2F133352843%2FUnisphere-for-VMAX-Product-Guide-V1-5-1&ei=S19JU7HdEIeM7Qb5voCYCg&usg=AFQjCNHhscSD7rJPUEiT9Bkyzac9FRoOdw&bvm=bv.64542518,d.bGQ)
+- [Using EMC Symmetrix Storage in VMware vSphere Environments](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CC4QFjAA&url=http%3A%2F%2Fwww.emc.co.uk%2Fcollateral%2Fhardware%2Fsolution-overview%2Fh2529-vmware-esx-svr-w-symmetrix-wp-ldv.pdf&ei=Cl5JU-i5BtDQ7Aau0oHYAw&usg=AFQjCNFtxaMRh3mHedNcngw_V-wV8PTs1w&bvm=bv.64542518,d.ZGU)
+- [UniSphere for VMAX Configuration Guide](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0CEAQFjAD&url=http%3A%2F%2Fwww.scribd.com%2Fdoc%2F133352843%2FUnisphere-for-VMAX-Product-Guide-V1-5-1&ei=S19JU7HdEIeM7Qb5voCYCg&usg=AFQjCNHhscSD7rJPUEiT9Bkyzac9FRoOdw&bvm=bv.64542518,d.bGQ)
 
 If you have any additional insights or comments about these use cases, please add them and share your thoughts.

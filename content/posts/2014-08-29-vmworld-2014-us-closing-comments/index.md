@@ -19,11 +19,11 @@ showComments: false
 
 This was my first time at VMworld US and I was impressed with the level of planning and attention to detail.  The highlights of the conference where:
 
-- **vCommunity Hang Space** – [vBrownbag TechTalks](http://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/), VMware Community and Blogger’s area, VMware Foundation “Give Back” event
+- **vCommunity Hang Space** – [vBrownbag TechTalks](https://professionalvmware.com/2014/08/vbrownbag-tech-talk-schedulevmworld-usa-2014/), VMware Community and Blogger’s area, VMware Foundation “Give Back” event
 - **Hands On Labs** – 10,000 labs were taken this year.  They just get better and better.
 - **Sessions** – lot of cool content was presented this year.
 - **[Thursday’s General Session](http://www.vmworld.com/community/conference/us/learn/general-sessions?src=vmw_so_vex_rvand_772)** was very interesting and informative.
-- [**Announcements**](https://vcdx133.com/2014/08/25/vmworld-us-2014-keynote-announcements/) about [EVO:RAIL](http://www.yellow-bricks.com/2014/08/25/introducing-vmware-evo-rail-new-hyper-converged-offering/) and Open Stack support within vSphere.
+- [**Announcements**](https://vcdx133.com/2014/08/25/vmworld-us-2014-keynote-announcements/) about [EVO:RAIL](https://www.yellow-bricks.com/2014/08/25/introducing-vmware-evo-rail-new-hyper-converged-offering/) and Open Stack support within vSphere.
 - **Solutions Exchange** – loads of new technology out there.
 - **[TAM Day](https://vcdx133.com/2014/08/25/vmworld-us-2014-10th-annual-tam-day/)** was fantastic.
 
@@ -43,4 +43,4 @@ Overall VMworld 2014 US was a great success, because it allowed 22,000 people wh
 - [VMworld 2014 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Gatherings](http://www.vmworld.com/community/gatherings?src=vmw_so_vex_rvand_772)
-- [VMworld 2014 Spousetivities](http://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
+- [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

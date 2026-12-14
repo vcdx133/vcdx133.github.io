@@ -20,7 +20,7 @@ The entire event was very well executed and was an enjoyable experience.  The e
 Some of the cool stuff I participated in during the 2 day event:
 
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](https://youtu.be/rV0LDLO4uPw?t=3m11s)
-- [SiliconAngle theCube interview with Chris Skinner about the NPX Program with Stu Miniman and Dave Vellante](http://siliconangle.com/blog/2016/06/21/top-1-of-it-architects-wanted-top-tier-certification-with-npx-nextconf/)
+- [SiliconAngle theCube interview with Chris Skinner about the NPX Program with Stu Miniman and Dave Vellante](https://siliconangle.com/blog/2016/06/21/top-1-of-it-architects-wanted-top-tier-certification-with-npx-nextconf/)
 
 The major announcements by Nutanix indicate they are focusing on Enterprise Cloud for the next few years.  Their evolution has tracked from Software-Defined Storage (2009 – 2013) to the Acropolis Hypervisor/Application Mobility Fabric (2014 – 2016) and now to Enterprise Cloud (2016 – 2017).  It is very clear to me that they want to provide a turn-key cloud-native application reference architecture for their customers that has the simplest user experience to run complex systems, whilst still supporting legacy applications.
 
@@ -28,17 +28,17 @@ Up until now, their release rate has been three major functional releases per ye
 
 Some of the announcements below relate to extending the Acropolis Distributed Storage Fabric to legacy systems for the reduction of complexity and cost in the Enterprise Data Center.
 
-Here is a summary of their technology announcements, with links to the detailed blog posts of [Josh Odgers](http://twitter.com/josh_odgers):
+Here is a summary of their technology announcements, with links to the detailed blog posts of [Josh Odgers](https://twitter.com/josh_odgers):
 
-- [Self-Service Restore via Nutanix Guest Tools](http://www.joshodgers.com/2016/06/18/whats-next-2016-self-service-restore/)
-- [Acropolis Block Services](http://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-block-services-abs/)
-- [Enhanced and Adaptive Compression](http://www.joshodgers.com/2016/06/15/whats-next-2016-enhanced-adaptive-compression/)
-- [Prism UI for AHV Network Configuration](http://www.joshodgers.com/2016/06/15/whats-next-2016-prism-integrated-network-configuration-for-ahv/)
-- [Witness for Metro Availability](http://www.joshodgers.com/2016/06/15/whats-next-2016-metro-availability-witness/)
-- [Any Node can be Storage Only](http://www.joshodgers.com/2016/06/15/whats-next-2016-metro-availability-witness/)
-- [VM Affinity/Anti-Affinity/Host Rules](http://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-x-fit/)
-- [Acropolis File Services](http://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-file-services-afs/)
-- [All-Flash configuration for all node types](http://www.joshodgers.com/2016/06/15/whats-next-2016-all-flash-everywhere/)
+- [Self-Service Restore via Nutanix Guest Tools](https://www.joshodgers.com/2016/06/18/whats-next-2016-self-service-restore/)
+- [Acropolis Block Services](https://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-block-services-abs/)
+- [Enhanced and Adaptive Compression](https://www.joshodgers.com/2016/06/15/whats-next-2016-enhanced-adaptive-compression/)
+- [Prism UI for AHV Network Configuration](https://www.joshodgers.com/2016/06/15/whats-next-2016-prism-integrated-network-configuration-for-ahv/)
+- [Witness for Metro Availability](https://www.joshodgers.com/2016/06/15/whats-next-2016-metro-availability-witness/)
+- [Any Node can be Storage Only](https://www.joshodgers.com/2016/06/15/whats-next-2016-metro-availability-witness/)
+- [VM Affinity/Anti-Affinity/Host Rules](https://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-x-fit/)
+- [Acropolis File Services](https://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-file-services-afs/)
+- [All-Flash configuration for all node types](https://www.joshodgers.com/2016/06/15/whats-next-2016-all-flash-everywhere/)
 - [Acropolis Container Services](http://www.nutanix.com/products/features/acropolis-container-services/)
-- [ESXi Management from PRISM](http://www.joshodgers.com/2016/06/21/whats-next-2016-esxi-management-from-prism/)
-- [Acropolis 4.7 and Asterix features overview by Andre Leibovici](http://myvirtualcloud.net/?p=8078)
+- [ESXi Management from PRISM](https://www.joshodgers.com/2016/06/21/whats-next-2016-esxi-management-from-prism/)
+- [Acropolis 4.7 and Asterix features overview by Andre Leibovici](https://myvirtualcloud.net/?p=8078)

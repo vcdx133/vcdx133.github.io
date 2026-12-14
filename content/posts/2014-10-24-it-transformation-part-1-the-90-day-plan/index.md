@@ -91,9 +91,9 @@ Here are some of the common issues I have experienced during my first 90 days in
 
 - [New Company, New Job: Empty Your Cup](https://vcdx133.com/2014/10/17/new-company-new-job-empty-your-cup/)
 - [Rise of the Super Architect](https://vcdx133.com/2014/07/15/rise-of-the-super-architect/)
-- [Evolution of the Super Administrator](http://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/)
+- [Evolution of the Super Administrator](https://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/)
 - [Enterprise Architecture – Do you have one?](https://vcdx133.com/2014/04/24/enterprise-it-architecture-do-you-have-one/)
 - [Promoting Cloud Automation within your Organisation](https://vcdx133.com/2014/04/24/promoting-cloud-automation-within-your-organisation/)
 - [Data Center Facility Strategy](https://vcdx133.com/2014/04/25/data-center-facility-strategy/)
 - [Evolution of Storage – What is your strategy?](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/)
-- [vBrownbag TechTalk at VMworld 2014 US – “Application Transformations”](http://www.youtube.com/watch?v=3bVJ8EyqStA)
+- [vBrownbag TechTalk at VMworld 2014 US – “Application Transformations”](https://www.youtube.com/watch?v=3bVJ8EyqStA)

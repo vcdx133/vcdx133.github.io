@@ -59,15 +59,15 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 Resources you may want to consider:
 
 - [Cormac Hogan](http://cormachogan.com/) VSAN, vSphere Storage
-- [Duncan Epping](http://www.yellow-bricks.com/) VSAN, vSphere Storage
-- [Frank Denneman](http://frankdenneman.nl/) PernixData, vSphere Storage
+- [Duncan Epping](https://www.yellow-bricks.com/) VSAN, vSphere Storage
+- [Frank Denneman](https://frankdenneman.nl/) PernixData, vSphere Storage
 - [Steven Poitras](https://web.archive.org/web/20140520181734/http://stevenpoitras.com/the-nutanix-bible/) – The Nutanix Bible
 - [Software Defined Storage for Dummies](http://go.nutanix.com/DummiesBook_SDSD.html) eBook by Nutanix
-- [Storage Protocol Comparison White Paper](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.vmware.com%2Ffiles%2Fpdf%2Ftechpaper%2FStorage_Protocol_Comparison.pdf&ei=kUBOU-_5FMOKONbdgJgK&usg=AFQjCNEAlQqgh2Azb5L-gV12VruxVBzVNg&sig2=o5cl2EfEBW3bykqzze0WsQ&bvm=bv.64764171,d.ZWU) by VMware
-- [Using EMC Symmetrix Storage in VMware vSphere Environments](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.emc.com%2Fcollateral%2Fhardware%2Fsolution-overview%2Fh2529-vmware-esx-svr-w-symmetrix-wp-ldv.pdf&ei=P0FOU8rEM8LuOqbigaAL&usg=AFQjCNHieFkkWE5Vl9TVl6qgusCytKZjkg&sig2=OevDDERBpZ-3XZHi0WG4RQ&bvm=bv.64764171,d.ZWU)
-- [Storage Implementation in vSphere 5.0](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.amazon.com%2FMostafa-Khalil%2Fe%2FB00BFWMSUW&ei=-0NOU5_VBKWU0AWc_4HgBw&usg=AFQjCNF7dbESKJs6Ca9INqRHchEzYKU5kA&sig2=qQgZaTJMIokvMfKTvc4W5Q&bvm=bv.64764171,d.d2k) (Vol.1), by Mostafa Khalil
-- [EMC Networked Storage Concepts and Protocols](http://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCYQFjAA&url=http%3A%2F%2Fwww.emc.com%2Fcollateral%2Fhardware%2Ftechnical-documentation%2Fh4331-networked-storage-cncpts-prtcls-sol-gde.pdf&ei=QUJOU6L-M8im0AWcv4HgAQ&usg=AFQjCNH0jqCQOV_Vi7KQZhZaGyczi0x7lw&sig2=KniuFdHso7M20i83u5Bblw&bvm=bv.64764171,d.ZWU)
-- [Storage Field Day](http://techfieldday.com/sfd/)
+- [Storage Protocol Comparison White Paper](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.vmware.com%2Ffiles%2Fpdf%2Ftechpaper%2FStorage_Protocol_Comparison.pdf&ei=kUBOU-_5FMOKONbdgJgK&usg=AFQjCNEAlQqgh2Azb5L-gV12VruxVBzVNg&sig2=o5cl2EfEBW3bykqzze0WsQ&bvm=bv.64764171,d.ZWU) by VMware
+- [Using EMC Symmetrix Storage in VMware vSphere Environments](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.emc.com%2Fcollateral%2Fhardware%2Fsolution-overview%2Fh2529-vmware-esx-svr-w-symmetrix-wp-ldv.pdf&ei=P0FOU8rEM8LuOqbigaAL&usg=AFQjCNHieFkkWE5Vl9TVl6qgusCytKZjkg&sig2=OevDDERBpZ-3XZHi0WG4RQ&bvm=bv.64764171,d.ZWU)
+- [Storage Implementation in vSphere 5.0](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCgQFjAA&url=http%3A%2F%2Fwww.amazon.com%2FMostafa-Khalil%2Fe%2FB00BFWMSUW&ei=-0NOU5_VBKWU0AWc_4HgBw&usg=AFQjCNF7dbESKJs6Ca9INqRHchEzYKU5kA&sig2=qQgZaTJMIokvMfKTvc4W5Q&bvm=bv.64764171,d.d2k) (Vol.1), by Mostafa Khalil
+- [EMC Networked Storage Concepts and Protocols](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CCYQFjAA&url=http%3A%2F%2Fwww.emc.com%2Fcollateral%2Fhardware%2Ftechnical-documentation%2Fh4331-networked-storage-cncpts-prtcls-sol-gde.pdf&ei=QUJOU6L-M8im0AWcv4HgAQ&usg=AFQjCNH0jqCQOV_Vi7KQZhZaGyczi0x7lw&sig2=KniuFdHso7M20i83u5Bblw&bvm=bv.64764171,d.ZWU)
+- [Storage Field Day](https://techfieldday.com/sfd/)
 
 Validate these scenarios:
 

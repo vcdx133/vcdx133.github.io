@@ -17,7 +17,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-Previously I have blogged about [PowerCLI](https://vcdx133.com/2014/07/30/powercli-how-do-i-use-it/).  This additional post describes how to use [vCheck for Exchange](http://www.virtu-al.net/vcheck-pluginsheaders/vcheck/) with Exchange 2010.
+Previously I have blogged about [PowerCLI](https://vcdx133.com/2014/07/30/powercli-how-do-i-use-it/).  This additional post describes how to use [vCheck for Exchange](https://www.virtu-al.net/vcheck-pluginsheaders/vcheck/) with Exchange 2010.
 
 **What is vCheck for Exchange and how should I use it?**
 
@@ -68,11 +68,11 @@ This is the real magic of PowerCLI, using sophisticated scripts with program log
 - [VMware PowerCLI Product Page](https://web.archive.org/web/20140819122526/https://www.vmware.com/support/developer/PowerCLI/)
 - [VMware PowerCLI Blog](http://blogs.vmware.com/PowerCLI/?src=vmw_so_vex_rvand_772)
 - [VMware PowerCLI 5.1 Poster](http://blogs.vmware.com/PowerCLI/files/2012/09/PowerCLI_5_1_Poster.pdf)
-- [VMware vSphere PowerCLI Reference](http://www.amazon.com/dp/0470890797?tag=arnivanlies-20&camp=14573&creative=327641&linkCode=as1&creativeASIN=0470890797&adid=1Z7SWZ0X65ZV4PYEQ2ER&)
-- [VMware Comunity PowerPack](http://www.virtu-al.net/featured-scripts/vmware-powerpack/)
+- [VMware vSphere PowerCLI Reference](https://www.amazon.com/dp/0470890797?tag=arnivanlies-20&camp=14573&creative=327641&linkCode=as1&creativeASIN=0470890797&adid=1Z7SWZ0X65ZV4PYEQ2ER&)
+- [VMware Comunity PowerPack](https://www.virtu-al.net/featured-scripts/vmware-powerpack/)
 - [Arnem Van Lieshout](http://www.van-lieshout.com/category/scripts/powershell/)
-- [Luc Dekens](http://www.lucd.info)
-- [Jonathan Medd](http://www.jonathanmedd.net)
-- [Arne Fokkema](http://ict-freak.nl)
-- [Eric Sloof](http://www.ntpro.nl/blog/categories/10-PowerCLI)
-- [Alan Renouf](http://www.virtu-al.net)
+- [Luc Dekens](https://www.lucd.info)
+- [Jonathan Medd](https://www.jonathanmedd.net)
+- [Arne Fokkema](https://ict-freak.nl)
+- [Eric Sloof](https://www.ntpro.nl/blog/categories/10-PowerCLI)
+- [Alan Renouf](https://www.virtu-al.net)

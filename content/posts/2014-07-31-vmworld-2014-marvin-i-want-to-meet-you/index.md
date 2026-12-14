@@ -21,7 +21,7 @@ wp_id: 1362
 showComments: false
 ---
 
-[![Marvin](/wp-content/uploads/2014/07/marvin.jpeg)](/wp-content/uploads/2014/07/marvin.jpeg) A few months ago there was a picture of the **“Marvin”** poster from the “VMware campus” tweeted by [@Cocquyt](http://twitter.com/cocquyt).  In a recent [post by Technodrone](http://technodrone.blogspot.com/2014/07/vmci-revisited-aka-project-marvin.html), [@maishsk](https://twitter.com/maishsk) picked up on the **VMworld VMCI session, aka “Marvin”**:
+[![Marvin](/wp-content/uploads/2014/07/marvin.jpeg)](/wp-content/uploads/2014/07/marvin.jpeg) A few months ago there was a picture of the **“Marvin”** poster from the “VMware campus” tweeted by [@Cocquyt](https://twitter.com/cocquyt).  In a recent [post by Technodrone](https://technodrone.blogspot.com/2014/07/vmci-revisited-aka-project-marvin.html), [@maishsk](https://twitter.com/maishsk) picked up on the **VMworld VMCI session, aka “Marvin”**:
 
 - SDDC1767 – Achieve SDDC – Enterprise Grade Elastic IaaS Cloud with VMware Hyper-Converged Infrastructure: A Deep Dive – Monday, 25 Aug, 5pm-6pm
 
@@ -54,4 +54,4 @@ Here is my recent post on [“The Evolution of Storage – What is your strategy
 - [VMworld 2014 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
 - [VMworld 2014 Gatherings](http://www.vmworld.com/community/gatherings?src=vmw_so_vex_rvand_772)
-- [VMworld 2014 Spousetivities](http://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
+- [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

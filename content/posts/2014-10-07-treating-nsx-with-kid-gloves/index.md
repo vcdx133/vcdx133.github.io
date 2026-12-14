@@ -23,7 +23,7 @@ When VMware acquired Nicira and developed the first version of NSX (4.x), they w
 
 **Jump to October 2014:**
 
-- [VMware has established a 100+ customer base for NSX over the past year](http://www.crn.com/news/networking/300073488/vmware-claims-over-150-nsx-customers-brings-sdn-tech-to-channel.htm)
+- [VMware has established a 100+ customer base for NSX over the past year](https://www.crn.com/news/networking/300073488/vmware-claims-over-150-nsx-customers-brings-sdn-tech-to-channel.htm)
 - [NSX Version 6.1.1 has been released](https://web.archive.org/web/20230131014032/https://www.vmware.com/support/nsx/doc/releasenotes_nsx_vsphere_611.html?src=vmw_so_vex_rvand_772)
 - [NSX training courses are available](http://mylearn.vmware.com/mgrreg/index.cfm?src=vmw_so_vex_rvand_772)
 - [The Network Virtualisation track has been announced and the VCP-NV exam is available](http://mylearn.vmware.com/mgrreg/index.cfm?src=vmw_so_vex_rvand_772)

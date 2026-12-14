@@ -19,7 +19,7 @@ The NPX Design Review (NDR) has a 90 minute “Solution Design Presentation” w
 
 [The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
-You must deliver your presentation in such a way that demonstrates subject mastery with the Decision Reason and the Basic, Advanced and Expert details on each subject.  Josh Odgers’ [blog](http://www.joshodgers.com/2014/03/05/vcdx-defence-essentials-part-1-preparing-for-the-design-defence/) has a good write-up on this.
+You must deliver your presentation in such a way that demonstrates subject mastery with the Decision Reason and the Basic, Advanced and Expert details on each subject.  Josh Odgers’ [blog](https://www.joshodgers.com/2014/03/05/vcdx-defence-essentials-part-1-preparing-for-the-design-defence/) has a good write-up on this.
 
 For example: “*My vSphere HA configuration is with %-based Admission Control, I selected this because I have a small number of large VMs that would skew the slot size calculation of N+1 admission control. (Decision Reason & Basic)  One of the operational risks with %-based is that the percentages for CPU and RAM must be manually reconfigured when new hosts are added to the cluster. (Advanced)  The Master node election process takes 15 seconds and occurs using UDP traffic on port 8182. (Expert).*”
 

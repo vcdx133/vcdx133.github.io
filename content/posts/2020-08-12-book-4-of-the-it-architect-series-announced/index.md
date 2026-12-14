@@ -18,7 +18,7 @@ The [IT Architect Series](https://itaseries.com/) is getting ready to release th
 
 Each story is tagged with Topic Codes that assist the reader in locating their areas of interest. The chapters are consistently structured to explain the What, How, Why, etc. for ease of reading.
 
-The impressive cover art was designed by [Ioannis Dangerous Age](http://www.dangerousage.com/).
+The impressive cover art was designed by [Ioannis Dangerous Age](https://www.dangerousage.com/).
 
 [![](/wp-content/uploads/2020/08/ita-book-four-cover.png)](/wp-content/uploads/2020/08/ita-book-four-cover.png)
 

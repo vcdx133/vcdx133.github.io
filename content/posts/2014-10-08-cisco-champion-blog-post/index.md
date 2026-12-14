@@ -14,4 +14,4 @@ wp_id: 2708
 showComments: false
 ---
 
-As part of [my Cisco Champion membership](https://communities.cisco.com/people/rvdbedem), I am encouraged to provide content for [blogs.cisco.com](http://blogs.cisco.com).  [Here is my post, titled “Evolution of the Super Administrator”](http://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/).
+As part of [my Cisco Champion membership](https://communities.cisco.com/people/rvdbedem), I am encouraged to provide content for [blogs.cisco.com](https://blogs.cisco.com).  [Here is my post, titled “Evolution of the Super Administrator”](https://blogs.cisco.com/perspectives/evolution-of-the-super-administrator/).

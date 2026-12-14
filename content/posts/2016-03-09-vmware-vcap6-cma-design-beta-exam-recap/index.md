@@ -30,11 +30,11 @@ Today I took the **VCAP6-CMA Design Beta exam (3V0-632)**.  I have to wait unti
 
 **Study Resources:**
 
-- [**Mastering vRA 6.2** by J.Powell](http://www.amazon.com/Mastering-vRealize-Automation-6-2-Powell/dp/1782173773/ref=sr_1_3?ie=UTF8&qid=1457521996&sr=8-3&keywords=vrealize+automation)
-- [**vRA Handbook** by the Soeldner family](http://www.amazon.com/VMware-vRealize-Automation-Handbook-Implementing/dp/1515264335/ref=sr_1_1?ie=UTF8&qid=1457521996&sr=8-1&keywords=vrealize+automation)
-- [**Learning vRA** by S.Rajendran](http://www.amazon.com/Learning-VMware-vRealize-Automation-Rajendran/dp/1785885839/ref=sr_1_2?ie=UTF8&qid=1457521996&sr=8-2&keywords=vrealize+automation)
-- [VMware HOL](http://labs.hol.vmware.com/)
-- [Gregg Robertson’s VCAP6-CMA Design Study Guide](http://thesaffageek.co.uk/vsphere-6-x-cma-study-resources/)
+- [**Mastering vRA 6.2** by J.Powell](https://www.amazon.com/Mastering-vRealize-Automation-6-2-Powell/dp/1782173773/ref=sr_1_3?ie=UTF8&qid=1457521996&sr=8-3&keywords=vrealize+automation)
+- [**vRA Handbook** by the Soeldner family](https://www.amazon.com/VMware-vRealize-Automation-Handbook-Implementing/dp/1515264335/ref=sr_1_1?ie=UTF8&qid=1457521996&sr=8-1&keywords=vrealize+automation)
+- [**Learning vRA** by S.Rajendran](https://www.amazon.com/Learning-VMware-vRealize-Automation-Rajendran/dp/1785885839/ref=sr_1_2?ie=UTF8&qid=1457521996&sr=8-2&keywords=vrealize+automation)
+- [VMware HOL](https://labs.hol.vmware.com/)
+- [Gregg Robertson’s VCAP6-CMA Design Study Guide](https://thesaffageek.co.uk/vsphere-6-x-cma-study-resources/)
 - [VMware vRealize Automation Product Documentation](https://web.archive.org/web/20160324073136/https://www.vmware.com/support/pubs/vrealize-automation-pubs.html)
 - [VMware vCloud Architecture Toolkit (vCAT)](https://web.archive.org/web/20160307091528/https://www.vmware.com/cloud-computing/cloud-architecture/vcat-toolkit3.html)
 - [Visio Tool Simulator](https://web.archive.org/web/20160302001054/http://www.virtualtiers.net/)

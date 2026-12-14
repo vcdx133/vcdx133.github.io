@@ -43,7 +43,7 @@ This post covers what is available on the market right now and what use cases yo
 
 [![Traditional Monolithic Storage Array](/wp-content/uploads/2014/05/traditional-monolithic-storage-array.jpg)](/wp-content/uploads/2014/05/traditional-monolithic-storage-array.jpg)
 
-Vendors in this space: [EMC](http://www.emc.com), [IBM](http://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](http://www.brocade.com), [QLogic](http://www.qlogic.com/), etc.
+Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](http://www.brocade.com), [QLogic](http://www.qlogic.com/), etc.
 
 **Server-Side Flash-Cache Acceleration**
 
@@ -53,7 +53,7 @@ If you have a substantial investment in SAN storage, then server-side flash acce
 
 Vendors in this space: [VMware vFRC](https://web.archive.org/web/20140525183711/http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](https://web.archive.org/web/20160913071309/http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://web.archive.org/web/20121028222819/http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
 
-NOTE: Consider Guest OS Read/Write I/O optimisation software as an alternative, eg. [Condusiv V-locity](http://www.condusiv.com/solutions/storage-solutions/storage-performance/)
+NOTE: Consider Guest OS Read/Write I/O optimisation software as an alternative, eg. [Condusiv V-locity](https://www.condusiv.com/solutions/storage-solutions/storage-performance/)
 
 **Scale-Out Network Attached Storage**
 
@@ -63,7 +63,7 @@ I heard an unconfirmed rumour that VMware may be implementing NFS v4.0/4.1 in th
 
 [![Scale Out NAS](/wp-content/uploads/2014/05/scale-out-nas.jpg)](/wp-content/uploads/2014/05/scale-out-nas.jpg)
 
-Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](http://www.ibm.com/), [HP](http://www.hp.com/), [EMC](http://www.emc.com/), etc.
+Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.com/), [HP](https://www.hp.com/), [EMC](http://www.emc.com/), etc.
 
 **Converged Infrastructure**
 
@@ -71,7 +71,7 @@ Pre-installed, pre-cabled, pre-configured, pre-tested solutions that provide a f
 
 [![Converged Computing](/wp-content/uploads/2014/05/converged-computing.jpg)](/wp-content/uploads/2014/05/converged-computing.jpg)
 
-Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](http://www.dell.com/), etc.
+Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](https://www.dell.com/), etc.
 
 **Hyper-Converged Infrastructure**
 
@@ -100,11 +100,11 @@ Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/pro
 **Some other interesting posts on this subject:**
 
 - Steven Poitras – [The Nutanix Bible](https://web.archive.org/web/20140520181734/http://stevenpoitras.com/the-nutanix-bible/)
-- [Long White Virtual Clouds](http://longwhiteclouds.com/2014/05/06/nutanix-vdi-example-architecture-for-20k-to-200k-power-user-desktops/) Nutanix VDI Example Architecture
+- [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/06/nutanix-vdi-example-architecture-for-20k-to-200k-power-user-desktops/) Nutanix VDI Example Architecture
 - [Frank Denneman](https://web.archive.org/web/20140507085342/http://frankdenneman.nl/pernixdata/) PernixData posts
 - [Cormac Hogan](http://cormachogan.com/vsan/) VMware VSAN series
-- [Long White Virtual Clouds](http://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
+- [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
 - [WikiBon](http://wikibon.org/wiki/v/VMware_VSAN_vs_the_Simplicity_of_Hyperconvergence) VMware VSAN versus the simplicity of Hyper Convergence
-- [Yellow-Bricks](http://www.yellow-bricks.com/2013/12/11/re-vmware-vsan-vs-the-simplicity-of-hyperconvergence/) response to some of the statements made in the WikiBon post
+- [Yellow-Bricks](https://www.yellow-bricks.com/2013/12/11/re-vmware-vsan-vs-the-simplicity-of-hyperconvergence/) response to some of the statements made in the WikiBon post
 - [Data Center Zombie](https://web.archive.org/web/20191020014844/http://www.datacenterzombie.com/nutanix-review-nx-3050-series/) Nutanix Platform Review
 - [DataCenterDan](http://www.datacenterdan.com/1/post/2014/05/vsphere-55-bpperformance01-disk-alignment.html) vSphere 5.5 Performance Best Practices – Disk Alignment

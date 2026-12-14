@@ -22,7 +22,7 @@ Once you have finished your design documents, you then have to prepare the suppo
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-I was planning on writing this post in the coming weeks, but a Twitter discussion with [Michael Webster](http://twitter.com/vcdxnz001) and [Will Huber](http://twitter.com/huberw) preempted it.
+I was planning on writing this post in the coming weeks, but a Twitter discussion with [Michael Webster](https://twitter.com/vcdxnz001) and [Will Huber](https://twitter.com/huberw) preempted it.
 
 [![twitter_10July2014](/wp-content/uploads/2014/07/twitter_10july2014.jpg)](/wp-content/uploads/2014/07/twitter_10july2014.jpg)
 

@@ -20,7 +20,7 @@ showComments: false
 
 ## **The VMware Cloud on AWS Link-O-Rama Resource Page**
 
-This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd party solutions that support the platform. If I have missed any other resources, reach out to me on [Twitter](http://twitter.com/vcdx133) and I will add them. This page will continue to evolve over time and fresh content will be marked as **“NEW!”**.
+This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd party solutions that support the platform. If I have missed any other resources, reach out to me on [Twitter](https://twitter.com/vcdx133) and I will add them. This page will continue to evolve over time and fresh content will be marked as **“NEW!”**.
 
 ### Official VMware Cloud on AWS Resources
 

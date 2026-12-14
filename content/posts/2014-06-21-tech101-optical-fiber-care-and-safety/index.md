@@ -50,7 +50,7 @@ In a Nutshell:
 - The worst thing that you can do to a fiber is create a loop and pull both ends until the loop disappears, this will shear the glass.
 - I mention copper Ethernet cabling (eg. CAT5E, CAT6A, CAT7) because when you crush or pinch the cable, you increase cross-talk and reduce the functional throughput of the cable.  This is because an Ethernet cable is constructed of four twisted pairs with different twist rates to reduce cross-talk between them, if you damage the physical twist construction, it reduces the electrical performance of the cable.
 - Wiping the end of an optical fiber connector on your trousers or shirt is not going to clean it, in fact, it will make it worse.
-- Cleanliness – use the proper fiber cleaning kits (eg. [CLETOP](http://www.cletop.com/)) for cleaning the male and female connectors of optical fibers and transceivers.
+- Cleanliness – use the proper fiber cleaning kits (eg. [CLETOP](https://www.cletop.com/)) for cleaning the male and female connectors of optical fibers and transceivers.
 - Use Optical Microscopes with FILTERS and/or FILTERED safety classes when inspecting fibers with an UNFILTERED scope.
 - When connecting systems together using Optical Fiber, you need to ensure that the transmitted power does not exceed the “Maximum Receive Power” of the equipment.  If it does, you need to install an Attenuator or risk degrading the receiver.  This is particularly true for Service Provider equipment (Yellow Fiber).
 
@@ -62,7 +62,7 @@ Here is a picture of CLETOP fiber cleaners (male and female) and a WWG Optical P
 
 - [Cisco 10Gigabit Ethernet SFP Module Data Sheet](http://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.pdf)
 - [Modulation techniques for 100Gb systems](http://www.ece.queensu.ca/Current-Students/Graduate/Course-Homepages/ELEC863_Winter2011/files/Lach_OFT_2011a.pdf)
-- [RP Photonics Encyclopedia](http://www.rp-photonics.com/fibers.html)
-- [Alcatel-Lucent DWDM Article](http://www.google.com.sa/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CBwQFjAA&url=http%3A%2F%2Falcatel-lucent.com%2Fwps%2FDocumentStreamerServlet%3FLMSG_CABINET%3DDocs_and_Resource_Ctr%26LMSG_CONTENT_FILE%3DCase_Studies%2FLH__DWDM_HeavyReading.pdf%26lu_lang_code%3Den_WW&ei=ihClU__vJoHkOr-igYgG&usg=AFQjCNFTAlDRi8uECODRlcnrmt0enhksDg)
-- [HubTechInsight](http://hubtechinsider.wordpress.com/2009/06/04/the-advantages-and-disadvantages-of-fiber-optics/) – Advantages and Disadvantages of Fiber Optics
+- [RP Photonics Encyclopedia](https://www.rp-photonics.com/fibers.html)
+- [Alcatel-Lucent DWDM Article](https://www.google.com.sa/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CBwQFjAA&url=http%3A%2F%2Falcatel-lucent.com%2Fwps%2FDocumentStreamerServlet%3FLMSG_CABINET%3DDocs_and_Resource_Ctr%26LMSG_CONTENT_FILE%3DCase_Studies%2FLH__DWDM_HeavyReading.pdf%26lu_lang_code%3Den_WW&ei=ihClU__vJoHkOr-igYgG&usg=AFQjCNFTAlDRi8uECODRlcnrmt0enhksDg)
+- [HubTechInsight](https://hubtechinsider.wordpress.com/2009/06/04/the-advantages-and-disadvantages-of-fiber-optics/) – Advantages and Disadvantages of Fiber Optics
 - [Cross-section of Submarine Fiber Cable](http://assets2.motherboard.tv/content-images/contentimage/no-slug/284ccab4ca387be16caa273652d018c2.jpg)

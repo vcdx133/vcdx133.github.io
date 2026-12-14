@@ -20,7 +20,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![RapidMatter_Logo](/wp-content/uploads/2015/06/rapidmatter_logo.jpg)](/wp-content/uploads/2015/06/rapidmatter_logo.jpg) I am kick-starting a GitHub project called [RapidMatter](https://github.com/RapidMatter/RapidMatter).  The live version of this GNU General Public Licence prototype will run at [RapidMatter.com](http://rapidmatter.github.io/), which I will fund personally through the earnings of my blog [VCDX133.COM](/).  I have been thinking about this since 2013 when I first started my VCDX journey and it is time to put it out there and make it a reality.
+[![RapidMatter_Logo](/wp-content/uploads/2015/06/rapidmatter_logo.jpg)](/wp-content/uploads/2015/06/rapidmatter_logo.jpg) I am kick-starting a GitHub project called [RapidMatter](https://github.com/RapidMatter/RapidMatter).  The live version of this GNU General Public Licence prototype will run at [RapidMatter.com](https://rapidmatter.github.io/), which I will fund personally through the earnings of my blog [VCDX133.COM](/).  I have been thinking about this since 2013 when I first started my VCDX journey and it is time to put it out there and make it a reality.
 
 **Mission Statement: To provide a vendor-agnostic Enterprise-Architecture-Design-as-a-Service for Infrastructure.**
 
@@ -89,7 +89,7 @@ Major functional areas:
 
 **Want to Contribute?**
 
-- Initially we need developers and software architects to help translate the **Logical Design Concept into a software design**.  Where will it run?  Probably AWS.  How will it be coded? No idea.  What will it look like? LAMP stack or Micro-services in containers?  Unknown, the closest I have is the Logical Design Concept above and the start of a software design at [GitHub](http://github.com/RapidMatter/RapidMatter).
+- Initially we need developers and software architects to help translate the **Logical Design Concept into a software design**.  Where will it run?  Probably AWS.  How will it be coded? No idea.  What will it look like? LAMP stack or Micro-services in containers?  Unknown, the closest I have is the Logical Design Concept above and the start of a software design at [GitHub](https://github.com/RapidMatter/RapidMatter).
 - We will also need expert enterprise architects to help populate and validate the design and supporting document databases.  Initially we will use XLSX templates until the databases are functioning, then contributors can do it directly.
 - Once we have a functioning system, we will need architects to test it, play with it and provide feedback.
 - Reach out to me at [rene@vcdx133.com](mailto:rene@vcdx133.com) if you are passionate about this subject and want to get involved or go to the [project homepage](https://github.com/RapidMatter/RapidMatter) for more information.
