@@ -140,7 +140,6 @@ showTableOfContents: false
 - [VMware Education & Certification Blog – The Triple VCDXs Interview](/wp-content/uploads/2017/02/triple-vcdxs-interview.pdf)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](/wp-content/uploads/2017/03/turbonomic-vsphere-reference-architecture.pdf)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://web.archive.org/web/20190722160118/https://community.vmug.com/events/event-description?CalendarEventKey=c4ad3c9e-9af8-457f-90cd-56aa24a5731c&CommunityKey=61e54bc0-62a9-44c3-a664-7b31d1230b2d&Home=%2Fhome)
-- [Quoted in SearchVMware Article – VCDX certification price change frustrates prospects](http://searchservervirtualization.techtarget.com/news/450414721/VCDX-certification-price-change-frustrates-prospects)
 - [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](http://events.actualtechmedia.com/register-now/12/data-center-madness-round-1/?pr=74)
 - [Dell-EMC Elect 2017](https://community.emc.com/docs/DOC-57425)
 - [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](https://www.crn.com/news/data-center/300084363/crn-exclusive-turbonomic-svp-jennifer-heard-looks-to-the-channel-as-force-multiplier.htm)
