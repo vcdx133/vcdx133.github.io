@@ -145,7 +145,7 @@ showTableOfContents: false
 - [Dell-EMC Elect 2017](https://community.emc.com/docs/DOC-57425)
 - [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](https://www.crn.com/news/data-center/300084363/crn-exclusive-turbonomic-svp-jennifer-heard-looks-to-the-channel-as-force-multiplier.htm)
 - [Mentioned in comSpark article – “Every Brick Counts”](http://leadcincinnati.com/comSpark/Every-Brick-Counts/)
-- [Co-authored Turbonomic Technical Poster](https://greencircle.vmturbo.com/docs/DOC-4743-the-turbonomic-poster-quick-links-and-tips-for-your-turbonomic-environment)
+- [Co-authored Turbonomic Technical Poster](/wp-content/uploads/2017/05/turbonomic-technical-poster.pdf)
 - [Co-presented with @IOGuru and @magander3 the Nutanix .NEXT Conference session AW201 “The Secrets of building Private Cloud with Nutanix”](/wp-content/uploads/2017/11/aw203-the-secrets-to-building-private-clouds-with-nutanix.pdf)
 - Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](https://mylearn.vmware.com/lcms/web/portals/certification/exam_prep_guides/Exam_Prep_Guide_VCAP7_CMA_Design.pdf)
