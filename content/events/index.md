@@ -138,7 +138,7 @@ showTableOfContents: false
 - [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](https://podcast.discoposse.com/e/ep-41-tools-and-strategies-for-advanced-and-rapid-it-learning-with-vcdx133-and-byronschaller/)
 - [Renewed VMware vExpert 2014 – 2017 (4 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [VMware Education & Certification Blog – The Triple VCDXs Interview](/wp-content/uploads/2017/02/triple-vcdxs-interview.pdf)
-- [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](https://greencircle.vmturbo.com/docs/DOC-4507-powered-by-turbonomic-reference-architecture-for-vmware-vsphere)
+- [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](/wp-content/uploads/2017/03/turbonomic-vsphere-reference-architecture.pdf)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://web.archive.org/web/20190722160118/https://community.vmug.com/events/event-description?CalendarEventKey=c4ad3c9e-9af8-457f-90cd-56aa24a5731c&CommunityKey=61e54bc0-62a9-44c3-a664-7b31d1230b2d&Home=%2Fhome)
 - [Quoted in SearchVMware Article – VCDX certification price change frustrates prospects](http://searchservervirtualization.techtarget.com/news/450414721/VCDX-certification-price-change-frustrates-prospects)
 - [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](http://events.actualtechmedia.com/register-now/12/data-center-madness-round-1/?pr=74)
