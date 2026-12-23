@@ -215,6 +215,6 @@ showTableOfContents: false
 
 **2013**
 
-- [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](http://www.eyeofriyadh.com/news/details/vmware-continues-expansion-in-the-middle-east)
+- [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](/wp-content/uploads/2013/05/2013-vmware-vforum-riyadh-press-conference.jpg)
 - [VMworld EU 2013 – Reference Customer Video](https://www.youtube.com/watch?v=riip7OxiS1g)
 - [Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award](/wp-content/uploads/2013/05/2013-temenos-tcf2013-customer-awards.pdf)
