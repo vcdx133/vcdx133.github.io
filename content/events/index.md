@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T16:11:51-05:00"
+lastmod: "2026-12-23T16:12:24-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
