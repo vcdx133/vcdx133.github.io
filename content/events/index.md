@@ -137,7 +137,7 @@ showTableOfContents: false
 - [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](https://web.archive.org/web/20161224054457/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2017-Nutanix-Technology-Champions-NTC/ba-p/15978)
 - [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](https://podcast.discoposse.com/e/ep-41-tools-and-strategies-for-advanced-and-rapid-it-learning-with-vcdx133-and-byronschaller/)
 - [Renewed VMware vExpert 2014 – 2017 (4 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
-- [VMware Education & Certification Blog – The Triple VCDXs Interview](https://blogs.vmware.com/professional-services/2017/02/triple-vcdxs-interview-matt-vandenbeld-rene-van-den-bedem-kalen-arndt.html)
+- [VMware Education & Certification Blog – The Triple VCDXs Interview](/wp-content/uploads/2017/02/triple-vcdxs-interview.pdf)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](https://greencircle.vmturbo.com/docs/DOC-4507-powered-by-turbonomic-reference-architecture-for-vmware-vsphere)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://web.archive.org/web/20190722160118/https://community.vmug.com/events/event-description?CalendarEventKey=c4ad3c9e-9af8-457f-90cd-56aa24a5731c&CommunityKey=61e54bc0-62a9-44c3-a664-7b31d1230b2d&Home=%2Fhome)
 - [Quoted in SearchVMware Article – VCDX certification price change frustrates prospects](http://searchservervirtualization.techtarget.com/news/450414721/VCDX-certification-price-change-frustrates-prospects)
