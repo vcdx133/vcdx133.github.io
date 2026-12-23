@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T16:04:04-05:00"
+lastmod: "2026-12-23T16:05:18-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -210,7 +210,8 @@ showTableOfContents: false
 - [VMworld US 2014 – Co-Presented Session MGT2240](https://web.archive.org/web/20140819193102/https://vmworld2014.activeevents.com/connect/search.ww#loadSearch-searchPhrase=MGT2240&searchType=session&tc=0&sortBy=&p=)
 - VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](https://www.youtube.com/watch?v=tSP7tZGM8PY) & [“Application Transformations”](https://www.youtube.com/watch?v=3bVJ8EyqStA)
 - vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](https://professionalvmware.com/2014/09/vbrownbag-follow-up-vmware-vcp-nv-objective-3-with-rene-van-den-bedem-vcdx133/)
-- [SearchVMware at TechTarget Podcast with Tom Walat](https://web.archive.org/web/20141112164330/http://searchvmware.techtarget.com/podcast/From-VMware-virtualization-novice-to-VCDX-in-five-years)
+- [SearchVMware at TechTarget Article with Tom Walat – “From VMware virtualization novice to VCDX in five years”](/wp-content/uploads/2014/11/2014-searchvmware-vmware-virtualization-novice-to-vcdx.pdf)
+- [SearchVMware at TechTarget Podcast with Tom Walat – “From VMware virtualization novice to VCDX in five years”](/wp-content/uploads/2014/11/2014-searchvmware-vmware-virtualization-novice-to-vcdx.mp3)
 - [vCatchup Podcast with Craig Waters](https://craigwaters.org/2014/12/16/vcatchup-with-rene-van-den-bedem/)
 
 **2013**
