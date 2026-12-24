@@ -24,7 +24,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [NPX Home Page](http://go.nutanix.com/npx-application.html)
 - [NPX Directory](https://www.nutanix.com/npx-certification/)
 - [NPX Program Forum](https://web.archive.org/web/20150326013405/http://next.nutanix.com/t5/Nutanix-Platform-Expert-NPX/bd-p/NutanixPlatformExpert)
-- [NPX Design Review Preparation Guide (Blueprint)](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf)
+- [NPX Design Review Preparation Guide (Blueprint)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
 - [Nutanix NEXT Community Website](https://next.nutanix.com/)
 - [Nutanix .NEXT Community Podcast (Episode #6)](https://web.archive.org/web/20150209054125/http://next.nutanix.com/t5/Next-Community-Podcast/Mark-Brunstad-Education-and-Certification-Episode-6/ba-p/1587)
 - [Questions to npx@nutanix.com](mailto:npx@nutanix.com)

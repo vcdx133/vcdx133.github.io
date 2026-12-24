@@ -184,17 +184,17 @@ showTableOfContents: false
 
 **2015**
 
-- [EMC Elect 2015](/wp-content/uploads/2015/02/2015-emc-elect-official-list.pdf)
+- [EMC Elect 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzf5Wuc80kSIik46B-mgHHAWGj7vNfaMNED2tz9VQF37I)
 - Renewed Cisco Champion 2014 – 2015
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](https://vexpert.vmware.com/directory/1531)
 - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
-- [Voted #37 in the Top vBlog 2015](/wp-content/uploads/2015/03/2015-top-vblog-full-results.pdf)
+- [Voted #37 in the Top vBlog 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
 - Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
 - [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](https://www.virtualdesignmaster.com/)
-- [VMworld US 2015 – Official Blogger](/wp-content/uploads/2015/09/2015-vmworld-us-official-bloggers.pdf)
+- [VMworld US 2015 – Official Blogger](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBRTs3ZNSyAQr1oJoJHPfV_AZ4lIY5Bq0FLyRHXXcg8q0M)
 
 **2014**
 

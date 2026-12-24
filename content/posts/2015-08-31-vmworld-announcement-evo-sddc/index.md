@@ -25,7 +25,7 @@ VMware EVO SDDC (previously known as EVO:RACK) has been announced.  It will be 
 - **Consumption method 1:** Partners can use EVO SDDC bundle to build integrated systems and services
 - **Consumption method 2:** Customers can deploy EVO SDDC on selected pre-qualifed Hardware and Software BoMs (not for version 1.0)
 - **Partnership plans with VCE, Quanta and Dell** to build integrated systems based upon EVO SDDC framework.
-- [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_sddchci_announcement.pdf)
+- [Official VMware Press Release](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBQ1FZfF8N4R70w8b3xdqdWAXl2DaVCNRvAw-uA0nCCfAI)
 
 **Screenshots:**
 

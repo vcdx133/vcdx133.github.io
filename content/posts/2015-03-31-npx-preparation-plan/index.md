@@ -18,7 +18,7 @@ showComments: false
 
 [The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
-From the [blueprint](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf), I have drafted the following **TO-DO List** to start the process:
+From the [blueprint](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow), I have drafted the following **TO-DO List** to start the process:
 
 - I have enrolled in the Nutanix **nu.school Online Plus** training course for US$495
 - In the next month I will sit the **NPP and NSS exams**

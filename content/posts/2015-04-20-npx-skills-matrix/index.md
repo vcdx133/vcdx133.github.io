@@ -19,7 +19,7 @@ If you are considering taking the journey to the [newly announced Nutanix Platfo
 
 [The NPX Link-O-Rama is a great resource for all things NPX](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/), including [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/).
 
-[This NPX Skills Matrix spreadsheet is very easy to use:](/wp-content/uploads/2015/04/npx_skills_matrix.pdf)
+[This NPX Skills Matrix spreadsheet is very easy to use:](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB0n_ANZtl5Qq2pswITRya9AWHtU1bXdUWoC8nOpJdc1zc)
 
 - Document your current compliance with the NPX prerequisites (mandatory – NPP and recommended – NSS, VCDX, etc.).
 - For each area **enter an honest assessment of your skill level** (ZER – Zero, BAS – Basic, ADV – Advanced or **MCQ – Minimally Qualified Candidate aka Expert**).

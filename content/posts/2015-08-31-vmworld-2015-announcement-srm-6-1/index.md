@@ -23,7 +23,7 @@ VMware Site Recovery Manager version 6.1 has been announced.  [It fits under th
 - Stretched Storage Support
 - Enhanced VMware NSX Integration
 - SRM Air
-- [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_unified_hybrid_cloud_announcement.pdf)
+- [Official VMware Press Release](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBr9FnIrhf8RZGBbklYvz5ZAUFw_7IKgh3bJr_YVUOCndE)
 
 **Screenshots:**
 

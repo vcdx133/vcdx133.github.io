@@ -31,7 +31,7 @@ VMware Virtual SAN version 6.1 has been announced.  This is the third evolution
 - Disk Group Bulk Claiming & Disk Claiming per Tier
 - Stretched Cluster Configuration & Health Monitoring
 - VSAN Health Check Plug-in Out-of-box
-- [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_sddchci_announcement.pdf)
+- [Official VMware Press Release](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBQ1FZfF8N4R70w8b3xdqdWAXl2DaVCNRvAw-uA0nCCfAI)
 
 **Screenshots:**
 

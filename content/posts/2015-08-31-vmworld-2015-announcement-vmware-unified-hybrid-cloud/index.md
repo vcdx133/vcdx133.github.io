@@ -26,7 +26,7 @@ VMware Unified Hybrid Cloud has been announced.
 - Support for Workload Portability: Replication-based Migration & Cross Cloud vMotion
 - [Includes features from SRM 6.1](https://vcdx133.com/2015/08/31/vmworld-2015-announcement-srm-6-1/)
 - [Includes features from VAIO](https://vcdx133.com/2015/08/31/vmworld-2015-announcement-vsphere-apis-for-io-filtering/)
-- [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_unified_hybrid_cloud_announcement.pdf)
+- [Official VMware Press Release](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBr9FnIrhf8RZGBbklYvz5ZAUFw_7IKgh3bJr_YVUOCndE)
 
 **Screenshots:**
 
