@@ -106,7 +106,7 @@ showTableOfContents: false
 **2019**
 
 - [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDeBxfIAqraQYvxxCGfnDxOAeJgGtDRYiRp1AjJV_NQaWs)
-- [Renewed VMware vExpert 2014 – 2019 (6 years)](https://vexpert.vmware.com/directory/1531)
+- [Renewed VMware vExpert 2014 – 2019 (6 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s7a1eb1d711c74be9a4801920c8868764)
 - [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
 - [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
