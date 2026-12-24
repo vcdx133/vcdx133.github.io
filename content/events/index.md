@@ -109,8 +109,8 @@ showTableOfContents: false
 
 - [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years)](/events/watch/?v=IQDeBxfIAqraQYvxxCGfnDxOAeJgGtDRYiRp1AjJV_NQaWs)
 - [Renewed VMware vExpert 2014 – 2019 (6 years)](/events/watch/?v=IQDXsR56xxHpS6SAGSDIhodkAYCIK_qqt4UULugYYBd0G2Y)
-- [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
-- [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
+- [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
+- [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
 - [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](/events/watch/?v=IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
 - [Nutanix Podcast – Guest discussing The Nutanix Design Guide](/events/watch/?v=IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
 - [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](/events/watch/?v=IQBGhxfp7ztET7M6NhDiAYs-AdtirUD9tA-Edemurpy9oUw)
