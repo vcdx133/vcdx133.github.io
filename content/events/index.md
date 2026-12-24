@@ -170,7 +170,7 @@ showTableOfContents: false
 
 - [Nutanix Technology Champion 2016](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDLFMb0YcYERKU0Gyhlw5_xAQ6cHXVju81DLKI9OPtqzF8)
 - Renewed Cisco Champion 2014 – 2016
-- [Renewed VMware vExpert 2014 – 2016 (3 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
+- [Renewed VMware vExpert 2014 – 2016 (3 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s85e78187d1804499a1d20dc62439837d)
 - [Published in PernixData vSphere Pocketbook 3.0](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](http://itaseries.com/books-in-ita-series/itas-foundation-in-the-art-of-infrastructure-design/)
 - [VMturbo Green Circle Podcast with Eric Wright (Episode 21) – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
