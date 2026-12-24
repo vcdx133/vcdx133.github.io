@@ -9,6 +9,8 @@ showReadingTime: false
 showTableOfContents: false
 ---
 
+*Note: Links on this page point to archived copies of these articles, presentations, podcasts, and recordings to preserve them as original URLs and external sites expire or go offline.*
+
 [Rene van den Bedem](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBQ54yzG019Sa70LkM94LQhAbMcDRFV-BIse1EDCl6voYk) has participated in the following community events and publications:
 
 **2027**
