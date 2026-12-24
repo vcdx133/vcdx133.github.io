@@ -186,7 +186,7 @@ showTableOfContents: false
 
 - [EMC Elect 2015](/wp-content/uploads/2015/02/2015-emc-elect-official-list.pdf)
 - Renewed Cisco Champion 2014 – 2015
-- [Renewed VMware vExpert 2014 – 2015 (2 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
+- [Renewed VMware vExpert 2014 – 2015 (2 years)](https://vexpert.vmware.com/directory/1531)
 - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
