@@ -19,7 +19,7 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA0EXNoCMkCQ5nQzq2kWc7GAZRsKkAogkiMxEYmTzeWlh8)
 - [Renewed VMware vExpert 2014 – 2026 (13 years)](https://vexpert.vmware.com/directory/1531)
-- Attended 2-day Nutanix Technology Champion Tech Connect 2026 event at Nutanix HQ SJC
+- [Attended 2-day Nutanix Technology Champion Tech Connect 2026 event at Nutanix HQ SJC](https://1drv.ms/i/c/453dcf4b2d7a3d20/IQAvwtUURSKLSqCbTv2xcAdcATK6hTYjIw7_EI6DFubideY)
 
 **2025**
 
@@ -46,7 +46,7 @@ showTableOfContents: false
 - [The Forecast by Nutanix Podcast: Architecting Paths from Private Data Centers to Azure Public Cloud](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAb-HxmDNGVRqHg_qELCjV_AR5eGRLknil2l19ZwseEfcA)
 - [VMware Explore US 2024 – Co-presented HOL ELW “Modernize Azure VMware Solution Workloads with Azure Native Services [ELW2510LVS]”](https://event.vmware.com/flow/vmware/explore2024lv/content/page/catalog?tab.contentcatalogtabs=1627421929827001vRXW&search=bedem)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Design with Azure VMware Solution”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDLKg5-BQ83SqwkjpWk4bgAAc_q1JWU7RWCriIjUBK8cvY)
-- Attended 2-day Nutanix Technology Champion Tech Connect 2024 event at Nutanix HQ SJC
+- [Attended 2-day Nutanix Technology Champion Tech Connect 2024 event at Nutanix HQ SJC](https://1drv.ms/i/c/453dcf4b2d7a3d20/IQDjztO1EpnHSJaZp25Fm4mJAXQENu4qu0Sv8VfnHPwG02k)
 
 **2023**
 
