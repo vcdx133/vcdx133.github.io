@@ -113,7 +113,7 @@ showTableOfContents: false
 - [Nutanix Podcast – Guest discussing The Nutanix Design Guide](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
 - [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBGhxfp7ztET7M6NhDiAYs-AdtirUD9tA-Edemurpy9oUw)
 - [Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv](https://web.archive.org/web/20200925155147/http://nutanix.crndigitalnewsroom.com/?playlistVideoId=6038212216001)
-- [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](https://twitter.com/PGelsinger/status/1166818468739469312)
+- [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBOqaR4GyMORaYazK5_j_SoAb3RMGBpoj9q8EhXVAqaq_0?e=SsPfr3)
 - [Presented a session titled “The IT Utility Model” at a Nutanix Brewtanix event in Dayton, OH](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZIp-FqwjMRJLanYnxPD-tASBlbYuSUQYV925wMre06dc)
 - Presented a session titled “The IT Utility Model” at a Nutanix customer event in NYC, NY
 - Presented a session titled “The IT Utility Model” at a Nutanix User Group event in Jacksonville, FL
