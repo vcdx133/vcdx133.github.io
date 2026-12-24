@@ -83,8 +83,8 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion Elite 2016 – 2021 (6 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZiJoiBfhfSYROnKI1fZAUAU_fN7EJ6tM3uVtbck9-8po?e=6CNMW3)
 - [Keynote speaker of Spanish speaking LATAM Nutanix User Group Feb 3, 2021](https://next.nutanix.com/events/nutanix-user-group-latam-50)
-- [Renewed VMware vExpert 2014 – 2021 (8 years)](https://vexpert.vmware.com/directory/1531)
-- [Awarded VMware vExpert VMware Cloud on AWS 2021](https://vexpert.vmware.com/directory/1531)
+- [Renewed VMware vExpert 2014 – 2021 (8 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!scd039cb087944dfcbee52f520b53e5d5)
+- [Awarded VMware vExpert VMware Cloud on AWS 2021](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!scd039cb087944dfcbee52f520b53e5d5)
 - [VMware VCDX Deep Dive Series – Operational Approaches session](https://learning.customerconnect.vmware.com/oltpublish/site/openlearn.do?dispatch=previewLesson&id=55e2f4e1-1671-11ec-8643-0cc47adeb5f8&inner=false)
 - [Mentioned in VMware Blog for new VCDXs in 2021](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g?e=3jE2cx)
 - [Authored AWS Reference Architecture “BYOIP to VMware Cloud on AWS”](https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/VMware_cloud-on-AWS_BYOIP_ra.pdf?did=wp_card&trk=wp_card)
