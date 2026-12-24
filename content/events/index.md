@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T19:46:59-05:00"
+lastmod: "2026-12-23T21:05:44-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -190,7 +190,7 @@ showTableOfContents: false
 - [vBrownbag VCDX Panel Discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
-- [Voted #37 in the Top vBlog 2015](http://vsphere-land.com/news/top-vblog-2015-full-results.html)
+- [Voted #37 in the Top vBlog 2015](/wp-content/uploads/2015/03/2015-top-vblog-full-results.pdf)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
 - Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
 - [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](https://www.virtualdesignmaster.com/)
