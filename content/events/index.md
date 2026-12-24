@@ -64,7 +64,7 @@ showTableOfContents: false
 - [Online with an Architect Podcast Audio – Guest discussing Enterprise Architecture and Azure VMware Solution](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAtCqA2nsFPS5fYfivzb9ZYAQalyeDPD3wJMpb5hdcfXGk)
 - [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](https://event.vmware.com/flow/vmware/explore2023lv/content/page/catalog?search=CEIT3041LVS&tab.contentcatalogtabs=1627421929827001vRXW)
 - VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”
-- VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIT2451BCNS]”
+- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIB2451BCNS]”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDRfbShQr9fRJDD-7PlmvJZAdCJZtJ20OTa4P5_5QjJSKQ?e=p0cVDF)
 
 **2022**
 
