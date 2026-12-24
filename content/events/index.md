@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T21:09:48-05:00"
+lastmod: "2026-12-24T16:42:17-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -9,7 +9,7 @@ showReadingTime: false
 showTableOfContents: false
 ---
 
-[Rene van den Bedem](https://www.linkedin.com/in/vcdx133/) has participated in the following community events and publications:
+[Rene van den Bedem](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBQ54yzG019Sa70LkM94LQhAbMcDRFV-BIse1EDCl6voYk) has participated in the following community events and publications:
 
 **2027**
 
