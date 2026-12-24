@@ -13,7 +13,7 @@ showTableOfContents: false
 
 **2027**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2027 (11 years)](https://next.nutanix.com/community-blog-154/celebrating-the-2027-nutanix-technology-champions-46119)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2027 (11 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAvxqmF7PgxQYwPVhx90xbUAV0gke_T8V3wqh9eDE_oWSM)
 
 **2026**
 
