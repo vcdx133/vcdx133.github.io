@@ -61,3 +61,25 @@ img.single_hero_round[src*="hero-npx"] {
   max-height: none !important;
   object-fit: contain;
 }
+
+/* Events MP4 player at /events/watch/ */
+.events-watch-year {
+  margin: 0.35rem 0 1.25rem;
+  font-size: 0.95rem;
+  color: inherit;
+  opacity: 0.75;
+}
+.events-watch-video {
+  display: block;
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  background: #000;
+  border-radius: 0.375rem;
+}
+.events-watch-actions {
+  margin-top: 1rem;
+}
+.events-watch-body {
+  margin-bottom: 3rem;
+}

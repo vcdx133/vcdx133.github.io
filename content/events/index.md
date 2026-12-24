@@ -60,7 +60,7 @@ showTableOfContents: false
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Syslog Forwarder”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCCu0bUEJbKR7Fr-aR7c1xMAQo-Q7OhlqDWebQaCuiv6qs)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Performance Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBZ-kX3b_4lRYKVRhuXKnvZAR8iRUcS29L73c6FS9IlG6M)
 - [Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDxm3iu8zgqRKsUQA3G4u9mAUT7YLDU7WRpD1fJeG14pVc)
-- [Online with an Architect Podcast Video – Guest discussing Enterprise Architecture and Azure VMware Solution](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU)
+- [Online with an Architect Podcast Video – Guest discussing Enterprise Architecture and Azure VMware Solution](/events/watch/?v=IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU)
 - [Online with an Architect Podcast Audio – Guest discussing Enterprise Architecture and Azure VMware Solution](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAtCqA2nsFPS5fYfivzb9ZYAQalyeDPD3wJMpb5hdcfXGk)
 - [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](https://event.vmware.com/flow/vmware/explore2023lv/content/page/catalog?search=CEIT3041LVS&tab.contentcatalogtabs=1627421929827001vRXW)
 - VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”
@@ -95,7 +95,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2020 (7 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWTSO60_SBR4Az-7OgofW4ATMAZ91lOT3T2a9dQYaes2U)
 - [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
-- [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
+- [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](/events/watch/?v=IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 1](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 2](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 3](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
@@ -125,10 +125,10 @@ showTableOfContents: false
 - [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://web.archive.org/web/20180825084707/http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
 - [Tech Field Day – Storage Field Day 16 Delegate](https://techfieldday.com/event/sfd16/)
 - [Quoted in Nutanix Case Study – RoundTower Relies on Nutanix](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDmTLnawCQkRojQZefT0oJ3ARecZkXRq5r9d9rZmAn1T-8)
-- [Nutanix Education – Nutanix Certification Story](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs)
-- [Virtual Design Master 2018 – Master Class Panelist](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok)
+- [Nutanix Education – Nutanix Certification Story](/events/watch/?v=IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs)
+- [Virtual Design Master 2018 – Master Class Panelist](/events/watch/?v=IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok)
 - [Nutanix Education – NPX Certification Profile](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCQr_Ss9D88SK0VooSLrO1QAcJdYuN43QSy1o2N9ZagaN4)
-- [VMware vSphere 6.7 User Review Video](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ)
+- [VMware vSphere 6.7 User Review Video](/events/watch/?v=IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ)
 - Nutanix 2018 NTC & Community Award winner
 - Nutanix 2018 Certification & Education Award winner
 - [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBntuTbYmwnS7Mp9-4LgdDdAdKmXsLiuvT6nMfeZRsVef4)
@@ -175,8 +175,8 @@ showTableOfContents: false
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](http://itaseries.com/books-in-ita-series/itas-foundation-in-the-art-of-infrastructure-design/)
 - [VMturbo Green Circle Podcast with Eric Wright (Episode 21) – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
 - [VMware vExpert NSX 2016](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
-- [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
-- [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
+- [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](/events/watch/?v=IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
+- [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
 - [SiliconAngle theCube Article – interview with Chris Skinner and myself about the NPX Program](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
 - [Voted #19 in the Top vBlog 2016](https://web.archive.org/web/20160704094030/http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
 - [Virtual Design Master Competition Season 4 – Judge](https://virtualdesignmaster.io/)
@@ -190,8 +190,8 @@ showTableOfContents: false
 - Renewed Cisco Champion 2014 – 2015
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCc_ptaxke9R56m8yQxXAitAZN08Arn5aGDxHfNu7b96_0)
 - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
-- [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
-- [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
+- [vBrownbag VCDX session “What is required in a #VCDX Submission”](/events/watch/?v=IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY)
+- [#vBrownbag #VCDX series – Art of Infrastructure Design](/events/watch/?v=IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k)
 - [Voted #37 in the Top vBlog 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQABJDAIXRAqSI3bMNDln_ylASZDAMygRdx4rygrimjQpP4)
 - Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
@@ -202,24 +202,24 @@ showTableOfContents: false
 
 - [Blogging at “vcdx133.com” since April 2014](https://vcdx133.com/)
 - [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
-- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
+- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
 - [VMware vExpert 2014](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc)
 - [VUPaaS Podcast #20 – Guest](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCdozkn0f83RYvTMn6aJfEnAcisMjDSEo8yUKUOjKemdLE)
-- [Virtual Design Master Competition Season 2 – Sponsor](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
+- [Virtual Design Master Competition Season 2 – Sponsor](/events/watch/?v=IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
 - [VMware Communities Roundtable Podcast #289 – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE)
 - VMworld US 2014 – Official Blogger
 - [VMworld US 2014 – Co-Presented Session MGT2240](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCp0z2_OkdISYTCeMygR53uAYv1S_aWw4p1NTS00aNXzOc)
-- VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M) & [“Application Transformations”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ)
-- vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0?e=mFTG9N)
+- VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](/events/watch/?v=IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M) & [“Application Transformations”](/events/watch/?v=IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ)
+- vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](/events/watch/?v=IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0)
 - [SearchVMware at TechTarget Article with Tom Walat – “From VMware virtualization novice to VCDX in five years”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWknBTM4jpS5m23s42Vhm9AfE41vpCLCmgtILHmrLvEHM)
 - [SearchVMware at TechTarget Podcast with Tom Walat – “From VMware virtualization novice to VCDX in five years”](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCtHE_52hsdSLxc8Oa3aqnNAVG_U5EFaBUmZ5gBuv0JteE)
 - [vCatchup Podcast Audio with Craig Waters](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQA-IcVV79S7SKLAS1DmFAVbAZHMMVy0J6oHK2de6FO3z5U)
-- [vCatchup Podcast Video with Craig Waters](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDFax9nMCkFTqH_iZxIio5tAf3Ie4Sn99RT2XlER92Q2ds)
+- [vCatchup Podcast Video with Craig Waters](/events/watch/?v=IQDFax9nMCkFTqH_iZxIio5tAf3Ie4Sn99RT2XlER92Q2ds)
 - [vCatchup Article with Craig Waters](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWizs_GzuYQ6DJwxRRgYhSAbtVsnV9TaFRcknHmcDrAj8)
 
 **2013**
 
 - [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBpNUMjLR3xRIbDD5cdPV9fAVd8AcesIyaWj0fWv2fZSew?e=nzSdtg)
-- [VMworld EU 2013 – Reference Customer Video](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDSloN5uIuTR612q-MqcA59AQ2b99c2KyO6Pe77lS4VpqY)
+- [VMworld EU 2013 – Reference Customer Video](/events/watch/?v=IQDSloN5uIuTR612q-MqcA59AQ2b99c2KyO6Pe77lS4VpqY)
 - [Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQACTqvJ2eYrT77gLmAYP1YTAfmqMcdzjo6cFRRNf_lxvUU)

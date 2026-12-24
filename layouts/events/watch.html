@@ -1,0 +1,48 @@
+{{ define "main" }}
+  <article class="events-watch">
+    <header id="single_header" class="mt-5 max-w-prose">
+      {{ if .Params.showBreadcrumbs | default false }}
+        {{ partial "breadcrumbs.html" . }}
+      {{ end }}
+      <h1 id="watch-title" class="mt-0 text-4xl font-extrabold text-neutral-900 dark:text-neutral">
+        {{ .Title | emojify }}
+      </h1>
+      <p id="watch-year" class="events-watch-year" hidden></p>
+    </header>
+
+    <section class="events-watch-body max-w-prose">
+      <div id="watch-player" hidden>
+        <video
+          id="watch-video"
+          class="events-watch-video"
+          controls
+          preload="metadata"
+          playsinline
+        >
+          Your browser cannot play this video.
+        </video>
+        <p class="events-watch-actions">
+          <a id="watch-download">Download MP4</a>
+          <span aria-hidden="true"> · </span>
+          <a href="/events/">Back to Events</a>
+        </p>
+      </div>
+
+      <div id="watch-missing">
+        <p>Video not found. Choose a video from the Events page.</p>
+        <p><a href="/events/">Back to Events</a></p>
+      </div>
+
+      <noscript>
+        <p>JavaScript is required to play Events videos on this page.</p>
+        <p><a href="/events/">Back to Events</a></p>
+      </noscript>
+    </section>
+  </article>
+
+  {{ $alg := .Site.Params.fingerprintAlgorithm | default "sha256" }}
+  {{ with resources.Get "js/events-watch.js" }}
+    {{ $js := . | resources.Minify | resources.Fingerprint $alg }}
+    <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+  {{ end }}
+{{ end }}
