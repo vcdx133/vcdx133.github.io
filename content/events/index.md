@@ -142,7 +142,7 @@ showTableOfContents: false
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDlqoP5uBXlRaA0gfGgoPh3AYZSUcQ20JhWnUA3eAunHVk)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoPrCdLu8xQJD__L7XnQH5AVvEX0MufD85JDWI7ouIC2g)
 - [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](http://events.actualtechmedia.com/register-now/12/data-center-madness-round-1/?pr=74)
-- [Dell-EMC Elect 2017](https://community.emc.com/docs/DOC-57425)
+- [Dell-EMC Elect 2017](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBv4KNSDFS6RoMAyOLbXf25Abj4t9-ExIdNxt-0oIPR0_U)
 - [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQClt4nJvusiRZMLl87S854NATyetX90Ft0S0cgKrHeGiG8)
 - [Mentioned in comSpark article – “Every Brick Counts”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDvk6R48ISkSIu1dYrVWdX6AWQxbGFCTdk0zwNyCknJbHM)
 - [Co-authored Turbonomic Technical Poster](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
