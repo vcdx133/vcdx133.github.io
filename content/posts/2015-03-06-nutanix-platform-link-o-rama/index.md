@@ -135,7 +135,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 
 **Nutanix Xtreme Computing Platform Troubleshooting**
 
-- [Running Quick Diagnostics Performance Test On Nutanix with Diagnostics.py by Michael Webster](Running%20Quick Diagnostics Performance Test On Nutanix with Diagnostics.py)
+- [Running Quick Diagnostics Performance Test On Nutanix with Diagnostics.py by Michael Webster](https://longwhiteclouds.com/2015/01/31/running-quick-diagnostics-performance-test-on-nutanix-with-diagnostics-py/)
 - [Nutanix SQL Server DB VAAI Clone Performance by Michael Webster](https://longwhiteclouds.com/2014/03/28/sql-and-oracle-on-nutanix-papers-hot-of-the-press/)
 - [vSphere 5.5 U1 NFS APD Fix out by Derek Seaman](https://www.derekseaman.com/2014/06/vsphere-5-5-u1-nfs-apd-fix-out.html)
 - [Problem connection vCenter Orchestrator to vRealize Automation by Magnus Andersson](http://vcdx56.com/2015/01/27/problem-connection-vcenter-orchestrator-vrealize-automation/)
