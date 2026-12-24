@@ -18,7 +18,7 @@ showTableOfContents: false
 **2026**
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA0EXNoCMkCQ5nQzq2kWc7GAZRsKkAogkiMxEYmTzeWlh8)
-- [Renewed VMware vExpert 2014 – 2026 (13 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!sb0fbfb620032474dac4098dfbb72930d)
+- [Renewed VMware vExpert 2014 – 2026 (13 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBi-_uwMgBNR6xAmN-7cpMNAc9wmoKj2Sl-WrZUhvwVm-k)
 - [Attended 2-day Nutanix Technology Champion Tech Connect 2026 event at Nutanix HQ SJC](https://1drv.ms/i/c/453dcf4b2d7a3d20/IQAvwtUURSKLSqCbTv2xcAdcATK6hTYjIw7_EI6DFubideY)
 
 **2025**
