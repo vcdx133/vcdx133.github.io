@@ -124,7 +124,8 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQABUnR8x2WySbwXXwXZNprSAZT5rKJNp-D7CFrIZ6-YL08)
 - [Renewed VMware vExpert 2014 – 2018 (5 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA_c5vLGFOlR4u_Luug3x_cAZxONVDUGsvbFdMgc2NU-Xw)
-- [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://web.archive.org/web/20180825084707/http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
+- [ExploreVM Article – Nutanix .NEXT 2018 Review Guest](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB0_Hcm53A9T5hETpVM3qNpAZro_5gDfWxg-GkMc4fa87M?e=sFcuNl)
+- [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQD5MIrkVpyZTK3f7qlYTZP8AVI8ZoctqzFdNOsJW05C07E?e=YqtAYK)
 - [Tech Field Day – Storage Field Day 16 Delegate](https://techfieldday.com/event/sfd16/)
 - [Quoted in Nutanix Case Study – RoundTower Relies on Nutanix](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDmTLnawCQkRojQZefT0oJ3ARecZkXRq5r9d9rZmAn1T-8)
 - [Nutanix Education – Nutanix Certification Story](/events/watch/?v=IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs)
