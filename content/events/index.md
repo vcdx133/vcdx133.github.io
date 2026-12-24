@@ -50,17 +50,18 @@ showTableOfContents: false
 
 **2023**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 (7 years)](https://next.nutanix.com/community-blog-154/welcome-nutanix-technology-champions-for-2023-41415)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 (7 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAec2xRKHBIRppq5SuHo_0TAbPPwwnfsmiZ3CQBPRILwiI)
 - [Renewed VMware vExpert 2014 – 2023 (10 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert Multi-Cloud 2021 – 2023 (3 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert PRO 2022 – 2023 (2 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert Cloud Provider 2022 – 2023 (2 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2023 (4 years)](https://vexpert.vmware.com/directory/1531)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Recoverability Design Considerations”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-recoverability-design-considerations/ba-p/3746509)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Syslog Forwarder”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-syslog-forwarder/ba-p/3698210)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Performance Design Considerations”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-performance-design-considerations/ba-p/3903291)
-- Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam
-- [Online with an Architect Podcast – Guest discussing Enterprise Architecture and Azure VMware Solution](https://www.youtube.com/watch?v=mpdIcLAQM9w)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Recoverability Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCiawMjJ-5NR7fTU0K4wM0xAdiAH4NIiAOsWxHA-Cf2tdg)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Syslog Forwarder”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCCu0bUEJbKR7Fr-aR7c1xMAQo-Q7OhlqDWebQaCuiv6qs)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Performance Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBZ-kX3b_4lRYKVRhuXKnvZAR8iRUcS29L73c6FS9IlG6M)
+- [Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDxm3iu8zgqRKsUQA3G4u9mAUT7YLDU7WRpD1fJeG14pVc)
+- [Online with an Architect Podcast Video – Guest discussing Enterprise Architecture and Azure VMware Solution](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU)
+- [Online with an Architect Podcast Audio – Guest discussing Enterprise Architecture and Azure VMware Solution](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAtCqA2nsFPS5fYfivzb9ZYAQalyeDPD3wJMpb5hdcfXGk)
 - [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](https://event.vmware.com/flow/vmware/explore2023lv/content/page/catalog?search=CEIT3041LVS&tab.contentcatalogtabs=1627421929827001vRXW)
 - VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”
 - VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIT2451BCNS]”
