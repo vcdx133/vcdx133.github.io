@@ -23,11 +23,11 @@ showTableOfContents: false
 
 **2025**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2025 (9 years)](https://next.nutanix.com/community-blog-154/introducing-the-nutanix-technology-champions-for-2025-a-celebration-of-excellence-and-innovation-43855)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2025 (9 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBL1kpjUZ2oTr4cJc8pLUcsAQsKY4eVNAJdJGVn6xXuVg0)
 - [Renewed VMware vExpert 2014 – 2025 (12 years)](https://vexpert.vmware.com/directory/1531)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0004 Remediation”](https://techcommunity.microsoft.com/blog/azuremigrationblog/azure-vmware-solution-broadcom-vmsa-2025-0004-remediation/4388074)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0013 Remediation”](https://techcommunity.microsoft.com/blog/azuremigrationblog/azure-vmware-solution-broadcom-vmsa-2025-0013-remediation/4433430)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Take Control of your Azure VMware Solution Maintenance Schedule”](https://techcommunity.microsoft.com/blog/azuremigrationblog/take-control-of-your-azure-vmware-solution-maintenance-schedule/4434496)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0004 Remediation”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAl-fJ8i5wpSrt6y0hLJLGHAd5vikaR61l_pGb1t2spPK8)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0013 Remediation”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwZT0mEakzS46cI7JquWWYAfs2f0kKM-7GJEyteUI3nk4)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Take Control of your Azure VMware Solution Maintenance Schedule”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB3MbJYP77EQ76HaoPqp11lAacoleI4yFGgYIWDPSy0qI8)
 
 **2024**
 
