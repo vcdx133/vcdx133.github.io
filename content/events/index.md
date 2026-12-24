@@ -137,7 +137,7 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCzf87LHXgpR5xmHEgteS8NATkqvkJO38vRUqCjVJQNIWs)
 - [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQB7P_c96iFaSZMWsNwyc3ZLAWu8_OTAt-BPlEfPmdeqYdc)
-- [Renewed VMware vExpert 2014 – 2017 (4 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s8d01dfd0c910460b8cc144b239dddeca)
+- [Renewed VMware vExpert 2014 – 2017 (4 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDQ3wGNEMkLRozBRLI53d7KAYHRWhvStzD090c2pV3vizw)
 - [VMware Education & Certification Blog – The Triple VCDXs Interview](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDPqGjOMY7zQ5Ywv-h490cAAcORBfjIfyTUQFR9dzPgl-4)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDlqoP5uBXlRaA0gfGgoPh3AYZSUcQ20JhWnUA3eAunHVk)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoPrCdLu8xQJD__L7XnQH5AVvEX0MufD85JDWI7ouIC2g)
