@@ -53,7 +53,7 @@ Here are some details about the solution from the NTC briefing:
 - Nutanix supports mixed Nutanix and Non-Nutanix workloads on the same Fabric Interconnects.  During the Foundation process, candidate UCS servers are identified by serial number for bare-metal imaging.
 - Cisco UCS Service Profile Templates for Nutanix Servers will be automatically deployed via the Foundation Tool.  The UCS Manager UI details will take the place of the IPMI fields in Foundation.
 - The Capacity Planner feature of Prism Central will not support Cisco UCS until later this year.
-- [Here is the Nutanix Cisco UCS Field Installation Guide for those that are interested in the details.](/wp-content/uploads/2016/08/field_installation_guide-v3_2-cisco_ucs.pdf)
+- [Here is the Nutanix Cisco UCS Field Installation Guide for those that are interested in the details.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSXLe1xqFnQqQxtyAwRVW8AdWDRMuE9LaoLazoEC2ZcQU)
 
 Screenshots:
 
