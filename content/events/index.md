@@ -111,7 +111,7 @@ showTableOfContents: false
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
 - [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
 - [Nutanix Podcast – Guest discussing The Nutanix Design Guide](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
-- [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](https://web.archive.org/web/20180705114452/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html)
+- [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBGhxfp7ztET7M6NhDiAYs-AdtirUD9tA-Edemurpy9oUw)
 - [Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv](https://web.archive.org/web/20200925155147/http://nutanix.crndigitalnewsroom.com/?playlistVideoId=6038212216001)
 - [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](https://twitter.com/PGelsinger/status/1166818468739469312)
 - [Presented a session titled “The IT Utility Model” at a Nutanix Brewtanix event in Dayton, OH](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZIp-FqwjMRJLanYnxPD-tASBlbYuSUQYV925wMre06dc)
