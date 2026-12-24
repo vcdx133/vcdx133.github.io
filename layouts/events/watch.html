@@ -18,29 +18,55 @@
           controls
           preload="metadata"
           playsinline
+          hidden
         >
           Your browser cannot play this video.
         </video>
+        <audio
+          id="watch-audio"
+          class="events-watch-audio"
+          controls
+          preload="metadata"
+          hidden
+        >
+          Your browser cannot play this audio.
+        </audio>
+        <div id="watch-pdf" class="events-watch-pdf" hidden>
+          <div class="events-watch-pdf-toolbar">
+            <button type="button" id="watch-pdf-prev">Previous page</button>
+            <span id="watch-pdf-status">Loading PDF…</span>
+            <button type="button" id="watch-pdf-next">Next page</button>
+            <button type="button" id="watch-pdf-zoom-out">Zoom out</button>
+            <button type="button" id="watch-pdf-zoom-in">Zoom in</button>
+          </div>
+          <p id="watch-pdf-error" class="events-watch-pdf-error" hidden></p>
+          <div id="watch-pdf-pages" class="events-watch-pdf-pages"></div>
+        </div>
         <p class="events-watch-actions">
-          <a id="watch-download">Download MP4</a>
+          <a id="watch-download">Download</a>
+          <span id="watch-onedrive-sep" aria-hidden="true"> · </span>
+          <a id="watch-onedrive">Open on OneDrive</a>
           <span aria-hidden="true"> · </span>
           <a href="/events/">Back to Events</a>
         </p>
       </div>
 
       <div id="watch-missing">
-        <p>Video not found. Choose a video from the Events page.</p>
+        <p>Item not found. Choose an item from the Events page.</p>
         <p><a href="/events/">Back to Events</a></p>
       </div>
 
       <noscript>
-        <p>JavaScript is required to play Events videos on this page.</p>
+        <p>JavaScript is required to view Events videos, audio, and PDFs on this page.</p>
         <p><a href="/events/">Back to Events</a></p>
       </noscript>
     </section>
   </article>
 
   {{ $alg := .Site.Params.fingerprintAlgorithm | default "sha256" }}
+  {{ $items := hugo.Data.events_watch | jsonify }}
+  {{ $dataJS := printf "window.EVENTS_WATCH_ITEMS=%s;" $items | resources.FromString "js/events-watch-data.js" | resources.Minify | resources.Fingerprint $alg }}
+  <script src="{{ $dataJS.RelPermalink }}" integrity="{{ $dataJS.Data.Integrity }}"></script>
   {{ with resources.Get "js/events-watch.js" }}
     {{ $js := . | resources.Minify | resources.Fingerprint $alg }}
     <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>

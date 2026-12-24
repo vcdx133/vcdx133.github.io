@@ -1,0 +1,8 @@
+Mozilla PDF.js 6.5.438
+Vendored from the official pdfjs-dist npm package (Apache-2.0).
+Runtime files:
+  /js/pdf.min.mjs
+  /js/pdf.worker.min.mjs
+  /js/pdfjs/cmaps/
+  /js/pdfjs/standard_fonts/
+  /js/pdfjs/wasm/
