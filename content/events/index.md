@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T19:43:30-05:00"
+lastmod: "2026-12-23T19:44:45-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -168,7 +168,7 @@ showTableOfContents: false
 **2016**
 
 - [Nutanix Technology Champion 2016](https://web.archive.org/web/20151203195638/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2016-Nutanix-Technology-Champions/ba-p/6382)
-- [Renewed Cisco Champion 2014 – 2016](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
+- Renewed Cisco Champion 2014 – 2016
 - [Renewed VMware vExpert 2014 – 2016 (3 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [Published in PernixData vSphere Pocketbook 3.0](/wp-content/uploads/2017/10/vsphere_pocketbook_3-final.pdf)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](http://itaseries.com/books-in-ita-series/itas-foundation-in-the-art-of-infrastructure-design/)
@@ -185,7 +185,7 @@ showTableOfContents: false
 **2015**
 
 - [EMC Elect 2015](https://community.emc.com/community/connect/emc_elect/blog/2015/02/22/the-emc-elect-of-2015--official-list)
-- [Renewed Cisco Champion 2014 – 2015](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
+- Renewed Cisco Champion 2014 – 2015
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [vBrownbag VCDX Panel Discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/)
@@ -201,7 +201,7 @@ showTableOfContents: false
 - [Blogging at “vcdx133.com” since April 2014](/)
 - [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
 - [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://vimeo.com/96191043)
-- [Cisco Champion 2014](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
+- Cisco Champion 2014
 - [VMware vExpert 2014](https://vexpert.vmware.com/directory/1531)
 - [VUPaaS Podcast #20 – Guest](https://web.archive.org/web/20161029231315/http://vupaas.com/2014/08/12/episode20/)
 - [Virtual Design Master Competition Season 2 – Sponsor](https://www.youtube.com/watch?v=qMlQ_Uz_nHo)
