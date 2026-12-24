@@ -104,18 +104,18 @@ showTableOfContents: false
 
 **2019**
 
-- [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years)](https://next.nutanix.com/blog-40/welcome-to-the-2019-nutanix-technology-champions-ntc-31459)
+- [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDeBxfIAqraQYvxxCGfnDxOAeJgGtDRYiRp1AjJV_NQaWs)
 - [Renewed VMware vExpert 2014 – 2019 (6 years)](https://vexpert.vmware.com/directory/1531)
 - [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](https://events.rainfocus.com/widget/vmware/empowerams2019/amscatalog?search=bedem)
-- [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](/wp-content/uploads/2019/10/the-nutanix-design-guide-first-edition.pdf)
-- [Nutanix Podcast – Guest discussing The Nutanix Design Guide](https://soundcloud.com/nutanixnext/the-nutanix-design-guide-book-at-next)
+- [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
+- [Nutanix Podcast – Guest discussing The Nutanix Design Guide](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
 - [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](https://web.archive.org/web/20180705114452/https://education.emc.com/content/emc/en-us/home/Master-Enterprise-Architect.html)
 - [Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv](https://web.archive.org/web/20200925155147/http://nutanix.crndigitalnewsroom.com/?playlistVideoId=6038212216001)
 - [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](https://twitter.com/PGelsinger/status/1166818468739469312)
-- [Presented a session titled “The IT Utility Model” at a Nutanix Brewtanix event in Dayton, OH](https://events.nutanix.com/event/?id=1559050885-5ced3a8559826-5ced3d5dd10aa)
+- [Presented a session titled “The IT Utility Model” at a Nutanix Brewtanix event in Dayton, OH](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZIp-FqwjMRJLanYnxPD-tASBlbYuSUQYV925wMre06dc)
 - Presented a session titled “The IT Utility Model” at a Nutanix customer event in NYC, NY
-- [Presented a session titled “The IT Utility Model” at a Nutanix User Group event in Jacksonville, FL](https://events.nutanix.com/event/?id=1571667997-5dadc01de22c4-5daf2ef354002)
+- Presented a session titled “The IT Utility Model” at a Nutanix User Group event in Jacksonville, FL
 
 **2018**
 
