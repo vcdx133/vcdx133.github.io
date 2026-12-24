@@ -93,8 +93,8 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion Elite 2016 – 2020 (5 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAWjBTCUgu2QolhIWNgQQ1AAZ6bFslDIatd9qr2eSpzQbc)
 - [Renewed VMware vExpert 2014 – 2020 (7 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWTSO60_SBR4Az-7OgofW4ATMAZ91lOT3T2a9dQYaes2U)
-- [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://web.archive.org/web/20200926052853/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
-- [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://web.archive.org/web/20200926052853/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
+- [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
+- [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 1](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 2](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
