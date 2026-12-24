@@ -48,7 +48,7 @@ What do I think needs to change?
 - Or change the “Emeritus” logic to keep certifications derived from the latest exams current,
 - And align the VMware Certification and VMware Partner Central policies to match.
 
-[I have created a PDF that breaks down the upgrade logic for every 2019 expert and advanced certification – VCIX was ignored, since these are digital badges (located in VMware Certification Manager – see PDF for exact location).](/wp-content/uploads/2020/01/vmware-certification-logic.pdf) Some interesting points to note:
+[I have created a PDF that breaks down the upgrade logic for every 2019 expert and advanced certification – VCIX was ignored, since these are digital badges (located in VMware Certification Manager – see PDF for exact location).](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDlrDLJ3_BdT7WXw3_yV3UvAdqgMqyJvl3i_4tJNqryiJs) Some interesting points to note:
 
 - The VCAP-DCV Deploy and Design 2019 certifications list 2019 exams (3V0-21.19 and 3V0-22.19) that were never released.
 - The VCAP-CMA Deploy 2019 exam (3V0-31.19) is listed as active, but cannot be scheduled in the USA.
