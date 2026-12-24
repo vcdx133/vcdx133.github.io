@@ -188,7 +188,7 @@ showTableOfContents: false
 
 - [EMC Elect 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzf5Wuc80kSIik46B-mgHHAWGj7vNfaMNED2tz9VQF37I)
 - Renewed Cisco Champion 2014 – 2015
-- [Renewed VMware vExpert 2014 – 2015 (2 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s5a9bfe9c47c647bd9ea6f324315c08ad)
+- [Renewed VMware vExpert 2014 – 2015 (2 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCc_ptaxke9R56m8yQxXAitAZN08Arn5aGDxHfNu7b96_0)
 - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
