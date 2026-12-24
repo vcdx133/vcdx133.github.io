@@ -17,7 +17,7 @@ featureimage: "feature.jpg"
 
 This week, Nutanix .NEXT 2019 US is being held in Anaheim. There are ten announcements of note in the Private Cloud, Multi-Cloud and Edge spaces:
 
-- [First Edition of The Nutanix Design Guide released – download the PDF.](/wp-content/uploads/2019/05/the-nutanix-design-guide-first-edition.pdf)
+- [First Edition of The Nutanix Design Guide released – download the PDF.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
 - Nutanix Buckets for Object Storage: Available on May 15 with Buckets and Buckets Pro licensing.
 - Nutanix Mine for secondary storage: Available in H2-2019. Available in Small (96TB) and Medium (192TB) sizes. Will support Veeam, HYCU, Commvault, Unitrends and Veritas.
 - Nutanix Era simplifies database operations: Added support for SQL-Server AAG, PostreSQL HA, Oracle Patch Management & RBAC.

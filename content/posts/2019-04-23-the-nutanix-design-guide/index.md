@@ -24,7 +24,7 @@ How do you get a copy?
 
 Easy, a physical copy will be provided at strategic locations around the event when you attend [Nutanix .NEXT US in Anaheim](https://www.nutanix.com/next/) (there will be a book signing on the Wednesday with Dheeraj and team) or contact your Nutanix/RoundTower Account Executive for a copy.
 
-**[DOWNLOAD THE NUTANIX DESIGN GUIDE – FIRST EDITION PDF](/wp-content/uploads/2019/10/the-nutanix-design-guide-first-edition.pdf)**
+**[DOWNLOAD THE NUTANIX DESIGN GUIDE – FIRST EDITION PDF](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)**
 
 You are most welcome! We hope you find value and enjoy reading it.
 
