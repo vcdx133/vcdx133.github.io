@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T19:40:19-05:00"
+lastmod: "2026-12-23T19:43:30-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -202,7 +202,7 @@ showTableOfContents: false
 - [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
 - [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://vimeo.com/96191043)
 - [Cisco Champion 2014](http://www.cisco.com/web/about/facts_info/champions.html#~ms)
-- [VMware vExpert 2014](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
+- [VMware vExpert 2014](https://vexpert.vmware.com/directory/1531)
 - [VUPaaS Podcast #20 – Guest](https://web.archive.org/web/20161029231315/http://vupaas.com/2014/08/12/episode20/)
 - [Virtual Design Master Competition Season 2 – Sponsor](https://www.youtube.com/watch?v=qMlQ_Uz_nHo)
 - [VMware Communities Roundtable Podcast #289 – Guest](/wp-content/uploads/2014/08/2014-talkshoe-vmware-communities-roundtable-289.mp3)
