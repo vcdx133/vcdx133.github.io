@@ -1,113 +1,47 @@
 (function () {
   var DOWNLOAD_BASE =
     "https://onedrive.live.com/personal/453dcf4b2d7a3d20/_layouts/15/download.aspx?share=";
-
-  // Static allowlist of the 16 Events MP4s. Query parameters are lookup keys only.
-  var VIDEOS = {
-    "IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU": {
-      title:
-        "Online with an Architect Podcast Video – Guest discussing Enterprise Architecture and Azure VMware Solution",
-      year: "2023",
-      shareId: "IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU",
-    },
-    "IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M": {
-      title:
-        "Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem",
-      year: "2020",
-      shareId: "IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M",
-    },
-    "IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs": {
-      title: "Nutanix Education – Nutanix Certification Story",
-      year: "2018",
-      shareId: "IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs",
-    },
-    "IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok": {
-      title: "Virtual Design Master 2018 – Master Class Panelist",
-      year: "2018",
-      shareId: "IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok",
-    },
-    "IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ": {
-      title: "VMware vSphere 6.7 User Review Video",
-      year: "2018",
-      shareId: "IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ",
-    },
-    "IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So": {
-      title: "Nutanix .NEXT 2016 On-stage Kickoff with NTCs",
-      year: "2016",
-      shareId: "IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So",
-    },
-    "IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs": {
-      title:
-        "SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program",
-      year: "2016",
-      shareId: "IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs",
-    },
-    "IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY": {
-      title:
-        "vBrownbag VCDX session “What is required in a #VCDX Submission”",
-      year: "2015",
-      shareId: "IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY",
-    },
-    "IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k": {
-      title: "#vBrownbag #VCDX series – Art of Infrastructure Design",
-      year: "2015",
-      shareId: "IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k",
-    },
-    "IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc": {
-      title: "vBrownbag EMEA Podcast – Guest for “VCDX Prep” session",
-      year: "2014",
-      shareId: "IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc",
-    },
-    "IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8": {
-      title: "Virtual Design Master Competition Season 2 – Sponsor",
-      year: "2014",
-      shareId: "IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8",
-    },
-    "IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M": {
-      title: "VMworld US 2014 – Presented vBrownbag TechTalks “VCDX Prep”",
-      year: "2014",
-      shareId: "IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M",
-    },
-    "IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ": {
-      title:
-        "VMworld US 2014 – Presented vBrownbag TechTalks “Application Transformations”",
-      year: "2014",
-      shareId: "IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ",
-    },
-    "IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0": {
-      title:
-        "vBrownbag EMEA Podcast – Presented “VMware VCP-NV Blueprint Section 3 Objectives”",
-      year: "2014",
-      shareId: "IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0",
-    },
-    "IQDFax9nMCkFTqH_iZxIio5tAf3Ie4Sn99RT2XlER92Q2ds": {
-      title: "vCatchup Podcast Video with Craig Waters",
-      year: "2014",
-      shareId: "IQDFax9nMCkFTqH_iZxIio5tAf3Ie4Sn99RT2XlER92Q2ds",
-    },
-    "IQDSloN5uIuTR612q-MqcA59AQ2b99c2KyO6Pe77lS4VpqY": {
-      title: "VMworld EU 2013 – Reference Customer Video",
-      year: "2013",
-      shareId: "IQDSloN5uIuTR612q-MqcA59AQ2b99c2KyO6Pe77lS4VpqY",
-    },
-  };
+  var ITEMS = window.EVENTS_WATCH_ITEMS || {};
+  var PDFJS_SRC = "/js/pdf.min.mjs";
+  var PDFJS_WORKER = "/js/pdf.worker.min.mjs";
 
   function downloadUrl(shareId) {
     return DOWNLOAD_BASE + encodeURIComponent(shareId);
   }
 
   function lookup(key) {
-    if (!key || !Object.prototype.hasOwnProperty.call(VIDEOS, key)) {
+    if (!key || !Object.prototype.hasOwnProperty.call(ITEMS, key)) {
       return null;
     }
-    var entry = VIDEOS[key];
+    var entry = ITEMS[key];
     if (!entry || entry.shareId !== key) {
       return null;
     }
     if (!/^[A-Za-z0-9_-]+$/.test(entry.shareId)) {
       return null;
     }
+    if (entry.type !== "video" && entry.type !== "audio" && entry.type !== "pdf") {
+      return null;
+    }
+    if (typeof entry.title !== "string" || !entry.title) {
+      return null;
+    }
+    if (typeof entry.year !== "string") {
+      return null;
+    }
+    if (
+      typeof entry.oneDriveUrl !== "string" ||
+      entry.oneDriveUrl.indexOf("https://1drv.ms/") !== 0
+    ) {
+      return null;
+    }
     return entry;
+  }
+
+  function setHidden(el, hidden) {
+    if (el) {
+      el.hidden = hidden;
+    }
   }
 
   var titleEl = document.getElementById("watch-title");
@@ -115,9 +49,46 @@
   var playerEl = document.getElementById("watch-player");
   var missingEl = document.getElementById("watch-missing");
   var videoEl = document.getElementById("watch-video");
+  var audioEl = document.getElementById("watch-audio");
+  var pdfEl = document.getElementById("watch-pdf");
+  var pdfPagesEl = document.getElementById("watch-pdf-pages");
+  var pdfStatusEl = document.getElementById("watch-pdf-status");
+  var pdfErrorEl = document.getElementById("watch-pdf-error");
+  var pdfPrevEl = document.getElementById("watch-pdf-prev");
+  var pdfNextEl = document.getElementById("watch-pdf-next");
+  var pdfZoomInEl = document.getElementById("watch-pdf-zoom-in");
+  var pdfZoomOutEl = document.getElementById("watch-pdf-zoom-out");
   var downloadEl = document.getElementById("watch-download");
-  if (!titleEl || !yearEl || !playerEl || !missingEl || !videoEl || !downloadEl) {
+  var oneDriveEl = document.getElementById("watch-onedrive");
+  var oneDriveSepEl = document.getElementById("watch-onedrive-sep");
+  if (
+    !titleEl ||
+    !yearEl ||
+    !playerEl ||
+    !missingEl ||
+    !videoEl ||
+    !audioEl ||
+    !pdfEl ||
+    !pdfPagesEl ||
+    !pdfStatusEl ||
+    !pdfErrorEl ||
+    !downloadEl ||
+    !oneDriveEl
+  ) {
     return;
+  }
+
+  function showMissing() {
+    titleEl.textContent = "Item not found";
+    yearEl.hidden = true;
+    yearEl.textContent = "";
+    playerEl.hidden = true;
+    missingEl.hidden = false;
+    videoEl.removeAttribute("src");
+    audioEl.removeAttribute("src");
+    downloadEl.removeAttribute("href");
+    oneDriveEl.removeAttribute("href");
+    document.title = "Item not found · vcdx133.com";
   }
 
   var key = "";
@@ -129,24 +100,218 @@
 
   var entry = lookup(key);
   if (!entry) {
-    titleEl.textContent = "Video not found";
-    yearEl.hidden = true;
-    yearEl.textContent = "";
-    playerEl.hidden = true;
-    missingEl.hidden = false;
-    videoEl.removeAttribute("src");
-    downloadEl.removeAttribute("href");
-    document.title = "Video not found · vcdx133.com";
+    showMissing();
     return;
   }
 
   var src = downloadUrl(entry.shareId);
   titleEl.textContent = entry.title;
-  yearEl.hidden = false;
-  yearEl.textContent = entry.year;
+  if (entry.year) {
+    yearEl.hidden = false;
+    yearEl.textContent = entry.year;
+  } else {
+    yearEl.hidden = true;
+    yearEl.textContent = "";
+  }
   missingEl.hidden = true;
   playerEl.hidden = false;
-  videoEl.setAttribute("src", src);
   downloadEl.setAttribute("href", src);
+  oneDriveEl.setAttribute("href", entry.oneDriveUrl);
+  setHidden(oneDriveEl, false);
+  setHidden(oneDriveSepEl, false);
   document.title = entry.title + " · vcdx133.com";
+
+  setHidden(videoEl, true);
+  setHidden(audioEl, true);
+  setHidden(pdfEl, true);
+  videoEl.removeAttribute("src");
+  audioEl.removeAttribute("src");
+
+  if (entry.type === "video") {
+    downloadEl.textContent = "Download MP4";
+    setHidden(videoEl, false);
+    videoEl.setAttribute("src", src);
+    return;
+  }
+
+  if (entry.type === "audio") {
+    downloadEl.textContent = "Download MP3";
+    setHidden(audioEl, false);
+    audioEl.setAttribute("src", src);
+    return;
+  }
+
+  downloadEl.textContent = "Download PDF";
+  setHidden(pdfEl, false);
+  renderPdf(src);
+
+  function renderPdf(url) {
+    var pdfDoc = null;
+    var scale = 1.15;
+    var currentPage = 1;
+    var rendering = false;
+
+    function setStatus(text) {
+      pdfStatusEl.textContent = text;
+    }
+
+    function showPdfError() {
+      pdfErrorEl.hidden = false;
+      pdfErrorEl.textContent =
+        "This PDF could not be displayed. Use Download PDF or Open on OneDrive.";
+      setStatus("PDF unavailable");
+    }
+
+    function clearPages() {
+      while (pdfPagesEl.firstChild) {
+        pdfPagesEl.removeChild(pdfPagesEl.firstChild);
+      }
+    }
+
+    function pageWidth() {
+      var width = pdfPagesEl.clientWidth || pdfEl.clientWidth || 640;
+      return Math.max(280, width);
+    }
+
+    function updateStatus() {
+      if (!pdfDoc) {
+        return;
+      }
+      setStatus("Page " + currentPage + " of " + pdfDoc.numPages);
+    }
+
+    function scrollToPage(pageNumber) {
+      var canvas = document.getElementById("watch-pdf-page-" + pageNumber);
+      if (canvas && canvas.scrollIntoView) {
+        canvas.scrollIntoView({ block: "start", behavior: "smooth" });
+      }
+    }
+
+    function renderAll() {
+      if (!pdfDoc || rendering) {
+        return Promise.resolve();
+      }
+      rendering = true;
+      clearPages();
+      var pageNumber = 1;
+      var containerWidth = pageWidth();
+
+      function next() {
+        if (pageNumber > pdfDoc.numPages) {
+          rendering = false;
+          updateStatus();
+          return Promise.resolve();
+        }
+        var thisPage = pageNumber;
+        pageNumber += 1;
+        return pdfDoc.getPage(thisPage).then(function (page) {
+          var unscaled = page.getViewport({ scale: 1 });
+          var fitScale = containerWidth / unscaled.width;
+          var viewport = page.getViewport({ scale: fitScale * scale });
+          var outputScale = window.devicePixelRatio || 1;
+          var canvas = document.createElement("canvas");
+          canvas.id = "watch-pdf-page-" + thisPage;
+          canvas.className = "events-watch-pdf-page";
+          canvas.width = Math.floor(viewport.width * outputScale);
+          canvas.height = Math.floor(viewport.height * outputScale);
+          canvas.style.width = Math.floor(viewport.width) + "px";
+          canvas.style.height = Math.floor(viewport.height) + "px";
+          canvas.setAttribute("role", "img");
+          canvas.setAttribute(
+            "aria-label",
+            "Page " + thisPage + " of " + pdfDoc.numPages
+          );
+          pdfPagesEl.appendChild(canvas);
+          var ctx = canvas.getContext("2d", { alpha: false });
+          var transform =
+            outputScale !== 1 ? [outputScale, 0, 0, outputScale, 0, 0] : null;
+          return page
+            .render({
+              canvasContext: ctx,
+              viewport: viewport,
+              transform: transform,
+            })
+            .promise.then(next);
+        });
+      }
+
+      setStatus("Rendering PDF…");
+      return next().catch(function () {
+        rendering = false;
+        showPdfError();
+      });
+    }
+
+    if (pdfPrevEl) {
+      pdfPrevEl.addEventListener("click", function () {
+        if (!pdfDoc) {
+          return;
+        }
+        currentPage = Math.max(1, currentPage - 1);
+        updateStatus();
+        scrollToPage(currentPage);
+      });
+    }
+    if (pdfNextEl) {
+      pdfNextEl.addEventListener("click", function () {
+        if (!pdfDoc) {
+          return;
+        }
+        currentPage = Math.min(pdfDoc.numPages, currentPage + 1);
+        updateStatus();
+        scrollToPage(currentPage);
+      });
+    }
+    if (pdfZoomInEl) {
+      pdfZoomInEl.addEventListener("click", function () {
+        scale = Math.min(2.5, Math.round((scale + 0.15) * 100) / 100);
+        renderAll();
+      });
+    }
+    if (pdfZoomOutEl) {
+      pdfZoomOutEl.addEventListener("click", function () {
+        scale = Math.max(0.7, Math.round((scale - 0.15) * 100) / 100);
+        renderAll();
+      });
+    }
+
+    if (typeof Map.prototype.getOrInsertComputed !== "function") {
+      Map.prototype.getOrInsertComputed = function (key, callbackfn) {
+        if (this.has(key)) {
+          return this.get(key);
+        }
+        var value = callbackfn(key);
+        this.set(key, value);
+        return value;
+      };
+    }
+
+    setStatus("Loading PDF…");
+    import(PDFJS_SRC)
+      .then(function (pdfjsLib) {
+        pdfjsLib.GlobalWorkerOptions.workerSrc = PDFJS_WORKER;
+        return pdfjsLib.getDocument({
+          url: url,
+          cMapUrl: "/js/pdfjs/cmaps/",
+          cMapPacked: true,
+          standardFontDataUrl: "/js/pdfjs/standard_fonts/",
+          wasmUrl: "/js/pdfjs/wasm/",
+          disableFontFace: true,
+          useSystemFonts: false,
+          isEvalSupported: false,
+          enableScripting: false,
+        }).promise;
+      })
+      .then(function (doc) {
+        pdfDoc = doc;
+        currentPage = 1;
+        return renderAll();
+      })
+      .catch(function (err) {
+        if (window.console && console.error) {
+          console.error(err);
+        }
+        showPdfError();
+      });
+  }
 })();

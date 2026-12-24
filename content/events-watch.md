@@ -1,5 +1,5 @@
 ---
-title: "Watch event video"
+title: "View event item"
 date: "2014-08-31T22:05:56+03:00"
 url: "/events/watch/"
 type: events
