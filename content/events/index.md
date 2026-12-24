@@ -68,16 +68,16 @@ showTableOfContents: false
 
 **2022**
 
-- [Authored AWS Partner Network blog post “BYOIP to VMware Cloud on AWS”](https://aws.amazon.com/blogs/apn/bring-your-own-public-ip-byoip-addresses-to-vmware-cloud-on-aws/)
+- [Authored AWS Partner Network blog post “BYOIP to VMware Cloud on AWS”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAE3_dqOnCsRZitoysXolBZAby7jmCArGlzvGSta4GQN2w?e=aYlS72)
 - [Renewed VMware vExpert 2014 – 2022 (9 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert VMware Cloud on AWS 2021 – 2022 (2 years)](https://vexpert.vmware.com/directory/1531)
 - [Awarded VMware vExpert PRO 2022](https://vexpert.vmware.com/directory/1531)
 - [Awarded VMware vExpert Cloud Provider 2022](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 (3 years)](https://vexpert.vmware.com/directory/1531)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution GitHub Repository is now live!”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-github-repository-is-now-live/ba-p/3667413)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Availability Design Considerations”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-availability-design-considerations/ba-p/3682915)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-advanced-monitoring/ba-p/3686560)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Auto-Scale”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-auto-scale/ba-p/3690186)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution GitHub Repository is now live!”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQALQBFXP2H5QawPZJM3wnGoAcDs-v-S7sBk1bLsFsErNFk?e=SvcBgN)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Availability Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQClvTwg0DLhQ7jGU5orLzR6AeAJQj7O4b539amEB0Fbw5s?e=Clp1rM)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBCZlEyeb0AQLk_AYlveXzDAcMGZdtTyHU3KvItIBTaxFc?e=nuNfK5)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Auto-Scale”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDn7xMwVOPhR7NfrFgKUGQAAUjQjezaVDubE0o3SkAfb_U?e=IeSf6u)
 
 **2021**
 
