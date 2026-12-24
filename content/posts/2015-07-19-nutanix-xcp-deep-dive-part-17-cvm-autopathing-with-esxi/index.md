@@ -129,7 +129,7 @@ Second, the Nutanix CVM has been built to act as a router, which allows communic
 
 **Check-It-Yourself**
 
-- [Attached are the Wireshark PCAP files from my testing.](/wp-content/uploads/2015/07/archive.zip)
+- [Attached are the Wireshark PCAP files from my testing.](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAqzNRWHhFmQYKWhPj49itPAbHyAp8wWJuB_fCg1yNg294)
 - [Download Wireshark and X11 for OS X or Wireshark for Windows 7.](https://www.wireshark.org/download.html)
 - Open the PCAP files with Wireshark and use the expression **“ip.addr == 192.168.5.2”** to filter the traffic.
 - If you have a functioning Nutanix cluster **(TEST, not PRODUCTION!)**, you will need to SPAN/Mirror all VLAN 1 traffic to an Ethernet port that is connected to your PC running Wireshark in capture mode.  You can then power off the CVM and use the **esxcfg-route** command to list, add and delete routes on the ESXi host with the failed CVM.
