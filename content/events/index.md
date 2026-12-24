@@ -204,7 +204,7 @@ showTableOfContents: false
 - [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
 - [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
-- [VMware vExpert 2014](https://vexpert.vmware.com/directory/1531)
+- [VMware vExpert 2014](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s3fc8e4811d634289948f932d1f7b5e41)
 - [VUPaaS Podcast #20 – Guest](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCdozkn0f83RYvTMn6aJfEnAcisMjDSEo8yUKUOjKemdLE)
 - [Virtual Design Master Competition Season 2 – Sponsor](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
 - [VMware Communities Roundtable Podcast #289 – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE)
