@@ -101,7 +101,7 @@ showTableOfContents: false
 - [Nutanix Podcast – Guest discussing Education & Certification Part 3](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 4](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQBnfVd36JWjRovi0ADlcs3vAfJs1acuBjlvIsmt_w1EaSc)
 - [Contributor to Book 4 of the IT Architect Series “Tales from the Field – Horror stories and lessons learned from IT Architects, Operations and Project”](http://itaseries.com/books-in-ita-series/itas-book-4-stories-from-the-field-vol1/)
-- [Mentioned in VMware Blog for new VCDXs in 2020](https://blogs.vmware.com/learning/2020/11/10/congratulations-to-our-new-2020-vcdxs/)
+- [Mentioned in VMware Blog for new VCDXs in 2020](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g?e=3jE2cx)
 
 **2019**
 
