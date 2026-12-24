@@ -35,7 +35,9 @@
 */}}
 {{- $forceNewTab := .Page.Params.externalLinkForceNewTab | default (.Page.Site.Params.article.externalLinkForceNewTab | default true) -}}
 {{- $isExternal := or (strings.HasPrefix .Destination "http:") (strings.HasPrefix .Destination "https:") -}}
-{{- $newTab := and $forceNewTab $isExternal -}}
+{{- /* Events viewer links stay on-site, but they open a dedicated player. Match the markdown destination (and the resolved href) so /events/watch/ always gets a new tab. */ -}}
+{{- $isWatch := or (strings.HasPrefix .Destination "/events/watch/") (strings.HasPrefix $href "/events/watch/") -}}
+{{- $newTab := or $isWatch (and $forceNewTab $isExternal) -}}
 {{- /* &#32; is one source token so Hugo's summary counter does not treat noreferrer as an extra word. Minify decodes it to a space, so the DOM rel is "noopener noreferrer". */ -}}
 <a href="{{ $href }}" {{ with .Title }}title="{{ . }}"{{ end }}
   {{- if $newTab }} target="_blank" rel="noopener&#32;noreferrer" data-new-tab-note="{{ i18n "article.opens_new_tab" }}"{{ end }}>
