@@ -120,18 +120,18 @@ showTableOfContents: false
 
 **2018**
 
-- [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](https://web.archive.org/web/20180122001501/https://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2018-Nutanix-Technology-Champions-NTC/ba-p/26328)
+- [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQABUnR8x2WySbwXXwXZNprSAZT5rKJNp-D7CFrIZ6-YL08)
 - [Renewed VMware vExpert 2014 – 2018 (5 years)](https://vexpert.vmware.com/directory/1531)
 - [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](https://web.archive.org/web/20180825084707/http://www.explorevm.com/2018/06/explorevm-podcast-nutanix-next-2018.html)
 - [Tech Field Day – Storage Field Day 16 Delegate](https://techfieldday.com/event/sfd16/)
-- Quoted in Nutanix Case Study – RoundTower Relies on Nutanix
-- [Nutanix Education – Nutanix Certification Story](https://www.youtube.com/watch?v=GOdc7-OfAnw)
-- [Virtual Design Master 2018 – Master Class Panelist](https://www.youtube.com/watch?v=GXmlwOXFxsY)
-- [Nutanix Education – NPX Certification Profile](https://www.nutanix.com/viewer?type=pdf&path=/content/dam/nutanix/support-and-services/npx-profile-rene-van-den-bedem.pdf)
-- [VMware vSphere 6.7 User Review Video](https://www.youtube.com/watch?v=97VlI9uvvo0)
+- [Quoted in Nutanix Case Study – RoundTower Relies on Nutanix](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDmTLnawCQkRojQZefT0oJ3ARecZkXRq5r9d9rZmAn1T-8)
+- [Nutanix Education – Nutanix Certification Story](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs)
+- [Virtual Design Master 2018 – Master Class Panelist](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok)
+- [Nutanix Education – NPX Certification Profile](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCQr_Ss9D88SK0VooSLrO1QAcJdYuN43QSy1o2N9ZagaN4)
+- [VMware vSphere 6.7 User Review Video](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ)
 - Nutanix 2018 NTC & Community Award winner
 - Nutanix 2018 Certification & Education Award winner
-- [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](https://web.archive.org/web/20190324030134/http://vsphere-land.com/news/top-vblog-2018-top-25-category-results.html)
+- [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBntuTbYmwnS7Mp9-4LgdDdAdKmXsLiuvT6nMfeZRsVef4)
 
 **2017**
 
