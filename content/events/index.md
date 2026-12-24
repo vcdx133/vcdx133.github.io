@@ -91,15 +91,15 @@ showTableOfContents: false
 
 **2020**
 
-- [Renewed Nutanix Technology Champion Elite 2016 – 2020 (5 years)](https://next.nutanix.com/blog-40/welcome-to-the-2020-nutanix-technology-champions-ntc-33872)
+- [Renewed Nutanix Technology Champion Elite 2016 – 2020 (5 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAWjBTCUgu2QolhIWNgQQ1AAZ6bFslDIatd9qr2eSpzQbc)
 - [Renewed VMware vExpert 2014 – 2020 (7 years)](https://vexpert.vmware.com/directory/1531)
 - [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://web.archive.org/web/20200926052853/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
 - [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](https://web.archive.org/web/20200926052853/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/microsites/vmware-empower-americas-content-catalog.pdf)
-- [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](https://www.youtube.com/watch?v=N_vX5GtesTY&feature=youtu.be)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 1](https://soundcloud.com/nutanixnext/certification-and-education-with-npx8-part-1)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 2](https://soundcloud.com/nutanixnext/certification-and-education-with-npx8-part-2)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 3](https://soundcloud.com/nutanixnext/certification-and-education-with-npx8-part-3)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 4](https://soundcloud.com/nutanixnext/certification-and-education-with-npx8-part-4)
+- [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
+- [Nutanix Podcast – Guest discussing Education & Certification Part 1](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
+- [Nutanix Podcast – Guest discussing Education & Certification Part 2](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
+- [Nutanix Podcast – Guest discussing Education & Certification Part 3](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
+- [Nutanix Podcast – Guest discussing Education & Certification Part 4](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQBnfVd36JWjRovi0ADlcs3vAfJs1acuBjlvIsmt_w1EaSc)
 - [Contributor to Book 4 of the IT Architect Series “Tales from the Field – Horror stories and lessons learned from IT Architects, Operations and Project”](http://itaseries.com/books-in-ita-series/itas-book-4-stories-from-the-field-vol1/)
 - [Mentioned in VMware Blog for new VCDXs in 2020](https://blogs.vmware.com/learning/2020/11/10/congratulations-to-our-new-2020-vcdxs/)
 
