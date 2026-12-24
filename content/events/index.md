@@ -216,6 +216,6 @@ showTableOfContents: false
 
 **2013**
 
-- [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](/wp-content/uploads/2013/05/2013-vmware-vforum-riyadh-press-conference.jpg)
-- [VMworld EU 2013 – Reference Customer Video](https://www.youtube.com/watch?v=riip7OxiS1g)
+- [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](https://1drv.ms/i/c/453dcf4b2d7a3d20/IQAtDHbeJjSyTKQTZlU2EZriAVL8o-hOjV0IM0Kywflz66U)
+- [VMworld EU 2013 – Reference Customer Video](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDSloN5uIuTR612q-MqcA59AQ2b99c2KyO6Pe77lS4VpqY)
 - [Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQACTqvJ2eYrT77gLmAYP1YTAfmqMcdzjo6cFRRNf_lxvUU)
