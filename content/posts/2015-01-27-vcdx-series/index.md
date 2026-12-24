@@ -65,7 +65,7 @@ featureimage: "feature.jpg"
 36. [VCDX – “Go-To” Logical Designs](https://vcdx133.com/2016/09/15/vcdx-go-to-logical-designs/)
 37. [VCDX – Journey to Triple VCDX (with NPX)](https://vcdx133.com/2016/11/16/vcdx-journey-to-triple-vcdx-with-npx/)
 38. [VCDX – The 60m Multi-VCDX Defence](https://vcdx133.com/2016/11/17/vcdx-the-60m-multi-vcdx-defence/)
-39. [VCDX - Triple VCDX's Interview (Rene van den Bedem, Kalen Arndt, and Matt Vandenbeld)](/wp-content/uploads/2017/02/triple-vcdxs-interview.pdf)
+39. [VCDX - Triple VCDX's Interview (Rene van den Bedem, Kalen Arndt, and Matt Vandenbeld)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDPqGjOMY7zQ5Ywv-h490cAAcORBfjIfyTUQFR9dzPgl-4)
 40. [VCDX – Enhanced Blueprint](https://vcdx133.com/2017/10/28/vcdx-enhanced-blueprint/)
 41. [VCDX – Throwing Bones](https://vcdx133.com/2017/11/05/vcdx-throwing-bones/)
 42. [VCDX – Enhanced Design Decisions](https://vcdx133.com/2017/11/27/vcdx-enhanced-design-decisions/)

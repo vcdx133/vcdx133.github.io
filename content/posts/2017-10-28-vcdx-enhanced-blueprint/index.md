@@ -33,4 +33,4 @@ How does it work?
 - Create a Visio Document with the following pages (for the SDDC): Conceptual Model & Logical Design, Physical Design Overview, Management & Control Plane, Compute, Network, Storage, Data Protection & BC/DR, Cloud Management Platform and Data Center Facilities (and any other necessary physical design areas).
 - On the Conceptual Model & Logical Design page, create a text box with the Requirements, Constraints and Assumptions, each uniquely labelled as Rnn, Cnn and Ann. Then create a logical design diagram and label the logical design components with a Conceptual Model label. Also label each logical design component/square with a logical design label, LDnn.
 - Then build out the Physical Design diagrams and label each physical design component with the driving requirement (Rnn), constraint (Cnn), assumption (Ann) or logical design decision (LDnn).
-- [Please refer to this example to visualize what I am talking about.](/wp-content/uploads/2017/11/vcdx-enhanced-blueprint-example.pdf)
+- [Please refer to this example to visualize what I am talking about.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCp5mO6m-aYQKEK_vI5e-cZAYvkInX7NwEbNfnXY_sMUtM)
