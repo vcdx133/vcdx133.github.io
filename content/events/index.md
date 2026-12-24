@@ -218,4 +218,4 @@ showTableOfContents: false
 
 - [VMware vForum 2013, Riyadh, Saudi Arabia – On-Stage Reference Customer and Press Conference](/wp-content/uploads/2013/05/2013-vmware-vforum-riyadh-press-conference.jpg)
 - [VMworld EU 2013 – Reference Customer Video](https://www.youtube.com/watch?v=riip7OxiS1g)
-- [Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award](/wp-content/uploads/2013/05/2013-temenos-tcf2013-customer-awards.pdf)
+- [Part of the Bank AlBilad team that won the Temenos TCF2013 Improved Efficiency Award](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQACTqvJ2eYrT77gLmAYP1YTAfmqMcdzjo6cFRRNf_lxvUU)
