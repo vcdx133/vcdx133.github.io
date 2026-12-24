@@ -168,15 +168,16 @@ showTableOfContents: false
 
 **2016**
 
-- [Nutanix Technology Champion 2016](https://web.archive.org/web/20151203195638/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2016-Nutanix-Technology-Champions/ba-p/6382)
+- [Nutanix Technology Champion 2016](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDLFMb0YcYERKU0Gyhlw5_xAQ6cHXVju81DLKI9OPtqzF8)
 - Renewed Cisco Champion 2014 – 2016
 - [Renewed VMware vExpert 2014 – 2016 (3 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [Published in PernixData vSphere Pocketbook 3.0](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](http://itaseries.com/books-in-ita-series/itas-foundation-in-the-art-of-infrastructure-design/)
-- [VMturbo Green Circle Podcast with Eric Wright (Episode 21) – Guest](https://greencircle.vmturbo.com/external-link.jspa?url=http%3A%2F%2Fpodcast.discoposse.com%2Fe%2Fep-20-thinking-like-an-architect-and-mentoring-community-with-rene-van-den-bedem-vcdx133%2F)
-- [VMware vExpert NSX 2016](https://blogs.vmware.com/vmtn/2016/08/vexpert-nsx-2016-award-announcement.html)
-- [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](https://youtu.be/rV0LDLO4uPw?t=3m11s)
-- [SiliconAngle theCube interview with Chris Skinner and myself about the NPX Program](https://siliconangle.com/blog/2016/06/21/top-1-of-it-architects-wanted-top-tier-certification-with-npx-nextconf/)
+- [VMturbo Green Circle Podcast with Eric Wright (Episode 21) – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
+- [VMware vExpert NSX 2016](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
+- [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
+- [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
+- [SiliconAngle theCube Article – interview with Chris Skinner and myself about the NPX Program](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
 - [Voted #19 in the Top vBlog 2016](https://web.archive.org/web/20160704094030/http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
 - [Virtual Design Master Competition Season 4 – Judge](https://virtualdesignmaster.io/)
 - [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](http://bit.ly/2bcYsxF)
