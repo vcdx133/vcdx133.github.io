@@ -45,7 +45,7 @@ Your job as **“Chief Architect”** is to ensure that each **“Project”** a
 
 The “Target Architecture” is a logical design, it defines the functional blocks and how they integrate.  During the execution of each **“Track”**, technology selection will be included.  It is also very important to consider current projects (in progress and planned), if they do not match the strategy, then they must be modified to match the Target Architecture or be terminated.
 
-[Here is an example of a 5 Year Strategy.](/wp-content/uploads/2014/11/5_year_strategy.pdf)
+[Here is an example of a 5 Year Strategy.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDYTmbs9B1rQbtx0-WCtWfgAcR0kJnbxdu03-MoRuCV2bc)
 
 **Getting Approval**
 
