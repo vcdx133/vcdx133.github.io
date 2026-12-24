@@ -51,11 +51,11 @@ showTableOfContents: false
 **2023**
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 (7 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAec2xRKHBIRppq5SuHo_0TAbPPwwnfsmiZ3CQBPRILwiI)
-- [Renewed VMware vExpert 2014 – 2023 (10 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s23d380669094430085fe83ba9dd923d4)
-- [Renewed VMware vExpert Multi-Cloud 2021 – 2023 (3 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s23d380669094430085fe83ba9dd923d4)
-- [Renewed VMware vExpert PRO 2022 – 2023 (2 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s23d380669094430085fe83ba9dd923d4)
-- [Renewed VMware vExpert Cloud Provider 2022 – 2023 (2 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s23d380669094430085fe83ba9dd923d4)
-- [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2023 (4 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s23d380669094430085fe83ba9dd923d4)
+- [Renewed VMware vExpert 2014 – 2023 (10 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
+- [Renewed VMware vExpert Multi-Cloud 2021 – 2023 (3 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
+- [Renewed VMware vExpert PRO 2022 – 2023 (2 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
+- [Renewed VMware vExpert Cloud Provider 2022 – 2023 (2 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
+- [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2023 (4 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Recoverability Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCiawMjJ-5NR7fTU0K4wM0xAdiAH4NIiAOsWxHA-Cf2tdg)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Syslog Forwarder”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCCu0bUEJbKR7Fr-aR7c1xMAQo-Q7OhlqDWebQaCuiv6qs)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Performance Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBZ-kX3b_4lRYKVRhuXKnvZAR8iRUcS29L73c6FS9IlG6M)
