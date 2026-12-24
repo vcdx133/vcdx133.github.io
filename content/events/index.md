@@ -9,7 +9,7 @@ showReadingTime: false
 showTableOfContents: false
 ---
 
-*Note: Links on this page point to archived copies of these articles, presentations, podcasts, and recordings to preserve them as original URLs and external sites expire or go offline.*
+*Note: Links on this page point to archived copies of these articles, presentations, podcasts, and recordings to preserve them as original URLs and external sites expire or go offline. Where available, the original source URL is included inside each archived artifact.*
 
 [Rene van den Bedem](/events/watch/?v=IQBQ54yzG019Sa70LkM94LQhAbMcDRFV-BIse1EDCl6voYk) has participated in the following community events and publications:
 
