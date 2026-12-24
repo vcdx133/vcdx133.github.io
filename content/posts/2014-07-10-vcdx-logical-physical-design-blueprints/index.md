@@ -34,4 +34,4 @@ My preference is a set of A3 broadsheets, which depending upon the size and comp
 - Backup & Recovery Design – Logical & Physical components
 - Disaster Recovery Design – Logical & Physical components
 
-For example: [VCDX\_Blueprints](/wp-content/uploads/2014/07/vcdx_blueprints.pdf).  This example provides the first two pages of what is a nine page Blueprint.  I firmly believe that a true architect uses their own brand of block diagrams and logos, with one exception, you can use vendor stencils for the physical blueprint.
+For example: [VCDX\_Blueprints](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBqGg-KQXBkTJEUAf2Uow9sAZgp-JigRv3HcCAOuhoqoec).  This example provides the first two pages of what is a nine page Blueprint.  I firmly believe that a true architect uses their own brand of block diagrams and logos, with one exception, you can use vendor stencils for the physical blueprint.

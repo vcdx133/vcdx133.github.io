@@ -21,7 +21,7 @@ This post provides two example VCDX mock design scenarios that you can use in yo
 
 Here they are in PDF format:
 
-- [VCDX Mock Design Scenario 1](/wp-content/uploads/2014/06/vcdx-mock-design-scenario-1.pdf)
-- [VCDX Mock Design Scenario 2](/wp-content/uploads/2014/06/vcdx-mock-design-scenario-2.pdf)
+- [VCDX Mock Design Scenario 1](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQATbFFBPGKQTKOURvLK8-oSAeZO_rXh76-l7Kmo8eTzowE)
+- [VCDX Mock Design Scenario 2](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDvCVBIrOt8TZyzD2ex4MGSAUJC2T1jICxcsEPMK10UYeQ)
 
 There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication.

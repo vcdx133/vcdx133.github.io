@@ -81,7 +81,7 @@ As with the “Baseline”, your target architecture needs to cover the followin
 - End User Computing / Virtual Desktop Infrastructure
 - Management and Monitoring
 
-Here is an example of an [Architecture Spreadsheet](/wp-content/uploads/2014/11/target_architecture.pdf).
+Here is an example of an [Architecture Spreadsheet](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAH77OlTvqQQLvGI_8IWSceASeUFPJ8onwb88kmuU-UXnc).
 
 **Architecture Posters**
 
@@ -91,7 +91,7 @@ You should have at least one summary Target Architecture poster:
 
 - “Target” IT Services Architecture – Application, System Integration, Compute, Network, Storage, Backup / Recovery / Archive, BC / DR, Security, Cloud Management Platform, EUC, Management and Monitoring, etc.
 
-Here is an example of an [Architecture Poster](/wp-content/uploads/2014/11/target_architecture_poster.pdf).
+Here is an example of an [Architecture Poster](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC_d01K-tQTS5-mACYqwHDSAeDplkYjZcj-CoVeqVM4oHs).
 
 **Review Cycle**
 
