@@ -17,7 +17,7 @@ showTableOfContents: false
 
 **2026**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years)](https://next.nutanix.com/community-blog-154/introducing-the-nutanix-technology-champions-for-2026-45110)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA0EXNoCMkCQ5nQzq2kWc7GAZRsKkAogkiMxEYmTzeWlh8)
 - [Renewed VMware vExpert 2014 – 2026 (13 years)](https://vexpert.vmware.com/directory/1531)
 - Attended 2-day Nutanix Technology Champion Tech Connect 2026 event at Nutanix HQ SJC
 
