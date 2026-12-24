@@ -201,19 +201,21 @@ showTableOfContents: false
 
 - [Blogging at “vcdx133.com” since April 2014](/)
 - [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
-- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://vimeo.com/96191043)
+- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
 - [VMware vExpert 2014](https://vexpert.vmware.com/directory/1531)
 - [VUPaaS Podcast #20 – Guest](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCdozkn0f83RYvTMn6aJfEnAcisMjDSEo8yUKUOjKemdLE)
-- [Virtual Design Master Competition Season 2 – Sponsor](https://www.youtube.com/watch?v=qMlQ_Uz_nHo)
+- [Virtual Design Master Competition Season 2 – Sponsor](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
 - [VMware Communities Roundtable Podcast #289 – Guest](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE)
 - VMworld US 2014 – Official Blogger
 - [VMworld US 2014 – Co-Presented Session MGT2240](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCp0z2_OkdISYTCeMygR53uAYv1S_aWw4p1NTS00aNXzOc)
-- VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](https://www.youtube.com/watch?v=tSP7tZGM8PY) & [“Application Transformations”](https://www.youtube.com/watch?v=3bVJ8EyqStA)
+- VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M) & [“Application Transformations”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ)
 - vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0?e=mFTG9N)
 - [SearchVMware at TechTarget Article with Tom Walat – “From VMware virtualization novice to VCDX in five years”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWknBTM4jpS5m23s42Vhm9AfE41vpCLCmgtILHmrLvEHM)
 - [SearchVMware at TechTarget Podcast with Tom Walat – “From VMware virtualization novice to VCDX in five years”](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCtHE_52hsdSLxc8Oa3aqnNAVG_U5EFaBUmZ5gBuv0JteE)
-- [vCatchup Podcast with Craig Waters](https://craigwaters.org/2014/12/16/vcatchup-with-rene-van-den-bedem/)
+- [vCatchup Podcast Audio with Craig Waters](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQA-IcVV79S7SKLAS1DmFAVbAZHMMVy0J6oHK2de6FO3z5U)
+- [vCatchup Podcast Video with Craig Waters](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDFax9nMCkFTqH_iZxIio5tAf3Ie4Sn99RT2XlER92Q2ds)
+- [vCatchup Article with Craig Waters](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWizs_GzuYQ6DJwxRRgYhSAbtVsnV9TaFRcknHmcDrAj8)
 
 **2013**
 
