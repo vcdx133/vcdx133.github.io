@@ -24,9 +24,9 @@ I thought [2014 was big](/2014/12/31/2014-what-a-year/), now 2015 has exceeded a
 - Continued membership with the [VMware vExpert](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772&sortOrder=1&sortField=0&name=rene+van+den+bedem&location=&description=) and [Cisco Champion](http://communities.cisco.com/people/rvdbedem) programs
 - Awarded [EMC Elect 2015](https://community.emc.com/community/connect/emc_elect/blog/2015/02/22/the-emc-elect-of-2015--official-list) and [Nutanix Technology Champion (for 2016)](https://web.archive.org/web/20151203220010/http://next.nutanix.com/t5/Nutanix-Connect-Blog/Welcome-to-the-2016-Nutanix-Technology-Champions/ba-p/6382) membership
 - Podcast guest on vBrownbag:
-  - [vBrownbag VCDX Panel Discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
-  - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://professionalvmware.com/2015/02/vbrownbag-what-is-required-in-a-vcdx-submission-follow-up/)
-  - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
+  - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
+  - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
+  - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
 - Attended [VMworld US 2015](http://www.vmworld.com/index.jspa?src=vmw_so_vex_rvand_772) as an Official Blogger for the second time
 - Continued sponsoring the [Virtual Design Master](https://virtualdesignmaster.com) competition
 - Mentored multiple VCDX candidates and was stoked to see three be awarded VCDX
