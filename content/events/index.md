@@ -191,9 +191,9 @@ showTableOfContents: false
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
 - [Voted #37 in the Top vBlog 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
-- [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
+- [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQABJDAIXRAqSI3bMNDln_ylASZDAMygRdx4rygrimjQpP4)
 - Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
-- [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](https://www.virtualdesignmaster.com/)
+- [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBrYxV4FTckQJ-YxCH6TNasAcn5OHsj6v9ifquhTFnYuDw)
 - [VMworld US 2015 – Official Blogger](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBRTs3ZNSyAQr1oJoJHPfV_AZ4lIY5Bq0FLyRHXXcg8q0M)
 
 **2014**
