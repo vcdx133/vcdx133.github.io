@@ -31,7 +31,7 @@ showTableOfContents: false
 
 **2024**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2024 (8 years)](https://next.nutanix.com/community-blog-154/welcome-to-the-elite-league-of-tech-superheroes-nutanix-technology-champions-2024-42466)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2024 (8 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCfW2EdZILaTKqJJUofioEZAT6A_UD-4JPV2L-PVNz-2dI)
 - [Renewed VMware vExpert 2014 – 2024 (11 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert PRO 2022 – 2024 (3 years)](https://vexpert.vmware.com/directory/1531)
 - [Renewed VMware vExpert Cloud Provider 2022 – 2024 (3 years)](https://vexpert.vmware.com/directory/1531)
@@ -39,13 +39,13 @@ showTableOfContents: false
 - [Renewed VMware vExpert vSAN 2017 & 2024 (2 years)](https://vexpert.vmware.com/directory/1531)
 - [Awarded VMware vExpert Hybrid Cloud 2024](https://vexpert.vmware.com/directory/1531)
 - [Awarded VMware vExpert vSphere 2024](https://vexpert.vmware.com/directory/1531)
-- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Security Design Considerations”](https://techcommunity.microsoft.com/t5/azure-migration-and/azure-vmware-solution-security-design-considerations/ba-p/4050496)
-- [Authored Microsoft Azure Migration & Modernization blog post “Rapidly scope NC2 on Azure using Nutanix Sizer”](https://techcommunity.microsoft.com/t5/azure-migration-and/rapidly-scope-nc2-on-azure-using-nutanix-sizer/ba-p/4059341)
-- [The Forecast by Nutanix Profile: Simplifying Hybrid Cloud and Migrations to Azure Public Cloud](https://www.nutanix.com/theforecastbynutanix/profile/making-nutanix-and-vmware-platforms-run-in-azure)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Troubleshooting with Azure VMware Solution”](https://techcommunity.microsoft.com/t5/azure-migration-and/vmware-hcx-troubleshooting-with-azure-vmware-solution/ba-p/4109114)
-- [The Forecast by Nutanix Podcast: Architecting Paths from Private Data Centers to Azure Public Cloud](https://www.nutanix.com/theforecastbynutanix/podcasts/hypervisor-architect-makes-migration-to-azure-easy)
+- [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Security Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCElSPX5FveT4Ew3qwUH9ixAcTrlZHzQHb8xwfh9SvPtI8)
+- [Authored Microsoft Azure Migration & Modernization blog post “Rapidly scope NC2 on Azure using Nutanix Sizer”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAb5UCuupmdSawzGu6iffgvAaLY_fXYAiUH0vsKRdnNBfI)
+- [The Forecast by Nutanix Profile: Simplifying Hybrid Cloud and Migrations to Azure Public Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCCwEmw8l8YTpqlloJvnT3qAduNc-zkE1EVdymKgJx6KBs)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Troubleshooting with Azure VMware Solution”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB9G0FsrvBJQJHigbO1NSjOAdn58VuG-NeRxQtKORtP15c)
+- [The Forecast by Nutanix Podcast: Architecting Paths from Private Data Centers to Azure Public Cloud](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAb-HxmDNGVRqHg_qELCjV_AR5eGRLknil2l19ZwseEfcA)
 - [VMware Explore US 2024 – Co-presented HOL ELW “Modernize Azure VMware Solution Workloads with Azure Native Services [ELW2510LVS]”](https://event.vmware.com/flow/vmware/explore2024lv/content/page/catalog?tab.contentcatalogtabs=1627421929827001vRXW&search=bedem)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Design with Azure VMware Solution”](https://techcommunity.microsoft.com/t5/azure-migration-and/vmware-hcx-design-with-azure-vmware-solution/ba-p/4282072)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Design with Azure VMware Solution”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDLKg5-BQ83SqwkjpWk4bgAAc_q1JWU7RWCriIjUBK8cvY)
 - Attended 2-day Nutanix Technology Champion Tech Connect 2024 event at Nutanix HQ SJC
 
 **2023**
