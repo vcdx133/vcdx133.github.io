@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T21:09:48-05:00"
+lastmod: "2026-12-24T08:28:34-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -189,7 +189,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [vBrownbag VCDX Panel Discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
-- [#vBrownbag #VCDX series – Art of Infrastructure Design](https://professionalvmware.com/2015/03/vbrownbag-follow-up-the-art-of-it-infrastructure-design/)
+- [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
 - [Voted #37 in the Top vBlog 2015](/wp-content/uploads/2015/03/2015-top-vblog-full-results.pdf)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
 - Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
