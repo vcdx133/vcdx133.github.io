@@ -69,11 +69,11 @@ showTableOfContents: false
 **2022**
 
 - [Authored AWS Partner Network blog post “BYOIP to VMware Cloud on AWS”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAE3_dqOnCsRZitoysXolBZAby7jmCArGlzvGSta4GQN2w?e=aYlS72)
-- [Renewed VMware vExpert 2014 – 2022 (9 years)](https://vexpert.vmware.com/directory/1531)
-- [Renewed VMware vExpert VMware Cloud on AWS 2021 – 2022 (2 years)](https://vexpert.vmware.com/directory/1531)
-- [Awarded VMware vExpert PRO 2022](https://vexpert.vmware.com/directory/1531)
-- [Awarded VMware vExpert Cloud Provider 2022](https://vexpert.vmware.com/directory/1531)
-- [Renewed VMware vExpert NSX 2016 – 2017 & 2022 (3 years)](https://vexpert.vmware.com/directory/1531)
+- [Renewed VMware vExpert 2014 – 2022 (9 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s715db49ca7a74f829338b773c7bb0bea)
+- [Renewed VMware vExpert VMware Cloud on AWS 2021 – 2022 (2 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s715db49ca7a74f829338b773c7bb0bea)
+- [Awarded VMware vExpert PRO 2022](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s715db49ca7a74f829338b773c7bb0bea)
+- [Awarded VMware vExpert Cloud Provider 2022](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s715db49ca7a74f829338b773c7bb0bea)
+- [Renewed VMware vExpert NSX 2016 – 2017 & 2022 (3 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s715db49ca7a74f829338b773c7bb0bea)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution GitHub Repository is now live!”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQALQBFXP2H5QawPZJM3wnGoAcDs-v-S7sBk1bLsFsErNFk?e=SvcBgN)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Availability Design Considerations”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQClvTwg0DLhQ7jGU5orLzR6AeAJQj7O4b539amEB0Fbw5s?e=Clp1rM)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBCZlEyeb0AQLk_AYlveXzDAcMGZdtTyHU3KvItIBTaxFc?e=nuNfK5)
