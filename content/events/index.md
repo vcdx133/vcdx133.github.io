@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T21:07:55-05:00"
+lastmod: "2026-12-23T21:09:48-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -184,7 +184,7 @@ showTableOfContents: false
 
 **2015**
 
-- [EMC Elect 2015](https://community.emc.com/community/connect/emc_elect/blog/2015/02/22/the-emc-elect-of-2015--official-list)
+- [EMC Elect 2015](/wp-content/uploads/2015/02/2015-emc-elect-official-list.pdf)
 - Renewed Cisco Champion 2014 – 2015
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772)
 - [vBrownbag VCDX Panel Discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/)
