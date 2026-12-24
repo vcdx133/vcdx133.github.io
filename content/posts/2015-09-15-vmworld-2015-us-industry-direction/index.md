@@ -24,7 +24,7 @@ Cloud-native applications are already here in the **“Public Cloud space”** a
 
 **What do you need to do to evolve?**  I will use my last year of efforts as an example:
 
-- Educating myself on Amazon Web Services ([AWS Certified Solutions Architect – Associate Level](/wp-content/uploads/2015/08/awssolutionsarchitect_ae_vcdx133.pdf))
+- Educating myself on Amazon Web Services ([AWS Certified Solutions Architect – Associate Level](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB8zAkcqHoAT4X77jOWX_O3Aenvv3Z7R-rRyhbnh0CfXh8))
 - Learning about DevOps methodology and the tools that enable people and process to maximise the throughput of work through an organisation
 - Submitted my second VCDX (NV track) – expecting the result in early October
 - Working on my [NPX submission (Nutanix Hyper-Converged Infrastructure)](/2015/03/17/nutanix-platform-expert-vcdx-squared/) – hoping to defend in December

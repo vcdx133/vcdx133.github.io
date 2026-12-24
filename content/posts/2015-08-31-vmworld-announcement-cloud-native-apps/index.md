@@ -25,7 +25,7 @@ VMware has introduced **vSphere Integrated Containers** and the **Photon Platfor
 - The **VMware Photon Platform** comprises of a Photon Controller (including Project Lightwave) and Photon Machine
 - **Project Photon OS** is sourced on GitHub, along with **Project Lightwave**
 - **VMware and Pivotal** will offer Cloud Native Applications for this eco-system
-- [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_cloud_native_announcement.pdf)
+- [Official VMware Press Release](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAowvjxtAcmQZ3GIsRoN6beAYka3ujS7g_ikGJx1q1oAiU)
 
 **The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
 

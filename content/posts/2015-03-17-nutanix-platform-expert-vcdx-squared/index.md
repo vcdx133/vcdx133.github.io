@@ -66,7 +66,7 @@ When you look at the **RECOMMENDED Primary and Secondary Skill Benchmarks** belo
 
 Nutanix will start the process of minting the first NPX’s in Q3 2015 and the first open defences will likely be in Q4 2015.  Legitimate candidates can apply for mentoring now and will be accepted after being qualified.
 
-[*The following information is a cut-and-paste directly from the blueprint.*](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf)
+[*The following information is a cut-and-paste directly from the blueprint.*](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
 
 **Nutanix Platform Expert (NPX) Program Readiness Self-Evaluation**
 
@@ -99,7 +99,7 @@ Nutanix will start the process of minting the first NPX’s in Q3 2015 and the f
 - [Questions to npx@nutanix.com](mailto:npx@nutanix.com)
 - [NPX Home Page](http://go.nutanix.com/npx-application.html)
 - [NPX Program Forum](https://web.archive.org/web/20150326013405/http://next.nutanix.com/t5/Nutanix-Platform-Expert-NPX/bd-p/NutanixPlatformExpert)
-- [NPX Design Review Preparation Guide (Blueprint)](/wp-content/uploads/2015/03/npx-design-review-preparation-guide-final-03162015.pdf)
+- [NPX Design Review Preparation Guide (Blueprint)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
 - [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/)
 - [Phd. in Architecture Design?](https://vcdx133.com/2015/01/30/phd-in-architecture-design/)
 - [The Next Elite Architecture Certification](https://vcdx133.com/2014/10/03/the-next-elite-architecture-certification/)

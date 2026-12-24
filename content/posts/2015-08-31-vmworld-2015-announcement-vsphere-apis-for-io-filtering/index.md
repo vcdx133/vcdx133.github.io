@@ -23,7 +23,7 @@ VMware vSphere APIs for IO (VAIO) Filtering has been announced.  [It fits under
 - Enables secure filtering of VM I/O in vSphere kernel based upon policy
 - 10 Partners: SanDisk, EMC, PrimaryIO, StorageCraft, Infinio, Samsung, Asigra, Actifio, Condusiv Technologies, HGST
 - Expect some VAIO partners to support this by end of 2015
-- [Official VMware Press Release](/wp-content/uploads/2015/08/vmworld_2015_unified_hybrid_cloud_announcement.pdf)
+- [Official VMware Press Release](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBr9FnIrhf8RZGBbklYvz5ZAUFw_7IKgh3bJr_YVUOCndE)
 
 **Screenshots:**
 

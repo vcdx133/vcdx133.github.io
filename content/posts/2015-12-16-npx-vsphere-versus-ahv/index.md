@@ -24,7 +24,7 @@ If you are familiar with **VMware vSphere**, you can use this feature comparison
 
 If you are looking for a supported, stable, basic hypervisor and you want to avoid the virtualisation tax, then Acropolis is worth considering.  Nutanix is just getting started with Acropolis, so you can rest assured that the feature set will continue to rapidly evolve.
 
-[The vSphere to AHV feature comparison is a PDF that can be downloaded from here.](/wp-content/uploads/2015/12/vsphere_acropolis_feature_comparison3.pdf)
+[The vSphere to AHV feature comparison is a PDF that can be downloaded from here.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD9SJmEyXDOT7P9HL-mRChKAe5QOUrgLLHd3LDVShoQRWE)
 
 The key features that I think are missing in AOS 4.5 are:
 

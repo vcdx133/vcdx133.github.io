@@ -18,7 +18,7 @@ You have **submitted your design to the VCDX Program** and begun preparing for t
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-[This VCDX Skills Matrix spreadsheet is very easy to use:](/wp-content/uploads/2015/04/vcdx_skills_matrix1.pdf)
+[This VCDX Skills Matrix spreadsheet is very easy to use:](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCNbwksQQqURqTaZu2G771jATwr2Qdpz9jiUhoeSgcRl2E)
 
 - For each area **enter an honest assessment of your skill level** (ZER – Zero, BAS – Basic, ADV – Advanced or **MCQ – Minimally Qualified Candidate aka Expert**).
 - As a VCDX candidate, you **should have a very high number of MCQ and ADV classifications**.
