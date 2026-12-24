@@ -200,7 +200,7 @@ showTableOfContents: false
 
 **2014**
 
-- [Blogging at “vcdx133.com” since April 2014](/)
+- [Blogging at “vcdx133.com” since April 2014](https://vcdx133.com/)
 - [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
 - [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
