@@ -39,6 +39,6 @@ The low-down on HYCU:
 
 **Additional Resources**
 
-- [HYCU 1.0 User Guide](/wp-content/uploads/2017/06/hycu_userguide.pdf)
+- [HYCU 1.0 User Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAGanlJG0fYRrWKX9kLpBwhAQ-BXkJMGSC7PWBs8flNBD4)
 - [Learn HYCU Video Series](https://www.youtube.com/playlist?list=PLleIgKNW3w6r7f0sI3-vTmb5dxOBkqBzg)
 - [TryHYCU.com](http://tryhycu.com)
