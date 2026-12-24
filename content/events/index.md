@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T21:05:44-05:00"
+lastmod: "2026-12-23T21:07:55-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -194,7 +194,7 @@ showTableOfContents: false
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](https://web.archive.org/web/20150215014636/http://www.virtualdesignmaster.com/interop2015/)
 - Founder of [RapidMatter.com](https://rapidmatter.github.io/) – Enterprise-Architecture-Design-as-a-Service
 - [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](https://www.virtualdesignmaster.com/)
-- [VMworld US 2015 – Official Blogger](http://www.vmworld.com/en/bloggers.html)
+- [VMworld US 2015 – Official Blogger](/wp-content/uploads/2015/09/2015-vmworld-us-official-bloggers.pdf)
 
 **2014**
 
