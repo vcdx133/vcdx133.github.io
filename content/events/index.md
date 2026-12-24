@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-23T19:41:29-05:00"
+lastmod: "2026-12-23T19:42:51-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -207,7 +207,7 @@ showTableOfContents: false
 - [Virtual Design Master Competition Season 2 – Sponsor](https://www.youtube.com/watch?v=qMlQ_Uz_nHo)
 - [VMware Communities Roundtable Podcast #289 – Guest](/wp-content/uploads/2014/08/2014-talkshoe-vmware-communities-roundtable-289.mp3)
 - VMworld US 2014 – Official Blogger
-- [VMworld US 2014 – Co-Presented Session MGT2240](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCHPXBZpPGnRIjsL1KHTJ6XATr9AZFTDCVZVTIBLxglsfo?e=NHiiQ4)
+- [VMworld US 2014 – Co-Presented Session MGT2240](/wp-content/uploads/2014/08/2014-vmworld-us-mgt2240-slides.pdf)
 - VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](https://www.youtube.com/watch?v=tSP7tZGM8PY) & [“Application Transformations”](https://www.youtube.com/watch?v=3bVJ8EyqStA)
 - vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0?e=mFTG9N)
 - [SearchVMware at TechTarget Article with Tom Walat – “From VMware virtualization novice to VCDX in five years”](/wp-content/uploads/2014/11/2014-searchvmware-vmware-virtualization-novice-to-vcdx.pdf)
