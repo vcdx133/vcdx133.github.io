@@ -24,7 +24,7 @@ showTableOfContents: false
 **2025**
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2025 (9 years)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBL1kpjUZ2oTr4cJc8pLUcsAQsKY4eVNAJdJGVn6xXuVg0)
-- [Renewed VMware vExpert 2014 – 2025 (12 years)](https://vexpert.vmware.com/directory/1531)
+- [Renewed VMware vExpert 2014 – 2025 (12 years)](https://onedrive.live.com?cid=453dcf4b2d7a3d20&id=453DCF4B2D7A3D20!s6525aa14b2cb4ec6b96c84d5b69efea8)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0004 Remediation”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAl-fJ8i5wpSrt6y0hLJLGHAd5vikaR61l_pGb1t2spPK8)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0013 Remediation”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwZT0mEakzS46cI7JquWWYAfs2f0kKM-7GJEyteUI3nk4)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Take Control of your Azure VMware Solution Maintenance Schedule”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB3MbJYP77EQ76HaoPqp11lAacoleI4yFGgYIWDPSy0qI8)
