@@ -14,6 +14,6 @@ wp_id: 3347
 showComments: false
 ---
 
-Last week we had a [vBrownbag VCDX panel discussion](https://professionalvmware.com/2015/01/vbrownbag-vcdx-qa-panel-follow-up/) with [Chris Colotti](https://twitter.com/ccolotti), [Karl Childs](https://twitter.com/karlchilds), [Rob Nolen](https://twitter.com/mehfisto), [Greg Robertson](https://twitter.com/greggrobertson5) and [myself](https://twitter.com/vcdx133).
+Last week we had a [vBrownbag VCDX panel discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s) with [Chris Colotti](https://twitter.com/ccolotti), [Karl Childs](https://twitter.com/karlchilds), [Rob Nolen](https://twitter.com/mehfisto), [Greg Robertson](https://twitter.com/greggrobertson5) and [myself](https://twitter.com/vcdx133).
 
 Greg is planning additional vBrownbag VCDX sessions over the coming weeks, just tweet [@vBrownbag](https://twitter.com/vBrownbag) with your suggested topics for discussion and he will try to make it happen.
