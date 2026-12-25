@@ -84,7 +84,7 @@ showTableOfContents: false
 **2021**
 
 - [Renewed Nutanix Technology Champion Elite 2016 – 2021 (6 years)](/events/watch/?v=IQCZiJoiBfhfSYROnKI1fZAUAU_fN7EJ6tM3uVtbck9-8po)
-- [Keynote speaker of Spanish speaking LATAM Nutanix User Group Feb 3, 2021](https://next.nutanix.com/events/nutanix-user-group-latam-50)
+- [Keynote speaker of Spanish speaking LATAM Nutanix User Group Feb 3, 2021](/events/watch/?v=IQCQTH33jMOQSLYGE1gDmKvqAdJ-T9F1wfQ-BK75620smdI)
 - [Renewed VMware vExpert 2014 – 2021 (8 years)](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [Awarded VMware vExpert VMware Cloud on AWS 2021](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [VMware VCDX Deep Dive Series – Operational Approaches session](https://learning.customerconnect.vmware.com/oltpublish/site/openlearn.do?dispatch=previewLesson&id=55e2f4e1-1671-11ec-8643-0cc47adeb5f8&inner=false)
