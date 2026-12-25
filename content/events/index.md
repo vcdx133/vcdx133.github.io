@@ -89,7 +89,7 @@ showTableOfContents: false
 - [Awarded VMware vExpert VMware Cloud on AWS 2021](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [VMware VCDX Deep Dive Series – Operational Approaches session](https://learning.customerconnect.vmware.com/oltpublish/site/openlearn.do?dispatch=previewLesson&id=55e2f4e1-1671-11ec-8643-0cc47adeb5f8&inner=false)
 - [Mentioned in VMware Blog for new VCDXs in 2021](/events/watch/?v=IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g)
-- [Authored AWS Reference Architecture “BYOIP to VMware Cloud on AWS”](https://d1.awsstatic.com/architecture-diagrams/ArchitectureDiagrams/VMware_cloud-on-AWS_BYOIP_ra.pdf?did=wp_card&trk=wp_card)
+- [Authored AWS Reference Architecture “BYOIP to VMware Cloud on AWS”](/events/watch/?v=IQBoyA6nq26FTb04wsV_dtemAbHqi3WdlHzm9n-T5XzInNk)
 
 **2020**
 
