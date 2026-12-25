@@ -102,7 +102,7 @@ showTableOfContents: false
 - [Nutanix Podcast – Guest discussing Education & Certification Part 2](/events/watch/?v=IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 3](/events/watch/?v=IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 4](/events/watch/?v=IQBnfVd36JWjRovi0ADlcs3vAfJs1acuBjlvIsmt_w1EaSc)
-- [Contributor to Book 4 of the IT Architect Series “Tales from the Field – Horror stories and lessons learned from IT Architects, Operations and Project”](http://itaseries.com/books-in-ita-series/itas-book-4-stories-from-the-field-vol1/)
+- [Contributor to Book 4 of the IT Architect Series “Tales from the Field – Horror stories and lessons learned from IT Architects, Operations and Project”](/events/watch/?v=IQA62Zy-D6aZRb4BPnUkj5eUAcyUeulU4e-ZcttFSP_k6xM)
 
 **2019**
 
