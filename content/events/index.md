@@ -203,7 +203,7 @@ showTableOfContents: false
 **2014**
 
 - [Blogging at “vcdx133.com” since April 2014](https://vcdx133.com/)
-- [Tweeting from @vcdx133 since April 2014](https://twitter.com/vcdx133)
+- [Tweeting from @vcdx133 since April 2014](/events/watch/?v=IQArGlPAD9qCTKRnlvRvOTDwAY7qSS8YCyW18wA1NChGvuE)
 - [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
 - [VMware vExpert 2014](/events/watch/?v=IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc)
