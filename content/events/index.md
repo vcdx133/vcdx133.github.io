@@ -182,7 +182,7 @@ showTableOfContents: false
 - [SiliconAngle theCube Article – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
 - [Voted #19 in the Top vBlog 2016](https://web.archive.org/web/20160704094030/http://vsphere-land.com/news/announcing-the-top-vblog-2016-results.html)
 - [Virtual Design Master Competition Season 4 – Judge](https://virtualdesignmaster.io/)
-- [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](http://bit.ly/2bcYsxF)
+- [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](/events/watch/?v=IQDbCCzXRCK6TbRv-nNg3qnjARmhjdgKg0AfyzoN9FQKhTs)
 - Co-host of the RoundTower “Cut the Noise” Podcast
 - VMware SDDC PTAB Attendee
 
