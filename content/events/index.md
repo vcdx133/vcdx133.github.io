@@ -156,8 +156,8 @@ showTableOfContents: false
 - [VMware vExpert vSAN 2017](/events/watch/?v=IQApd0VnxYnpS72Axz1wJxDJAdZxbc8NOBNIzmNggmjFAMw)
 - [Renewed VMware vExpert NSX 2016 – 2017](/events/watch/?v=IQAFPgmPTZM9RJK_zzh3SMg_AZZAWzAL8wipfNb7oZelYP4)
 - [Turbonomic Green Circle Podcast with Eric Wright (Episode 53) – Guest](/events/watch/?v=IQD4EI3sojeDS7IPMacY0hGbAcjUSpEZiSrUILpV4_XHZTQ)
-- [Technical Reviewer of “IT Architect Series: Designing Risk in IT Infrastructure” By Daemon Behr](https://www.designingrisk.com/)
-- [Technical Reviewer of “IT Architect Series: The Journey: A Guidebook for Anyone Interested in IT Architecture” By Melissa Palmer, VCDX-236](https://itarchitectjourney.com/)
+- Technical Reviewer of “IT Architect Series: Designing Risk in IT Infrastructure” By Daemon Behr
+- Technical Reviewer of “IT Architect Series: The Journey: A Guidebook for Anyone Interested in IT Architecture” By Melissa Palmer, VCDX-236
 - [Quoted in CRN Article – Placing The Right Bets: How VC-Funded Companies And The Channel Go Hand-In-Hand](/events/watch/?v=IQC6u_kJ9KhIRrFoJY81YuRWAV6TguJXSrMu2VkYmFPeriQ)
 - [Quoted in CRN Article – Solution Providers: Memory, SSD Shortages And Price Hikes Mean ‘Double Trouble For All Of Us’](/events/watch/?v=IQBfx25kiXHhR5aKjLM3MKU4Ae-QUAkKcZxznis6uJmVmzA)
 - [Quoted in CRN Article – Turbonomic 5.9 Goes Deep On AWS, Azure, Takes Aim At VMware’s vRealize Platform](/events/watch/?v=IQBMscogSRl3Tqko5vpw-3nLAe0Vg0qcB_wr-whw-rqih5c)
