@@ -113,7 +113,7 @@ showTableOfContents: false
 - [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](/events/watch/?v=IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
 - [Nutanix Podcast – Guest discussing The Nutanix Design Guide](/events/watch/?v=IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
 - [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](/events/watch/?v=IQBGhxfp7ztET7M6NhDiAYs-AdtirUD9tA-Edemurpy9oUw)
-- [Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv](https://web.archive.org/web/20200925155147/http://nutanix.crndigitalnewsroom.com/?playlistVideoId=6038212216001)
+- Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv
 - [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](/events/watch/?v=IQBOqaR4GyMORaYazK5_j_SoAb3RMGBpoj9q8EhXVAqaq_0)
 - [Presented a session titled “The IT Utility Model” at a Nutanix Brewtanix event in Dayton, OH](/events/watch/?v=IQCZIp-FqwjMRJLanYnxPD-tASBlbYuSUQYV925wMre06dc)
 - Presented a session titled “The IT Utility Model” at a Nutanix customer event in NYC, NY
