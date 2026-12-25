@@ -195,7 +195,7 @@ showTableOfContents: false
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](/events/watch/?v=IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY)
 - [#vBrownbag #VCDX series – Art of Infrastructure Design](/events/watch/?v=IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k)
 - [Voted #37 in the Top vBlog 2015](/events/watch/?v=IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
-- [Virtual Design Master Competition – InterOp 2015 – Sponsor](/events/watch/?v=IQABJDAIXRAqSI3bMNDln_ylASZDAMygRdx4rygrimjQpP4)
+- [Virtual Design Master Competition – InterOp 2015 – Sponsor](/events/watch/?v=IQCYrLXfUCDiR4pm2sm6KsHIARGItw_HIlmukzDpoKlOZko)
 - Founder of [RapidMatter.com](/events/watch/?v=IQCPkt4xo1qcR52kKK_E6T47AZPCAY3nwbTCGix7fXpBU-Q) – Enterprise-Architecture-Design-as-a-Service
 - [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
 - [VMworld US 2015 – Official Blogger](/events/watch/?v=IQBRTs3ZNSyAQr1oJoJHPfV_AZ4lIY5Bq0FLyRHXXcg8q0M)
