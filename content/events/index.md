@@ -64,9 +64,9 @@ showTableOfContents: false
 - [Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam](/events/watch/?v=IQDxm3iu8zgqRKsUQA3G4u9mAUT7YLDU7WRpD1fJeG14pVc)
 - [Online with an Architect Podcast Video – Guest discussing Enterprise Architecture and Azure VMware Solution](/events/watch/?v=IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU)
 - [Online with an Architect Podcast Audio – Guest discussing Enterprise Architecture and Azure VMware Solution](/events/watch/?v=IQAtCqA2nsFPS5fYfivzb9ZYAQalyeDPD3wJMpb5hdcfXGk)
-- [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](https://event.vmware.com/flow/vmware/explore2023lv/content/page/catalog?search=CEIT3041LVS&tab.contentcatalogtabs=1627421929827001vRXW)
-- VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”
-- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIB2451BCNS]”](/events/watch/?v=IQDRfbShQr9fRJDD-7PlmvJZAdCJZtJ20OTa4P5_5QjJSKQ)
+- [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](/events/watch/?v=IQDDbFppcuS7SaPerwJ41yejAaXFefef3PeG9HIH2RjWBBg)
+- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”](/events/watch/?v=IQCdMKaUmyW5SJfsRknm_DQdATPjZFtWS0p723i8Y2FAFwo)
+- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIB2451BCNS]”](/events/watch/?v=IQDS_7MYLnK3QJPROkLzDtv7ARCJ0-3vjhVU3uQb030Ae6U)
 
 **2022**
 
