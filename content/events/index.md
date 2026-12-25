@@ -87,7 +87,7 @@ showTableOfContents: false
 - [Keynote speaker of Spanish speaking LATAM Nutanix User Group Feb 3, 2021](/events/watch/?v=IQCQTH33jMOQSLYGE1gDmKvqAdJ-T9F1wfQ-BK75620smdI)
 - [Renewed VMware vExpert 2014 – 2021 (8 years)](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [Awarded VMware vExpert VMware Cloud on AWS 2021](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
-- [VMware VCDX Deep Dive Series – Operational Approaches session](https://learning.customerconnect.vmware.com/oltpublish/site/openlearn.do?dispatch=previewLesson&id=55e2f4e1-1671-11ec-8643-0cc47adeb5f8&inner=false)
+- VMware VCDX Deep Dive Series – Operational Approaches session
 - [Mentioned in VMware Blog for new VCDXs in 2021](/events/watch/?v=IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g)
 - [Authored AWS Reference Architecture “BYOIP to VMware Cloud on AWS”](/events/watch/?v=IQBoyA6nq26FTb04wsV_dtemAbHqi3WdlHzm9n-T5XzInNk)
 
