@@ -181,7 +181,7 @@ showTableOfContents: false
 - [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
 - [SiliconAngle theCube Article – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
 - [Voted #19 in the Top vBlog 2016](/events/watch/?v=IQAzVbmnvV-ISrd0XlgX8ojuASJ-BIV5aMy5VIJ3YDw3KCk)
-- [Virtual Design Master Competition Season 4 – Judge](https://virtualdesignmaster.io/)
+- [Virtual Design Master Competition Season 4 – Judge](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
 - [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](/events/watch/?v=IQDbCCzXRCK6TbRv-nNg3qnjARmhjdgKg0AfyzoN9FQKhTs)
 - Co-host of the RoundTower “Cut the Noise” Podcast
 - VMware SDDC PTAB Attendee
@@ -197,7 +197,7 @@ showTableOfContents: false
 - [Voted #37 in the Top vBlog 2015](/events/watch/?v=IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](/events/watch/?v=IQABJDAIXRAqSI3bMNDln_ylASZDAMygRdx4rygrimjQpP4)
 - Founder of [RapidMatter.com](/events/watch/?v=IQCPkt4xo1qcR52kKK_E6T47AZPCAY3nwbTCGix7fXpBU-Q) – Enterprise-Architecture-Design-as-a-Service
-- [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](/events/watch/?v=IQBrYxV4FTckQJ-YxCH6TNasAcn5OHsj6v9ifquhTFnYuDw)
+- [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
 - [VMworld US 2015 – Official Blogger](/events/watch/?v=IQBRTs3ZNSyAQr1oJoJHPfV_AZ4lIY5Bq0FLyRHXXcg8q0M)
 
 **2014**
