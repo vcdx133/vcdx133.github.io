@@ -166,7 +166,7 @@ showTableOfContents: false
 - [VMware vExpert Cloud 2017](/events/watch/?v=IQAslhB5WBpJRquLxbq-E27RAfKd4qJ250vot614tYIO4-M)
 - [Exam Content Contributor to VMware Certified Design Expert 7 – Cloud Management & Automation (VCDX7-CMA) exam blueprint](/events/watch/?v=IQC-ASTLMopDSKaOKHyZxlaMAervePFH560YB9Stwh-fg1E)
 - [Quoted in CRN Article – Partners: VMware’s VeloCloud Acquisition Could Put Cisco In ‘Panic Mode’](/events/watch/?v=IQBnSYJ8ZPQeTa6aYD5sDigzAfBqyRy7wLVLed_gCiEgXb4)
-- [Tech Field Day – Storage Field Day 14 Delegate](https://techfieldday.com/event/sfd14/)
+- [Tech Field Day – Storage Field Day 14 Delegate](/events/watch/?v=IQBtc4UkXPu-RL4i5lMImbZgASR7mBW5SdTstrDVb92pnT8)
 
 **2016**
 
