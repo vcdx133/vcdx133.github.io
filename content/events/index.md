@@ -211,7 +211,7 @@ showTableOfContents: false
 - [Virtual Design Master Competition Season 2 – Sponsor](/events/watch/?v=IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
 - [VMware Communities Roundtable Podcast #289 – Guest](/events/watch/?v=IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE)
 - VMworld US 2014 – Official Blogger
-- [VMworld US 2014 – Co-Presented Session MGT2240](/events/watch/?v=IQCp0z2_OkdISYTCeMygR53uAYv1S_aWw4p1NTS00aNXzOc)
+- [VMworld US 2014 – Co-Presented Session MGT2240 with Paul Chambre](/events/watch/?v=IQCp0z2_OkdISYTCeMygR53uAYv1S_aWw4p1NTS00aNXzOc)
 - VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](/events/watch/?v=IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M) & [“Application Transformations”](/events/watch/?v=IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ)
 - vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](/events/watch/?v=IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0)
 - [SearchVMware at TechTarget Article with Tom Walat – “From VMware virtualization novice to VCDX in five years”](/events/watch/?v=IQCWknBTM4jpS5m23s42Vhm9AfE41vpCLCmgtILHmrLvEHM)
