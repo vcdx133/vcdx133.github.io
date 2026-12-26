@@ -19,6 +19,6 @@ It was very competitive this year, indicated by the points totals for positions 
 
 Those of you that are blogging and are looking to break into the Top 50, Top 25 and Top 10 lists, my advice is to pick a niche that is unique to you and your voice and then focus on that. My specialty area is Architecture Design, including the master-level and expert-level certifications for design; it took me a while to find that voice, but once I did, I was good to go. If I can do it, there is no reason why you cannot also.
 
-It was great to see [Angelo Luciani](https://twitter.com/angeloluciani) jump a massive 28 spots to #30 this year, an OG blogger/VMUG leader and a true community advocate. The same goes for [Paul McSharry](https://twitter.com/pmcsharry), up 22 spots to #27. Great work guys, keep it up.
+It was great to see [Angelo Luciani](https://x.com/vClouder) jump a massive 28 spots to #30 this year, an OG blogger/VMUG leader and a true community advocate. The same goes for [Paul McSharry](https://twitter.com/pmcsharry), up 22 spots to #27. Great work guys, keep it up.
 
-Big thanks to [Eric Siebert](https://twitter.com/ericsiebert), [Eric Wright](https://twitter.com/discoposse), [Angelo Luciani](https://twitter.com/angeloluciani) and [John Troyer](https://twitter.com/jtroyer) for their efforts and [Turbonomic](https://turbonomic.com)/[Nutanix](https://nutanix.com) for sponsoring the event.
+Big thanks to [Eric Siebert](https://twitter.com/ericsiebert), [Eric Wright](https://twitter.com/discoposse), [Angelo Luciani](https://x.com/vClouder) and [John Troyer](https://twitter.com/jtroyer) for their efforts and [Turbonomic](https://turbonomic.com)/[Nutanix](https://nutanix.com) for sponsoring the event.
