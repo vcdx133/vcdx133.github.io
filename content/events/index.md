@@ -155,7 +155,7 @@ showTableOfContents: false
 - [Voted #11 in the Top vBlog 2017](/events/watch/?v=IQB2CCyj_YXHRonKq16bJ_tXATzW0EnzdMCSAwmtwq_A_oU)
 - [VMware vExpert vSAN 2017](/events/watch/?v=IQApd0VnxYnpS72Axz1wJxDJAdZxbc8NOBNIzmNggmjFAMw)
 - [Renewed VMware vExpert NSX 2016 – 2017](/events/watch/?v=IQAFPgmPTZM9RJK_zzh3SMg_AZZAWzAL8wipfNb7oZelYP4)
-- [Turbonomic Green Circle Podcast with Eric Wright (Episode 53) – Guest](/events/watch/?v=IQD4EI3sojeDS7IPMacY0hGbAcjUSpEZiSrUILpV4_XHZTQ)
+- [Turbonomic Green Circle Podcast discussing VMworld 2017 US Announcements with Eric Wright](/events/watch/?v=IQD4EI3sojeDS7IPMacY0hGbAcjUSpEZiSrUILpV4_XHZTQ)
 - Technical Reviewer of “IT Architect Series: Designing Risk in IT Infrastructure” By Daemon Behr
 - Technical Reviewer of “IT Architect Series: The Journey: A Guidebook for Anyone Interested in IT Architecture” By Melissa Palmer, VCDX-236
 - [Quoted in CRN Article – Placing The Right Bets: How VC-Funded Companies And The Channel Go Hand-In-Hand](/events/watch/?v=IQC6u_kJ9KhIRrFoJY81YuRWAV6TguJXSrMu2VkYmFPeriQ)
