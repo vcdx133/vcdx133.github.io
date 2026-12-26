@@ -98,10 +98,10 @@ showTableOfContents: false
 - [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Nutanix Beers with Engineers BYOB Edition with Wayne Conrad](/events/watch/?v=IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 1](/events/watch/?v=IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 2](/events/watch/?v=IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 3](/events/watch/?v=IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
-- [Nutanix Podcast – Guest discussing Education & Certification Part 4](/events/watch/?v=IQBnfVd36JWjRovi0ADlcs3vAfJs1acuBjlvIsmt_w1EaSc)
+- [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 1](/events/watch/?v=IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
+- [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 2](/events/watch/?v=IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
+- [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 3](/events/watch/?v=IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
+- [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 4](/events/watch/?v=IQBnfVd36JWjRovi0ADlcs3vAfJs1acuBjlvIsmt_w1EaSc)
 - [Contributor to Book 4 of the IT Architect Series “Tales from the Field – Horror stories and lessons learned from IT Architects, Operations and Project”](/events/watch/?v=IQA62Zy-D6aZRb4BPnUkj5eUAcyUeulU4e-ZcttFSP_k6xM)
 
 **2019**
