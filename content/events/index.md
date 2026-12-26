@@ -193,7 +193,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2015 (2 years)](/events/watch/?v=IQCc_ptaxke9R56m8yQxXAitAZN08Arn5aGDxHfNu7b96_0)
 - [vBrownbag VCDX Panel Discussion](/events/watch/?v=IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](/events/watch/?v=IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY)
-- [#vBrownbag #VCDX series – Art of Infrastructure Design](/events/watch/?v=IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k)
+- [#vBrownbag #VCDX series – Discussing the Art of Infrastructure Design book with Gregg Robertson, John Arrasjid, and Mark Gabryjelski](/events/watch/?v=IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k)
 - [Voted #37 in the Top vBlog 2015](/events/watch/?v=IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor](/events/watch/?v=IQCYrLXfUCDiR4pm2sm6KsHIARGItw_HIlmukzDpoKlOZko)
 - Founder of [RapidMatter.com](/events/watch/?v=IQCPkt4xo1qcR52kKK_E6T47AZPCAY3nwbTCGix7fXpBU-Q) – Enterprise-Architecture-Design-as-a-Service
