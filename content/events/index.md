@@ -140,7 +140,7 @@ showTableOfContents: false
 - [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](/events/watch/?v=IQCzf87LHXgpR5xmHEgteS8NATkqvkJO38vRUqCjVJQNIWs)
 - [Turbonomic Green Circle Podcast (Episode 41) – Discussing Learning with Eric Wright and Byron Schaller](/events/watch/?v=IQB7P_c96iFaSZMWsNwyc3ZLAWu8_OTAt-BPlEfPmdeqYdc)
 - [Renewed VMware vExpert 2014 – 2017 (4 years)](/events/watch/?v=IQDQ3wGNEMkLRozBRLI53d7KAYHRWhvStzD090c2pV3vizw)
-- [VMware Education & Certification Blog – The Triple VCDXs Interview](/events/watch/?v=IQDPqGjOMY7zQ5Ywv-h490cAAcORBfjIfyTUQFR9dzPgl-4)
+- [VMware Education & Certification Blog – The Triple VCDXs Interview with Kalen Arndt & Matt Vandenbeld](/events/watch/?v=IQDPqGjOMY7zQ5Ywv-h490cAAcORBfjIfyTUQFR9dzPgl-4)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](/events/watch/?v=IQDlqoP5uBXlRaA0gfGgoPh3AYZSUcQ20JhWnUA3eAunHVk)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](/events/watch/?v=IQAoPrCdLu8xQJD__L7XnQH5AVvEX0MufD85JDWI7ouIC2g)
 - [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](/events/watch/?v=IQDBGFsV6cOrQbRzYkzHDAxAAfFvftc97S5_MsIyTm26j0E)
