@@ -149,7 +149,7 @@ showTableOfContents: false
 - [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](/events/watch/?v=IQClt4nJvusiRZMLl87S854NATyetX90Ft0S0cgKrHeGiG8)
 - [Mentioned in comSpark article – “Every Brick Counts”](/events/watch/?v=IQDvk6R48ISkSIu1dYrVWdX6AWQxbGFCTdk0zwNyCknJbHM)
 - [Co-authored Turbonomic Technical Poster](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
-- [Co-presented with @IOGuru and @magander3 the Nutanix .NEXT Conference session AW201 “The Secrets of building Private Cloud with Nutanix”](/events/watch/?v=IQAZrfRsray_RpEFK5rW3Kh4ATRsyWBpcG9YIEMOqMfN6NI)
+- [Co-presented Nutanix .NEXT 2017 session AW201 “The Secrets of building Private Cloud with Nutanix” with Shridhar Deuskar, and Magnus Andersson](/events/watch/?v=IQAZrfRsray_RpEFK5rW3Kh4ATRsyWBpcG9YIEMOqMfN6NI)
 - Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](/events/watch/?v=IQAZXLBzOLMiRJRUUZeVRRF-Ab8P2kja51TOHGQoKEC2wQs)
 - [Exam Content Contributor to VMware Certified Advanced Professional 6.5 – Data Center Virtualization Design exam](/events/watch/?v=IQAR4IOaHWv9RrxsKnUf3Sw2Ab7OWWsa03Jht3VeLqZlu38)
