@@ -204,7 +204,7 @@ showTableOfContents: false
 
 - [Blogging at “vcdx133.com” since April 2014](/events/watch/?v=IQDXnILS9XElQqKrdexO4WfJAd2mtryuEetMuvjxQBm7xYo)
 - [Tweeting from @vcdx133 since April 2014](/events/watch/?v=IQArGlPAD9qCTKRnlvRvOTDwAY7qSS8YCyW18wA1NChGvuE)
-- [vBrownbag EMEA Podcast – Guest for “VCDX Prep” session](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
+- [vBrownbag EMEA Podcast – Discussing VCDX Preparation with Gregg Robertson, Craig Kilborn, and Robert Stampfle](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
 - [VMware vExpert 2014](/events/watch/?v=IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc)
 - [VUPaaS Podcast #20 – Guest](/events/watch/?v=IQCdozkn0f83RYvTMn6aJfEnAcisMjDSEo8yUKUOjKemdLE)
