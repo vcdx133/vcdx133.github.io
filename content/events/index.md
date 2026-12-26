@@ -176,7 +176,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2016 (3 years)](/events/watch/?v=IQCHgeeFgNGZRKHSDcYkOYN9AfDegFq66uVDcCxFf_S3PDc)
 - [Published in PernixData vSphere Pocketbook 3.0](/events/watch/?v=IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](/events/watch/?v=IQA24KtQtXAQQqUrwaZxkG_3AbOET5DjOf5flPAulNSvm6E)
-- [VMturbo Green Circle Podcast with Eric Wright (Episode 21) – Guest](/events/watch/?v=IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
+- [VMturbo Green Circle Podcast (Episode 21) – Discussing community with Eric Wright](/events/watch/?v=IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
 - [VMware vExpert NSX 2016](/events/watch/?v=IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](/events/watch/?v=IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
 - [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
