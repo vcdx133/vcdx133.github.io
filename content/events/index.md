@@ -97,7 +97,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2020 (7 years)](/events/watch/?v=IQCWTSO60_SBR4Az-7OgofW4ATMAZ91lOT3T2a9dQYaes2U)
 - [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
-- [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](/events/watch/?v=IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
+- [Nutanix Beers with Engineers BYOB Edition with Wayne Conrad](/events/watch/?v=IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 1](/events/watch/?v=IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 2](/events/watch/?v=IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
 - [Nutanix Podcast – Guest discussing Education & Certification Part 3](/events/watch/?v=IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
