@@ -52,6 +52,7 @@ The three role-based VCF VCP exams are available (Architect, Administrator, and 
 Visit these Broadcom resources:
 
 - **Update –** [Revamped VCDX Handbook](https://docs.broadcom.com/docs/vcdx-handbook)
+- **Update –** [VCDX Architect Design Portfolio Guidance](https://docs.broadcom.com/docs/vcdx-architect-design-document)
 - **Update –** [Revamped VCDX Application Form](https://broadcomcx.pdx1.qualtrics.com/jfe9/preview/previewId/f3f112cf-9371-455a-900e-e42d7023f4b0/SV_8BvyTnLv3htHe3s?Q_CHL=preview&Q_SurveyVersionID=current)
 - **Update –** [Revamped VCDX FAQ](https://docs.broadcom.com/docs/vcdx-certification-program-overview)
 - [Revamped VCDX 2025 Blog Post](https://blogs.vmware.com/cloud-foundation/2025/11/13/the-next-evolution-of-vmware-certified-distinguished-expert-vcdx-certification/)
