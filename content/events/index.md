@@ -111,7 +111,7 @@ showTableOfContents: false
 - [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC”](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
 - [Co-author and co-editor of the First Edition of The Nutanix Design Guide, a collaboration between Nutanix and RoundTower Technologies](/events/watch/?v=IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)
-- [Nutanix Podcast – Guest discussing The Nutanix Design Guide](/events/watch/?v=IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
+- [Nutanix Podcast – Discussing The Nutanix Design Guide with Angelo Luciani & Dwayne Lessner](/events/watch/?v=IQC5nQG0y5vDSKVvRwFGjSm_Aa-yi7oLw7aEy6QT_vfiZjk)
 - [Profile showcased on the Dell-EMC Certified Master Enterprise Architect homepage](/events/watch/?v=IQBGhxfp7ztET7M6NhDiAYs-AdtirUD9tA-Edemurpy9oUw)
 - Part of the “Everything you need to know about the Nutanix Partner Program” interview with CRNtv
 - [Quadruple VCDX achievement congratulations by Pat Gelsinger, VMware CEO](/events/watch/?v=IQBOqaR4GyMORaYazK5_j_SoAb3RMGBpoj9q8EhXVAqaq_0)
