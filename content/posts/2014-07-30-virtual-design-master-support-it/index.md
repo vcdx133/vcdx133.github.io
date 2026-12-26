@@ -22,4 +22,4 @@ showComments: false
 
 For any “VCDX candidates” out there, when Season 3 is announced, I urge you to sign up.  The vDM competition is a “mini VCDX” engagement, where you will quickly discover if you have what it takes to become a VCDX.  Plus you have the chance to mingle with some really cool, smart people and possibly win some great prizes.  If you are already a VCDX, then volunteer your time for the judging panel, I know I will for Season 3.
 
-“Hats off” to [Eric](https://twitter.com/DiscoPosse), [Angelo](https://twitter.com/AngeloLuciani), [Melissa](https://twitter.com/vmiss33) and [Jonathan](https://www.twitter.com/jfrappier) for taking it this far.
+“Hats off” to [Eric](https://twitter.com/DiscoPosse), [Angelo](https://x.com/vClouder), [Melissa](https://twitter.com/vmiss33) and [Jonathan](https://www.twitter.com/jfrappier) for taking it this far.
