@@ -124,8 +124,8 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](/events/watch/?v=IQABUnR8x2WySbwXXwXZNprSAZT5rKJNp-D7CFrIZ6-YL08)
 - [Renewed VMware vExpert 2014 – 2018 (5 years)](/events/watch/?v=IQA_c5vLGFOlR4u_Luug3x_cAZxONVDUGsvbFdMgc2NU-Xw)
-- [ExploreVM Article – Nutanix .NEXT 2018 Review Guest](/events/watch/?v=IQB0_Hcm53A9T5hETpVM3qNpAZro_5gDfWxg-GkMc4fa87M)
-- [ExploreVM Podcast – Nutanix .NEXT 2018 Review Guest](/events/watch/?v=IQD5MIrkVpyZTK3f7qlYTZP8AVI8ZoctqzFdNOsJW05C07E)
+- [ExploreVM Article – Discussing Nutanix .NEXT 2018 and NPX with Paul Woodward Jr, and Angelo Luciani](/events/watch/?v=IQB0_Hcm53A9T5hETpVM3qNpAZro_5gDfWxg-GkMc4fa87M)
+- [ExploreVM Podcast – Discussing Nutanix .NEXT 2018 and NPX with Paul Woodward Jr, and Angelo Luciani](/events/watch/?v=IQD5MIrkVpyZTK3f7qlYTZP8AVI8ZoctqzFdNOsJW05C07E)
 - [Tech Field Day – Storage Field Day 16 Delegate](/events/watch/?v=IQCh5rQwnsU2SoPqtO-nzXrsAdXQnKOCUK6YsTXTRv2A-3Q)
 - [Quoted in Nutanix Case Study – RoundTower Relies on Nutanix](/events/watch/?v=IQDmTLnawCQkRojQZefT0oJ3ARecZkXRq5r9d9rZmAn1T-8)
 - [Nutanix Education – Nutanix Certification Story](/events/watch/?v=IQCQwDC6zk5pR6dHeDgfCi9dAc2Jb_A_OqsT4ossR5HYbLs)
