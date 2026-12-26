@@ -138,7 +138,7 @@ showTableOfContents: false
 **2017**
 
 - [Renewed Nutanix Technology Champion 2016 – 2017 (2 years)](/events/watch/?v=IQCzf87LHXgpR5xmHEgteS8NATkqvkJO38vRUqCjVJQNIWs)
-- [Turbonomic Green Circle Podcast with Eric Wright (Episode 41) – Guest](/events/watch/?v=IQB7P_c96iFaSZMWsNwyc3ZLAWu8_OTAt-BPlEfPmdeqYdc)
+- [Turbonomic Green Circle Podcast (Episode 41) – Discussing Learning with Eric Wright and Byron Schaller](/events/watch/?v=IQB7P_c96iFaSZMWsNwyc3ZLAWu8_OTAt-BPlEfPmdeqYdc)
 - [Renewed VMware vExpert 2014 – 2017 (4 years)](/events/watch/?v=IQDQ3wGNEMkLRozBRLI53d7KAYHRWhvStzD090c2pV3vizw)
 - [VMware Education & Certification Blog – The Triple VCDXs Interview](/events/watch/?v=IQDPqGjOMY7zQ5Ywv-h490cAAcORBfjIfyTUQFR9dzPgl-4)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper](/events/watch/?v=IQDlqoP5uBXlRaA0gfGgoPh3AYZSUcQ20JhWnUA3eAunHVk)
