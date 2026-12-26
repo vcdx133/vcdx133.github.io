@@ -64,9 +64,9 @@ showTableOfContents: false
 - [Exam Content Contributor to VMware Certified Master Specialist Azure VMware Solution exam](/events/watch/?v=IQDxm3iu8zgqRKsUQA3G4u9mAUT7YLDU7WRpD1fJeG14pVc)
 - [Online with an Architect Podcast Video – Discussing Enterprise Architecture and Azure VMware Solution with Josh Odgers](/events/watch/?v=IQDs62PlZafuQqnJWwjVxE3uAX_ELM38bqhd8sRPxVSkEcU)
 - [Online with an Architect Podcast Audio – Discussing Enterprise Architecture and Azure VMware Solution with Josh Odgers](/events/watch/?v=IQAtCqA2nsFPS5fYfivzb9ZYAQalyeDPD3wJMpb5hdcfXGk)
-- [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]”](/events/watch/?v=IQDDbFppcuS7SaPerwJ41yejAaXFefef3PeG9HIH2RjWBBg)
-- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]”](/events/watch/?v=IQCdMKaUmyW5SJfsRknm_DQdATPjZFtWS0p723i8Y2FAFwo)
-- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIB2451BCNS]”](/events/watch/?v=IQDS_7MYLnK3QJPROkLzDtv7ARCJ0-3vjhVU3uQb030Ae6U)
+- [VMware Explore US 2023 – Co-Presented Session “Azure VMware Solution: New Guidance for Networking and Security [CEIT3041LVS]” with Joe Sarabia](/events/watch/?v=IQDDbFppcuS7SaPerwJ41yejAaXFefef3PeG9HIH2RjWBBg)
+- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution: Networking and Security Deep-Dive [CEIT2450BCNS]” with Joe Sarabia](/events/watch/?v=IQCdMKaUmyW5SJfsRknm_DQdATPjZFtWS0p723i8Y2FAFwo)
+- [VMware Explore EU 2023 – Co-Presented Session “Azure VMware Solution Lessons Learned: Designing, Migrating, and Operating [CEIB2451BCNS]” with Joe Sarabia](/events/watch/?v=IQDS_7MYLnK3QJPROkLzDtv7ARCJ0-3vjhVU3uQb030Ae6U)
 
 **2022**
 
@@ -97,7 +97,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2020 (7 years)](/events/watch/?v=IQCWTSO60_SBR4Az-7OgofW4ATMAZ91lOT3T2a9dQYaes2U)
 - [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
-- [Nutanix Beers with Engineers BYOB Edition – Wayne Conrad & René van den Bedem](/events/watch/?v=IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
+- [Nutanix Beers with Engineers BYOB Edition with Wayne Conrad](/events/watch/?v=IQClT97W85pjRYi1YE0cE6YPAQTSjxPwYUVDBa5ClXekx0M)
 - [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 1](/events/watch/?v=IQDcsxf5zzDFTY0Xcjn-VaRuAXGHzMbw4sddhaFf073yG44)
 - [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 2](/events/watch/?v=IQDMlKEed90rRrqSyq44nNxxAdinTwW97fGvnLiF0Omrl68)
 - [Nutanix Podcast – Discussing Education & Certification with Angelo Luciani Part 3](/events/watch/?v=IQBFX_D_sPAQQpCiPdHNaL_kAYz0W9rJ6S8MYPfNlBruefM)
