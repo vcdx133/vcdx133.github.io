@@ -26,7 +26,7 @@ showTableOfContents: false
 **2025**
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2025 (9 years)](/events/watch/?v=IQBL1kpjUZ2oTr4cJc8pLUcsAQsKY4eVNAJdJGVn6xXuVg0)
-- [Renewed VMware vExpert 2014 – 2025 (12 years)](/events/watch/?v=IQAUqiVly7LGTrlshNW2nv6oAdyZek8ndWjANsFTx0FXpcY)
+- [Renewed VMware vExpert 2014 – 2025 (12 years) with Community Manager, Corey Romero](/events/watch/?v=IQAUqiVly7LGTrlshNW2nv6oAdyZek8ndWjANsFTx0FXpcY)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0004 Remediation”](/events/watch/?v=IQAl-fJ8i5wpSrt6y0hLJLGHAd5vikaR61l_pGb1t2spPK8)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0013 Remediation”](/events/watch/?v=IQDwZT0mEakzS46cI7JquWWYAfs2f0kKM-7GJEyteUI3nk4)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Take Control of your Azure VMware Solution Maintenance Schedule” with Hetal Prashnani](/events/watch/?v=IQB3MbJYP77EQ76HaoPqp11lAacoleI4yFGgYIWDPSy0qI8)
@@ -71,7 +71,7 @@ showTableOfContents: false
 **2022**
 
 - [Authored AWS Partner Network blog post “BYOIP to VMware Cloud on AWS”](/events/watch/?v=IQAE3_dqOnCsRZitoysXolBZAby7jmCArGlzvGSta4GQN2w)
-- [Renewed VMware vExpert 2014 – 2022 (9 years)](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
+- [Renewed VMware vExpert 2014 – 2022 (9 years) with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Renewed VMware vExpert VMware Cloud on AWS 2021 – 2022 (2 years)](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Awarded VMware vExpert PRO 2022](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Awarded VMware vExpert Cloud Provider 2022](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
@@ -83,7 +83,7 @@ showTableOfContents: false
 
 **2021**
 
-- [Renewed Nutanix Technology Champion Elite 2016 – 2021 (6 years)](/events/watch/?v=IQCZiJoiBfhfSYROnKI1fZAUAU_fN7EJ6tM3uVtbck9-8po)
+- [Renewed Nutanix Technology Champion Elite 2016 – 2021 (6 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQCZiJoiBfhfSYROnKI1fZAUAU_fN7EJ6tM3uVtbck9-8po)
 - [Keynote speaker of Spanish speaking LATAM Nutanix User Group Feb 3, 2021](/events/watch/?v=IQCQTH33jMOQSLYGE1gDmKvqAdJ-T9F1wfQ-BK75620smdI)
 - [Renewed VMware vExpert 2014 – 2021 (8 years)](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [Awarded VMware vExpert VMware Cloud on AWS 2021](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
@@ -106,7 +106,7 @@ showTableOfContents: false
 
 **2019**
 
-- [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years)](/events/watch/?v=IQDeBxfIAqraQYvxxCGfnDxOAeJgGtDRYiRp1AjJV_NQaWs)
+- [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQDeBxfIAqraQYvxxCGfnDxOAeJgGtDRYiRp1AjJV_NQaWs)
 - [Renewed VMware vExpert 2014 – 2019 (6 years)](/events/watch/?v=IQDXsR56xxHpS6SAGSDIhodkAYCIK_qqt4UULugYYBd0G2Y)
 - [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC” with Paul Cradduck, and Byron Schaller](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
@@ -123,7 +123,7 @@ showTableOfContents: false
 **2018**
 
 - [Renewed Nutanix Technology Champion 2016 – 2018 (3 years)](/events/watch/?v=IQABUnR8x2WySbwXXwXZNprSAZT5rKJNp-D7CFrIZ6-YL08)
-- [Renewed VMware vExpert 2014 – 2018 (5 years)](/events/watch/?v=IQA_c5vLGFOlR4u_Luug3x_cAZxONVDUGsvbFdMgc2NU-Xw)
+- [Renewed VMware vExpert 2014 – 2018 (5 years) with Community Manager, Corey Romero](/events/watch/?v=IQA_c5vLGFOlR4u_Luug3x_cAZxONVDUGsvbFdMgc2NU-Xw)
 - [ExploreVM Article – Discussing Nutanix .NEXT 2018 and NPX with Paul Woodward Jr, and Angelo Luciani](/events/watch/?v=IQB0_Hcm53A9T5hETpVM3qNpAZro_5gDfWxg-GkMc4fa87M)
 - [ExploreVM Podcast – Discussing Nutanix .NEXT 2018 and NPX with Paul Woodward Jr, and Angelo Luciani](/events/watch/?v=IQD5MIrkVpyZTK3f7qlYTZP8AVI8ZoctqzFdNOsJW05C07E)
 - [Tech Field Day – Storage Field Day 16 Delegate](/events/watch/?v=IQCh5rQwnsU2SoPqtO-nzXrsAdXQnKOCUK6YsTXTRv2A-3Q)
@@ -150,7 +150,7 @@ showTableOfContents: false
 - [Mentioned in comSpark article – “Every Brick Counts”](/events/watch/?v=IQDvk6R48ISkSIu1dYrVWdX6AWQxbGFCTdk0zwNyCknJbHM)
 - [Co-authored Turbonomic Technical Poster](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
 - [Co-presented Nutanix .NEXT 2017 session AW201 “The Secrets of building Private Cloud with Nutanix” with Shridhar Deuskar, and Magnus Andersson](/events/watch/?v=IQAZrfRsray_RpEFK5rW3Kh4ATRsyWBpcG9YIEMOqMfN6NI)
-- Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program
+- Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program with NPX Program Manager, Mark Brunstad
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](/events/watch/?v=IQAZXLBzOLMiRJRUUZeVRRF-Ab8P2kja51TOHGQoKEC2wQs)
 - [Exam Content Contributor to VMware Certified Advanced Professional 6.5 – Data Center Virtualization Design exam](/events/watch/?v=IQAR4IOaHWv9RrxsKnUf3Sw2Ab7OWWsa03Jht3VeLqZlu38)
 - [Voted #11 in the Top vBlog 2017](/events/watch/?v=IQB2CCyj_YXHRonKq16bJ_tXATzW0EnzdMCSAwmtwq_A_oU)
@@ -177,7 +177,7 @@ showTableOfContents: false
 - [Published in PernixData vSphere Pocketbook 3.0](/events/watch/?v=IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](/events/watch/?v=IQA24KtQtXAQQqUrwaZxkG_3AbOET5DjOf5flPAulNSvm6E)
 - [VMturbo Green Circle Podcast (Episode 21) – Discussing community with Eric Wright](/events/watch/?v=IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
-- [VMware vExpert NSX 2016](/events/watch/?v=IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
+- [VMware vExpert NSX 2016 with Community Manager, Corey Romero](/events/watch/?v=IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](/events/watch/?v=IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
 - [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
 - [SiliconAngle theCube Article – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
@@ -191,7 +191,7 @@ showTableOfContents: false
 
 - [EMC Elect 2015](/events/watch/?v=IQDzf5Wuc80kSIik46B-mgHHAWGj7vNfaMNED2tz9VQF37I)
 - Renewed Cisco Champion 2014 – 2015
-- [Renewed VMware vExpert 2014 – 2015 (2 years)](/events/watch/?v=IQCc_ptaxke9R56m8yQxXAitAZN08Arn5aGDxHfNu7b96_0)
+- [Renewed VMware vExpert 2014 – 2015 (2 years) with Community Manager, Corey Romero](/events/watch/?v=IQCc_ptaxke9R56m8yQxXAitAZN08Arn5aGDxHfNu7b96_0)
 - [vBrownbag VCDX Panel Discussion](/events/watch/?v=IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission”](/events/watch/?v=IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY)
 - [#vBrownbag #VCDX series – Discussing the Art of Infrastructure Design book with Gregg Robertson, John Arrasjid, and Mark Gabryjelski](/events/watch/?v=IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k)
