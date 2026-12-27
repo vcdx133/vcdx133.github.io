@@ -78,7 +78,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 (3 years)](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution GitHub Repository is now live!”](/events/watch/?v=IQALQBFXP2H5QawPZJM3wnGoAcDs-v-S7sBk1bLsFsErNFk)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Availability Design Considerations”](/events/watch/?v=IQClvTwg0DLhQ7jGU5orLzR6AeAJQj7O4b539amEB0Fbw5s)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring”](/events/watch/?v=IQBCZlEyeb0AQLk_AYlveXzDAcMGZdtTyHU3KvItIBTaxFc)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring” with Kenyon Hensler](/events/watch/?v=IQBCZlEyeb0AQLk_AYlveXzDAcMGZdtTyHU3KvItIBTaxFc)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Auto-Scale”](/events/watch/?v=IQDn7xMwVOPhR7NfrFgKUGQAAUjQjezaVDubE0o3SkAfb_U)
 
 **2021**
