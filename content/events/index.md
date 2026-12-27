@@ -93,7 +93,7 @@ showTableOfContents: false
 
 **2020**
 
-- [Renewed Nutanix Technology Champion Elite 2016 – 2020 (5 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQAWjBTCUgu2QolhIWNgQQ1AAZ6bFslDIatd9qr2eSpzQbc)
+- [Renewed Nutanix Technology Champion Elite 2016 – 2020 (5 years) - Community Manager: Angelo Luciani](/events/watch/?v=IQAWjBTCUgu2QolhIWNgQQ1AAZ6bFslDIatd9qr2eSpzQbc)
 - [Renewed VMware vExpert 2014 – 2020 (7 years) with Community Manager, Corey Romero](/events/watch/?v=IQCWTSO60_SBR4Az-7OgofW4ATMAZ91lOT3T2a9dQYaes2U)
 - [Part of the panel for “VCDX: What Could Possibly Go Wrong – Real-Life Experiences and Lessons Learned” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
 - [Part of the panel for “So You Think You Want to Be a VCDX – What It Really Takes” at VMware EMPOWER 2020 US (Virtual Event due to COVID-19)](/events/watch/?v=IQCoRIzIr-wHSrZGrWEWpb0yAatcJ2v5AldrK4Xp4gEGySY)
