@@ -164,7 +164,7 @@ showTableOfContents: false
 - [Quoted in CRN Article – Turbonomic 5.9 Goes Deep On AWS, Azure, Takes Aim At VMware’s vRealize Platform](/events/watch/?v=IQBMscogSRl3Tqko5vpw-3nLAe0Vg0qcB_wr-whw-rqih5c)
 - [Quoted in CRN Article – Partners: Ghilardi’s Departure Latest Sign That Lenovo’s Data Center Offensive Faces Uphill Battle](/events/watch/?v=IQC7fok6M3NDQ7PyhdLj8AZQAdmV7Dibc_qr_9C_6LnOgqQ)
 - [Quoted in CRN Article – With Latest Platform, Turbonomic Adds Cost Optimization, Storage, Database Management For AWS, Azure](/events/watch/?v=IQDQWOtLF24gS4LA_MWwlwTyAU8d_E1Egz5Ygmn-Uy8Jfhg)
-- [VMware vExpert Cloud 2017](/events/watch/?v=IQAslhB5WBpJRquLxbq-E27RAfKd4qJ250vot614tYIO4-M)
+- [VMware vExpert Cloud 2017 with Community Manager, Corey Romero](/events/watch/?v=IQAslhB5WBpJRquLxbq-E27RAfKd4qJ250vot614tYIO4-M)
 - [Exam Content Contributor to VMware Certified Design Expert 7 – Cloud Management & Automation (VCDX7-CMA) exam blueprint](/events/watch/?v=IQC-ASTLMopDSKaOKHyZxlaMAervePFH560YB9Stwh-fg1E)
 - [Quoted in CRN Article – Partners: VMware’s VeloCloud Acquisition Could Put Cisco In ‘Panic Mode’](/events/watch/?v=IQBnSYJ8ZPQeTa6aYD5sDigzAfBqyRy7wLVLed_gCiEgXb4)
 - [Tech Field Day – Storage Field Day 14 Delegate](/events/watch/?v=IQBtc4UkXPu-RL4i5lMImbZgASR7mBW5SdTstrDVb92pnT8)
