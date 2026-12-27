@@ -25,7 +25,7 @@ showTableOfContents: false
 
 **2025**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2025 (9 years)](/events/watch/?v=IQBL1kpjUZ2oTr4cJc8pLUcsAQsKY4eVNAJdJGVn6xXuVg0)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2025 (9 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQBL1kpjUZ2oTr4cJc8pLUcsAQsKY4eVNAJdJGVn6xXuVg0)
 - [Renewed VMware vExpert 2014 – 2025 (12 years) with Community Manager, Corey Romero](/events/watch/?v=IQAUqiVly7LGTrlshNW2nv6oAdyZek8ndWjANsFTx0FXpcY)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0004 Remediation”](/events/watch/?v=IQAl-fJ8i5wpSrt6y0hLJLGHAd5vikaR61l_pGb1t2spPK8)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0013 Remediation”](/events/watch/?v=IQDwZT0mEakzS46cI7JquWWYAfs2f0kKM-7GJEyteUI3nk4)
