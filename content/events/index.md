@@ -35,7 +35,7 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2024 (8 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQCfW2EdZILaTKqJJUofioEZAT6A_UD-4JPV2L-PVNz-2dI)
 - [Renewed VMware vExpert 2014 – 2024 (11 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
-- [Renewed VMware vExpert PRO 2022 – 2024 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
+- [Renewed VMware vExpert PRO 2022 – 2024 (3 years) - Community Manager: Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Renewed VMware vExpert Cloud Provider 2022 – 2024 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2024 (5 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Renewed VMware vExpert vSAN 2017 & 2024 (2 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
