@@ -150,7 +150,7 @@ showTableOfContents: false
 - [Mentioned in comSpark article – “Every Brick Counts”](/events/watch/?v=IQDvk6R48ISkSIu1dYrVWdX6AWQxbGFCTdk0zwNyCknJbHM)
 - [Co-authored Turbonomic Technical Poster](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
 - [Co-presented Nutanix .NEXT 2017 session AW201 “The Secrets of building Private Cloud with Nutanix” with Shridhar Deuskar, and Magnus Andersson](/events/watch/?v=IQAZrfRsray_RpEFK5rW3Kh4ATRsyWBpcG9YIEMOqMfN6NI)
-- Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program
+- Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program with NPX Program Manager, Mark Brunstad
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](/events/watch/?v=IQAZXLBzOLMiRJRUUZeVRRF-Ab8P2kja51TOHGQoKEC2wQs)
 - [Exam Content Contributor to VMware Certified Advanced Professional 6.5 – Data Center Virtualization Design exam](/events/watch/?v=IQAR4IOaHWv9RrxsKnUf3Sw2Ab7OWWsa03Jht3VeLqZlu38)
 - [Voted #11 in the Top vBlog 2017](/events/watch/?v=IQB2CCyj_YXHRonKq16bJ_tXATzW0EnzdMCSAwmtwq_A_oU)
