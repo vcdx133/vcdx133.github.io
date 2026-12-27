@@ -173,7 +173,7 @@ showTableOfContents: false
 
 - [Nutanix Technology Champion 2016 with Community Manager, Angelo Luciani](/events/watch/?v=IQDLFMb0YcYERKU0Gyhlw5_xAQ6cHXVju81DLKI9OPtqzF8)
 - Renewed Cisco Champion 2014 – 2016
-- [Renewed VMware vExpert 2014 – 2016 (3 years)](/events/watch/?v=IQCHgeeFgNGZRKHSDcYkOYN9AfDegFq66uVDcCxFf_S3PDc)
+- [Renewed VMware vExpert 2014 – 2016 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCHgeeFgNGZRKHSDcYkOYN9AfDegFq66uVDcCxFf_S3PDc)
 - [Contributor to PernixData vSphere Pocketbook 3.0](/events/watch/?v=IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](/events/watch/?v=IQA24KtQtXAQQqUrwaZxkG_3AbOET5DjOf5flPAulNSvm6E)
 - [VMturbo Green Circle Podcast (Episode 21) – Discussing community with Eric Wright](/events/watch/?v=IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
