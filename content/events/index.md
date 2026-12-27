@@ -179,7 +179,7 @@ showTableOfContents: false
 - [VMturbo Green Circle Podcast (Episode 21) – Discussing community with Eric Wright](/events/watch/?v=IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
 - [VMware vExpert NSX 2016](/events/watch/?v=IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs](/events/watch/?v=IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
-- [SiliconAngle theCube Podcast Video – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
+- [SiliconAngle theCube Podcast Video – Discussing the NPX Program with Stu Miniman, Dave Vellante, and Chris Skinner](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
 - [SiliconAngle theCube Article – interview with Chris Skinner and myself about the NPX Program](/events/watch/?v=IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
 - [Voted #19 in the Top vBlog 2016](/events/watch/?v=IQAzVbmnvV-ISrd0XlgX8ojuASJ-BIV5aMy5VIJ3YDw3KCk)
 - [Virtual Design Master Competition Season 4 – Judge](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
