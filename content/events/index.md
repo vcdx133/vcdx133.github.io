@@ -85,7 +85,7 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion Elite 2016 – 2021 (6 years) - Community Manager: Angelo Luciani](/events/watch/?v=IQCZiJoiBfhfSYROnKI1fZAUAU_fN7EJ6tM3uVtbck9-8po)
 - [Keynote speaker of Spanish speaking LATAM Nutanix User Group Feb 3, 2021](/events/watch/?v=IQCQTH33jMOQSLYGE1gDmKvqAdJ-T9F1wfQ-BK75620smdI)
-- [Renewed VMware vExpert 2014 – 2021 (8 years) with Community Manager, Corey Romero](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
+- [Renewed VMware vExpert 2014 – 2021 (8 years) - Community Manager: Corey Romero](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [Awarded VMware vExpert VMware Cloud on AWS 2021 with Community Manager, Corey Romero](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - VMware VCDX Deep Dive Series – Operational Approaches session with Paul McSharry, and Phoebe Kim
 - [Mentioned in VMware Blog for VCDX achievements in 2021](/events/watch/?v=IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g)
