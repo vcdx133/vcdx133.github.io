@@ -171,7 +171,7 @@ showTableOfContents: false
 
 **2016**
 
-- [Nutanix Technology Champion 2016 with Community Manager, Angelo Luciani](/events/watch/?v=IQDLFMb0YcYERKU0Gyhlw5_xAQ6cHXVju81DLKI9OPtqzF8)
+- [Nutanix Technology Champion 2016 - Community Manager: Angelo Luciani](/events/watch/?v=IQDLFMb0YcYERKU0Gyhlw5_xAQ6cHXVju81DLKI9OPtqzF8)
 - Renewed Cisco Champion 2014 – 2016
 - [Renewed VMware vExpert 2014 – 2016 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCHgeeFgNGZRKHSDcYkOYN9AfDegFq66uVDcCxFf_S3PDc)
 - [Contributor to PernixData vSphere Pocketbook 3.0](/events/watch/?v=IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
