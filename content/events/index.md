@@ -123,7 +123,7 @@ showTableOfContents: false
 **2018**
 
 - [Renewed Nutanix Technology Champion 2016 – 2018 (3 years) - Community Manager: Angelo Luciani](/events/watch/?v=IQABUnR8x2WySbwXXwXZNprSAZT5rKJNp-D7CFrIZ6-YL08)
-- [Renewed VMware vExpert 2014 – 2018 (5 years) with Community Manager, Corey Romero](/events/watch/?v=IQA_c5vLGFOlR4u_Luug3x_cAZxONVDUGsvbFdMgc2NU-Xw)
+- [Renewed VMware vExpert 2014 – 2018 (5 years) - Community Manager: Corey Romero](/events/watch/?v=IQA_c5vLGFOlR4u_Luug3x_cAZxONVDUGsvbFdMgc2NU-Xw)
 - [ExploreVM Article – Discussing Nutanix .NEXT 2018 and NPX with Paul Woodward Jr, and Angelo Luciani](/events/watch/?v=IQB0_Hcm53A9T5hETpVM3qNpAZro_5gDfWxg-GkMc4fa87M)
 - [ExploreVM Podcast – Discussing Nutanix .NEXT 2018 and NPX with Paul Woodward Jr, and Angelo Luciani](/events/watch/?v=IQD5MIrkVpyZTK3f7qlYTZP8AVI8ZoctqzFdNOsJW05C07E)
 - [Tech Field Day – Storage Field Day 16 Delegate](/events/watch/?v=IQCh5rQwnsU2SoPqtO-nzXrsAdXQnKOCUK6YsTXTRv2A-3Q)
