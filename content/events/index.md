@@ -209,7 +209,7 @@ showTableOfContents: false
 - Cisco Champion 2014
 - [VMware vExpert 2014 with Community Manager, Corey Romero](/events/watch/?v=IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc)
 - [VUPaaS Podcast #20 – discussing Disaster Recovery with GS Khalsa (Cato Grace)](/events/watch/?v=IQCdozkn0f83RYvTMn6aJfEnAcisMjDSEo8yUKUOjKemdLE)
-- [Virtual Design Master Competition Season 2 – Sponsor](/events/watch/?v=IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
+- [Virtual Design Master Competition Season 2 – Sponsor with show creators Angelo Luciani, Eric Wright, and Melissa Palmer](/events/watch/?v=IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
 - [VMware Communities Roundtable Podcast #289 – Guest](/events/watch/?v=IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE)
 - VMworld US 2014 – Official Blogger
 - [VMworld US 2014 – Co-Presented Session MGT2240 with Paul Chambre](/events/watch/?v=IQCp0z2_OkdISYTCeMygR53uAYv1S_aWw4p1NTS00aNXzOc)
