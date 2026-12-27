@@ -134,7 +134,7 @@ showTableOfContents: false
 - [IT Central Station – VMware vSphere 6.7 User Review Video](/events/watch/?v=IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ)
 - Nutanix 2018 NTC & Community Award winner - Community Manager: Angelo Luciani
 - Nutanix 2018 Certification & Education Award winner
-- [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](/events/watch/?v=IQBntuTbYmwnS7Mp9-4LgdDdAdKmXsLiuvT6nMfeZRsVef4)
+- [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018 - organized by Eric Siebert at vSphere-land.com](/events/watch/?v=IQBntuTbYmwnS7Mp9-4LgdDdAdKmXsLiuvT6nMfeZRsVef4)
 
 **2017**
 
