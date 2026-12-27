@@ -132,7 +132,7 @@ showTableOfContents: false
 - [Virtual Design Master 2018 – Master Class Panelist with show creators Angelo Luciani, Eric Wright, and Melissa Palmer](/events/watch/?v=IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok)
 - [Nutanix Education – NPX Certification Profile](/events/watch/?v=IQCQr_Ss9D88SK0VooSLrO1QAcJdYuN43QSy1o2N9ZagaN4)
 - [IT Central Station – VMware vSphere 6.7 User Review Video](/events/watch/?v=IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ)
-- Nutanix 2018 NTC & Community Award winner with Community Manager, Angelo Luciani
+- Nutanix 2018 NTC & Community Award winner - Community Manager: Angelo Luciani
 - Nutanix 2018 Certification & Education Award winner
 - [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](/events/watch/?v=IQBntuTbYmwnS7Mp9-4LgdDdAdKmXsLiuvT6nMfeZRsVef4)
 
