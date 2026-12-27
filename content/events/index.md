@@ -44,7 +44,7 @@ showTableOfContents: false
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Security Design Considerations”](/events/watch/?v=IQCElSPX5FveT4Ew3qwUH9ixAcTrlZHzQHb8xwfh9SvPtI8)
 - [Authored Microsoft Azure Migration & Modernization blog post “Rapidly scope NC2 on Azure using Nutanix Sizer”](/events/watch/?v=IQAb5UCuupmdSawzGu6iffgvAaLY_fXYAiUH0vsKRdnNBfI)
 - [The Forecast by Nutanix Profile: Simplifying Hybrid Cloud and Migrations to Azure Public Cloud](/events/watch/?v=IQCCwEmw8l8YTpqlloJvnT3qAduNc-zkE1EVdymKgJx6KBs)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Troubleshooting with Azure VMware Solution”](/events/watch/?v=IQB9G0FsrvBJQJHigbO1NSjOAdn58VuG-NeRxQtKORtP15c)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Troubleshooting with Azure VMware Solution” with Ricky Perez, Jason Trammell, and Kenyon Hensler](/events/watch/?v=IQB9G0FsrvBJQJHigbO1NSjOAdn58VuG-NeRxQtKORtP15c)
 - [The Forecast by Nutanix Podcast: Architecting Paths from Private Data Centers to Azure Public Cloud](/events/watch/?v=IQAb-HxmDNGVRqHg_qELCjV_AR5eGRLknil2l19ZwseEfcA)
 - VMware Explore US 2024 – Co-presented HOL ELW “Modernize Azure VMware Solution Workloads with Azure Native Services [ELW2510LVS]”
 - [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Design with Azure VMware Solution”](/events/watch/?v=IQDLKg5-BQ83SqwkjpWk4bgAAc_q1JWU7RWCriIjUBK8cvY)
