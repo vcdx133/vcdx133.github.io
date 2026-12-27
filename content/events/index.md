@@ -107,7 +107,7 @@ showTableOfContents: false
 **2019**
 
 - [Awarded Nutanix Technology Champion Elite 2016 – 2019 (4 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQDeBxfIAqraQYvxxCGfnDxOAeJgGtDRYiRp1AjJV_NQaWs)
-- [Renewed VMware vExpert 2014 – 2019 (6 years)](/events/watch/?v=IQDXsR56xxHpS6SAGSDIhodkAYCIK_qqt4UULugYYBd0G2Y)
+- [Renewed VMware vExpert 2014 – 2019 (6 years) with Community Manager, Corey Romero](/events/watch/?v=IQDXsR56xxHpS6SAGSDIhodkAYCIK_qqt4UULugYYBd0G2Y)
 - [Panelist for session NNT-GPALL-19-U at VMware EMPOWER US 2019: “VCAP-NV Deploy Exam Tips & Tricks”](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC” with Paul Cradduck, and Byron Schaller](/events/watch/?v=IQDpLxP_Y8oSSoJMhavBqvYSASw9vmrmOwmIrMFXkx-tfng)
 - [Co-presented session NNT-GPALL-14-U at VMware EMPOWER US 2019: “Partner VCDX Session: Customer Win Architectural Considerations for SDDC” with Paul Cradduck, and Byron Schaller (Slide Deck)](/events/watch/?v=IQAF4MWVMwTAQ74qsX2Sai1UAeMoZFCc_9TheFqbqTwzNvw)
