@@ -154,7 +154,7 @@ showTableOfContents: false
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](/events/watch/?v=IQAZXLBzOLMiRJRUUZeVRRF-Ab8P2kja51TOHGQoKEC2wQs)
 - [Exam Content Contributor to VMware Certified Advanced Professional 6.5 – Data Center Virtualization Design exam](/events/watch/?v=IQAR4IOaHWv9RrxsKnUf3Sw2Ab7OWWsa03Jht3VeLqZlu38)
 - [Voted #11 in the Top vBlog 2017](/events/watch/?v=IQB2CCyj_YXHRonKq16bJ_tXATzW0EnzdMCSAwmtwq_A_oU)
-- [VMware vExpert vSAN 2017 with Community Manager, Corey Romero](/events/watch/?v=IQApd0VnxYnpS72Axz1wJxDJAdZxbc8NOBNIzmNggmjFAMw)
+- [VMware vExpert vSAN 2017 - Community Manager: Corey Romero](/events/watch/?v=IQApd0VnxYnpS72Axz1wJxDJAdZxbc8NOBNIzmNggmjFAMw)
 - [Renewed VMware vExpert NSX 2016 – 2017 with Community Manager, Corey Romero](/events/watch/?v=IQAFPgmPTZM9RJK_zzh3SMg_AZZAWzAL8wipfNb7oZelYP4)
 - [Turbonomic Green Circle Podcast discussing VMworld 2017 US Announcements with Eric Wright](/events/watch/?v=IQD4EI3sojeDS7IPMacY0hGbAcjUSpEZiSrUILpV4_XHZTQ)
 - Technical Reviewer of “IT Architect Series: Designing Risk in IT Infrastructure” By Daemon Behr
