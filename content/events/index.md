@@ -74,7 +74,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2022 (9 years) - Community Manager: Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Renewed VMware vExpert VMware Cloud on AWS 2021 – 2022 (2 years) - Community Manager: Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Awarded VMware vExpert PRO 2022 - Community Manager: Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
-- [Awarded VMware vExpert Cloud Provider 2022 with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
+- [Awarded VMware vExpert Cloud Provider 2022 - Community Manager: Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution GitHub Repository is now live!”](/events/watch/?v=IQALQBFXP2H5QawPZJM3wnGoAcDs-v-S7sBk1bLsFsErNFk)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Availability Design Considerations”](/events/watch/?v=IQClvTwg0DLhQ7jGU5orLzR6AeAJQj7O4b539amEB0Fbw5s)
