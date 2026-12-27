@@ -29,7 +29,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2025 (12 years)](/events/watch/?v=IQAUqiVly7LGTrlshNW2nv6oAdyZek8ndWjANsFTx0FXpcY)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0004 Remediation”](/events/watch/?v=IQAl-fJ8i5wpSrt6y0hLJLGHAd5vikaR61l_pGb1t2spPK8)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Broadcom VMSA-2025-0013 Remediation”](/events/watch/?v=IQDwZT0mEakzS46cI7JquWWYAfs2f0kKM-7GJEyteUI3nk4)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Take Control of your Azure VMware Solution Maintenance Schedule”](/events/watch/?v=IQB3MbJYP77EQ76HaoPqp11lAacoleI4yFGgYIWDPSy0qI8)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Take Control of your Azure VMware Solution Maintenance Schedule” with Hetal Prashnani](/events/watch/?v=IQB3MbJYP77EQ76HaoPqp11lAacoleI4yFGgYIWDPSy0qI8)
 
 **2024**
 
