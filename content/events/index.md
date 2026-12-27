@@ -148,7 +148,7 @@ showTableOfContents: false
 - [Dell-EMC Elect 2017](/events/watch/?v=IQBv4KNSDFS6RoMAyOLbXf25Abj4t9-ExIdNxt-0oIPR0_U)
 - [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](/events/watch/?v=IQClt4nJvusiRZMLl87S854NATyetX90Ft0S0cgKrHeGiG8)
 - [Mentioned in comSpark article – “Every Brick Counts”](/events/watch/?v=IQDvk6R48ISkSIu1dYrVWdX6AWQxbGFCTdk0zwNyCknJbHM)
-- [Co-authored Turbonomic Technical Poster](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
+- [Co-authored Turbonomic Technical Poster with Eric Wright](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
 - [Co-presented Nutanix .NEXT 2017 session AW201 “The Secrets of building Private Cloud with Nutanix” with Shridhar Deuskar, and Magnus Andersson](/events/watch/?v=IQAZrfRsray_RpEFK5rW3Kh4ATRsyWBpcG9YIEMOqMfN6NI)
 - Qualified as an NPX Certified Examiner (Panelist) for the Nutanix Platform Expert program with NPX Program Manager, Mark Brunstad
 - [Exam Content Contributor to VMware Certified Advanced Professional 7 – Cloud Management & Automation Design exam](/events/watch/?v=IQAZXLBzOLMiRJRUUZeVRRF-Ab8P2kja51TOHGQoKEC2wQs)
