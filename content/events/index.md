@@ -57,7 +57,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert Multi-Cloud 2021 – 2023 (3 years) - Community Manager: Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Renewed VMware vExpert PRO 2022 – 2023 (2 years) - Community Manager: Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Renewed VMware vExpert Cloud Provider 2022 – 2023 (2 years) - Community Manager: Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
-- [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2023 (4 years) with Community Manager, Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
+- [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2023 (4 years) - Community Manager: Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Recoverability Design Considerations”](/events/watch/?v=IQCiawMjJ-5NR7fTU0K4wM0xAdiAH4NIiAOsWxHA-Cf2tdg)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Syslog Forwarder”](/events/watch/?v=IQCCu0bUEJbKR7Fr-aR7c1xMAQo-Q7OhlqDWebQaCuiv6qs)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Performance Design Considerations”](/events/watch/?v=IQBZ-kX3b_4lRYKVRhuXKnvZAR8iRUcS29L73c6FS9IlG6M)
