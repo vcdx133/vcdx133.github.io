@@ -48,7 +48,7 @@ showTableOfContents: false
 - [The Forecast by Nutanix Podcast: Architecting Paths from Private Data Centers to Azure Public Cloud](/events/watch/?v=IQAb-HxmDNGVRqHg_qELCjV_AR5eGRLknil2l19ZwseEfcA)
 - VMware Explore US 2024 – Co-presented HOL ELW “Modernize Azure VMware Solution Workloads with Azure Native Services [ELW2510LVS]”
 - [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Design with Azure VMware Solution”](/events/watch/?v=IQDLKg5-BQ83SqwkjpWk4bgAAc_q1JWU7RWCriIjUBK8cvY)
-- [Attended 2-day Nutanix Technology Champion Tech Connect 2024 event at Nutanix HQ SJC](/events/watch/?v=IQAgdlxt2xj6R5ENWVGifaokAWLBwNFbkt1sGmI0TylPK0k)
+- [Attended 2-day Nutanix Technology Champion Tech Connect 2024 event at Nutanix HQ SJC with Community Manager, Angelo Luciani](/events/watch/?v=IQAgdlxt2xj6R5ENWVGifaokAWLBwNFbkt1sGmI0TylPK0k)
 
 **2023**
 
