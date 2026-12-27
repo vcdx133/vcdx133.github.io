@@ -20,7 +20,12 @@
     if (!/^[A-Za-z0-9_-]+$/.test(entry.shareId)) {
       return null;
     }
-    if (entry.type !== "video" && entry.type !== "audio" && entry.type !== "pdf") {
+    if (
+      entry.type !== "video" &&
+      entry.type !== "audio" &&
+      entry.type !== "pdf" &&
+      entry.type !== "image"
+    ) {
       return null;
     }
     if (typeof entry.title !== "string" || !entry.title) {
@@ -50,6 +55,7 @@
   var missingEl = document.getElementById("watch-missing");
   var videoEl = document.getElementById("watch-video");
   var audioEl = document.getElementById("watch-audio");
+  var imageEl = document.getElementById("watch-image");
   var pdfEl = document.getElementById("watch-pdf");
   var pdfPagesEl = document.getElementById("watch-pdf-pages");
   var pdfStatusEl = document.getElementById("watch-pdf-status");
@@ -68,6 +74,7 @@
     !missingEl ||
     !videoEl ||
     !audioEl ||
+    !imageEl ||
     !pdfEl ||
     !pdfPagesEl ||
     !pdfStatusEl ||
@@ -86,6 +93,9 @@
     missingEl.hidden = false;
     videoEl.removeAttribute("src");
     audioEl.removeAttribute("src");
+    imageEl.removeAttribute("src");
+    imageEl.removeAttribute("alt");
+    setHidden(imageEl, true);
     downloadEl.removeAttribute("href");
     oneDriveEl.removeAttribute("href");
     document.title = "Item not found · vcdx133.com";
@@ -123,9 +133,12 @@
 
   setHidden(videoEl, true);
   setHidden(audioEl, true);
+  setHidden(imageEl, true);
   setHidden(pdfEl, true);
   videoEl.removeAttribute("src");
   audioEl.removeAttribute("src");
+  imageEl.removeAttribute("src");
+  imageEl.removeAttribute("alt");
 
   if (entry.type === "video") {
     downloadEl.textContent = "Download MP4";
@@ -138,6 +151,14 @@
     downloadEl.textContent = "Download MP3";
     setHidden(audioEl, false);
     audioEl.setAttribute("src", src);
+    return;
+  }
+
+  if (entry.type === "image") {
+    downloadEl.textContent = "Download Photo";
+    imageEl.setAttribute("alt", entry.title);
+    imageEl.setAttribute("src", src);
+    setHidden(imageEl, false);
     return;
   }
 
