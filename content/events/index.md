@@ -88,7 +88,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert 2014 – 2021 (8 years) with Community Manager, Corey Romero](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - [Awarded VMware vExpert VMware Cloud on AWS 2021 with Community Manager, Corey Romero](/events/watch/?v=IQCwnAPNlIf8Tb7lL1ILU-XVAUjwGIMAla5W-Y1jT_VGcE4)
 - VMware VCDX Deep Dive Series – Operational Approaches session with Paul McSharry, and Phoebe Kim
-- [Mentioned in VMware Blog for new VCDXs in 2021](/events/watch/?v=IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g)
+- [Mentioned in VMware Blog for VCDX achievements in 2021](/events/watch/?v=IQCJjggFzhEESaTp-MImo9NSAbaV1rUoCKzuN0JF-e6wz-g)
 - [Authored AWS Reference Architecture “BYOIP to VMware Cloud on AWS”](/events/watch/?v=IQBoyA6nq26FTb04wsV_dtemAbHqi3WdlHzm9n-T5XzInNk)
 
 **2020**
