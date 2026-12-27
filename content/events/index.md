@@ -181,7 +181,7 @@ showTableOfContents: false
 - [Nutanix .NEXT 2016 On-stage Kickoff with NTCs - Community Manager: Angelo Luciani](/events/watch/?v=IQBSpjE5hXpDQI8RfDDQr9IVAUjQZtzFr6a3vSWBFCK8-So)
 - [SiliconAngle theCube Podcast Video – Discussing the NPX Program with Stu Miniman, Dave Vellante, and Chris Skinner](/events/watch/?v=IQDXP8WjhWNGS6NzBB-AQWvDAawYmsd8udXtlKAv2rSBFYs)
 - [SiliconAngle theCube Article – Discussing the NPX Program with Stu Miniman, Dave Vellante, and Chris Skinner](/events/watch/?v=IQBPZ-DQGkOAT4Sv4vpOh8WvAfMJxabIj6XGwPVDkBb0A1A)
-- [Voted #19 in the Top vBlog 2016](/events/watch/?v=IQAzVbmnvV-ISrd0XlgX8ojuASJ-BIV5aMy5VIJ3YDw3KCk)
+- [Voted #19 in the Top vBlog 2016 - organized by Eric Siebert at vSphere-land.com](/events/watch/?v=IQAzVbmnvV-ISrd0XlgX8ojuASJ-BIV5aMy5VIJ3YDw3KCk)
 - [Virtual Design Master Competition Season 4 – Judge with show creators Angelo Luciani, Eric Wright, and Melissa Palmer](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
 - [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](/events/watch/?v=IQDbCCzXRCK6TbRv-nNg3qnjARmhjdgKg0AfyzoN9FQKhTs)
 - Co-host of the RoundTower “Cut the Noise” Podcast
