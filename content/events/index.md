@@ -164,7 +164,7 @@ showTableOfContents: false
 - [Quoted in CRN Article – Turbonomic 5.9 Goes Deep On AWS, Azure, Takes Aim At VMware’s vRealize Platform](/events/watch/?v=IQBMscogSRl3Tqko5vpw-3nLAe0Vg0qcB_wr-whw-rqih5c)
 - [Quoted in CRN Article – Partners: Ghilardi’s Departure Latest Sign That Lenovo’s Data Center Offensive Faces Uphill Battle](/events/watch/?v=IQC7fok6M3NDQ7PyhdLj8AZQAdmV7Dibc_qr_9C_6LnOgqQ)
 - [Quoted in CRN Article – With Latest Platform, Turbonomic Adds Cost Optimization, Storage, Database Management For AWS, Azure](/events/watch/?v=IQDQWOtLF24gS4LA_MWwlwTyAU8d_E1Egz5Ygmn-Uy8Jfhg)
-- [VMware vExpert Cloud 2017](/events/watch/?v=IQAslhB5WBpJRquLxbq-E27RAfKd4qJ250vot614tYIO4-M)
+- [VMware vExpert Cloud 2017 with Community Manager, Corey Romero](/events/watch/?v=IQAslhB5WBpJRquLxbq-E27RAfKd4qJ250vot614tYIO4-M)
 - [Exam Content Contributor to VMware Certified Design Expert 7 – Cloud Management & Automation (VCDX7-CMA) exam blueprint](/events/watch/?v=IQC-ASTLMopDSKaOKHyZxlaMAervePFH560YB9Stwh-fg1E)
 - [Quoted in CRN Article – Partners: VMware’s VeloCloud Acquisition Could Put Cisco In ‘Panic Mode’](/events/watch/?v=IQBnSYJ8ZPQeTa6aYD5sDigzAfBqyRy7wLVLed_gCiEgXb4)
 - [Tech Field Day – Storage Field Day 14 Delegate](/events/watch/?v=IQBtc4UkXPu-RL4i5lMImbZgASR7mBW5SdTstrDVb92pnT8)
@@ -174,7 +174,7 @@ showTableOfContents: false
 - [Nutanix Technology Champion 2016 with Community Manager, Angelo Luciani](/events/watch/?v=IQDLFMb0YcYERKU0Gyhlw5_xAQ6cHXVju81DLKI9OPtqzF8)
 - Renewed Cisco Champion 2014 – 2016
 - [Renewed VMware vExpert 2014 – 2016 (3 years)](/events/watch/?v=IQCHgeeFgNGZRKHSDcYkOYN9AfDegFq66uVDcCxFf_S3PDc)
-- [Published in PernixData vSphere Pocketbook 3.0](/events/watch/?v=IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
+- [Contributor to PernixData vSphere Pocketbook 3.0](/events/watch/?v=IQAZL8fnEq9uSpBjYBNoXWlCAW2jtGhgBFR97OI48MWc5h8)
 - [Technical Reviewer of “IT Architect Series: Foundation In the Art of Infrastructure Design: A Practical Guide For IT Architects” By John Yani Arrasjid, VCDX-001, Mark Gabryjelski, VCDX-023, Chris McCain, VCDX-079](/events/watch/?v=IQA24KtQtXAQQqUrwaZxkG_3AbOET5DjOf5flPAulNSvm6E)
 - [VMturbo Green Circle Podcast (Episode 21) – Discussing community with Eric Wright](/events/watch/?v=IQDe--0dsTA6TaA6i1RAvfRQASPoKhHByXEgvBC9n5_Jv0U)
 - [VMware vExpert NSX 2016 with Community Manager, Corey Romero](/events/watch/?v=IQBf7zKyq_UPTJ6NSLgUpptRAbsXkqnt1kK96MOONul5GwY)
