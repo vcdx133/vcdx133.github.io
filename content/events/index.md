@@ -195,7 +195,7 @@ showTableOfContents: false
 - [vBrownbag VCDX Panel Discussion](/events/watch/?v=IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4)
 - [vBrownbag VCDX session “What is required in a #VCDX Submission” with Gregg Robertson](/events/watch/?v=IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY)
 - [#vBrownbag #VCDX series – Discussing the Art of Infrastructure Design book with Gregg Robertson, John Arrasjid, and Mark Gabryjelski](/events/watch/?v=IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k)
-- [Voted #37 in the Top vBlog 2015](/events/watch/?v=IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
+- [Voted #37 in the Top vBlog 2015 - organized by Eric Siebert at vSphere-land.com](/events/watch/?v=IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
 - [Virtual Design Master Competition – InterOp 2015 – Sponsor with show creators Angelo Luciani, Eric Wright, and Melissa Palmer](/events/watch/?v=IQCYrLXfUCDiR4pm2sm6KsHIARGItw_HIlmukzDpoKlOZko)
 - Founder of [RapidMatter.com](/events/watch/?v=IQCPkt4xo1qcR52kKK_E6T47AZPCAY3nwbTCGix7fXpBU-Q) – Enterprise-Architecture-Design-as-a-Service
 - [Virtual Design Master Competition Season 3 – Sponsor & Guest Judge with show creators Angelo Luciani, Eric Wright, and Melissa Palmer](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
