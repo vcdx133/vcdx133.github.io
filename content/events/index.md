@@ -78,7 +78,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 (3 years)](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution GitHub Repository is now live!”](/events/watch/?v=IQALQBFXP2H5QawPZJM3wnGoAcDs-v-S7sBk1bLsFsErNFk)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Availability Design Considerations”](/events/watch/?v=IQClvTwg0DLhQ7jGU5orLzR6AeAJQj7O4b539amEB0Fbw5s)
-- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring”](/events/watch/?v=IQBCZlEyeb0AQLk_AYlveXzDAcMGZdtTyHU3KvItIBTaxFc)
+- [Co-authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Advanced Monitoring” with Kenyon Hensler](/events/watch/?v=IQBCZlEyeb0AQLk_AYlveXzDAcMGZdtTyHU3KvItIBTaxFc)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Auto-Scale”](/events/watch/?v=IQDn7xMwVOPhR7NfrFgKUGQAAUjQjezaVDubE0o3SkAfb_U)
 
 **2021**
@@ -132,7 +132,7 @@ showTableOfContents: false
 - [Virtual Design Master 2018 – Master Class Panelist](/events/watch/?v=IQA76yD0AwiHR4btEN1AxY3QAS51tkACBjIgYe3L6cPEKok)
 - [Nutanix Education – NPX Certification Profile](/events/watch/?v=IQCQr_Ss9D88SK0VooSLrO1QAcJdYuN43QSy1o2N9ZagaN4)
 - [IT Central Station – VMware vSphere 6.7 User Review Video](/events/watch/?v=IQCz-ytTTbk3TI9lnsGfw4UAAcF7syBQSb5VeAIJhDGv4TQ)
-- Nutanix 2018 NTC & Community Award winner
+- Nutanix 2018 NTC & Community Award winner with Community Manager, Angelo Luciani
 - Nutanix 2018 Certification & Education Award winner
 - [Voted #10 in the Top vBlog 2018 and voted Favorite Independent Blogger 2018](/events/watch/?v=IQBntuTbYmwnS7Mp9-4LgdDdAdKmXsLiuvT6nMfeZRsVef4)
 
