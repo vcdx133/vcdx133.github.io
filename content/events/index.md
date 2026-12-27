@@ -54,7 +54,7 @@ showTableOfContents: false
 
 - [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 (7 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQAec2xRKHBIRppq5SuHo_0TAbPPwwnfsmiZ3CQBPRILwiI)
 - [Renewed VMware vExpert 2014 – 2023 (10 years) with Community Manager, Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
-- [Renewed VMware vExpert Multi-Cloud 2021 – 2023 (3 years)](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
+- [Renewed VMware vExpert Multi-Cloud 2021 – 2023 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Renewed VMware vExpert PRO 2022 – 2023 (2 years)](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Renewed VMware vExpert Cloud Provider 2022 – 2023 (2 years)](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2023 (4 years)](/events/watch/?v=IQBmgNMjlJAAQ4X-g7qd2SPUAY3CRYLksDnEBjEVwlSdh9Y)
