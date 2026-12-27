@@ -71,7 +71,7 @@ showTableOfContents: false
 **2022**
 
 - [Authored AWS Partner Network blog post “BYOIP to VMware Cloud on AWS”](/events/watch/?v=IQAE3_dqOnCsRZitoysXolBZAby7jmCArGlzvGSta4GQN2w)
-- [Renewed VMware vExpert 2014 – 2022 (9 years) with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
+- [Renewed VMware vExpert 2014 – 2022 (9 years) - Community Manager: Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Renewed VMware vExpert VMware Cloud on AWS 2021 – 2022 (2 years) with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Awarded VMware vExpert PRO 2022 with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
 - [Awarded VMware vExpert Cloud Provider 2022 with Community Manager, Corey Romero](/events/watch/?v=IQCctF1xp6eCT5M4t3PHuwvqAfUfB-yOplmxyt7BubAcgLo)
