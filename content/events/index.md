@@ -40,7 +40,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2024 (5 years)](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Renewed VMware vExpert vSAN 2017 & 2024 (2 years)](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Awarded VMware vExpert Hybrid Cloud 2024](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
-- [Awarded VMware vExpert vSphere 2024](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
+- [Awarded VMware vExpert vSphere 2024 with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Security Design Considerations”](/events/watch/?v=IQCElSPX5FveT4Ew3qwUH9ixAcTrlZHzQHb8xwfh9SvPtI8)
 - [Authored Microsoft Azure Migration & Modernization blog post “Rapidly scope NC2 on Azure using Nutanix Sizer”](/events/watch/?v=IQAb5UCuupmdSawzGu6iffgvAaLY_fXYAiUH0vsKRdnNBfI)
 - [The Forecast by Nutanix Profile: Simplifying Hybrid Cloud and Migrations to Azure Public Cloud](/events/watch/?v=IQCCwEmw8l8YTpqlloJvnT3qAduNc-zkE1EVdymKgJx6KBs)
