@@ -38,7 +38,7 @@ showTableOfContents: false
 - [Renewed VMware vExpert PRO 2022 – 2024 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Renewed VMware vExpert Cloud Provider 2022 – 2024 (3 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Renewed VMware vExpert NSX 2016 – 2017 & 2022 – 2024 (5 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
-- [Renewed VMware vExpert vSAN 2017 & 2024 (2 years)](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
+- [Renewed VMware vExpert vSAN 2017 & 2024 (2 years) with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Awarded VMware vExpert Hybrid Cloud 2024](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Awarded VMware vExpert vSphere 2024 with Community Manager, Corey Romero](/events/watch/?v=IQCtr1fTsvPaQa7F2tURWN7WAXi6cNXSbq1P-q6ztxofsVU)
 - [Authored Microsoft Azure Migration & Modernization blog post “Azure VMware Solution Security Design Considerations”](/events/watch/?v=IQCElSPX5FveT4Ew3qwUH9ixAcTrlZHzQHb8xwfh9SvPtI8)
