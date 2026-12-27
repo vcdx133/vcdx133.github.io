@@ -144,7 +144,7 @@ showTableOfContents: false
 - [VMware Education & Certification Blog – The Triple VCDXs Interview with Kalen Arndt & Matt Vandenbeld](/events/watch/?v=IQDPqGjOMY7zQ5Ywv-h490cAAcORBfjIfyTUQFR9dzPgl-4)
 - [Co-authored Turbonomic with VMware vSphere Reference Architecture white paper with Eric Wright](/events/watch/?v=IQDlqoP5uBXlRaA0gfGgoPh3AYZSUcQ20JhWnUA3eAunHVk)
 - [Presented a session titled “Accelerated Learning and Elite-level Architecture Design Skills” at the Central Ohio VMUG Quarterly Meeting](/events/watch/?v=IQAoPrCdLu8xQJD__L7XnQH5AVvEX0MufD85JDWI7ouIC2g)
-- [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel](/events/watch/?v=IQDBGFsV6cOrQbRzYkzHDAxAAfFvftc97S5_MsIyTm26j0E)
+- [Participated in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel with James Green, Stephen Foskett, and Chris Barker](/events/watch/?v=IQDBGFsV6cOrQbRzYkzHDAxAAfFvftc97S5_MsIyTm26j0E)
 - [Dell-EMC Elect 2017](/events/watch/?v=IQBv4KNSDFS6RoMAyOLbXf25Abj4t9-ExIdNxt-0oIPR0_U)
 - [Quoted in CRN Article – Turbonomic SVP Jennifer Heard Looks To The Channel As ‘Force Multiplier’](/events/watch/?v=IQClt4nJvusiRZMLl87S854NATyetX90Ft0S0cgKrHeGiG8)
 - [Mentioned in comSpark article – “Every Brick Counts”](/events/watch/?v=IQDvk6R48ISkSIu1dYrVWdX6AWQxbGFCTdk0zwNyCknJbHM)
