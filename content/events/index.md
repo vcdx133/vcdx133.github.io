@@ -19,7 +19,7 @@ showTableOfContents: false
 
 **2026**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years)](/events/watch/?v=IQA0EXNoCMkCQ5nQzq2kWc7GAZRsKkAogkiMxEYmTzeWlh8)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2026 (10 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQA0EXNoCMkCQ5nQzq2kWc7GAZRsKkAogkiMxEYmTzeWlh8)
 - [Renewed VMware vExpert 2014 – 2026 (13 years) with Community Manager, Corey Romero](/events/watch/?v=IQBi-_uwMgBNR6xAmN-7cpMNAc9wmoKj2Sl-WrZUhvwVm-k)
 - [Attended 2-day Nutanix Technology Champion Tech Connect 2026 event at Nutanix HQ SJC](/events/watch/?v=IQDRt0PEzjLmRbOwTGUXzvobATwjx7HglmuBQbyXGyVRTL4)
 
