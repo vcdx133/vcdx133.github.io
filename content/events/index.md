@@ -207,7 +207,7 @@ showTableOfContents: false
 - [Tweeting from @vcdx133 since March 2014](/events/watch/?v=IQArGlPAD9qCTKRnlvRvOTDwAY7qSS8YCyW18wA1NChGvuE)
 - [vBrownbag EMEA Podcast – Discussing VCDX Preparation with Gregg Robertson, Craig Kilborn, and Robert Stampfle](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
 - Cisco Champion 2014
-- [VMware vExpert 2014](/events/watch/?v=IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc)
+- [VMware vExpert 2014 with Community Manager, Corey Romero](/events/watch/?v=IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc)
 - [VUPaaS Podcast #20 – discussing Disaster Recovery with GS Khalsa (Cato Grace)](/events/watch/?v=IQCdozkn0f83RYvTMn6aJfEnAcisMjDSEo8yUKUOjKemdLE)
 - [Virtual Design Master Competition Season 2 – Sponsor](/events/watch/?v=IQCSHh3DCFu5RJUjZvEECGG8AZRBfzngWufiWAvWplp7Zz8)
 - [VMware Communities Roundtable Podcast #289 – Guest](/events/watch/?v=IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE)
