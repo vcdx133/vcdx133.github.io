@@ -46,7 +46,7 @@ showTableOfContents: false
 - [The Forecast by Nutanix Profile: Simplifying Hybrid Cloud and Migrations to Azure Public Cloud](/events/watch/?v=IQCCwEmw8l8YTpqlloJvnT3qAduNc-zkE1EVdymKgJx6KBs)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Troubleshooting with Azure VMware Solution” with Ricky Perez, Jason Trammell, and Kenyon Hensler](/events/watch/?v=IQB9G0FsrvBJQJHigbO1NSjOAdn58VuG-NeRxQtKORtP15c)
 - [The Forecast by Nutanix Podcast: Architecting Paths from Private Data Centers to Azure Public Cloud](/events/watch/?v=IQAb-HxmDNGVRqHg_qELCjV_AR5eGRLknil2l19ZwseEfcA)
-- VMware Explore US 2024 – Co-presented HOL ELW “Modernize Azure VMware Solution Workloads with Azure Native Services [ELW2510LVS]”
+- [VMware Explore US 2024 – Lab Staff for HOL ELW “Modernize Azure VMware Solution Workloads with Azure Native Services [ELW2510LVS]” with Husam Hilal, Jon Chancellor, Kenyon Hensler, Mike Brown, and Chris Nakagaki](/events/watch/?v=IQBa6VpH9E2XTaSpFENGiaY7AX1L6CbOPNW-7I6aq6xDH0A)
 - [Co-authored Microsoft Azure Migration & Modernization blog post “VMware HCX Design with Azure VMware Solution” with Ricky Perez, Jason Trammell, and Kenyon Hensler](/events/watch/?v=IQDLKg5-BQ83SqwkjpWk4bgAAc_q1JWU7RWCriIjUBK8cvY)
 - [Attended 2-day Nutanix Technology Champion Tech Connect 2024 event at Nutanix HQ SJC - Community Manager: Angelo Luciani](/events/watch/?v=IQAgdlxt2xj6R5ENWVGifaokAWLBwNFbkt1sGmI0TylPK0k)
 
