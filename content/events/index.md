@@ -15,7 +15,7 @@ showTableOfContents: false
 
 **2027**
 
-- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2027 (11 years) with Community Manager, Angelo Luciani](/events/watch/?v=IQAvxqmF7PgxQYwPVhx90xbUAV0gke_T8V3wqh9eDE_oWSM)
+- [Renewed Nutanix Technology Champion 2016 – 2021 & 2023 – 2027 (11 years) - Community Manager: Angelo Luciani](/events/watch/?v=IQAvxqmF7PgxQYwPVhx90xbUAV0gke_T8V3wqh9eDE_oWSM)
 
 **2026**
 
