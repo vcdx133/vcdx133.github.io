@@ -16,19 +16,15 @@ Nutanix issued Critical and High security advisories this week, including CVE-20
 
 ### Top stories
 
-1. **Security advisories through December 5**, led by Critical CVE-2026-99362 (“NFS2ROOT”) in Foundation Central. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list)
-2. **Nutanix Element**, announced December 3, brings AHV and NCI to up to four nodes and 200 cores, due early 2027, with no list price yet. [Nutanix press release](https://www.nutanix.com/press-releases/2026/nutanix-element-enterprise-grade-virtualization)
-3. **A Q1 beat, a CEO search, and a stock drop.** NTNX closed at $46.30 on November 25, down 15.2% from $54.59 the day before, and at $48.07 on Friday, December 4. [Earnings release](https://nutanix.gcs-web.com/news-releases/news-release-details/nutanix-reports-first-quarter-fiscal-2027-financial-results) · [Succession release](https://nutanix.gcs-web.com/news-releases/news-release-details/nutanix-announces-ceo-succession-plan-0) · [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
+1. **Security advisories through December 5**, led by SA-0068, Critical, December 5, covering CVE-2026-99362 (“NFS2ROOT”) in Foundation Central 1.x and 2.x. NVD rates the underlying Linux nfsd out-of-bounds write 9.8 Critical; CVEMesh, a secondary source, said it is under investigation with no fix yet and that other Nutanix products are not impacted. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-99362) · [CVEMesh](https://cvemesh.com/research)
+2. **Nutanix Element**, announced December 3, brings AHV and NCI to up to four nodes and 200 cores, due early 2027, with no list price yet. Element ships as hyperconverged NCI or compute-only NCI-C with supported Dell, Everpure, Lenovo, and NetApp arrays. The Register noted the SKU is AHV-only. [Nutanix press release](https://www.nutanix.com/press-releases/2026/nutanix-element-enterprise-grade-virtualization) · [The Register](https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521)
+3. **A Q1 beat, a CEO search, and a stock drop.** Q1 FY27 revenue was $772.4 million and ARR $2.63 billion, both up 15%, with non-GAAP diluted EPS of $0.73 and free cash flow of $209.3 million. The quarter beat the prior $755–$765 million revenue guide. Q2 revenue is guided at $820–$830 million; full-year FY27 revenue is $3.180–$3.230 billion. NTNX closed at $46.30 on November 25, down 15.2% from $54.59 the day before, and at $48.07 on Friday, December 4. [Earnings release](https://nutanix.gcs-web.com/news-releases/news-release-details/nutanix-reports-first-quarter-fiscal-2027-financial-results) · [Succession release](https://nutanix.gcs-web.com/news-releases/news-release-details/nutanix-announces-ceo-succession-plan-0) · [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
 
 ### Security
-
-SA-0068, Critical, December 5, covers CVE-2026-99362 (“NFS2ROOT”) in Foundation Central 1.x and 2.x. NVD rates the underlying Linux nfsd out-of-bounds write 9.8 Critical; CVEMesh, a secondary source, said it is under investigation with no fix yet and that other Nutanix products are not impacted. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-99362) · [CVEMesh](https://cvemesh.com/research)
 
 Other Critical advisories covered eMudhra certificate distrust, a Brotli out-of-bounds write, a PXE flaw, NGINX HTTP/2 issues, and Apache CXF in some AOS and Prism Central 7.3.x and 7.5.x releases, plus High advisories for a KVM MMU/INIT issue, an SSH bypass in NCM 2.1.x, and OpenJDK “Java4Shell.” [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list)
 
 ### Company and financials
-
-Q1 FY27 revenue was $772.4 million and ARR $2.63 billion, both up 15%, with non-GAAP diluted EPS of $0.73 and free cash flow of $209.3 million. The quarter beat the prior $755–$765 million revenue guide. Q2 revenue is guided at $820–$830 million; full-year FY27 revenue is $3.180–$3.230 billion. [Earnings release](https://nutanix.gcs-web.com/news-releases/news-release-details/nutanix-reports-first-quarter-fiscal-2027-financial-results)
 
 Nutanix finished Q1 with 32,770 end customers, a net increase of 410 from 32,360 at the end of Q4 FY26 and up 9% year over year (rounded to the nearest 10, reflecting standard account adjustments). [Q1 FY27 infographic](https://nutanix.gcs-web.com/static-files/833e8af7-ddb6-4a4d-b834-3ad723bf7f15) · [Q4 FY26 infographic](https://nutanix.gcs-web.com/static-files/b6fe7389-d7ec-479d-b67b-78f14be93eae)
 
@@ -37,10 +33,6 @@ Ramaswami will step down as CEO by April 30, 2027 at the latest. [Form 8-K](http
 On November 25, BofA cut NTNX to Neutral from Buy and its target to $62 from $78. Consensus among 17 analysts remained Buy, with an average 12-month target of $70.27. [TipRanks / The Fly](https://www.tipranks.com/news/the-fly/nutanix-downgraded-to-neutral-at-bofa-after-ceo-surprise-thefly-news) · [StockAnalysis](https://stockanalysis.com/stocks/ntnx/forecast/)
 
 Helder Queiros was named APJ channel sales senior director, effective immediately (iTWire, 8:47 p.m. Eastern on December 2). [iTWire](https://itwire.com/it-people-news/people-moves/nutanix-names-helder-queiros-to-lead-apj-channel-sales)
-
-### Products
-
-Element ships as hyperconverged NCI or compute-only NCI-C with supported Dell, Everpure, Lenovo, and NetApp arrays. The Register noted the SKU is AHV-only. [Nutanix press release](https://www.nutanix.com/press-releases/2026/nutanix-element-enterprise-grade-virtualization) · [The Register](https://www.theregister.com/virtualization/2026/12/04/nutanix-goes-low-with-its-own-not-a-cloud-server-virtualization-offering/5314521)
 
 ### Competitive position
 
