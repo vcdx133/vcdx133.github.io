@@ -60,7 +60,7 @@ Here are the techniques I use for these type of tests, which work for me:
 
 Below is the chronology of each exam I have taken since I started with VMware education and certification in 2012:
 
-[![](/wp-content/uploads/2018/02/vmware-exam-results.jpeg)](/wp-content/uploads/2018/02/vmware-exam-results.jpeg)
+[![](/wp-content/uploads/2018/02/vcdx-exam-history-2026.png)](/wp-content/uploads/2018/02/vcdx-exam-history-2026.png)
 
 Some interesting things to note about my journey:
 
