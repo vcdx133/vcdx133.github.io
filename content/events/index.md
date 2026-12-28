@@ -1,7 +1,7 @@
 ---
 title: "Events"
 date: "2014-08-31T22:05:56+03:00"
-lastmod: "2026-12-24T16:42:17-05:00"
+lastmod: "2026-12-28T16:42:17-05:00"
 url: "/events/"
 wp_id: 1299
 showDate: false
@@ -9,7 +9,7 @@ showReadingTime: false
 showTableOfContents: false
 ---
 
-*Note: Links on this page point to archived copies of these articles, presentations, podcasts, and recordings documenting my **body of work**; preserving them as the original links and external sites expire or go offline. Where available, the original source URL is included inside each archived artifact.*
+*Note: Links on this page point to archived copies of these articles, presentations, podcasts, and recordings documenting my body of work; preserving them as the original links and external sites expire or go offline. Where available, the original source URL is included inside each archived artifact.*
 
 [Rene van den Bedem](/events/watch/?v=IQBQ54yzG019Sa70LkM94LQhAbMcDRFV-BIse1EDCl6voYk) has participated in the following community events and publications:
 
