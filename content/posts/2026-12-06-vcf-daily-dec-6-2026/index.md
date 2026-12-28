@@ -17,15 +17,13 @@ No new VMware security advisory has appeared since December 2: VMSA-2026-0011 (C
 
 ### Top stories
 
-1. **VMSA-2026-0011 (Critical, CVSS 3.4–9.8) is still the first job:** patch vCenter to 9.1.2, 9.0.2.0300 or 8.0 U3m, then ESX. Broadcom's page makes no exploitation statement, and ESX 9.0 still shows two CVEs as Patch Pending. [Broadcom advisory](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626) · [Community tracker](https://stephanmctighe.com/news/)
+1. **VMSA-2026-0011 (Critical, CVSS 3.4–9.8) is still the first job:** patch vCenter to 9.1.2, 9.0.2.0300 or 8.0 U3m, then ESX. Broadcom's page makes no exploitation statement, and ESX 9.0 still shows two CVEs as Patch Pending: CVE-2026-123914 and CVE-2026-123915. The advisory page shows a December 2 refresh, but the revision history still lists only the November 24 advisory. [Broadcom advisory](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626) · [Community tracker](https://stephanmctighe.com/news/)
 2. **Broadcom reports Q4 and full-year FY2026 on Wednesday, December 9,** after the market close [(Broadcom IR)](https://www.broadcom.com/company/news/financial-releases/64841). On its Q3 earnings call, Broadcom guided Q4 infrastructure software, which is mainly VMware, to about $8.7 billion. [Generational](https://www.gogenerational.com/stories/hock-tan-broadcom-december-three-numbers-2026)
 3. **Avi Load Balancer 31.x end of service now falls on December 31, 2027,** not January 31, 2029. Broadcom points customers to 32.1.5. [Broadcom notice](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/ReleaseAnnouncements/VMware-Avi-Load-Balancer-31-x-End-of-Service-Update/39627)
 
 ### Security
 
 VMSA-2026-0010 (Apache mod_http2, CVE-2026-119618, CVSS 9.8) is still marked Open with a workaround, and its page shows no change since November 19. Keep HTTP/2 disabled on VCF Operations and HCX nodes using KB 463005 and KB 463022. [VMSA-2026-0010](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39625) · [Community tracker](https://stephanmctighe.com/news/)
-
-VMSA-2026-0011 still needs a fix for ESX 9.0 on CVE-2026-123914 and CVE-2026-123915. Its page shows a December 2 refresh, but the revision history still lists only the November 24 advisory. [VMSA-2026-0011](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626) · [Community tracker](https://stephanmctighe.com/news/)
 
 ### Releases
 
