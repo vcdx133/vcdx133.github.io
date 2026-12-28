@@ -22,7 +22,7 @@ featureimage: "feature.jpg"
 ---
 
 <div class="vcdx-badges">
-<img src="/wp-content/uploads/2020/12/vcdx-logo.jpg" alt="VMware Certified Design Expert" width="709" height="195">
+<img src="/wp-content/uploads/2020/12/vcdx-logo.png" alt="VMware Certified Design Expert" width="709" height="195">
 <img src="/wp-content/uploads/2026/12/vcde-vcf-architect-badge.png" alt="VMware Certified Distinguished Expert, VMware Cloud Foundation Architect" width="600" height="600">
 </div>
 

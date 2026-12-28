@@ -22,7 +22,7 @@ img.logo { border-radius: 9999px; }
   height: auto;
   margin: 0;
   object-fit: contain;
-  background: #fff;
+  background: transparent;
   border-radius: 0.375rem;
 }
 .article-content .vcdx-badges img:first-child {
