@@ -28,7 +28,7 @@ featureimage: "feature.jpg"
 
 This post aggregates all of my **VCDX Deep-Dive** content since 2014.
 
-The [**VMware Certified Design Expert**](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview) program has been retired and replaced by the [**VMware Certified Distinguished Expert**](https://www.broadcom.com/support/education/vmware/certification/vcdx) program. The **VCDX** acronym is retained. The program has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This deep-dive series is still relevant if you are pursuing VCDX VCF Architect.
+The [**VMware Certified Design Expert**](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview) program has been retired and replaced by the [**VMware Certified Distinguished Expert**](https://www.broadcom.com/support/education/vmware/certification/vcdx) program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This deep-dive series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [If you are following the NPX certification track, my NPX Study Guide Link-O-Rama is available.](/2015/03/06/nutanix-platform-link-o-rama/)
 
