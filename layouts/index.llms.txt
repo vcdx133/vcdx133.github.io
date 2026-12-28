@@ -11,6 +11,12 @@
 {{- end -}}
 {{- $author := site.Params.Author.name | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace | default "Rene van den Bedem" -}}
 {{- $bio := site.Params.Author.bio | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- /* Match Blowfish footer: site.Params.copyright, with { year } substituted. */ -}}
+{{- $copyright := site.Params.copyright | default "" | plainify | htmlUnescape | replaceRE `\s+` " " | strings.TrimSpace -}}
+{{- $copyright = replace $copyright "{ year }" (now.Format "2006") -}}
+{{- if not $copyright -}}
+  {{- $copyright = printf "© %s %s" (now.Format "2006") $author -}}
+{{- end -}}
 {{- $posts := where site.RegularPages "Section" "posts" -}}
 {{- $posts = where $posts "Kind" "page" -}}
 {{- $posts = where $posts "Draft" false -}}
@@ -74,6 +80,8 @@
 {{- $lines = $lines | append (printf "> %s" $summary) -}}
 {{- $lines = $lines | append "" -}}
 {{- $lines = $lines | append $intro -}}
+{{- $lines = $lines | append "" -}}
+{{- $lines = $lines | append $copyright -}}
 {{- range $groups -}}
   {{- $lines = $lines | append "" -}}
   {{- $lines = $lines | append (printf "## %s" .name) -}}
