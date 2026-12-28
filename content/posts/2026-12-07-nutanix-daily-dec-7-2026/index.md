@@ -16,17 +16,15 @@ Nutanix's Critical NFS2ROOT advisory for Foundation Central (SA-0068) is still t
 
 ### Top stories
 
-1. **SA-0068 (Critical, December 5) is still the newest advisory.** It covers CVE-2026-99362 ("NFS2ROOT") in Foundation Central 1.x and 2.x, and no later advisory had been posted as of Monday morning. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list)
+1. **SA-0068 (Critical, December 5) is still the newest advisory.** It covers CVE-2026-99362 ("NFS2ROOT") in Foundation Central 1.x and 2.x, and no later advisory had been posted as of Monday morning. There is no published fixed Foundation Central release yet, so restrict access to TCP port 2049 on Foundation Central hosts. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list) · [U-M Safe Computing](https://safecomputing.umich.edu/security-alerts/nfs2root-linux-nfs-vulnerability-allows-remote-root-access)
 2. **Element will be delivered through the channel.** Partners will handle deployment, migration and first-line support, and distributors will provide authorized support for smaller resellers, according to Nutanix EMEA channel VP Sven Schoenaerts. [IT Europa](https://www.iteuropa.com/news/nutanix-expands-channel-services-opportunity-smb-virtualisation-launch)
-3. **AHV on existing NetApp ONTAP got renewed press attention.** ITdaily covered the NCI-with-ONTAP solution on December 7. Nutanix says it has been available since October 27, connecting AHV compute to AFF and FAS arrays over NFS. [ITdaily](https://itdaily.com/news/datacenter/nutanix-ahv-netapp-ontap-storage/) · [Nutanix blog](https://www.nutanix.com/blog/reclaiming-control-delivering-virtualization-freedom)
+3. **AHV on existing NetApp ONTAP got renewed press attention.** ITdaily covered the NCI-with-ONTAP solution on December 7. Nutanix says it has been available since October 27, connecting AHV compute to AFF and FAS arrays over NFS. The integration needs NCI 7.6.0.50. ITdaily reports that Nutanix and NetApp are adding support for NetApp's Shift Toolkit for zero-copy disk conversion, alongside Nutanix Move. [ITdaily](https://itdaily.com/news/datacenter/nutanix-ahv-netapp-ontap-storage/) · [Nutanix blog](https://www.nutanix.com/blog/reclaiming-control-delivering-virtualization-freedom) · [NetApp blog](https://www.netapp.com/blog/simplify-virtualization-migration-modernization/)
 
 ### Security
 
-SA-0068 has no published fixed Foundation Central release yet, so restrict access to TCP port 2049 on Foundation Central hosts. Earlier advisories also remain open: SA-0067 (High, KVM INIT/MMU in AHV, AOS and Prism Central) and SA-0065 (High, OpenSSH authentication bypass in NCM 2.1.x), both from December 4. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list) · [U-M Safe Computing](https://safecomputing.umich.edu/security-alerts/nfs2root-linux-nfs-vulnerability-allows-remote-root-access)
+SA-0067 (High, KVM INIT/MMU in AHV, AOS and Prism Central) and SA-0065 (High, OpenSSH authentication bypass in NCM 2.1.x), both from December 4, also remain open. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list)
 
 ### Products
-
-The NetApp integration needs NCI 7.6.0.50. ITdaily reports that Nutanix and NetApp are adding support for NetApp's Shift Toolkit for zero-copy disk conversion, alongside Nutanix Move. [NetApp blog](https://www.netapp.com/blog/simplify-virtualization-migration-modernization/) · [ITdaily](https://itdaily.com/news/datacenter/nutanix-ahv-netapp-ontap-storage/)
 
 Move 6.4's DirectPath method moves ESXi VM disks to AHV or NC2 without the VMware VDDK library. The Move appliance runs inside the source ESXi environment and needs NFS access to the target CVMs. The docs were updated December 4. [Nutanix Move 6.4 docs](https://portal.nutanix.com/page/documents/details?targetId=Nutanix-Move-v6_4%3Atop-directpath-mig-overview-c.html)
 
