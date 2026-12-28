@@ -8,6 +8,32 @@
 /* Circular header logo (matches the WordPress site icon) */
 img.logo { border-radius: 9999px; }
 
+/* Original and revamped VCDX badges on /2015/01/27/vcdx-series/ */
+.article-content .vcdx-badges {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.85rem;
+  margin: 0 0 1.25rem;
+}
+.article-content .vcdx-badges img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 0.375rem;
+}
+.article-content .vcdx-badges img:first-child {
+  flex: 3.636 1 0;
+  min-width: 0;
+}
+.article-content .vcdx-badges img:last-child {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
 /* Home profile icon row (replaces the WordPress About button grid) */
 .profile-links {
   display: flex;

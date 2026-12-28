@@ -1,7 +1,7 @@
 ---
 title: "VCDX Deep-Dive Series"
 date: "2015-01-27T12:04:59+03:00"
-lastmod: "2021-09-23T18:17:26-04:00"
+lastmod: "2026-12-28T12:15:23-05:00"
 slug: "vcdx-series"
 url: "/2015/01/27/vcdx-series/"
 description: "This post aggregates all of my “VCDX Deep-Dive” content since 2014."
@@ -21,9 +21,16 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-![](/wp-content/uploads/2020/12/vcdx-logo.jpg) This post aggregates all of my **“VCDX Deep-Dive”** content since 2014.
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2020/12/vcdx-logo.jpg" alt="VMware Certified Design Expert" width="709" height="195">
+<img src="/wp-content/uploads/2026/12/vcde-vcf-architect-badge.png" alt="VMware Certified Distinguished Expert, VMware Cloud Foundation Architect" width="600" height="600">
+</div>
+
+This post aggregates all of my **“VCDX Deep-Dive”** content since 2014.
 
 [If you are following the NPX certification track, my NPX Study Guide Link-O-Rama is available.](/2015/03/06/nutanix-platform-link-o-rama/)
+
+**Note:** The VMware Certified Design Expert (original VCDX) program has been retired and replaced by the VMware Certified Distinguished Expert (revamped VCDX) program. The VCDX acronym is retained. The revamped program was announced in 2025 and launched on August 15, 2026. VCDX-VCF Architect credentials were assigned on November 13, 2026. The program has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. See [The State of VCDX (2026)](/2026/09/06/the-state-of-vcdx-2026/) for full details.
 
 **VCDX Deep-Dive Series (53 Parts)**
 
