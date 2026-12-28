@@ -183,7 +183,7 @@ showTableOfContents: false
 - [Voted #19 in the Top vBlog 2016 - organized by Eric Siebert at vSphere-land.com](/events/watch/?v=IQAzVbmnvV-ISrd0XlgX8ojuASJ-BIV5aMy5VIJ3YDw3KCk)
 - [Virtual Design Master Competition Season 4 – Judge with show creators Angelo Luciani, Eric Wright, and Melissa Palmer](/events/watch/?v=IQCm3Y0ThJpJS5JhcamEdycWAcmnUI-pFC_GV80-SJ0jAMk)
 - [VMware Network Virtualisation Influencers Panel Series Q3 2016 (Panel Member for Webcasts 1 and 2)](/events/watch/?v=IQDbCCzXRCK6TbRv-nNg3qnjARmhjdgKg0AfyzoN9FQKhTs)
-- Co-host of the RoundTower “Cut the Noise” Podcast
+- Co-host of the RoundTower “Cut the Noise” Podcast (Season 1: Episodes 1 to 5) with Byron Schaller, and Vince Lombardo
 - VMware SDDC PTAB Attendee
 
 **2015**
