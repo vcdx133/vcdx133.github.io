@@ -25,7 +25,7 @@ featureimage: "feature.jpg"
 
 [If you are following the NPX certification track, my NPX Study Guide Link-O-Rama is available.](/2015/03/06/nutanix-platform-link-o-rama/)
 
-**VCDX Deep-Dive Series (51 Parts)**
+**VCDX Deep-Dive Series (53 Parts)**
 
 1. [VCDX – Recipe for Success](https://vcdx133.com/2014/04/24/vcdx-recipe-for-success/)
 2. [VCDX Study Plan – Networking](https://vcdx133.com/2014/04/24/vcdx-study-plan-networking/)
