@@ -14,6 +14,10 @@ wp_id: 3845
 showComments: false
 ---
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 I deliberately did not write my **“VCDX journey”** story last year, since there are a plethora of blogs with the same message *(read the blueprint, it is about the journey, everything is under NDA, etc.)*.  Instead I started the [**VCDX Deep-Dive Series to shed an “NDA-compliant” light onto the process**](https://vcdx133.com/2015/01/27/vcdx-series/) and now 12 months later I am posting this **unique spin on my “journeyman” story**.
 
 **VCDX Candidate – First Attempt**
