@@ -35,6 +35,17 @@ If you want to demonstrate your expertise to maximum effect through your submiss
 
 Here is an example for VCDX-NV (Enhanced Design Decision highlighted in green):
 
-[![](/wp-content/uploads/2017/11/untitled.jpeg)](/wp-content/uploads/2017/11/untitled.jpeg)
+|  |  |
+|---|---|
+| **Design Ref.** | PDD.NSXIC.4 |
+| **Design Options** | Number of NSX Controllers |
+| **Design Choice** | Three NSX Controllers will be deployed per NSX Manager |
+| **Design Quality** | Availability, Performance, Recoverability |
+| **Requirements Ref.** | LDD.NSXIC.3 |
+| **Requirements Conflict** | None |
+| **Justification** | Deployed into the stretched “Edge Clusters” across both sites. Allows the availability SLA to be met for the NSX control plane. |
+| **Impact** | Highly available. Each NSX Controller should run on separate ESXi hosts using Anti-Affinity VM DRS rules or VM/Host DRS Groups could be used to pin the NSX Controllers to a single site. |
+| **Risks** | Increased operational complexity. |
+| **Alternative Design Choice** | A single NSX Controller could be deployed and vSphere Availability would be used as the protection mechanism across the stretched cluster with a lower availability SLA, however, this is an unsupported configuration. Deploying two NSX controllers only would prevent the election of the ZooKeeper master and is also an unsupported configuration. |
 
 Thanks to [Anthony Burke](https://twitter.com/pandom_) and [Tim Davis](https://twitter.com/aldtd) for providing feedback on NSX Controller design.
