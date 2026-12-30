@@ -67,7 +67,14 @@ You need to consider:
 
 For Example:
 
-[![qos table](/wp-content/uploads/2014/05/qos-table.jpg)](/wp-content/uploads/2014/05/qos-table.jpg)
+| Purpose | Priority | Limits | CoS | Packet Drop | Weight (%) | MTU | L3 DSCP (Nexus Policy Map) |
+|---|---|---|---|---|---|---|---|
+| Storage | Fibre Channel | No | 3 | No | 40% | fc | N/A |
+| Voice | Platinum | No | 5 | No | 10% | 9216 | 40 |
+| Tier-1 VM Traffic | Gold | No | 4 | Yes | 10% | 9216 | 32 |
+| Management/Tier-2 VM Traffic | Silver | 1GE (MGT Only) / No | 2 | Yes | 10% | 9216 | 16 |
+| vMotion/Tier-3 VM Traffic | Bronze | No | 1 | Yes | 20% | 9216 | 8 |
+| Backup | Best Effort | No | 0 | Yes | 10% | 9216 | 0 |
 
 **Virtual Switches**
 
