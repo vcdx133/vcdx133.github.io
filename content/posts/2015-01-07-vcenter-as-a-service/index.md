@@ -32,7 +32,7 @@ Those of you who use VMware products extensively know that vSphere is the bedroc
 
 **The Next Generation of vCenter Server (aka “vCenter-as-a-Service” On-Prem or Off-Prem)**
 
-[![vCenter_as_a_Service](/wp-content/uploads/2015/01/vcenter_as_a_service.jpg)](/wp-content/uploads/2015/01/vcenter_as_a_service.jpg)
+[![vCenter_as_a_Service](/wp-content/uploads/2026/12/vcenter_as_a_service.png)](/wp-content/uploads/2026/12/vcenter_as_a_service.png)
 
 VMware, here are my **Business Requirements**:
 
