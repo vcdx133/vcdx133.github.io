@@ -34,22 +34,22 @@ Until I go through and list each individual blog post from an author, you can cl
 
 # **Official VMware vRealize Suite Resources**
 
-- [VMware vRealize Suite Overview](https://web.archive.org/web/20161122045431/http://www.vmware.com/products/vrealize-suite.html)
-- [VMware vRealize Suite Features](https://web.archive.org/web/20161122045431/http://www.vmware.com/products/vrealize-suite.html#features)
-- [VMware vRealize Suite Resources Page](https://web.archive.org/web/20161122045431/http://www.vmware.com/products/vrealize-suite.html#resources)
-- [VMware vRealize Suite Documentation Center](https://web.archive.org/web/20161225090328/https://www.vmware.com/support/pubs/vmware-vrealize-suite-pubs.html)
-- [VMware vRealize Suite Support Center](https://web.archive.org/web/20160629105618/https://www.vmware.com/support/vrealize-suite.html)
+- [VMware vRealize Suite Overview](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDXDQOeQLiOTqryvRT7g7zAAZXxzqfOo3KI3UE03iRXO6M)
+- [VMware vRealize Suite Features](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBnVdW22OUqQ6g7uTQ0By-ZAaJWJmIiAI8vdmUKb-4PeIU)
+- [VMware vRealize Suite Resources Page](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBTt7S2Hja0QKsqiOe3JKvrAWT0ijydnrSSkU_MgGMdag0)
+- [VMware vRealize Suite Documentation Center](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCsXEJ8Y0mFSKhu2vgEcZtrAdrW8UiI2hM9bLqn4fT38hc)
+- [VMware vRealize Suite Support Center](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDKF52qStiGTLBKtMNjiAyLAVuj92qeQlh9YtitL-KvACk)
 - [VMware Cloud Management TV](https://www.youtube.com/channel/UCKON30YeSGIeqsueMYgEa9A)
 - [VMware Product Interoperability Matrixes](http://www.vmware.com/resources/compatibility/sim/interop_matrix.php#interop?src=vmw_so_vex_rvand_772)
 - [VMware Hands On Labs](https://labs.hol.vmware.com/HOL/catalogs/?src=vmw_so_vex_rvand_772)
 - [VMware Cloud Management Blog](http://blogs.vmware.com/management/?src=vmw_so_vex_rvand_772)
-- [VMware vCloud Architecture Toolkit Blog](https://web.archive.org/web/20161114202521/http://blogs.vmware.com/vcat/)
+- [VMware vCloud Architecture Toolkit Blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCOJo_OIiyFQZ0XgA3VErzEARAgzFzaZ9nLrBGhjfY4iyw)
 - [VMware Education – vRealize Suite Training and Certification](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=47954&ui=www_edu?src=vmw_so_vex_rvand_772)
-- [VMware SDDC on Twitter](https://web.archive.org/web/20140917055630/https://twitter.com/vmwaresddc)
-- [VMware vCloud on Twitter](https://web.archive.org/web/20161126034538/https://twitter.com/vCloud)
+- [VMware SDDC on Twitter](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDIXrs6cx5NTqcNrHIHIdugAaLoSt0WnE5jOxELaxbTDhE)
+- [VMware vCloud on Twitter](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAEdk3B1MI4TZ6LKFQteur0AeohEV4Mjfz75GLEFjar--Q)
 - [VMware on Facebook](https://www.facebook.com/vmware/)
 - [VMware Cloud Foundation](https://www.vmware.com/products/cloud-foundation.html?src=vmw_so_vex_rvand_772)
-- [VMware Validated Designs](https://web.archive.org/web/20230206230320/http://www.vmware.com/solutions/software-defined-datacenter/validated-designs.html?src=vmw_so_vex_rvand_772)
+- [VMware Validated Designs](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoUMOytQnmTrP75QQltmxRARCplFYfrH-dA2i2B_RCNwY)
 
 # **VMware vRealize Automation**
 
@@ -84,7 +84,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 **[vRA posts by Grant Orchard](http://grandorchard.com)**
 
 - [The Unofficial vRA Guide (learnvra.com)](https://web.archive.org/web/20191210054917/http://learnvra.com/)
-- [The Little Black Book of vCAC](https://web.archive.org/web/20161020012239/https://grantorchard.com/the-little-black-book-of-vcac/)
+- [The Little Black Book of vCAC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAkAJimmCzNRp32zEV5F4E2AaX_-HOKBXzjPPtlvTKUbp4)
 - [A Visual Guide to vRA7 Permissions](https://grantorchard.com/vcac/concepts/a-visual-guide-to-vra7-permissions/)
 - [vRA without Windows – The Business Group API](https://grantorchard.com/vcac/concepts/vra-without-windows-business-group-api/)
 - [vRA 6.1 API – Catalog Requests](https://grantorchard.com/vcac/concepts/vra-6-1-api-catalog-requests/)
@@ -112,14 +112,14 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [vRA and NSX – Part 3, Security Groups and Policies](https://www.virtualjad.com/2016/07/vra-and-nsx-part-3-security-groups-and-policies.html)
 - More coming soon.
 
-[**vRA posts by VMGuru**](https://web.archive.org/web/20170606165652/https://www.vmguru.com/series/vrealize-automation/)
+[**vRA posts by VMGuru**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQClw923KCRWS6ROnSL5QUg6AXRpKzynz1sscG8s0XwoBzk)
 
 - [How to transfer vRealize Automation payload to Orchestrator](https://www.vmguru.com/2016/03/how-to-transfer-vrealize-automation-payload-to-orchestrator/)
 - [vRealize Automation 7 – New Architecture & Installation](https://www.vmguru.com/2015/10/vrealize-automation-7-new-architecture-installation/)
-- [vRealize Automation 7 – Improved Authentication](https://web.archive.org/web/20170703000427/https://www.vmguru.com/2015/10/vrealize-automation-7-whats-new-with-authentication/)
+- [vRealize Automation 7 – Improved Authentication](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDedjr8j2aHS6i0c23Cw9iQAW5-ELH9dibFGBqVBu3SPuU)
 - [vRealize Automation 7 – Converged Blueprints](https://www.vmguru.com/2015/10/vrealize-automation-7-converged-blueprints/)
 - [Setup a vCloud Air Endpoint in vRealize Automation](https://www.vmguru.com/2015/09/setup-a-vcloud-air-endpoint-in-vrealize-automation/)
-- [Setup Postgres database high availability for vRealize Automation](https://web.archive.org/web/20170718041958/https://www.vmguru.com/2015/09/setup-postgres-database-high-availability/)
+- [Setup Postgres database high availability for vRealize Automation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD6Kc_sQtNYRZUNVe7Y4hW4AViI2Ti1GGYhm1oTcZfpFMM)
 - [Setup vRealize Automation Cost profiles & currency](https://www.vmguru.com/2015/09/setup-vrealize-automation-cost-profiles-currency/)
 - More coming soon.
 
@@ -316,7 +316,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [vRops 6.1 – Installation, configuration and licensing tips](https://www.viktorious.nl/2015/11/11/vrealize-operations-6-1-installation-configuration-and-licensing-tips/)
 - [vCops: Building a custom dashboard using the vCops NetApp adapter](https://www.viktorious.nl/2014/07/01/custom-dashboard-vcops-netapp-adapter/)
 
-[**vROps posts by Sam McGeown**](https://web.archive.org/web/20161214094016/http://www.definit.co.uk/category/vrealize-operations-vropsvcops/)
+[**vROps posts by Sam McGeown**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCB5sOgleQiS5mc-LqNnoi-AfG6Gs3DsJRtgSI9DCVg504)
 
 - Coming soon.
 
