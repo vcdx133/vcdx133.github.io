@@ -23,6 +23,8 @@ In a previous [blog](https://vcdx133.com/2014/04/24/vcdx-recipe-for-success/) I
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Wherever you work, there will be the “Network guy”; if you do not already know him, break out of your operational silo and talk to him, he can help you with the list below.  Remember, you are not expected to be an expert on every component of networking, but you are required to be minimally competent in this area.  You need to be able to translate customer requirements into a logical and physical network design and then communicate/discuss/collaborate effectively with the Networking “Subject Matter Experts” to make your design a reality.
