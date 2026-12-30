@@ -21,6 +21,10 @@ showComments: false
 
 So you have passed the VCDX – What are you going to do now?  Is that it?  You have reached this point and now your journey is over?  I think not, the journey has just begun.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Achieving the VCDX makes you realise just how much you do not know.  Start planning your next certification or technology silo that you want to master.  Working in Information Technology is all about change, the industry never stops evolving.  If you do not like the state of flux, then you are in the wrong field.
