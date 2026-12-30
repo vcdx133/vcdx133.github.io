@@ -15,7 +15,7 @@ wp_id: 3920
 showComments: true
 ---
 
-This is my take on the career and skill development blogs that were recently posted by [Duncan Epping](https://www.yellow-bricks.com/2015/02/24/how-do-i-get-to-the-next-level/), [Jonathon Frappier](https://web.archive.org/web/20150315063930/http://www.virtxpert.com/getting-to-the-next-level-and-have-a-life/) and [Chris Colotti](http://www.chriscolotti.us/vmware/vcdx/how-are-your-vcdx-related-communication-skills/).
+This is my take on the career and skill development blogs that were recently posted by [Duncan Epping](https://www.yellow-bricks.com/2015/02/24/how-do-i-get-to-the-next-level/), [Jonathon Frappier](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD41U304Li2Rb5ChhTVE1RIATKXPtT_tcH850VuJ9b-j5U) and [Chris Colotti](http://www.chriscolotti.us/vmware/vcdx/how-are-your-vcdx-related-communication-skills/).
 
 For those of you who follow the UFC, in particular, “The Ultimate Fighter”, **[UFC President, Dana White](https://twitter.com/danawhite),** is famous for the line **“So you wanna be a fighter?  Well, you gotta fight!”** (paraphrased sans expletives).  **The same is true in our “vWorld”.**
 
