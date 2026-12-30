@@ -34,7 +34,7 @@ The Cisco Application Centric Infrastructure (ACI) has the following major compo
 
 The diagram below illustrates the Cisco ACI Leaf and Spine architecture, complete with APIC management nodes.
 
-[![Cisco_ACI_Physical](/wp-content/uploads/2014/12/cisco_aci_physical.jpg)](/wp-content/uploads/2014/12/cisco_aci_physical.jpg)
+[![Cisco_ACI_Physical](/wp-content/uploads/2026/12/cisco_aci_physical.png)](/wp-content/uploads/2026/12/cisco_aci_physical.png)
 
 Cisco ACI is driven via policy and the main policy groups are:
 
@@ -45,7 +45,7 @@ Cisco ACI is driven via policy and the main policy groups are:
 - Layer 4 to Layer 7 Services
 - AAA & Security
 
-[![Cisco_ACI_Policy_Universe](/wp-content/uploads/2014/12/cisco_aci_policy_universe.jpg)](/wp-content/uploads/2014/12/cisco_aci_policy_universe.jpg)
+[![Cisco_ACI_Policy_Universe](/wp-content/uploads/2026/12/cisco_aci_policy_universe.png)](/wp-content/uploads/2026/12/cisco_aci_policy_universe.png)
 
 **Weaknesses (Cisco APIC version 1.0)**
 
