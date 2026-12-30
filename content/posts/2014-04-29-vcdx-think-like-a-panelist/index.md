@@ -24,6 +24,8 @@ The Panelists are trained to ask questions without giving the answer away.  Whe
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 For example: *Panelist asks, “How did FC Switching impact your Storage design?”  You think for a moment and respond with, “Are you referring to the redundant switch fabrics or the single-initiator-multi-target zoning?” The Panelist says, “Yes, I am interested in zoning.” Then you respond, “Because this design is for a Cloud Provider, we could not implement single-initiator-single-target due to the administrative overhead of so many permutations and combinations, therefore I was forced to select Single-Multi.  Single-Multi increases the audience of RSCN broadcasts but it does reduce the operational risk of zoning mistakes.  That is the trade-off.”*
