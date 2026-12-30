@@ -101,5 +101,5 @@ If you request information/tests/tool output, make sure you can explain how to a
 **Other reference sites:**
 
 - [Josh Odgers](https://www.joshodgers.com/2014/03/10/vcdx-defence-essentials-part-3-preparing-for-the-troubleshooting-scenario/) VCDX Defence Essentials – Part 3- Preparing for the Troubleshooting Scenario
-- [Wahl Network](https://web.archive.org/web/20140620205048/http://wahlnetwork.com/2014/06/16/using-sphere-elimination-troubleshooting/) – Using Sphere Elimination for Troubleshooting
+- [Wahl Network](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA5x3gjHzyTRa0Qis1okQxEAWVFX-dFd81_1pLSqY0zOPI) – Using Sphere Elimination for Troubleshooting
 - [Kepner-Tregoe Method of Root Cause Analysis](http://www.kepner-tregoe.com/training-workshops/our-workshops/root-cause-analysis/)
