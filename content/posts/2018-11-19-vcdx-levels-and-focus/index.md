@@ -20,6 +20,8 @@ There are levels to this game. There is a significant amount of effort that goes
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Let me explain. Take the beginning of my VCDX journey for example, my core skills were server virtualization and physical networking: [VCDX – My Journey](https://vcdx133.com/2015/03/11/vcdx-my-journey/). So it comes as no surprise that I completed VCDX-DCV (2014) and VCDX-NV (2015) in fairly quick succession. [I was already very OCD with my VCDX documentation](https://vcdx133.com/2015/10/14/vcdx-submission-breakdown/), so I was very confident when I submitted for VCDX-NV, I would pass (this was before the 60min remote session was introduced in 2016).
