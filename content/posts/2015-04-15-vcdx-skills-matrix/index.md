@@ -16,6 +16,10 @@ showComments: false
 
 You have **submitted your design to the VCDX Program** and begun preparing for the defence which will be held in 60 days.  You are wondering, **“Where do I start?”**  A great first step is to **complete a VCDX skills matrix** and then **formulate your plan of attack** for the day of the defence.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 [This VCDX Skills Matrix spreadsheet is very easy to use:](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCNbwksQQqURqTaZu2G771jATwr2Qdpz9jiUhoeSgcRl2E)
