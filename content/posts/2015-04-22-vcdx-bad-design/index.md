@@ -16,6 +16,10 @@ showComments: true
 
 As a VCDX mentor and customer I review a lot of infrastructure architecture designs.  Bad design can be hard to quantify, but this is the consolidated list of frequent comments I have from reading said documents:
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 - **Lack of Structure** – Imagine a pile of string that is all tangled and twisted.  If you want that string for something, you would have to spend hours untangling it before you could use it.  The same principle applies to architecture design; use unique reference codes to provide separate threads that reviewers can trace and understand.  You need to be able to track each customer requirement through the conceptual model, logical design, physical design, implementation plan, configuration guide, test plan and standard operating procedures.  How else can you minimise risk and maximise success?
