@@ -18,7 +18,7 @@ showComments: false
 Some stats on **VCDX133.COM**:
 
 - Started blogging in April 2014
-- *[Posted 154 articles in 11 months with 101K views](https://web.archive.org/web/20150315005738/http://www.running-system.com/virtualization-blogs-2014-numbers/)*
+- *[Posted 154 articles in 11 months with 101K views](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDDciCND3mUQaHx6o5jXdxoARJFBfQ9h2NauEwWPVUHQTA)*
 - Registered for **“Best New Blog”** and **“Best Independent Blog”** categories
 - Most popular posts:
   1. [**NSX Link-O-Rama**](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
