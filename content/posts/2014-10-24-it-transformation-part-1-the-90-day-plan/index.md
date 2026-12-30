@@ -44,7 +44,7 @@ This is a six part series describing **Information Technology Transformation** w
 
 The first thing to remember is that Information Technology has three fundamental components: **People, Process and Technology**.  You will have problems in each area that you **need to recognise and isolate** before you can provide **corrective reactive or proactive action**.
 
-[![IT_People_Process_Technology](/wp-content/uploads/2014/10/it_people_process_technology.jpg)](/wp-content/uploads/2014/10/it_people_process_technology.jpg)
+[![IT_People_Process_Technology](/wp-content/uploads/2026/12/it_people_process_technology.png)](/wp-content/uploads/2026/12/it_people_process_technology.png)
 
 **Information Technology Transformation is not easy**, it is complicated and needs to approached in the correct way.  You have to break everything into bite-sized pieces that can be diagnosed and corrected in the most efficient manner – otherwise you will “spin your wheels” trying to “punch above your weight”.
 
