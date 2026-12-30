@@ -20,6 +20,10 @@ featureimage: "feature.jpg"
 
 Everyone who submits for VCDX must have the associated Professional and Advanced VMware exams for that track completed as part of the prerequisites for each VCDX track. This post covers the mind-set and techniques for taking exams of Associate, Professional and Advanced-level certifications in general.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Here are the techniques I use for these type of tests, which work for me:
