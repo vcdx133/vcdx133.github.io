@@ -48,7 +48,7 @@ The **major components** of the Nutanix VCP solution are:
 - **OEM Hardware** – Supermicro and Dell with PCIe SSD and HDD
 - **Licencing** – Starter, Pro & Ultimate
 
-[![Tech101 Nutanix VCP](/wp-content/uploads/2015/04/tech101-nutanix-vcp.jpg)](/wp-content/uploads/2015/04/tech101-nutanix-vcp.jpg)
+[![Tech101 Nutanix VCP](/wp-content/uploads/2026/12/tech101-nutanix-vcp.png)](/wp-content/uploads/2026/12/tech101-nutanix-vcp.png)
 
 It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the following uses:
 
