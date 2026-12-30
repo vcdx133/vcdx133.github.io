@@ -28,7 +28,7 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 5. [vSphere 6.5 Basics – Part 5 – Upgrade vCSA 6.0 to vCSA 6.5](https://vcdx133.com/2017/04/17/vsphere-6-5-basics-part-5-upgrade-vcsa-6-0-to-vcsa-6-5/)
 6. [vSphere 6.5 Basics – Part 6 – Build a vCenter HA cluster](https://vcdx133.com/2017/03/21/vsphere-6-5-basics-part-6-build-a-vcenter-ha-cluster/)
 
-[This post has been constructed using the vCenter Server 6.5.0a (Build 4944578) release.](https://web.archive.org/web/20170505095443/http://pubs.vmware.com/Release_Notes/en/vsphere/65/vsphere-vcenter-server-650a-release-notes.html)
+[This post has been constructed using the vCenter Server 6.5.0a (Build 4944578) release.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBGcRSlgDQ7RLU5gfMYKNXnAdkInrkVyewloInsiafJT7s)
 
 **WARNING – Currently, migrating from vCenter Server 6.0 U3 on Windows (must be U2 variant or earlier) to vCSA 6.5 is not supported. If you try this the upgrade will fail with the error message “A problem has occurred. The source vCenter Server might have been Powered Off during this process. Click on Messages for more information.” and the detailed error message “Internal error occurs during Export of vSphere ESX Agent Manager”. [Check the VMware Product Interoperability Matrices – Upgrade Path for the latest information.](http://www.vmware.com/resources/compatibility/sim/interop_matrix.php#upgrade&solution=2)**
 
