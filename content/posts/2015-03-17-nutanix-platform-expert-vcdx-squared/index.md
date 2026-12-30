@@ -35,7 +35,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-[![npx_logo](/wp-content/uploads/2015/03/npx_logo.jpg)](/wp-content/uploads/2015/03/npx_logo.jpg) Nutanix have announced **their version of the VCDX**, the **Nutanix Platform Expert (NPX)**.  From reading the blueprint, it definitely takes Data Center architecture design to the next level.
+[![NPX logos](/wp-content/uploads/2015/03/npx_logos_combined.png)](/wp-content/uploads/2015/03/npx_logos_combined.png) Nutanix have announced **their version of the VCDX**, the **Nutanix Platform Expert (NPX)**.  From reading the blueprint, it definitely takes Data Center architecture design to the next level.
 
 **NPX Summary for the VCDX-aware:**
 
