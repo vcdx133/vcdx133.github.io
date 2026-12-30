@@ -66,7 +66,95 @@ Here are the techniques I use for these type of tests, which work for me:
 
 Below is the chronology of each exam I have taken since I started with VMware education and certification in 2012:
 
-[![](/wp-content/uploads/2018/02/vcdx-exam-history-2026.png)](/wp-content/uploads/2018/02/vcdx-exam-history-2026.png)
+| VMware Exam | Exam Code | Date | Score | Per Year |
+|---|---|---|---|---|
+| VCAP VCF 9 Administrator | 3V0-11.26 | 12/7/2026 | 337 | 2026 - 12 Exams |
+| VCAP VCF 9 Automation | 3V0-21.25 | 11/16/2026 | 327 | |
+| VCAP VCF 9 Operations | 3V0-22.25 | 11/9/2026 | 340 | |
+| VCAP VCF 9 VKS | 3V0-24.25 | 8/3/2026 | 421 | |
+| VCAP VCF 9 Architect (Beta) | 3V0-12.26 | 7/20/2026 | 343 | |
+| VCAP VCF 9 Network | 3V0-25.25 | 7/13/2026 | 364 | |
+| VCAP VCF 9 Network | 3V0-25.25 | 7/6/2026 | 290 | |
+| VCAP VCF 9 Storage | 3V0-23.25 | 5/11/2026 | 307 | |
+| VCP VCF 9 Administrator | 2V0-17.25 | 3/2/2026 | 385 | |
+| VCP VCF 9 Support | 2V0-15.25 | 2/9/2026 | 328 | |
+| VCP VCF 9 Support | 2V0-15.25 | 2/2/2026 | 277 | |
+| VCP VCF 9 Architect | 2V0-13.25 | 1/26/2026 | 361 | |
+| VMware Horizon 8.x Professional 2023 | 2V0-51.23 | 6/30/2024 | 361 | 2024 - 7 Exams |
+| Advanced Design VMware EUC 2024 | 3V0-61.24 | 6/28/2024 | 317 | |
+| Advanced Design VMware EUC 2024 | 3V0-61.24 | 6/21/2024 | 284 | |
+| VMware HCI Master Specialist | 5V0-21.21 | 5/24/2024 | 311 | |
+| Advanced Design VMware Cloud Management & Automation 2023 | 3V0-32.23 | 4/25/2024 | 345 | |
+| VMware NSX-T 4.x Advanced Design exam | 3V0-42.23 | 4/19/2024 | 340 | |
+| VMware vSAN Specialist (v2) 2023 | 5V0-22.23 | 2/2/2024 | 352 | |
+| Professional VMware vSphere 8.x 2023 | 2V0-21.23 | 12/8/2023 | 316 | 2023 - 4 Exams |
+| VMware vSphere 8.x Advanced Design exam | 3V0-21.23 | 8/22/2023 | 336 | |
+| Professional VMware Cloud 2022 | 2V0-33.22 | 1/16/2023 | 377 | |
+| Advanced Deploy VMware NSX-T Data Center 3.x Exam 2022 | 3V0-41.22 | 1/5/23 | 398 | |
+| Advanced Deploy VMware vSphere 7.x Exam 2021 | 3V0-22.21N | 7/13/22 | 384 | 2022 - 3 Exams |
+| VMware vSAN Specialist Exam 2021 | 5V0-22.21 | 2/10/22 | 282 | |
+| VMware Cloud on AWS - Master Services Competency Specialist Exam 2021 | 5V0-11.21 | 1/3/22 | 364 | |
+| Advanced Design VMware Cloud Management & Automation 2021 | 3V0-32.21 | 4/7/21 | 308 | 2021 - 3 Exams |
+| Advanced Design NSX-T Data Center 2020 | 3V0-42.20 | 2/15/21 | 320 | |
+| Advanced Design vSphere 7.0 2021 | 3V0-21.21 | 1/19/21 | 325 | |
+| VCAP6.5-DCV Design | 3V0-624 | 11/16/20 | 458 | 2020 - 6 Exams |
+| Advanced Deploy vSphere 6.7 2020 | 3V0-21.20 | 10/14/20 | 429 | |
+| Professional VMware vSphere 7.x 2020 | 2V0-21.20 | 10/7/20 | 396 | |
+| VCAP7-CMA Deploy 2018 | 3V0-31.19 | 4/2/20 | 328 | |
+| VCAP7-CMA Deploy 2018 (lab errors) | 3V0-31.19 | 1/13/20 | 200 | |
+| VCAP-NV Design 2019 (NSX-T 2.4) | 3V0-41.19 | 1/2/20 | 353 | |
+| VCAP-NV Design 2019 (NSX-T 2.4) | 3V0-41.19 | 12/19/19 | 284 | 2019 - 8 Exams |
+| VCP-DCV 2019 Delta | 2V0-21.19D | 12/10/19 | 330 | |
+| VMware SD-WAN Foundations Skills (Online) | 5V0-35.19 | 10/31/19 | 315 | |
+| VMware vSAN 6.7 Specialist 2019 | 5V0-21.19 | 8/28/19 | 340 | |
+| VMware SD-WAN Foundations Skills (Online) | 5V0-35.19 | 8/24/19 | 261 | |
+| VMware vROps 7.5 (Online) | 5V0-34.19 | 8/23/19 | 340 | |
+| VMware vSphere 6.7 Foundations Exam 2019 (Online) | 2V0-01.19 | 4/19/19 | 389 | |
+| VMware Cloud on AWS - Master Services Competency Specialist Exam 2019 | 5V0-33.19 | 4/17/19 | 300 | |
+| VCP7-DTM | 2V0-751 | 12/18/18 | 290 | 2018 - 12 Exams |
+| VCAP6-DTM Deploy (lab errors) | 3V0-653 | 12/6/18 | 300 | |
+| VMware Cloud on AWS Management 2019 (Online) | 5V0-31.19 | 10/19/18 | 389 | |
+| VMware Cloud Provider Specialist 2019 (Online) | 5V0-32.19 | 10/13/18 | 400 | |
+| Advanced Deploy vSphere 6.5 2018 | 3V0-21.18 | 9/20/18 | 400 | |
+| VCAP7-DTM Design | 3V0-752 | 8/27/18 | 300 | |
+| VCP6.5-DCV Delta | 2V0-622D | 8/9/18 | 405 | |
+| VCAP6-DCV Deploy | 3V0-623 | 8/2/18 | 454 | |
+| VCAP6-DCV Deploy | 3V0-623 | 7/26/2018 | 282 | |
+| VCAP6-DTM Deploy (lab errors) | 3V0-653 | 3/23/2018 | 282 | |
+| VCAP6-DTM Deploy | 3V0-653 | 2/26/2018 | 203 | |
+| VCAP6-DTM Design | 3V0-652 | 1/15/2018 | 300 | |
+| VCAP6-DTM Design | 3V0-652 | 12/26/2017 | 259 | 2017 - 9 Exams |
+| VCAP6-CMA Deploy | 3V0-633 | 11/22/2017 | 325 | |
+| VCA-DBT (Online) | 1V0-701 | 10/14/2017 | 382 | |
+| VMware Specialist vSAN 6.x | 2VB-601 | 9/10/17 | 367 | |
+| VCP6-DTM | 2V0-651 | 9/25/2017 | 469 | |
+| VMware Specialist vROps 6.x (Online) | 2VB-602 | 9/20/2017 | 330 | |
+| VCAP6-NV Deploy | 3V0-643 | 9/12/17 | 458 | |
+| VVD for SDDC 2017 (Online) | 5VB-101 | 9/7/17 | 453 | |
+| VCAP6-CMA Deploy | 3V0-633 | 2/2/17 | 224 | |
+| VCP6-DCV Delta | 2V0-621D | 12/27/2016 | 392 | 2016 - 7 Exams |
+| VCAP6-DCV Design | 3V0-622 | 11/23/2016 | 327 | |
+| VCAP6-CMA Design | 3V0-632 | 10/19/2016 | 405 | |
+| VCAP6-CMA Design | 3V0-632 | 9/14/2016 | 280 | |
+| VCP6-CMA | 2V0-631 | 3/17/2016 | 470 | |
+| VCAP6-CMA Design (Beta) | 3V0-632 | 3/9/16 | 277 | |
+| VCAP6-DCV Design (Beta) | 3V0-622 | 2/16/2016 | 290 | |
+| VCIX-NV | VCXN610 | 6/3/15 | 324 | 2015 - 2 Exams |
+| VCIX-NV | VCXN610 | 05/16/2015 | 277 | |
+| VCAP-CID | VCID510 | 09/25/2014 | 253 | 2014 - 1 Exam |
+| VCAP5-DCA | VDCA510 | 12/9/12 | 344 | 2012 - 5 Exams |
+| VCP5-IaaS | VCPVCD510 | 11/28/2012 | 431 | |
+| VCAP5-DCA | VDCA510 | 11/6/12 | 279 | |
+| VCAP5-DCD | VDCD510 | 11/13/2012 | 309 | |
+| VCP5-DCV | VCP510 | 09/24/2012 | 456 | |
+
+| Summary | Value |
+|---|---|
+| Average Score | 341 |
+| # of Attempts | 79 |
+| # Failed | 19 |
+| # Passed | 60 |
+| % Pass | 76% |
 
 Some interesting things to note about my journey:
 
