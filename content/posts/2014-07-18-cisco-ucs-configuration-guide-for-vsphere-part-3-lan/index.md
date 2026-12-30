@@ -38,7 +38,7 @@ Eight part series, describing how to configure a Cisco UCS from start to finish 
 
 The UCS Manager LAN configuration has five areas: LAN Cloud, Appliances, Internal LAN, Pools and Policies.  The diagram below shows the breakdown of those areas.
 
-[![UCS_LAN_Overview](/wp-content/uploads/2014/06/ucs_lan_overview.jpg)](/wp-content/uploads/2014/06/ucs_lan_overview.jpg)
+[![UCS_LAN_Overview](/wp-content/uploads/2026/12/ucs_lan_overview.png)](/wp-content/uploads/2026/12/ucs_lan_overview.png)
 
 **Configure the Physical Links**
 
