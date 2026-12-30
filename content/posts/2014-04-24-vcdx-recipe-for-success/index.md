@@ -26,6 +26,8 @@ showComments: false
 
 After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved the [VCDX5-DCV](https://www.certmetrics.com/vmware/public/transcript.aspx?transcript=33L6R3W2CF442P5V) certification (#133) in [Frimley 2014](/events/watch/?v=IQCPEfXOz014TKlEztrMW_k8Aa57KrFIPD6EpByj333Jz4g).  Thank you to all that supported me, particularly my wife and kids.
 
+[![vcdx#133](/wp-content/uploads/2014/04/vcdx133.jpg)](/wp-content/uploads/2014/04/vcdx133.jpg)
+
 <div class="vcdx-badges">
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
@@ -33,8 +35,6 @@ After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved th
 > **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
-
-[![vcdx#133](/wp-content/uploads/2014/04/vcdx133.jpg)](/wp-content/uploads/2014/04/vcdx133.jpg)
 
 Rather than reiterate what other bloggers have already said about the VCDX program, I will link them and only provide the content that is unique to my experience.
 
