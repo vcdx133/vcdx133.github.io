@@ -42,7 +42,7 @@ Upgrading the Cisco UCS is a hierarchical “top-down” approach with the follo
 3. Upgrade Fabric Interconnect A (primary) & “Fabric A” I/O Modules.
 4. Place each ESXi Host (B-Series Blade Server) in “Maintenance Mode” and upgrade the Blade Firmware.
 
-[![UCS_FW_Overview](/wp-content/uploads/2014/06/ucs_fw_overview.jpg)](/wp-content/uploads/2014/06/ucs_fw_overview.jpg)
+[![UCS_FW_Overview](/wp-content/uploads/2026/12/ucs_fw_overview.png)](/wp-content/uploads/2026/12/ucs_fw_overview.png)
 
 **Assumptions**
 
