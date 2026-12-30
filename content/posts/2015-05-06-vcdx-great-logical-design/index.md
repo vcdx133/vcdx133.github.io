@@ -22,6 +22,8 @@ Note: The VCDX program accepts the referencing of VMware technology in the Logic
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **What is the purpose of a Logical Design?**  The Logical Design **captures the vendor agnostic, functional specification** of what you are trying to achieve.  **It should not mention vendor specific technologies**, because you want to be able to give your Conceptual Model and Logical Design to two or more vendors and ask them to produce a Physical Design that matches your requirements.
