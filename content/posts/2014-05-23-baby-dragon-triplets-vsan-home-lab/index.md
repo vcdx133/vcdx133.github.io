@@ -40,7 +40,7 @@ Any IT professional who wants to develop their skills when not at work, there ar
 - Have the capability for a small amount of performance testing (>=5,000 IOPS @ 4K, 50/50 R/W, 100% Random). [To be confirmed in a later post](/2014/05/30/baby-dragon-triplets-vsan-performance-testing/).
 - Have the capacity to build medium size enterprise environments of 50 VMs (vCPU to pCore ratio of 9:1, approx. 2.5TB of storage, approx. 100GB RAM) – **NOTE: need 32GB of RAM per Host and possibly a 4th host to meet this requirement.  The 16GB configuration can support approx. 14 VMs.**
 
-[![VSAN Home Lab Initial](/wp-content/uploads/2014/05/vsan-home-lab-initial.jpg)](/wp-content/uploads/2014/05/vsan-home-lab-initial.jpg)
+[![VSAN Home Lab Initial](/wp-content/uploads/2026/12/vsan-home-lab-initial.png)](/wp-content/uploads/2026/12/vsan-home-lab-initial.png)
 
 **Bill of Materials**
 
@@ -127,7 +127,7 @@ Host Factory Default Procedure:
 - The Motherboard, Power Supply and Tower Case have space for additional fans if you increase the cooling load of the Tower.
 - NOTE: in the diagram I have 3 hosts connected in a 10Gb “ring”, which will never work since virtual switches are not MAC learning devices.
 
-[![VSAN Home Lab Future](/wp-content/uploads/2014/05/vsan-home-lab-future.jpg)](/wp-content/uploads/2014/05/vsan-home-lab-future.jpg)
+[![VSAN Home Lab Future](/wp-content/uploads/2026/12/vsan-home-lab-future.png)](/wp-content/uploads/2026/12/vsan-home-lab-future.png)
 
 **What does it look like?**
 
