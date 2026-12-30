@@ -42,7 +42,7 @@ Some initial pointers:
 - **Reason out loud**, you cannot be graded on your thought process if you are silent.
 - Be **mindful of the 30 minute timer**, **stick to your strategy** and **be wary of the “Rabbit Hole”** – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.  Practice standing whilst presenting with the [NPX timer](https://vcdx133.com/2015/12/13/npx-mock-timer/) running on a tablet.
 
-[![NPX_Hands_on_Exercise](/wp-content/uploads/2015/12/npx_hands_on_exercise3.jpg)](/wp-content/uploads/2015/12/npx_hands_on_exercise3.jpg)
+[![NPX_Hands_on_Exercise](/wp-content/uploads/2026/12/npx_hands_on_exercise3.png)](/wp-content/uploads/2026/12/npx_hands_on_exercise3.png)
 
 **Questions to Consider (5min)**
 
