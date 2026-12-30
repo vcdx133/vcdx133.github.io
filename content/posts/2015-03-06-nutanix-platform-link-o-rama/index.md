@@ -15,7 +15,7 @@ wp_id: 4121
 showComments: false
 ---
 
-**[![npx_logo](/wp-content/uploads/2015/03/npx_logo.jpg)](/wp-content/uploads/2015/03/npx_logo.jpg) The NPX Study Guide Link-O-Rama Resource Page**
+**[![NPX logos](/wp-content/uploads/2015/03/npx_logos_combined.png)](/wp-content/uploads/2015/03/npx_logos_combined.png) The NPX Study Guide Link-O-Rama Resource Page**
 
 This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. This collection of links has an **“NPX Study Guide focus”** regarding education, design, configuration, performance & optimization and troubleshooting.
 
