@@ -100,7 +100,7 @@ IMPORTANT: **Do not plug your LAN switch into the customer network** without con
 
 **Foundation 2.0 VM**
 
-[![foundation_2.0_diagram](/wp-content/uploads/2015/06/foundation_2-0_diagram.jpg)](/wp-content/uploads/2015/06/foundation_2-0_diagram.jpg)
+[![foundation_2.0_diagram](/wp-content/uploads/2026/12/foundation_2-0_diagram.png)](/wp-content/uploads/2026/12/foundation_2-0_diagram.png)
 
 1. Import the Foundation VM 2.0 ovf file (with companion vmdk) into your Hypervisor.
 2. If you are going to be deploying clusters with many nodes of Hyper-V, make sure you extend the Foundation VM disk to handle the caching of each node image (eg. 20 nodes = 20 x ~6GB = ~120GB free required).
@@ -116,7 +116,7 @@ IMPORTANT: **Do not plug your LAN switch into the customer network** without con
 
 Foundation 2.1 is slightly different from previous versions.  The Phoenix images are only used for the manual installation of a node.  All that is required in 2.1, is the “nutanix\_installer” software and the ESXi and Hyper-V vendor images.  The layout of the Foundation wizard has changed slightly also.  If you need the Phoenix images, you use Foundation to generate them.
 
-[![foundation_2.1_diagram](/wp-content/uploads/2015/06/foundation_2-1_diagram.jpg)](/wp-content/uploads/2015/06/foundation_2-1_diagram.jpg)
+[![foundation_2.1_diagram](/wp-content/uploads/2026/12/foundation_2-1_diagram.png)](/wp-content/uploads/2026/12/foundation_2-1_diagram.png)
 
 Updated Foundation Wizard screens:
 
