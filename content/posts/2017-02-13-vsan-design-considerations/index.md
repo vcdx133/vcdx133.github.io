@@ -17,7 +17,7 @@ wp_id: 6453
 showComments: false
 ---
 
-I have gone through the [vSAN 6.2 Design and Sizing Guide](https://web.archive.org/web/20161119194343/http://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/products/vsan/virtual-san-6.2-design-and-sizing-guide.pdf), the [vSAN 6.2 Network Design Guide](https://web.archive.org/web/20170215072455/http://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/whitepaper/products/vsan/vmware-virtual-san-network-design-guide-white-paper.pdf) and the [vSAN 6.2 Stretched Cluster & 2 Node Guide](https://web.archive.org/web/20161213031308/http://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/products/vsan/vmware-virtual-san-6.2-stretched-cluster-guide.pdf) (230+ pages) and aggregated all of the design decisions, design considerations and best practices into one page of bullet points that is easy to consume. If you read any other articles on my blog, you will realise that I am very fond of condensed lists and summarized bullet points. [Here is a comprehensive list of resources for all things vSAN.](https://www.yellow-bricks.com/virtual-san/)
+I have gone through the [vSAN 6.2 Design and Sizing Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCRHbWBdd9UQ6pKhqC3ZCinAQ414yRtLWASMGaOwa0CXV8), the [vSAN 6.2 Network Design Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCI3Vmqy3mlT5qK2V-C-1ibAV9wlx_LXBh7ooFdxo982M0) and the [vSAN 6.2 Stretched Cluster & 2 Node Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzy0R5BWoEQJzF_9xuDCMxAbyUsXhySjGpJeWygRR0o70) (230+ pages) and aggregated all of the design decisions, design considerations and best practices into one page of bullet points that is easy to consume. If you read any other articles on my blog, you will realise that I am very fond of condensed lists and summarized bullet points. [Here is a comprehensive list of resources for all things vSAN.](https://www.yellow-bricks.com/virtual-san/)
 
 If you are interested in Nutanix HCI design, I also have my design decision summary for [ESXi](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/) and [AHV](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/).
 
@@ -79,7 +79,7 @@ This is an aggregated and summarised list, if you want the context and explanati
 - Enable LLDP or CDP in both send and receive mode.
 - Redundant uplinks for vSAN and all other traffic.
 
-**[Stretched vSAN Cluster & 2 Node vSAN Cluster](https://web.archive.org/web/20161213031308/http://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/products/vsan/vmware-virtual-san-6.2-stretched-cluster-guide.pdf)**
+**[Stretched vSAN Cluster & 2 Node vSAN Cluster](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzy0R5BWoEQJzF_9xuDCMxAbyUsXhySjGpJeWygRR0o70)**
 
 - Upgrading the on-disk format to v2 for improved performance and scalability, as well as stretched cluster support. In vSAN 6.2 clusters, the v3 on-disk format allows for additional features specific to 6.2.
 - vSAN communication between the data sites be over stretched L2. vSAN communication between the data sites and the witness site is routed over L3.
