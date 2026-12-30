@@ -25,9 +25,9 @@ featureimage: "feature.jpg"
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-This post aggregates all of my **VCDX Deep-Dive** content since 2014.
-
 > **_NOTE:_** The [**VMware Certified Design Expert**](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview) program has been retired and replaced by the [**VMware Certified Distinguished Expert**](https://www.broadcom.com/support/education/vmware/certification/vcdx) program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This deep-dive series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
+This post aggregates all of my **VCDX Deep-Dive** content since 2014.
 
 [If you are following the NPX certification track, my NPX Study Guide Link-O-Rama is available.](/2015/03/06/nutanix-platform-link-o-rama/)
 
