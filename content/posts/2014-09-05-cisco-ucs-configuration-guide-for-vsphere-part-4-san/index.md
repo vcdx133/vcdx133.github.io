@@ -60,17 +60,31 @@ To configure the Cisco UCS SAN Policies, you need to:
 
 4. Configure the FC Uplinks with the following settings.
 
-[![Uplink FC Interface VSAN](/wp-content/uploads/2014/09/uplink-fc-interface-vsan.jpg)](/wp-content/uploads/2014/09/uplink-fc-interface-vsan.jpg)5. From the “Pools” object select “WWNN Pools”.
+| Uplink FC Interface | Fabric | VSAN |
+|---|---|---|
+| FC Interface 1/27 | A | VSAN401 |
+| FC Interface 1/27 | B | VSAN402 |
+
+5. From the “Pools” object select “WWNN Pools”.
 
 [![Cisco_UCS_SAN_WWNN_Pools](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)6. Create a WWNN Pool with the following settings.
 
-[![SAN WWNN](/wp-content/uploads/2014/09/san-wwnn.jpg)](/wp-content/uploads/2014/09/san-wwnn.jpg)7. From the “Pools” object select “WWPN Pools”.
+| WWNN Pool Name | From | To |
+|---|---|---|
+| UCS-WWNN01 | 20:00:00:25:B5:71:00:00 | 20:00:00:25:B5:71:00:63 |
+
+7. From the “Pools” object select “WWPN Pools”.
 
 [![Cisco_UCS_SAN_WWNN_Pools](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_wwnn_pools.jpg)
 
 8. Create two WWPN Pools with the following settings.
 
-[![SAN WWPN](/wp-content/uploads/2014/09/san-wwpn.jpg)](/wp-content/uploads/2014/09/san-wwpn.jpg)9. From the “Policies” object, select “vHBA Templates”.
+| WWPN Pool Name | From | To |
+|---|---|---|
+| UCS-WWNN01 | 20:00:00:25:B5:73:1A:00 | 20:00:00:25:B5:73:1A:63 |
+| UCS-WWNN02 | 20:00:00:25:B5:73:1B:00 | 20:00:00:25:B5:73:1B:63 |
+
+9. From the “Policies” object, select “vHBA Templates”.
 
 [![Cisco_UCS_SAN_SAN_Cloud_VSAN_A](/wp-content/uploads/2014/09/cisco_ucs_san_san_cloud_vsan_a1.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_san_cloud_vsan_a1.jpg)
 
