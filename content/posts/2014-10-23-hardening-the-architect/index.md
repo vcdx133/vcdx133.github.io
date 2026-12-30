@@ -36,5 +36,5 @@ So if you have a fear of public speaking, **how do you conquer it?**  Like any 
 **Other Resources:**
 
 - [Confessions of a VMUG speaker by Duncan Epping](https://www.yellow-bricks.com/2013/12/24/confessions-vmug-speaker/)
-- [Gaining confidence to be an effective public speaker by Eric Siebert](https://web.archive.org/web/20141110140640/http://vsphere-land.com/news/gaining-confidence-to-be-an-effective-public-speaker.html)
+- [Gaining confidence to be an effective public speaker by Eric Siebert](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAe3HYqphTMTYG4ir5aVXV3Aff1fST8qqV-o4CIPQw8YGk)
 - [Fear: The Friend of Exceptional People – Techniques in Controlling Fear by Geoff Thompson](http://www.amazon.co.uk/Fear-Friend-Exceptional-Techniques-Controlling/dp/1840241934)
