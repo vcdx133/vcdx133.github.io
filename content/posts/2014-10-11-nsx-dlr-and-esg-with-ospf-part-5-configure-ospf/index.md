@@ -43,7 +43,7 @@ This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
 A diagram to clarify things:
 
-[![ospf_dhcp_relay_overview](/wp-content/uploads/2014/10/ospf_dhcp_relay_overview.jpg)](/wp-content/uploads/2014/10/ospf_dhcp_relay_overview.jpg)
+[![ospf_dhcp_relay_overview](/wp-content/uploads/2026/12/ospf_dhcp_relay_overview.png)](/wp-content/uploads/2026/12/ospf_dhcp_relay_overview.png)
 
 **Configure OSPF on the Distributed Logical Router (DLR)**
 
