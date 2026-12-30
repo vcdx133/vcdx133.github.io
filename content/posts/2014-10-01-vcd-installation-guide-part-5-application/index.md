@@ -10,7 +10,7 @@ categories:
 tags:
   - "binaries"
   - "SSL certificates"
-  - "vCloud Director installation"
+  - "vCloud Director Installation"
   - "vCloud Director Setup Wizard"
 wp_id: 2171
 showComments: false
