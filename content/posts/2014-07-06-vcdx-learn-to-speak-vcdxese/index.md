@@ -17,6 +17,10 @@ showComments: true
 
 When you first start participating in Mock defences it will take you some time to learn “VCDXese”.  In “[Think like a Panelist](https://vcdx133.com/2014/04/29/vcdx-think-like-a-panelist/)”, I briefly touched on the types of questions that you will be asked. This post expands on that and focuses on the meaning behind the “syntax” of the questions; a “VCDXese” dictionary if you will.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 The panelists will deliberately phrase their questions in “VCDXese” to avoid giving any answers away and to also verify that you can communicate at “C-level”.  “VCDXese” is really a business language; it is what a CEO, CIO or CTO speaks.  So your task is to learn the language and translate it to the technical world and be able to respond in kind.  You have to consider each question and formulate your responses based upon your understanding of your design and the possible areas you are being queried about.  For example:
