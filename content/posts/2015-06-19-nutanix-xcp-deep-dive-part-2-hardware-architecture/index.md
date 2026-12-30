@@ -41,7 +41,29 @@ This will be a multi-part series, describing how to design, install, configure a
 
 The complete breakdown of the Nutanix (SuperMicro OEM) platform is described in the **Hardware Administration and Reference document (need a valid support contract to access)**.  [The current Nutanix Hardware Platform page describes the most current models.](https://www.nutanix.com/products/hardware-platforms/)  [The Dell website covers their offering of the Nutanix Dell OEM models as well.](http://www.dell.com/us/business/p/dell-xc-series/pd?oc=&model_id=dell-xc-series&l=en&s=bsd)  I have taken the information from all of these sources and created a quick reference spreadsheet.  As my NPX design evolves and I get more information, I will add performance and usable capacity columns for each model.  **Updated with corrections and Power/Cooling columns.  Note: NX-8150 datasheet does not list 10GBase-T, however the Hardware Admin and Ref. document does, so it has been included.**
 
-[![nx_dell_lenovo_model_list](/wp-content/uploads/2015/12/nx_dell_lenovo_model_list.jpg)](/wp-content/uploads/2015/12/nx_dell_lenovo_model_list.jpg)
+| | Per Block | | Per Node | | | | | |
+|---|---|---|---|---|---|---|---|---|
+| **General Purpose** | **Model Number** | **# Nodes** | **# CPU Cores** | **# RAM (GB)** | **SSD (400GB-1.6TB)** | **HDD (1TB-4TB)** | **GPU** | **10GbE** |
+| ROBO/Dev/Test | NX-1065S | 4 (2RU) | 6-10 | 64-256 | 1 | 2 | N/A | 2 |
+| | NX-1065-G4 | 4 (2RU) | 12-16 | 64-512 | 1 | 2 | N/A | 2-4 |
+| EUC/Compute Intensive | NX-3060-G4 | 4 (2RU) | 16-24 | 128-512 | 2 | 4 | N/A | 2-4 |
+| | NX-3175-G4 | 1 (2RU) | 20-36 | 192-768 | 2 | 2 | 1 | 2-4 |
+| Data Intensive Workloads | NX-6035C | 2 (2RU) | 6 | 32 | 1 | 5 | N/A | 2 |
+| | NX-6035-G4 | 2 (2RU) | 12-16 | 64-512 | 1 | 5 | N/A | 2-4 |
+| EUC GPU & PCoIP Offload | NX-7110 | 1 (2RU) | 20 | 128-256 | 2 | 6 | 3 | 2 |
+| Tier-1 Data Intensive | NX-8150 | 1 (2RU) | 12-24 | 128-512 | 4 | 20 | N/A | 2-4 |
+| | NX-8035-G4 | 2 (2RU) | 8-28 | 128-512 | 2 | 4 | N/A | 2-4 |
+| Tier-0/Tier-1 Workloads | NX-9060-G4 | 4 (2RU) | 12-24 | 128-512 | 6 | 0 | N/A | 2-4 |
+| ROBO/SMB/Collab. | Dell XC430-4 | 1 (1U) | 6-28 | 32-364 | 2 | 2 | N/A | 2 |
+| EUC/GPU | Dell XC630-10 | 1 (1U) | 12-32 | 64-768 | 2-4 | 4-8 | N/A | 2-4 |
+| | Dell XC730-16G | 1 (2U) | 20-28 | 64-768 | 2-4 | 4-14 | 2 | 2-4 |
+| Data Intensive | Dell XC730xd-12c | 1 (2U) | 6 | 32 | 2 | 8 | N/A | 2-6 |
+| Private Cloud | Dell XC730xd-12 | 1 (2U) | 12-28 | 64-768 | 2-4 | 4-8 | N/A | 2-4 |
+| | Dell XC6320-6 | 4 (2U) | 12-28 | 64-512 | 2-6 | 0-4 | N/A | 2 |
+| Data Intensive | Dell XC730xd-24 | 1 (2U) | 12-32 | 64-768 | 2-4 | 4-20 | N/A | 2-4 |
+| EUC/Compute Intensive | Lenovo HX3500 | 1 (2U) | 16-36 | 128-768 | 2 | 6 | N/A | 2 |
+| Data Intensive Workloads | Lenovo HX5500 | 1 (2U) | 12-28 | 128-768 | 2 | 6 | N/A | 2 |
+| High-Performance Workloads | Lenovo HX7500 | 1 (2U) | 12-36 | 128-768 | 4 | 20 | N/A | 2-4 |
 
 **Nutanix XCP Hardware Architecture**
 
