@@ -18,6 +18,10 @@ featureimage: "feature.jpg"
 
 Every VCDX submission requires an Implementation Plan.  This post covers the standard activities that should be included and how to align your Project Schedule with the VCDX programme.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 A standard, **Project Schedule “101”** looks like this:
