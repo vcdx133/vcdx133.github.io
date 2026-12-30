@@ -37,7 +37,7 @@ This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
 A diagram to clarify things:
 
-[![nsx_esg_overview](/wp-content/uploads/2014/10/nsx_esg_overview.jpg)](/wp-content/uploads/2014/10/nsx_esg_overview.jpg)
+[![nsx_esg_overview](/wp-content/uploads/2026/12/nsx_esg_overview.png)](/wp-content/uploads/2026/12/nsx_esg_overview.png)
 
 **Deploy the Edge Services Gateway (ESG)**
 
