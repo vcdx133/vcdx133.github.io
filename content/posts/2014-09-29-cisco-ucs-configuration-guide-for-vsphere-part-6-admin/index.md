@@ -39,7 +39,7 @@ Eight part series, describing how to configure a Cisco UCS from start to finish 
 
 The UCS Manager Admin configuration has nine areas: Faults, Events & Audit Log, User Management, Key Management, Communication Management, Stats Management, Time Zone Management, Capability Catalog, Management Extension & Licence Management.
 
-[![UCS Admin Overview](/wp-content/uploads/2014/09/ucs-admin-overview.jpg)](/wp-content/uploads/2014/09/ucs-admin-overview.jpg)
+[![UCS Admin Overview](/wp-content/uploads/2026/12/ucs-admin-overview.png)](/wp-content/uploads/2026/12/ucs-admin-overview.png)
 
 **DNS**
 
