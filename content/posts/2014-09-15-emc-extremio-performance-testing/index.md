@@ -46,49 +46,37 @@ I can imagine people reading this and asking, “Why?  It is so expensive!”.�
 
 | 512b 100% Read 0% Random OIO 64 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
-| Host 1 | 403,100 | 196.83 | 3.8 ms |
-| Host 2 |  |  |  |
-| Host 3 |  |  |  |
+| Host 1<br>Host 2<br>Host 3 | 403,100 | 196.83 | 3.8 ms |
 
 **Test 2**
 
 | 512b 0% Read 100% Random OIO 64 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
-| Host 1 | 290,502 | 141.85 | 5.2 ms |
-| Host 2 |  |  |  |
-| Host 3 |  |  |  |
+| Host 1<br>Host 2<br>Host 3 | 290,502 | 141.85 | 5.2 ms |
 
 **Test 3**
 
 | 4K 100% Read 0% Random OIO 64 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
-| Host 1 | 388,322 | 1,516.88 | 3.9 ms |
-| Host 2 |  |  |  |
-| Host 3 |  |  |  |
+| Host 1<br>Host 2<br>Host 3 | 388,322 | 1,516.88 | 3.9 ms |
 
 **Test 4**
 
 | 4K 0% Read 100% Random OIO 64 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
-| Host 1 | 194,213 | 758.65 | 7.9 ms |
-| Host 2 |  |  |  |
-| Host 3 |  |  |  |
+| Host 1<br>Host 2<br>Host 3 | 194,213 | 758.65 | 7.9 ms |
 
 **Test 5**
 
 | All-in-one Mixed Read 0% Random OIO 64 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
-| Host 1 | 175,570 | 2,249.96 | 8.7 ms |
-| Host 2 |  |  |  |
-| Host 3 |  |  |  |
+| Host 1<br>Host 2<br>Host 3 | 175,570 | 2,249.96 | 8.7 ms |
 
 **Test 6**
 
 | All-in-one Mixed Read 100% Random OIO 64 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
-| Host 1 | 199,034 | 2,551.29 | 7.7 ms |
-| Host 2 |  |  |  |
-| Host 3 |  |  |  |
+| Host 1<br>Host 2<br>Host 3 | 199,034 | 2,551.29 | 7.7 ms |
 
 [![Iometer test 1](/wp-content/uploads/2014/09/iometer-test-1.jpg)](/wp-content/uploads/2014/09/iometer-test-1.jpg) [![Iometer test 2](/wp-content/uploads/2014/09/iometer-test-2.jpg)](/wp-content/uploads/2014/09/iometer-test-2.jpg) [![Iometer test 3](/wp-content/uploads/2014/09/iometer-test-3.jpg)](/wp-content/uploads/2014/09/iometer-test-3.jpg) [![Iometer test 4](/wp-content/uploads/2014/09/iometer-test-4.jpg)](/wp-content/uploads/2014/09/iometer-test-4.jpg) [![Iometer test 5](/wp-content/uploads/2014/09/iometer-test-5.jpg)](/wp-content/uploads/2014/09/iometer-test-5.jpg) [![Iometer test 6](/wp-content/uploads/2014/09/iometer-test-6.jpg)](/wp-content/uploads/2014/09/iometer-test-6.jpg)
 
