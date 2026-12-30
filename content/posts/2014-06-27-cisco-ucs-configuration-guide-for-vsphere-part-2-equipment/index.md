@@ -71,9 +71,9 @@ To install the Cisco UCS you need to:
 
 Cisco UCS Cabling Plan – Rear:
 
-[![UCS_Rack_Cabling_Rear](/wp-content/uploads/2014/06/ucs_rack_cabling_rear.jpg)](/wp-content/uploads/2014/06/ucs_rack_cabling_rear.jpg)Cisco UCS Cabling Plan – Front:
+[![UCS_Rack_Cabling_Rear](/wp-content/uploads/2026/12/ucs_rack_cabling_rear.png)](/wp-content/uploads/2026/12/ucs_rack_cabling_rear.png)Cisco UCS Cabling Plan – Front:
 
-[![UCS_Rack_Cabling_Front](/wp-content/uploads/2014/06/ucs_rack_cabling_front1.jpg)](/wp-content/uploads/2014/06/ucs_rack_cabling_front1.jpg)
+[![UCS_Rack_Cabling_Front](/wp-content/uploads/2026/12/ucs_rack_cabling_front1.png)](/wp-content/uploads/2026/12/ucs_rack_cabling_front1.png)
 
 Example Cisco UCS Front View from the COLD AISLE.  Note the following:
 
