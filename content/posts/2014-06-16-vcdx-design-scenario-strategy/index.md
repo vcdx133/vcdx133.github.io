@@ -22,6 +22,10 @@ featureimage: "feature.jpg"
 
 D-day has arrived, you have just completed the 75 minute session presenting and defending your design.  You have left the room for the 10 minute break and now you have returned for the 45 minute “Design Scenario”.  How should you tackle this task?  What should be your strategy?
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Some initial pointers:
