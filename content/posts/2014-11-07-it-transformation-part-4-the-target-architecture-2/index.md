@@ -31,7 +31,7 @@ This is a six part series describing **Information Technology Transformation** w
 
 The **Target Architecture** must meet the business requirements of your customers and you need to document it in the most efficient manner possible.
 
-[![Target_Architecture](/wp-content/uploads/2014/11/target_architecture.jpg)](/wp-content/uploads/2014/11/target_architecture.jpg)
+[![Target_Architecture](/wp-content/uploads/2026/12/target_architecture.png)](/wp-content/uploads/2026/12/target_architecture.png)
 
 **Collecting Business Requirements**
 
