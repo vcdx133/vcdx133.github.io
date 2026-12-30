@@ -14,4 +14,4 @@ wp_id: 4783
 showComments: false
 ---
 
-**[![npx_logo](/wp-content/uploads/2015/03/npx_logo.jpg)](/wp-content/uploads/2015/03/npx_logo.jpg)**Visit the [official Nutanix NPX Directory](https://www.nutanix.com/npx-certification/) as the single source of truth.
+**[![NPX logos](/wp-content/uploads/2015/03/npx_logos_combined.png)](/wp-content/uploads/2015/03/npx_logos_combined.png)**Visit the [official Nutanix NPX Directory](https://www.nutanix.com/npx-certification/) as the single source of truth.
