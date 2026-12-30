@@ -102,7 +102,14 @@ Example UCS Manager Fabric Interconnect “LAN – QoS System Class” Screensho
 
 3. Configure the “QoS System Class” settings as per the table below:
 
-[![UCS_QoS_System_Class_Config](/wp-content/uploads/2014/06/ucs_qos_system_class_config.jpg)](/wp-content/uploads/2014/06/ucs_qos_system_class_config.jpg)
+| Priority | Enabled | CoS | Packet Drop | Weight | Weight (%) | MTU | Multicast Optimised |
+|---|---|---|---|---|---|---|---|
+| Platinum | No | 5 | Yes | none | N/A | normal | No |
+| Gold | No | 4 | Yes | none | N/A | normal | No |
+| Silver | No | 2 | Yes | none | N/A | normal | No |
+| Bronze | No | 1 | Yes | none | N/A | normal | No |
+| Best Effort | Yes | Any | Yes | 5 | 50% | normal | No |
+| Fibre Channel | Yes | 3 | No | 5 | 50% | fc | N/A |
 
 4. If using the Cisco Nexus family of switches, make sure the following matching QoS policy is configured if you are using Jumbo frames.  You will not have consistent end-to-end MTU without this setting.  End-to-End MTU consistency can be tested from ESXi with the “vmkping -d -s 9000 &lt;IP Address>” command.  Ignore this step if Standard MTU sizes (1500) are used.
 
@@ -124,11 +131,17 @@ Example UCS Manager Fabric Interconnect “LAN – Pools” Screenshot:
 
 6. Modify the “IP Pool ext-mgmt” and “iscsi-initiator-pool” with the following settings.  iSCSI is not required, but this configuration will clear the iSCSI alarm that appears.
 
-[![UCS_LAN_IP_Pool_ext-mgmt](/wp-content/uploads/2014/06/ucs_lan_ip_pool_ext-mgmt.jpg)](/wp-content/uploads/2014/06/ucs_lan_ip_pool_ext-mgmt.jpg)
+| IP Pool Name | From | To |
+|---|---|---|
+| ext-mgmt | 10.1.1.10 | 10.1.1.20 |
+| iscsi-initiator-pool | N/A | N/A |
 
 7. Create the “MAC Pools” “UCSFAB-A-MAC” and “UCSFAB-B-MAC” with the following settings.
 
-[![UCS_LAN_MAC_Pools](/wp-content/uploads/2014/06/ucs_lan_mac_pools.jpg)](/wp-content/uploads/2014/06/ucs_lan_mac_pools.jpg)
+| MAC Pool Name | From | To |
+|---|---|---|
+| UCSFAB-A-MAC01 | 00:25:B5:32:00:00 | 00:25:B5:32:FF:FF |
+| UCSFAB-B-MAC02 | 00:25:B5:42:00:00 | 00:25:B5:42:FF:FF |
 
 8. Configure the “QoS Policies”, by selecting the “Policies” tree and then the “QoS Policies” object. Refer to Screenshot below.
 
@@ -138,7 +151,11 @@ Example UCS Manager Fabric Interconnect “LAN – QoS Policy” Screenshot:
 
 9. Create the “Fiber-Channel”, “VM-Traffic” and “vSphere-Management” QoS Policies with the following settings.  The “Host Control” “none” setting means that vSphere Virtual Distributed Switch Network I/O Control “QoS tags” will not be used.
 
-[![UCS_LAN_QoS_Policy_Config](/wp-content/uploads/2014/06/ucs_lan_qos_policy_config.jpg)](/wp-content/uploads/2014/06/ucs_lan_qos_policy_config.jpg)
+| Name | Priority | Burst (Bytes) | Rate (Kbps) | Host Control |
+|---|---|---|---|---|
+| Fiber-Channel | Fc | 0 | line-rate | none |
+| VM-Traffic | Best-Effort | 0 | line-rate | none |
+| vSphere-Management | Best-Effort | 0 | line-rate | none |
 
 10. Configure the “VLANs”, by selecting the “LAN Cloud” tree and then the “VLANs” object. Refer to Screenshot below.
 
@@ -148,7 +165,11 @@ Example UCS Manager Fabric Interconnect “LAN – VLANs” Screenshot:
 
 11. Create the “VLANs” “VLAN101”, “VLAN102” and “VLAN103” with the following settings:
 
-[![UCS_LAN_VLANs_Config](/wp-content/uploads/2014/06/ucs_lan_vlans_config.jpg)](/wp-content/uploads/2014/06/ucs_lan_vlans_config.jpg)
+| VLAN Name | VLAN ID | Multicast Policy Name | Sharing Type |
+|---|---|---|---|
+| VLAN101 | 101 | not set | None |
+| VLAN102 | 102 | not set | None |
+| VLAN103 | 103 | not set | None |
 
 12. Configure the “Network Control Policy”, by selecting the “Policies” tree and then the “Network Control Policy” object. Refer to Screenshot below.
 
@@ -158,7 +179,12 @@ Example UCS Manager Fabric Interconnect “LAN – Network Control Policy” Scr
 
 13. Create the “Network Control Policy” “ESXi”  with the following settings.  The “Action on Uplink Fail” with “Link Down” allows the vSphere Virtual Distributed Switch Portgroup Teaming and Failover “Network Failover Detection” to be set to “Link Status Only”.  The “CDP” “Enabled” setting allows the vSphere Virtual Distributed Switch “Discovery Protocol” to set set to “CDP”.
 
-[![UCS_LAN_Network_Control_Policy_Config](/wp-content/uploads/2014/06/ucs_lan_network_control_policy_config.jpg)](/wp-content/uploads/2014/06/ucs_lan_network_control_policy_config.jpg)
+| Network Control Policy Setting | Value |
+|---|---|
+| CDP | Enabled |
+| MAC Register Mode | Only Native VLAN |
+| Action on Uplink Fail | Link Down |
+| MAC Security - Forge | Allow |
 
 14. Configure the “vNIC Templates” by selecting the “Policies” tree and then the “vNIC Templates” object. Refer to Screenshot below.
 
@@ -168,10 +194,20 @@ Example UCS Manager Fabric Interconnect “LAN – vNIC Templates” Screenshot:
 
  15. Create the “vNIC Templates” “vmnic0-MGT-A”, “vmnic1-MGT-B”, “vmnic2-VM-A” & “vmnic3-VM-B”  with the following settings:
 
-[![UCS_LAN_vNIC_Templates_Config](/wp-content/uploads/2014/06/ucs_lan_vnic_templates_config.jpg)](/wp-content/uploads/2014/06/ucs_lan_vnic_templates_config.jpg)
+| vNIC Template Name | Fabric ID | Template Type | MTU | MAC Pool | QoS Policy | Network Control Policy | Pin Group | Stats Threshold Policy | Dynamic vNIC Connection Policy |
+|---|---|---|---|---|---|---|---|---|---|
+| vmnic0-MGT-A | A | Updating Template | 1500 | UCSFAB-A-MAC | vSphere-Management | ESXi | Not Set | Default | Not Set |
+| vmnic1-MGT-B | B | Updating Template | 1500 | UCSFAB-B-MAC | vSphere-Management | ESXi | Not Set | Default | Not Set |
+| vmnic2-VM-A | A | Updating Template | 1500 | UCSFAB-A-MAC | VM-Traffic | ESXi | Not Set | Default | Not Set |
+| vmnic3-VM-B | B | Updating Template | 1500 | UCSFAB-B-MAC | VM-Traffic | ESXi | Not Set | Default | Not Set |
 
 16. Assign the following VLANs to each “vNIC Template”:
 
-[![UCS_LAN_vNIC_Templates_VLANs_Config](/wp-content/uploads/2014/06/ucs_lan_vnic_templates_vlans_config.jpg)](/wp-content/uploads/2014/06/ucs_lan_vnic_templates_vlans_config.jpg)
+| vNIC Template Name | VLANs |
+|---|---|
+| vmnic0-MGT-A | VLAN101 |
+| vmnic1-MGT-B | VLAN101 |
+| vmnic2-VM-A | VLAN102, VLAN103 |
+| vmnic3-VM-B | VLAN102, VLAN103 |
 
 17.This completes the LAN Policy configuration, proceed to [Part 4 to configure the SAN policies](https://vcdx133.com/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/).
