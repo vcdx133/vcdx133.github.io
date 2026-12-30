@@ -28,7 +28,19 @@ The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certifi
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-[![](/wp-content/uploads/2015/10/stats.jpeg)](/wp-content/uploads/2015/10/stats.jpeg)
+| Year | 2013 | 2014 | 2015 | 2015 | 2016 | 2018 |
+| --- | --- | --- | --- | --- | --- | --- |
+| Area | VCDX-DCV #1 | VCDX-DCV #2 | VCDX-NV | NPX | VCDX-CMA | VCDX-DTM #1 |
+| Conceptual Model (# of R,C,A) | 34 | 45 | 32 | 43 | 32 | 24 |
+| # of Logical Design Decisions | 49 | 67 | 30 | 63 | 68 | 61 |
+| # of Physical Design Decisions | 99 | 131 | 64 | 104 | 166 | 103 |
+| # of Risks | 7 | 46 | 30 | 70 | 114 | 80 |
+| # of Implementation Tasks | 91 | 93 | 63 | 87 | 65 | 57 |
+| # of Configuration Settings | 56 | 147 | 133 | 68 | 50 | 52 |
+| # of Tests | 116 | 96 | 72 | 70 | 142 | 32 |
+| # of Standard Operating Procedures | 49 | 52 | 63 | 45 | 140 | 151 |
+| # of PDFs | 33 | 34 | 13 | 16 | 13 | 10 |
+| # of Pages | 928 | 946 | 333 | 424 | 528 | 335 |
 
 **What are the differences between my first major design and my most recent?**
 
