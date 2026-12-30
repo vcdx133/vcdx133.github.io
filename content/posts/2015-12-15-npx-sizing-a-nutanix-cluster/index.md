@@ -25,7 +25,7 @@ Nutanix have their [public online sizing tool](https://go.nutanix.com/size-your-
 
 The sliding scale of appliance selection:
 
-[![cluster_sizing](/wp-content/uploads/2015/12/cluster_sizing.jpg)](/wp-content/uploads/2015/12/cluster_sizing.jpg)
+[![cluster_sizing](/wp-content/uploads/2026/12/cluster_sizing.png)](/wp-content/uploads/2026/12/cluster_sizing.png)
 
 Summarised appliance list (Nutanix, Dell & Lenovo), green highlights are points of interest:
 
