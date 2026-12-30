@@ -20,6 +20,10 @@ showComments: false
 
 I was not going to bother with this final Study Plan post, since all VCDX candidates should know this as their first port of call, however I wanted to provide a complete set of “VCDX Study Plan” posts.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 Here is the Compute list (in no particular order, I typed them as they occurred to me):
