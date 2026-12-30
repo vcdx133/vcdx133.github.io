@@ -17,7 +17,7 @@ featureimage: "feature.jpg"
 
 [Last week, there were a series of exciting new announcements at Nutanix .NEXT US, which was held in New Orleans.](/2018/05/09/nutanix-next-us-announcements/) With these new offerings, you may be wondering what the latest Nutanix Enterprise Cloud OS ecosystem looks like at 40,000ft:
 
-[![](/wp-content/uploads/2018/05/nutanix-40k-ft-view-20181.jpg)](/wp-content/uploads/2018/05/nutanix-40k-ft-view-20181.jpg)
+[![](nutanix-40k-ft-view-20181.png)](nutanix-40k-ft-view-20181.png)
 
 High level description of each Nutanix component with a link to the relevant product page:
 
