@@ -33,7 +33,7 @@ This is a six part series describing **Information Technology Transformation** w
 
 The **5 Year Strategy** defines what needs to happen to get from the **Baseline** to the **Target Architecture**.
 
-[![5_Year_Strategy](/wp-content/uploads/2014/11/5_year_strategy1.jpg)](/wp-content/uploads/2014/11/5_year_strategy1.jpg)
+[![5_Year_Strategy](/wp-content/uploads/2026/12/5_year_strategy1.png)](/wp-content/uploads/2026/12/5_year_strategy1.png)
 
 **Working out the “Delta”**
 
