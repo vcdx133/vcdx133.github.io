@@ -32,4 +32,4 @@ Rather than complete each area before moving onto the next, I have found it much
 
 This method I used unconsciously during my VCDX preparation, but had to rethink and fine-tune for NPX due to the larger blueprint.
 
-[![NPX_prep_strategy](/wp-content/uploads/2015/10/npx_prep_strategy1.jpg)](/wp-content/uploads/2015/10/npx_prep_strategy1.jpg)
+[![NPX_prep_strategy](/wp-content/uploads/2026/12/npx_prep_strategy1.png)](/wp-content/uploads/2026/12/npx_prep_strategy1.png)
