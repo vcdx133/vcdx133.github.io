@@ -20,6 +20,10 @@ Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert pro
 
 **Update – I have added the VCDX-CMA statistics from my joint submission with [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), and [Andrea Siviero](https://twitter.com/asivix). And my VCDX-DTM statistics for my joint submission with Wayne Conrad, NPX#13.**
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 [![](/wp-content/uploads/2015/10/stats.jpeg)](/wp-content/uploads/2015/10/stats.jpeg)
