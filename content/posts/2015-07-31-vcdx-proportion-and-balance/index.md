@@ -33,7 +33,7 @@ The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certifi
 
 [When you rank your Conceptual Model, Logical Design and Physical Design components together](https://vcdx133.com/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/), it should look like a pyramid.
 
-[![VCDX_proportion_balance_1](/wp-content/uploads/2015/07/vcdx_proportion_balance_1.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_1.jpg)
+[![VCDX_proportion_balance_1](/wp-content/uploads/2026/12/vcdx_proportion_balance_1.png)](/wp-content/uploads/2026/12/vcdx_proportion_balance_1.png)
 
 In my experience, you should have similar quantities for an Enterprise-level Data Center Virtualisation Infrastructure Architecture Design:
 
@@ -50,15 +50,15 @@ NOTE: The Business Goals section is not specifically required in the VCDX Bluepr
 
 **“The Inverted Pyramid”** – you have hundreds of Business Goals, Customer Requirements, Design Constraints and Design Assumptions in the Conceptual Model, but only a few Logical and Physical Design Decisions.  There is no way this design will meet the requirements of your customer.
 
-[![VCDX_proportion_balance_3](/wp-content/uploads/2015/07/vcdx_proportion_balance_3.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_3.jpg)**“The Rectangle”** – each layer has a 1:1 relationship between your Conceptual Model, Logical and Physical Design.  [You could create a design with hundreds of artifacts at every level, but it will not scale and be very difficult to read, understand and update.](https://vcdx133.com/2015/04/22/vcdx-bad-design/)
+[![VCDX_proportion_balance_3](/wp-content/uploads/2026/12/vcdx_proportion_balance_3.png)](/wp-content/uploads/2026/12/vcdx_proportion_balance_3.png)**“The Rectangle”** – each layer has a 1:1 relationship between your Conceptual Model, Logical and Physical Design.  [You could create a design with hundreds of artifacts at every level, but it will not scale and be very difficult to read, understand and update.](https://vcdx133.com/2015/04/22/vcdx-bad-design/)
 
-[![VCDX_proportion_balance_3](/wp-content/uploads/2015/07/vcdx_proportion_balance_31.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_31.jpg)
+[![VCDX_proportion_balance_3](/wp-content/uploads/2026/12/vcdx_proportion_balance_31.png)](/wp-content/uploads/2026/12/vcdx_proportion_balance_31.png)
 
 **Realm of Possibility**
 
 Great architecture design is layered and allows a broad range of possibility in the upper layers of the design which tightens to an exact solution in the physical design, which is then complemented with matching supporting documentation (in particular the “Configuration Settings”).  The wording of each area should facilitate this.
 
-[![VCDX_proportion_balance_4](/wp-content/uploads/2015/07/vcdx_proportion_balance_4.jpg)](/wp-content/uploads/2015/07/vcdx_proportion_balance_4.jpg)**Some Examples**
+[![VCDX_proportion_balance_4](/wp-content/uploads/2026/12/vcdx_proportion_balance_4.png)](/wp-content/uploads/2026/12/vcdx_proportion_balance_4.png)**Some Examples**
 
 - **Business Goals:** Reduce Capital Expenditure, Reduce Operational Expenditure, Increased Business Agility, Fastest Time to Market
 - **Customer Requirements:** No Single Point of Failure, Automated Operations, Optimal Performance & Scalability, Four 9s of Availability
