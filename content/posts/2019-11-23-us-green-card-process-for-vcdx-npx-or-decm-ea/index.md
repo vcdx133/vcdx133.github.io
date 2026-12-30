@@ -22,6 +22,10 @@ showComments: false
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+
 > **Disclaimer:** This post describes my personal experience and is not legal advice. U.S. immigration rules, processes and fees change often, so check current USCIS guidance and consult a qualified immigration attorney before acting on anything here.
 
 [I moved to the US in 2016 on an E3 work visa (similar to a H1B visa but linked to an Australian/US trade agreement, renew every 2 years).](/2016/03/18/us-e3-visa-process-for-aussies/) In 2017, I started the Green Card process by submitting the I-140 to qualify and then the I-485 once it was approved. This post documents my experience and the steps I followed, which may be different for your situation and circumstances.
