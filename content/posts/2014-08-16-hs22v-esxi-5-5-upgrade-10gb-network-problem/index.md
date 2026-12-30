@@ -8,7 +8,6 @@ description: "This post is applicable to customers using IBM BladeCenter HS22 an
 categories:
   - "VMware"
 tags:
-  - "10.0.783.13"
   - "10Gb"
   - "be2net"
   - "BNT"
