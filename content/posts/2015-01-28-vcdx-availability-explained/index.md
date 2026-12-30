@@ -39,7 +39,7 @@ The first thing to clearly understand, is what are you protecting against and wh
 
 Here is a sample diagram that will make sense as you read this article.  You should also build a similar big picture view to fully understand your design.
 
-[![VCDX Availability Explained](/wp-content/uploads/2015/01/vcdx-availability-explained.jpg)](/wp-content/uploads/2015/01/vcdx-availability-explained.jpg)**Availability**
+[![VCDX Availability Explained](/wp-content/uploads/2026/12/vcdx-availability-explained.png)](/wp-content/uploads/2026/12/vcdx-availability-explained.png)**Availability**
 
 Business people understand **nines of availability**, which translate into the following:
 
@@ -67,7 +67,7 @@ The BIA calculates the cost of a service being down (per hour) and allows the bu
 - **WRT – Work Recovery Time**: Defines how long it takes the recovered service to be brought into Production and begin serving customers again.
 - **MTD – Maximum Tolerable Downtime:** Sum of the RTO and WRT, which is the total time required to recover from a disaster and start serving the business again.
 
-[![RPO_RTO_WRT_MTD](/wp-content/uploads/2015/01/rpo_rto_wrt_mtd.jpg)](/wp-content/uploads/2015/01/rpo_rto_wrt_mtd.jpg)
+[![RPO_RTO_WRT_MTD](/wp-content/uploads/2026/12/rpo_rto_wrt_mtd.png)](/wp-content/uploads/2026/12/rpo_rto_wrt_mtd.png)
 
 When translating **nines of availability** into **RPO**, **RTO**, **WRT** and **MTD**, they **could** look like this:
 
