@@ -20,6 +20,8 @@ showComments: false
 
 The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
+[List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
+
 I deliberately did not write my **“VCDX journey”** story last year, since there are a plethora of blogs with the same message *(read the blueprint, it is about the journey, everything is under NDA, etc.)*.  Instead I started the [**VCDX Deep-Dive Series to shed an “NDA-compliant” light onto the process**](https://vcdx133.com/2015/01/27/vcdx-series/) and now 12 months later I am posting this **unique spin on my “journeyman” story**.
 
 **VCDX Candidate – First Attempt**
