@@ -36,7 +36,7 @@ Eight part series, describing how to configure a Cisco UCS from start to finish 
 
 The UCS Manager SAN configuration has five areas: SAN Cloud, Storage Cloud, Policies and Pools.  The diagram below shows the breakdown of those areas.
 
-[![UCS SAN Overview](/wp-content/uploads/2014/06/ucs-san-overview.jpg)](/wp-content/uploads/2014/06/ucs-san-overview.jpg)
+[![UCS SAN Overview](/wp-content/uploads/2026/12/ucs-san-overview.png)](/wp-content/uploads/2026/12/ucs-san-overview.png)
 
 **Configure SAN Policies**
 
