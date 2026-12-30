@@ -18,6 +18,10 @@ Earlier this year RoundTower hosted the NPX Boot Camp in Cincinnati. During the 
 
 Why am I blogging about it? One of the problems that I have always experienced as a consulting architect, is that the level of time and effort to produce VCDX-level designs for customers is actually cost-prohibitive and time-intensive. So how can I deliver sophisticated designs for customers on a budget with the minimum of risk?
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 This method is what I am using to deliver designs with less effort than producing extensive document sets. This method resonates with me, because I am spatially oriented and I can maintain a Visio template with the different solution areas, which allows me to effectively drag-and-drop to build a solution quickly.
