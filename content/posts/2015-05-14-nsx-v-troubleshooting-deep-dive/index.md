@@ -25,11 +25,11 @@ This post will be updated with additional information as part of the [NSX Link-O
 
 This is a high level component view of NSX for vSphere.  For a detailed diagram of vSphere ESXi, [Tech101 – VMware vSphere ESXi](/2014/05/02/tech101-vmware-vsphere-esxi/).
 
-[![NSX-v_Troubleshooting_Components](/wp-content/uploads/2015/05/nsx-v_troubleshooting_components.jpg)](/wp-content/uploads/2015/05/nsx-v_troubleshooting_components.jpg)
+[![NSX-v_Troubleshooting_Components](/wp-content/uploads/2026/12/nsx-v_troubleshooting_components.png)](/wp-content/uploads/2026/12/nsx-v_troubleshooting_components.png)
 
 **Distributed Firewall Components – UPDATED!**
 
-[![NSX-v_Troubleshooting_DFW](/wp-content/uploads/2015/05/nsx-v_troubleshooting_dfw1.jpg)](/wp-content/uploads/2015/05/nsx-v_troubleshooting_dfw1.jpg)
+[![NSX-v_Troubleshooting_DFW](/wp-content/uploads/2026/12/nsx-v_troubleshooting_dfw1.png)](/wp-content/uploads/2026/12/nsx-v_troubleshooting_dfw1.png)
 
 - **VSIP:** VMware Internetworking Service Insertion Platform
 - **VSIPIOCTL:** VSIP I/O Control
@@ -41,13 +41,13 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 
 **DLR & ESG Components (2-Tier example)**
 
-[![NSX-v_Troubleshooting_DLR_ESG](/wp-content/uploads/2015/05/nsx-v_troubleshooting_dlr_esg.jpg)](/wp-content/uploads/2015/05/nsx-v_troubleshooting_dlr_esg.jpg)
+[![NSX-v_Troubleshooting_DLR_ESG](/wp-content/uploads/2026/12/nsx-v_troubleshooting_dlr_esg.png)](/wp-content/uploads/2026/12/nsx-v_troubleshooting_dlr_esg.png)
 
 - **LIF:** Logical Interface
 
 **VXLAN Components**
 
-[![NSX-v_Troubleshooting_VXLAN](/wp-content/uploads/2015/05/nsx-v_troubleshooting_vxlan2.jpg)](/wp-content/uploads/2015/05/nsx-v_troubleshooting_vxlan2.jpg)
+[![NSX-v_Troubleshooting_VXLAN](/wp-content/uploads/2026/12/nsx-v_troubleshooting_vxlan2.png)](/wp-content/uploads/2026/12/nsx-v_troubleshooting_vxlan2.png)
 
 - **VTEP:** VXLAN Tunnel End Point encapsulated in VMkernel
 - **VNI:** Virtual Network Identifier
