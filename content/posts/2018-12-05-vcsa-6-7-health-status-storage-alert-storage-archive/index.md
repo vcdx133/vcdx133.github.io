@@ -8,7 +8,7 @@ description: "This post is applicable to customers using the VMware vCenter Serv
 categories:
   - "VMware"
 tags:
-  - "vCSA Degraded Health alert"
+  - "vCSA Degraded Health Alert"
   - "vSphere 6.7"
 wp_id: 8639
 showComments: true

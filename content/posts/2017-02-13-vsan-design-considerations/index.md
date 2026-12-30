@@ -12,7 +12,7 @@ tags:
   - "Best Practices"
   - "Design Considerations"
   - "Design Decisions"
-  - "VSAN"
+  - "vSAN"
 wp_id: 6453
 showComments: false
 ---

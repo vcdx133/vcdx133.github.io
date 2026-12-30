@@ -10,7 +10,7 @@ categories:
   - "VMware"
 tags:
   - "Intel NUC 9"
-  - "VSAN"
+  - "vSAN"
 wp_id: 9453
 showComments: false
 featureimage: "feature.jpg"

@@ -15,7 +15,7 @@ tags:
   - "NFS Client"
   - "SPBM"
   - "vSphere 6.0"
-  - "VVols"
+  - "vVols"
 wp_id: 739
 showComments: false
 ---

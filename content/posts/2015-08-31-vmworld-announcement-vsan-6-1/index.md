@@ -9,7 +9,7 @@ categories:
   - "VMware Explore"
 tags:
   - "VMworld 2015 US"
-  - "VSAN 6.1"
+  - "vSAN 6.1"
 wp_id: 5236
 showComments: false
 featureimage: "feature.jpg"
