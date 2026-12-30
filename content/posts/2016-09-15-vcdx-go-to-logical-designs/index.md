@@ -17,6 +17,10 @@ featureimage: "feature.jpg"
 
 As an Enterprise Architect, whether you are getting ready for the [VCDX Design Scenario](https://vcdx133.com/2014/06/16/vcdx-design-scenario-strategy/) portion of your VCDX defence or improving your “on the fly” consulting skills in client meetings, it makes a lot of sense to have a standard set of “Go-To” logical design templates that you can rely upon when white boarding.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 In my opinion, you should be able to draw a functional representation of the following technology silos:
