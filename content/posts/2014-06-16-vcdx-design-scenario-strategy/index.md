@@ -89,7 +89,7 @@ Have an understanding of RAID Levels – RAID-0, 1/0 or 1, 5, 6, DP with respect
 
 Example Storage Logical Design Deliverable:
 
-[![Design_Strategy_Storage](/wp-content/uploads/2014/06/design_strategy_storage.jpg)](/wp-content/uploads/2014/06/design_strategy_storage.jpg)
+[![Design_Strategy_Storage](/wp-content/uploads/2026/12/design_strategy_storage.png)](/wp-content/uploads/2026/12/design_strategy_storage.png)
 
 **Network (16min-20min)**
 
@@ -105,7 +105,7 @@ Possible questions to consider:
 
 Example Network Logical Design Deliverable:
 
-[![Design_Strategy_Network](/wp-content/uploads/2014/06/design_strategy_network.jpg)](/wp-content/uploads/2014/06/design_strategy_network.jpg)
+[![Design_Strategy_Network](/wp-content/uploads/2026/12/design_strategy_network.png)](/wp-content/uploads/2026/12/design_strategy_network.png)
 
 **Virtual Infrastructure Management (Availability & Datacenter) (21-25min)**
 
