@@ -54,7 +54,7 @@ The Cisco UCS equipment comprises of two redundant Fabric Interconnects (with UC
 
 This diagram provides an overview of how the Cisco UCS is connected internally and externally to the LAN and SAN networks.
 
-[![UCS_Physical_Overview](/wp-content/uploads/2014/06/ucs_physical_overview1.jpg)](/wp-content/uploads/2014/06/ucs_physical_overview1.jpg)
+[![UCS_Physical_Overview](/wp-content/uploads/2026/12/ucs_physical_overview1.png)](/wp-content/uploads/2026/12/ucs_physical_overview1.png)
 
 If you normally work with traditional servers, then you will have to adjust to the “policy-based” configuration of compute resources.  The first step is to build a Service Template, which is a collection of software defined policies.  This is the hardest part, once you have the template, you can reuse it as many times as you like.
 
@@ -62,7 +62,7 @@ The second step is to create a Service Profile from the Service Template and the
 
 The UCS Manager has six fundamental silos: Equipment, Server, LAN, SAN, VM and Admin.  This diagram shows the relationship of how these silos are used.
 
-[![UCS_Manager_Overview](/wp-content/uploads/2014/05/ucs_manager_overview.jpg)](/wp-content/uploads/2014/05/ucs_manager_overview.jpg)
+[![UCS_Manager_Overview](/wp-content/uploads/2026/12/ucs_manager_overview.png)](/wp-content/uploads/2026/12/ucs_manager_overview.png)
 
 This is a summary of the tasks that need to be completed to bring a Cisco UCS online with SAN storage, which will be covered in detail during the series:
 
