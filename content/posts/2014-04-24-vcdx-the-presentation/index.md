@@ -20,6 +20,8 @@ Your presentation should be no more than 60 slides.  No two presentations are t
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 You must deliver your presentation in such a way that demonstrates subject mastery with the Decision Reason and the Basic, Advanced and Expert details on each subject.  Josh Odgers’ [blog](https://www.joshodgers.com/2014/03/05/vcdx-defence-essentials-part-1-preparing-for-the-design-defence/) has a good write-up on this.
