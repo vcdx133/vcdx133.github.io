@@ -41,7 +41,7 @@ This post covers what is available on the market right now and what use cases yo
 
 99% of the people reading this will be in this boat. A single SAN Disk Array of storage from IBM, Hitachi or EMC, connected via Fiber Channel to your redundant SAN fabrics and from there to your vSphere server infrastructure via redundant HBAs. If you have more than one SAN array, then the second one will most likely be older than the first array, since it was considered a “major” investment that should last for three or more years.  Features such as storage federation, auto-tiering and global cache will be what sold you on your last purchase.
 
-[![Traditional Monolithic Storage Array](/wp-content/uploads/2014/05/traditional-monolithic-storage-array.jpg)](/wp-content/uploads/2014/05/traditional-monolithic-storage-array.jpg)
+[![Traditional Monolithic Storage Array](/wp-content/uploads/2026/12/traditional-monolithic-storage-array.png)](/wp-content/uploads/2026/12/traditional-monolithic-storage-array.png)
 
 Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](http://www.brocade.com), [QLogic](http://www.qlogic.com/), etc.
 
@@ -49,7 +49,7 @@ Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [
 
 If you have a substantial investment in SAN storage, then server-side flash acceleration products (host or guest) could make sense if you want to extend the life of your infrastructure. Be warned, flash acceleration should only be implemented by analysis and design; do not buy it and expect your “pain-points” to magically disappear.
 
-[![Traditional Monolithic Storage Array with Host Flash Cache Acceleration](/wp-content/uploads/2014/05/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.jpg)](/wp-content/uploads/2014/05/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.jpg)
+[![Traditional Monolithic Storage Array with Host Flash Cache Acceleration](/wp-content/uploads/2026/12/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.png)](/wp-content/uploads/2026/12/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.png)
 
 Vendors in this space: [VMware vFRC](https://web.archive.org/web/20140525183711/http://www.vmware.com/products/vsphere/features-flash), [PernixData FVP](https://web.archive.org/web/20160913071309/http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://web.archive.org/web/20121028222819/http://www.emc.com/collateral/hardware/white-papers/h9537-vfcache-virtualized-oracle-vmax-wp.pdf), etc.
 
@@ -61,7 +61,7 @@ Anyone at VMworld/TechEd in the past year would have noticed the plethora of ven
 
 I heard an unconfirmed rumour that VMware may be implementing NFS v4.0/4.1 in the next major release of vSphere, so NAS may finally have a future in vSphere. Do not forget, Microsoft are pro-NAS with SMB 3.0 for Hyper-V.
 
-[![Scale Out NAS](/wp-content/uploads/2014/05/scale-out-nas.jpg)](/wp-content/uploads/2014/05/scale-out-nas.jpg)
+[![Scale Out NAS](/wp-content/uploads/2026/12/scale-out-nas.png)](/wp-content/uploads/2026/12/scale-out-nas.png)
 
 Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.com/), [HP](https://www.hp.com/), [EMC](http://www.emc.com/), etc.
 
@@ -69,7 +69,7 @@ Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.c
 
 Pre-installed, pre-cabled, pre-configured, pre-tested solutions that provide a fixed building block of Compute, Network and Storage infrastructure. You buy enough to meet your needs and then purchase another “Pod” or “Block” when required. This means that each “Pod” is a separate island of compute, network and storage infrastructure that has to be connected to the core of the Data Center.
 
-[![Converged Computing](/wp-content/uploads/2014/05/converged-computing.jpg)](/wp-content/uploads/2014/05/converged-computing.jpg)
+[![Converged Computing](/wp-content/uploads/2026/12/converged-computing.png)](/wp-content/uploads/2026/12/converged-computing.png)
 
 Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](https://www.dell.com/), etc.
 
@@ -77,7 +77,7 @@ Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexp
 
 Physical rack mounted servers with JBOD (“Just a Bunch Of Disks”) where software is used to provide shared storage redundancy/replication and auto tiering. If you have a policy of blade servers only, it will have to be changed to rack-mounted for scale.
 
-[![Hyper Converged Computing](/wp-content/uploads/2014/05/hyper-converged-computing.jpg)](/wp-content/uploads/2014/05/hyper-converged-computing.jpg)
+[![Hyper Converged Computing](/wp-content/uploads/2026/12/hyper-converged-computing.png)](/wp-content/uploads/2026/12/hyper-converged-computing.png)
 
 Some very interesting Use Cases come to mind for Hyper-converged computing:
 
