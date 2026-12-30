@@ -48,7 +48,7 @@ The vendor list is as follows:
 
 The diagram below shows the summarised physical design:
 
-[![SDDC_1.0](/wp-content/uploads/2015/01/sddc_1-0.jpg)](/wp-content/uploads/2015/01/sddc_1-0.jpg)
+[![SDDC_1.0](/wp-content/uploads/2026/12/sddc_1-0.png)](/wp-content/uploads/2026/12/sddc_1-0.png)
 
 **Why not use VMware vCAC for the ITSM layer?**
 
