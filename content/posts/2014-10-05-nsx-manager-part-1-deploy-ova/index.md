@@ -37,7 +37,7 @@ Then you can move onto this five part series describing the steps to deploy DLR 
 
 The NSX Manager installation has the following components (NSX Controllers, NSX Logical Distributed Routers, NSX Edge Services Gateways and NSX Logical Switches are deliberately excluded for simplicity):
 
-[![NSX_Manager_Overview](/wp-content/uploads/2014/10/nsx_manager_overview.jpg)](/wp-content/uploads/2014/10/nsx_manager_overview.jpg)
+[![NSX_Manager_Overview](/wp-content/uploads/2026/12/nsx_manager_overview.png)](/wp-content/uploads/2026/12/nsx_manager_overview.png)
 
 **Overview of the process**
 
