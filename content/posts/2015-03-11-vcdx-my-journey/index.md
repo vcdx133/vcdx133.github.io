@@ -34,7 +34,7 @@ Just preparing the **design submission was tough**, I got through the architectu
 
 I spent two weeks before the design submission **feverishly deconstructing and reconstructing my design**.  I made the submission time **with minutes to spare** and then spent the next month **fretting about being accepted**.  I did not think I would make the cut, so I took a **four week break from the preparation process**.
 
-When I received the “Invitation to Defend at VMworld 2013 Barcelona” email from Mark Brunstad, I was back into the deep-end.  I spent a lot of time **building my presentation and practicing in front of my peers**, which in hindsight was not enough.  I have to give kudos to my then VMware TAM, [Shiv Diddee](https://web.archive.org/web/20231107232559/http://twitter.com/vitman75), for connecting me to reviewers within the region.
+When I received the “Invitation to Defend at VMworld 2013 Barcelona” email from Mark Brunstad, I was back into the deep-end.  I spent a lot of time **building my presentation and practicing in front of my peers**, which in hindsight was not enough.  I have to give kudos to my then VMware TAM, [Shiv Diddee](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB5DKXNpW5aQZUaPgpON7juAbTAeuoPh01SJshJuaTV7js), for connecting me to reviewers within the region.
 
 I went to Barcelona **thinking I was prepared, which I was not**.  But that is the process of becoming an Enterprise Architect, **you learn from your mistakes**.  Needless to say, I defended, failed miserably and was **made aware of the holes in my game**.
 
