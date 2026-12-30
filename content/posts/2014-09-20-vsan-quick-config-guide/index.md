@@ -55,7 +55,7 @@ Five months ago I [built my home lab with VSAN](https://vcdx133.com/2014/05/23/b
 
 **Additional Resources**
 
-- [VMware vSphere 5.5 Documentation “Working with Virtual SAN”](https://web.archive.org/web/20150710014158/http://pubs.vmware.com/vsphere-55/index.jsp?topic=%2Fcom.vmware.vsphere.storage.doc%2FGUID-CE1FB67B-CB88-4AAC-9668-7A406CA443AA.html?src=vmw_so_vex_rvand_772)
+- [VMware vSphere 5.5 Documentation “Working with Virtual SAN”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD-O1qH8TZeRY3tB_5o0xOfAVENb7D96xuFNoOdgX1vzE4)
 - [Rawlinson Rivera VSAN collection](http://www.punchingclouds.com/author/admin/)
 - [Cormac Hogan VSAN collection](http://cormachogan.com/vsan/)
 - [Duncan Epping VSAN collection](https://www.yellow-bricks.com/virtual-san/)
