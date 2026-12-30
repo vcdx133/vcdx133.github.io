@@ -45,7 +45,7 @@ The EMC Symmetrix VMAX has the following major components:
 
 The diagram below illustrates an EMC Symmetrix VMAX 20K with two Engines connected to vSphere ESXi hosts via Fiber Channel.
 
-[![EMC Symmetrix VMAX](/wp-content/uploads/2014/05/emc-symmetrix-vmax.jpg)](/wp-content/uploads/2014/05/emc-symmetrix-vmax.jpg)
+[![EMC Symmetrix VMAX](/wp-content/uploads/2026/12/emc-symmetrix-vmax.png)](/wp-content/uploads/2026/12/emc-symmetrix-vmax.png)
 
 The EMC Symmetrix VMAX system has many features that are designed to optimise and enhance storage performance whilst being very efficient with the utilised storage.  These main features are:
 
@@ -62,7 +62,7 @@ Until the TDEVs are associated with a Thin Pool, they have no substance and are 
 
 The Fully Automated Tiering for Virtual Pools (FAST VP) Policy is then applied to the Storage Group and configured to continually run.  This optimises the Thin Pool storage by moving storage “hot spots” to faster storage tiers.
 
-[![EMC Symmetrix VMAX Logical](/wp-content/uploads/2014/05/emc-symmetrix-vmax-logical.jpg)](/wp-content/uploads/2014/05/emc-symmetrix-vmax-logical.jpg)
+[![EMC Symmetrix VMAX Logical](/wp-content/uploads/2026/12/emc-symmetrix-vmax-logical.png)](/wp-content/uploads/2026/12/emc-symmetrix-vmax-logical.png)
 
 The following EMC products complement the Symmetrix VMAX:
 
@@ -73,7 +73,7 @@ The following EMC products complement the Symmetrix VMAX:
 
 The diagram below illustrates an ESXi host with PowerPath/VE configured with the “SymmOpt” LB Policy, “Served” Electronic Licence Management, “Rtools” Virtual Appliance and the “VSI” Plugin for vCenter.
 
-[![EMC PowerPathVE](/wp-content/uploads/2014/05/emc-powerpathve.jpg)](/wp-content/uploads/2014/05/emc-powerpathve.jpg)
+[![EMC PowerPathVE](/wp-content/uploads/2026/12/emc-powerpathve.png)](/wp-content/uploads/2026/12/emc-powerpathve.png)
 
 The following sites provide details of the EMC Symmetrix VMAX with VMware vSphere and should be used for additional information:
 
