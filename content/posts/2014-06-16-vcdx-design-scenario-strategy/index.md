@@ -47,7 +47,7 @@ Some initial pointers:
 - Be mindful of the 45 minute timer, stick to your strategy and be wary of the “Rabbit Hole” – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.
 - Practice, practice, practice.  This is an important part of the defence, you should have mocked this scenario with your Study Group at least 6 times before D-Day.
 
-[![Design_Strategy_Overview](/wp-content/uploads/2014/06/design_strategy_overview.jpg)](/wp-content/uploads/2014/06/design_strategy_overview.jpg)
+[![Design_Strategy_Overview](/wp-content/uploads/2026/12/design_strategy_overview.png)](/wp-content/uploads/2026/12/design_strategy_overview.png)
 
 **Conceptual Model – Possible Questions: (1-5min)**
 
@@ -121,7 +121,7 @@ Possible questions to consider (may have covered some of this in the Compute sec
 
 Example vCenter Logical Design Deliverable:
 
-[![Design_Strategy_vCenter](/wp-content/uploads/2014/06/design_strategy_vcenter.jpg)](/wp-content/uploads/2014/06/design_strategy_vcenter.jpg)
+[![Design_Strategy_vCenter](/wp-content/uploads/2026/12/design_strategy_vcenter.png)](/wp-content/uploads/2026/12/design_strategy_vcenter.png)
 
 **Additional Areas (26-45min)**
 
