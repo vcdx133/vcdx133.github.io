@@ -49,7 +49,7 @@ You may have heard about the Nutanix Controller VM Autopathing feature, which re
 
 This diagram shows the Nutanix cluster configuration:
 
-[![XCP_cvm_autopathing_esxi_setup](/wp-content/uploads/2015/07/xcp_cvm_autopathing_esxi_setup1.jpg)](/wp-content/uploads/2015/07/xcp_cvm_autopathing_esxi_setup1.jpg)
+[![XCP_cvm_autopathing_esxi_setup](/wp-content/uploads/2026/12/xcp_cvm_autopathing_esxi_setup1.png)](/wp-content/uploads/2026/12/xcp_cvm_autopathing_esxi_setup1.png)
 
 **Normally functioning Nutanix Cluster**
 
@@ -61,7 +61,7 @@ This diagram shows the Nutanix cluster configuration:
 - Every 30 seconds, Genesis runs the **ha\_service.py** process/script from one CVM to check that all Stargate instances are functioning and ESXi forwarding tables are configured correctly and if necessary, uses the **hypervisor\_ha.py** process/script to correct the ESXi routing table.
 - You can see this mechanism in action via **“tail -f /home/nutanix/data/logs/genesis.out”.**
 
-[![XCP_cvm_autopathing_esxi_normal](/wp-content/uploads/2015/07/xcp_cvm_autopathing_esxi_normal1.jpg)](/wp-content/uploads/2015/07/xcp_cvm_autopathing_esxi_normal1.jpg)
+[![XCP_cvm_autopathing_esxi_normal](/wp-content/uploads/2026/12/xcp_cvm_autopathing_esxi_normal1.png)](/wp-content/uploads/2026/12/xcp_cvm_autopathing_esxi_normal1.png)
 
 Screenshots of Wireshark, CVM and ESXi:
 
@@ -93,7 +93,7 @@ Screenshot of Wireshark and ESXi:
 - You can see the SSH connection a CVM maintains with a ESXi host by running the command **“netstat -a | grep ssh”**. Note: this will be using the public and private interfaces of CVM, depending upon the state of the cluster.
 - The ESXi host and the remote CVM continue to use the same source MAC/IP address and destination MAC/IP address combination during the CVM failure condition.
 
-[![XCP_cvm_autopathing_esxi_failure](/wp-content/uploads/2015/07/xcp_cvm_autopathing_esxi_failure1.jpg)](/wp-content/uploads/2015/07/xcp_cvm_autopathing_esxi_failure1.jpg)
+[![XCP_cvm_autopathing_esxi_failure](/wp-content/uploads/2026/12/xcp_cvm_autopathing_esxi_failure1.png)](/wp-content/uploads/2026/12/xcp_cvm_autopathing_esxi_failure1.png)
 
 Screenshots of Wireshark, CVM (cluster status, tail -f genesis.out & netstat -a) and ESXi:
 
