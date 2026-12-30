@@ -29,7 +29,7 @@ Here is a comparison of vSphere and PowerVM terms.
 
 System p servers have an “Advanced Services Module” that provide hypervisor services.  System p is capable of running “Linux for Power” in addition to AIX as a Guest Operating System.  The “Hardware Management Console” provides advanced virtualisation infrastructure management services such as “Live Partition Mobility”.  It is possible to run a budget PowerVM configuration with “Integrated Virtualisation Management” which is a Web-based service on the Virtual I/O Server (no HMC required).  IBM SystemsDirector can also be deployed as a “Cloud services” overlay to link multiple HMCs together.  PowerVM has no concept of “automated” vSphere HA or DRS.
 
-[![PowerVM_Compute](/wp-content/uploads/2014/05/powervm_compute.jpg)](/wp-content/uploads/2014/05/powervm_compute.jpg)
+[![PowerVM_Compute](/wp-content/uploads/2026/12/powervm_compute.png)](/wp-content/uploads/2026/12/powervm_compute.png)
 
 High-level decisions to be made:
 
@@ -42,7 +42,7 @@ High-level decisions to be made:
 
 PowerVM does not have the concept of “VDS”, the closest is “VSS” manually built by hand within each VIO Server and via the HMC.  This is the most complicated part of the puzzle, so bear with me.  The Virtual I/O Server is responsible for network and storage I/O virtualisation.  It uses “Shared Ethernet Adapters” with the VIOS and “Virtual Ethernet Switches” within the ASM to provide network connectivity to Virtual Servers.  For Uplink redundancy, Link Aggregation is configured to bind two interfaces into one.
 
-[![PowerVM_Network](/wp-content/uploads/2014/05/powervm_network.jpg)](/wp-content/uploads/2014/05/powervm_network.jpg)
+[![PowerVM_Network](/wp-content/uploads/2026/12/powervm_network.png)](/wp-content/uploads/2026/12/powervm_network.png)
 
 High-level decisions to be made:
 
@@ -53,7 +53,7 @@ High-level decisions to be made:
 
 PowerVM has a version of “Datastores” which is the Shared Storage Pool, the other alternative is the equivalent of “pRDMs” where a LUN is bound to a Virtual Server.
 
-[![PowerVM_Storage](/wp-content/uploads/2014/05/powervm_storage.jpg)](/wp-content/uploads/2014/05/powervm_storage.jpg)
+[![PowerVM_Storage](/wp-content/uploads/2026/12/powervm_storage.png)](/wp-content/uploads/2026/12/powervm_storage.png)
 
 High-level decisions to be made:
 
