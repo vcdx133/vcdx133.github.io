@@ -23,7 +23,7 @@ This strategy is really about balancing depth and breadth over the course of you
 
 Some people are certification junkies and others cannot stand the pressure of the test and the certification tread-mill. Regardless of your preference, using certification blueprints to guide your learning has great value, even if you skip the test. The blueprint provides the breakdown of what you need to master for that particular skill-level and technology area.
 
-[![](/wp-content/uploads/2018/01/career-certification-strategy.jpg)](/wp-content/uploads/2018/01/career-certification-strategy.jpg)
+[![](career-certification-strategy.png)](career-certification-strategy.png)
 
 ***1-5 years***
 
