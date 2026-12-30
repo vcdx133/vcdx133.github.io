@@ -16,6 +16,10 @@ showComments: true
 
 This is my recommendation for employers who have staff that recently achieved VCDX or Multi-VCDX certification.  This is the culmination of my experiences and thoughts, including the outcome of conversations I have had with like-minded individuals within the industry.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 The road to VCDX and Multi-VCDX is a very long and arduous process.  Countless hours of personal time is spent working towards this goal and employers do need to consider the following for newly certified VCDXs.
