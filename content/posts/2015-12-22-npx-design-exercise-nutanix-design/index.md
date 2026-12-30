@@ -44,7 +44,7 @@ Some initial pointers:
 - Be **mindful of the 60 minute timer**, **stick to your strategy** and **be wary of the “Rabbit Hole”** – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.
 - **Practice, practice, practice.**  This is an important part of the defence, you should have mocked this scenario with your Study Group at least 6 times before D-Day.  Practice standing whilst presenting with the [NPX timer](https://vcdx133.com/2015/12/13/npx-mock-timer/) running on a tablet.
 
-[![NPX_Design_Exercise](/wp-content/uploads/2015/12/npx_design_exercise.jpg)](/wp-content/uploads/2015/12/npx_design_exercise.jpg)
+[![NPX_Design_Exercise](/wp-content/uploads/2026/12/npx_design_exercise.png)](/wp-content/uploads/2026/12/npx_design_exercise.png)
 
 **Conceptual Model – Possible Questions: (1-10min)**
 
@@ -97,7 +97,7 @@ Possible questions to consider:
 
 Example Network Logical Design Deliverable (AHV):
 
-[![NPX_Design_Exercise_Logical_Network](/wp-content/uploads/2015/12/npx_design_exercise_logical_network1.jpg)](/wp-content/uploads/2015/12/npx_design_exercise_logical_network1.jpg)
+[![NPX_Design_Exercise_Logical_Network](/wp-content/uploads/2026/12/npx_design_exercise_logical_network1.png)](/wp-content/uploads/2026/12/npx_design_exercise_logical_network1.png)
 
 **Virtual Infrastructure Management (Availability & Datacenter) (41-50min)**
 
