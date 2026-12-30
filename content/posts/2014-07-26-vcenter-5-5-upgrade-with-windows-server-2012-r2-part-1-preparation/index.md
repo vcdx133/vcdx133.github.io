@@ -39,7 +39,7 @@ This is an eleven part series, describing how to upgrade from vCenter 5.1 to vCe
 
 I was unfortunate enough to make the decision to deploy the distributed vCenter model in vSphere 5.0, which I maintained through to vSphere 5.1 with SSO 5.1, which has been an operational nightmare to manage.  This post also covers the consolidation of the distributed model to a centralised vCenter setup with an existing, separate Database server.
 
-[![vSphere 5.1 to 5.5 upgrade](/wp-content/uploads/2014/07/vsphere-5-1-to-5-5-upgrade.jpg)](/wp-content/uploads/2014/07/vsphere-5-1-to-5-5-upgrade.jpg)
+[![vSphere 5.1 to 5.5 upgrade](/wp-content/uploads/2026/12/vsphere-5-1-to-5-5-upgrade.png)](/wp-content/uploads/2026/12/vsphere-5-1-to-5-5-upgrade.png)
 
 **Overview of the process**
 
