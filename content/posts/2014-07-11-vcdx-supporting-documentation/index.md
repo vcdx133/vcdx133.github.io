@@ -45,6 +45,6 @@ Assuming you have [validated that your design meets your Customer’s Requiremen
 
 The strategy is very simple, create a linked list that maps from each physical design decision to the Implementation Plan, Configuration Guide, Test Plan and the SOPs.  This is summarised in the diagram below:
 
-[![VCDX_Documentation_Overview](/wp-content/uploads/2014/07/vcdx_documentation_overview.jpg)](/wp-content/uploads/2014/07/vcdx_documentation_overview.jpg)
+[![VCDX_Documentation_Overview](/wp-content/uploads/2026/12/vcdx_documentation_overview.png)](/wp-content/uploads/2026/12/vcdx_documentation_overview.png)
 
 It is very important to maintain a unique numbering system throughout all of your documentation; this will allow you to quickly verify that all components and scenarios are covered and then collate them into a matrix to ensure that nothing is missed.  For example: [supporting\_documentation\_template](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCDkW6N7M13SaNuK79FxwSyAZtRYdWB4RkSHKFTIFutiac) and [supporting\_documentation\_matrix](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDjokFmaYJuQbNUvKGjtzzLAYPyMbw8odyE0-OKrQeBNko).
