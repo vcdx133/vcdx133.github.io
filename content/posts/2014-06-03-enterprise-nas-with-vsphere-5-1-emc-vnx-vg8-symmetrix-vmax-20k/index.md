@@ -91,7 +91,17 @@ There should be a VDS dedicated to IP Storage.  VDS Load Based Teaming will be 
 
 For example (confirmed working settings with Version numbers below):
 
-[![esxi_advanced_settings](/wp-content/uploads/2014/06/esxi_advanced_settings.jpg)](/wp-content/uploads/2014/06/esxi_advanced_settings.jpg)
+| Section | Variable | Value |
+|---|---|---|
+| Net | Net.TcpipHeapSize (MB) | 30 |
+| Net | Net.TcpipHeapMax (MB) | 120 |
+| NFS | NFS.HearbeatFrequency (Sec) | 12 |
+| NFS | NFS.HearbeatTimeout (Sec) | 5 |
+| NFS | NFS.HearbeatDelta (Sec) | 12 |
+| NFS | NFS.HearbeatMaxFailures (Count) | 10 |
+| NFS | NFS.MaxVolumes (Count) | 64 |
+| NFS | NFS.ReceiveBufferSize (KB) | 256 |
+| NFS | NFS.SendBufferSize (KB) | 264 |
 
 Also consider disabling **“TCP Delayed Ack”** as described by [Long White Virtual Clouds](https://web.archive.org/web/20140715112354/http://longwhiteclouds.com/2014/07/12/tcp-delayed-ack-and-vsphere-ip-based-storage/).
 
