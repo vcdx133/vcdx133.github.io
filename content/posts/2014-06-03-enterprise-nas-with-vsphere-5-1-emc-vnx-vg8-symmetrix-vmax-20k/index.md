@@ -28,7 +28,7 @@ This article builds upon my previous [post](/2014/05/13/evolution-of-storage-wha
 
 The diagram below provides an overview of the use case.
 
-[![NAS_Logical](/wp-content/uploads/2014/06/nas_logical.jpg)](/wp-content/uploads/2014/06/nas_logical.jpg)
+[![NAS_Logical](/wp-content/uploads/2026/12/nas_logical.png)](/wp-content/uploads/2026/12/nas_logical.png)
 
 The use case mechanisms are:
 
@@ -111,7 +111,7 @@ To “vPC or not to vPC” was discussed in the previous section.  Jumbo frames
 
 For Example:
 
-[![NAS_Physical](/wp-content/uploads/2014/06/nas_physical.jpg)](/wp-content/uploads/2014/06/nas_physical.jpg)
+[![NAS_Physical](/wp-content/uploads/2026/12/nas_physical.png)](/wp-content/uploads/2026/12/nas_physical.png)
 
 **Risks**
 
