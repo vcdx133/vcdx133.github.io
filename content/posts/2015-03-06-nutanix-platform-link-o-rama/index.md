@@ -41,6 +41,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Meet NPX 007 – Michael Webster by Magnus Andersson](https://magander.se/meet-npx-007-michael-webster/)
 - [Meet NPX 008 – Rene van den Bedem by Magnus Andersson](https://magander.se/meet-npx-008-rene-van-den-bedem/)
 - [Meet NPX 009 – Richard Arsenian by Magnus Andersson](https://magander.se/meet-npx-009-richard-arsenian/)
+- [Meet NPX Program Manager – Chris Skinner](https://magander.se/meet-the-new-npx-program-manager-chris-skinner/)
 - [Meet NPX 010 – Sachin Bhowan by Magnus Andersson](https://magander.se/meet-npx-010-sachin-bhowan/)
 - [Meet NPX 011 – Samuel Rothenbühler by Magnus Andersson](https://magander.se/meet-npx-011-samuel-rothenbuhler/)
 - [Meet NPX 012 – Tim Buckholz by Magnus Andersson](https://magander.se/meet-npx-012-tim-buckholz/)
