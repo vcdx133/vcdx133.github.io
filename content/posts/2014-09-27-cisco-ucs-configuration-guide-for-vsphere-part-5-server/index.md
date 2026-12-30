@@ -37,7 +37,7 @@ Eight part series, describing how to configure a Cisco UCS from start to finish 
 
 The UCS Manager Server configuration has four areas: Server Profiles, Server Profiles Templates, Policies and Pools.  The diagram below shows the breakdown of those areas.
 
-[![UCS Server Overview](/wp-content/uploads/2014/09/ucs-server-overview.jpg)](/wp-content/uploads/2014/09/ucs-server-overview.jpg)
+[![UCS Server Overview](/wp-content/uploads/2026/12/ucs-server-overview.png)](/wp-content/uploads/2026/12/ucs-server-overview.png)
 
 **Server Policies**
 
