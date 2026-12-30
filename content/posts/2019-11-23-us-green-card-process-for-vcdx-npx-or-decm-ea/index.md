@@ -18,6 +18,10 @@ wp_id: 9049
 showComments: false
 ---
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 > **Disclaimer:** This post describes my personal experience and is not legal advice. U.S. immigration rules, processes and fees change often, so check current USCIS guidance and consult a qualified immigration attorney before acting on anything here.
 
 [I moved to the US in 2016 on an E3 work visa (similar to a H1B visa but linked to an Australian/US trade agreement, renew every 2 years).](/2016/03/18/us-e3-visa-process-for-aussies/) In 2017, I started the Green Card process by submitting the I-140 to qualify and then the I-485 once it was approved. This post documents my experience and the steps I followed, which may be different for your situation and circumstances.
