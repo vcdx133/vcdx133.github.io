@@ -215,6 +215,7 @@ showTableOfContents: false
 - [VMworld US 2014 – Co-Presented Session MGT2240 with Paul Chambre](/events/watch/?v=IQCp0z2_OkdISYTCeMygR53uAYv1S_aWw4p1NTS00aNXzOc)
 - VMworld US 2014 – Presented vBrownbag TechTalks [“VCDX Prep”](/events/watch/?v=IQBCFi8X7wlQRJ_M8hbLgoGMAQaKkNAXVNF5oeXG1rd1V2M) & [“Application Transformations”](/events/watch/?v=IQBPxifarqOvTog2zJ83rInGAdoqlx5-UMQPstF2p6bKvmQ)
 - vBrownbag EMEA Podcast – Presented [“VMware VCP-NV Blueprint Section 3 Objectives”](/events/watch/?v=IQAxQDbIlF1KRqI6jTRPKKgoAaY1EPjZns7d4TSrYH3UyO0)
+- [Authored Cisco Blogs post “Evolution of the Super Administrator”](/events/watch/?v=IQC2RUx5mPNQQ6ouJHbGJX1aAftSnt2SPYl41oZ7niqAxYI)
 - [SearchVMware at TechTarget Article with Tom Walat – “From VMware virtualization novice to VCDX in five years”](/events/watch/?v=IQCWknBTM4jpS5m23s42Vhm9AfE41vpCLCmgtILHmrLvEHM)
 - [SearchVMware at TechTarget Podcast with Tom Walat – “From VMware virtualization novice to VCDX in five years”](/events/watch/?v=IQCtHE_52hsdSLxc8Oa3aqnNAVG_U5EFaBUmZ5gBuv0JteE)
 - [vCatchup Podcast Audio with Craig Waters](/events/watch/?v=IQA-IcVV79S7SKLAS1DmFAVbAZHMMVy0J6oHK2de6FO3z5U)
