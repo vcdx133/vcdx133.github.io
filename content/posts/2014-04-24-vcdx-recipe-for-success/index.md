@@ -26,6 +26,10 @@ showComments: false
 
 After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved the [VCDX5-DCV](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=15652&ui=www_cert#Van%20Den%20Bedem%20Rene) certification (#133) in [Frimley 2014](https://web.archive.org/web/20140428001400/http://blogs.vmware.com/education/2014/04/welcome-two-new-vcdxs.html).  Thank you to all that supported me, particularly my wife and kids.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 [![vcdx#133](/wp-content/uploads/2014/04/vcdx133.jpg)](/wp-content/uploads/2014/04/vcdx133.jpg)
