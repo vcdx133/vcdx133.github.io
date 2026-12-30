@@ -32,7 +32,7 @@ This is the first post of a five part series describing the steps to install and
 
 The vCloud Infrastructure layer has the following components (vApp, Org vDC, Provider vDC, Network types/pools, Extensibility, Management NOT shown):
 
-[![vCD_Overview](/wp-content/uploads/2014/09/vcd_overview.jpg)](/wp-content/uploads/2014/09/vcd_overview.jpg)
+[![vCD_Overview](/wp-content/uploads/2026/12/vcd_overview.png)](/wp-content/uploads/2026/12/vcd_overview.png)
 
 **Overview of the process**
 
