@@ -202,6 +202,7 @@ showTableOfContents: false
 
 **2014**
 
+- [Mentioned in VMware Blog for earning VCDX #133 in 2014](/events/watch/?v=IQCPEfXOz014TKlEztrMW_k8Aa57KrFIPD6EpByj333Jz4g)
 - [Blogging at “vcdx133.com” since April 2014](/events/watch/?v=IQDXnILS9XElQqKrdexO4WfJAd2mtryuEetMuvjxQBm7xYo)
 - [Tweeting from @vcdx133 since March 2014](/events/watch/?v=IQArGlPAD9qCTKRnlvRvOTDwAY7qSS8YCyW18wA1NChGvuE)
 - [vBrownbag EMEA Podcast – Discussing VCDX Preparation with Gregg Robertson, Craig Kilborn, and Robert Stampfle](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc)
