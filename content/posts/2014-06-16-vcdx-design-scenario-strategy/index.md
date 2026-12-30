@@ -87,7 +87,12 @@ Possible questions to consider:
 
 Have an understanding of RAID Levels – RAID-0, 1/0 or 1, 5, 6, DP with respect to Cost, Performance, Space Utilisation and Recoverability.  For example:
 
-[![RAID](/wp-content/uploads/2014/06/raid.jpg)](/wp-content/uploads/2014/06/raid.jpg)
+| Configuration | Characteristics | Protection | Performance | Space |
+|---|---|---|---|---|
+| RAID-1/0 | Mirrored | Highest (failure of half of the disks) | Fastest (2 IOPS/write) | 50% |
+| RAID-5 | 3+1, 7+1 | High (1 disk failure) | Fast read<br>Good write (4 IOPS/write) | 12% |
+| RAID-6 | 6+2, 14+2 | Higher (2 disk failures) | Fast read<br>Fair write (6 IOPS/write) | 25% |
+| RAID-DP | 4+2 | Higher (2 disk failures) | Fastest (2 IOPS/write) | 25% |
 
 Example Storage Logical Design Deliverable:
 
