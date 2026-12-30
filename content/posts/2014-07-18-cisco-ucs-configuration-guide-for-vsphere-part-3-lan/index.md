@@ -165,11 +165,11 @@ Example UCS Manager Fabric Interconnect “LAN – VLANs” Screenshot:
 
 11. Create the “VLANs” “VLAN101”, “VLAN102” and “VLAN103” with the following settings:
 
-| VLAN Name | VLAN ID | Multicast Policy Name | Sharing Type |
+| **VLAN Name** | **VLAN ID** | **Multicast Policy Name** | **Sharing Type** |
 |---|---|---|---|
-| VLAN101 | 101 | not set | None |
-| VLAN102 | 102 | not set | None |
-| VLAN103 | 103 | not set | None |
+| **VLAN101** | **101** | **not set** | **None** |
+| **VLAN102** | **102** | **not set** | **None** |
+| **VLAN103** | **103** | **not set** | **None** |
 
 12. Configure the “Network Control Policy”, by selecting the “Policies” tree and then the “Network Control Policy” object. Refer to Screenshot below.
 
@@ -203,11 +203,11 @@ Example UCS Manager Fabric Interconnect “LAN – vNIC Templates” Screenshot:
 
 16. Assign the following VLANs to each “vNIC Template”:
 
-| vNIC Template Name | VLANs |
+| **vNIC Template Name** | **VLANs** |
 |---|---|
-| vmnic0-MGT-A | VLAN101 |
-| vmnic1-MGT-B |  |
-| vmnic2-VM-A | VLAN102, VLAN103 |
-| vmnic3-VM-B |  |
+| **vmnic0-MGT-A** | **VLAN101** |
+| **vmnic1-MGT-B** |  |
+| **vmnic2-VM-A** | **VLAN102, VLAN103** |
+| **vmnic3-VM-B** |  |
 
 17.This completes the LAN Policy configuration, proceed to [Part 4 to configure the SAN policies](https://vcdx133.com/2014/09/05/cisco-ucs-configuration-guide-for-vsphere-part-4-san/).
