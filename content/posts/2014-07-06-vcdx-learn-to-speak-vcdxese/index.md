@@ -21,6 +21,8 @@ When you first start participating in Mock defences it will take you some time t
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
+The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content series is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 The panelists will deliberately phrase their questions in “VCDXese” to avoid giving any answers away and to also verify that you can communicate at “C-level”.  “VCDXese” is really a business language; it is what a CEO, CIO or CTO speaks.  So your task is to learn the language and translate it to the technical world and be able to respond in kind.  You have to consider each question and formulate your responses based upon your understanding of your design and the possible areas you are being queried about.  For example:
