@@ -54,7 +54,12 @@ To configure the Cisco UCS SAN Policies, you need to:
 
 2. Configure two VSANs with the following settings.
 
-[![SAN Cloud VSAN](/wp-content/uploads/2014/09/san-cloud-vsan.jpg)](/wp-content/uploads/2014/09/san-cloud-vsan.jpg)3. From “SAN Cloud”, select “Fabric A” and then “Uplink FC Interfaces”.
+| Name | FC Zoning | Fabric | VSAN ID | FCoE VLAN |
+|---|---|---|---|---|
+| VSAN401 | Disabled | A | 401 | 401 |
+| VSAN402 | Disabled | B | 402 | 402 |
+
+3. From “SAN Cloud”, select “Fabric A” and then “Uplink FC Interfaces”.
 
 [![Cisco_UCS_SAN_Uplink_FC_Interface_VSAN](/wp-content/uploads/2014/09/cisco_ucs_san_uplink_fc_interface_vsan.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_uplink_fc_interface_vsan.jpg)[![Cisco_UCS_SAN_FC_Interface_VSAN](/wp-content/uploads/2014/09/cisco_ucs_san_fc_interface_vsan1.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_fc_interface_vsan1.jpg)
 
@@ -90,12 +95,22 @@ To configure the Cisco UCS SAN Policies, you need to:
 
 10. Create two vHBA templates with the following settings.
 
-[![vHBA Templates](/wp-content/uploads/2014/09/vhba-templates.jpg)](/wp-content/uploads/2014/09/vhba-templates.jpg)11. From the “Policies” object, select “Storage Connection Policies”.
+| vNIC Template Name | Fabric ID | VSAN | Template Type | Max Data Field Size | WWPN Pool | QoS Policy | Network Control Policy | Pin Group | Stats Threshold Policy |
+|---|---|---|---|---|---|---|---|---|---|
+| vHBA-A | A | VSAN401 | Updating Template | 2048 | UCS-WWPN01 | Fiber-Channel | ESXi | Not Set | Default |
+| vHBA-B | B | VSAN402 | Updating Template | 2048 | UCS-WWPN02 | Fiber-Channel | ESXi | Not Set | Default |
+
+11. From the “Policies” object, select “Storage Connection Policies”.
 
 [![Cisco_UCS_SAN_Storage_Connection_Policies](/wp-content/uploads/2014/09/cisco_ucs_san_storage_connection_policies.jpg)](/wp-content/uploads/2014/09/cisco_ucs_san_storage_connection_policies.jpg)
 
 12. Create Storage Connection Policies with the following settings.
 
-[![Storage Connection Policy](/wp-content/uploads/2014/09/storage-connection-policy.jpg)](/wp-content/uploads/2014/09/storage-connection-policy.jpg)
+| Storage Connection Policy FC Target Endpoints | Path | VSAN |
+|---|---|---|
+| WWPN of SAN Storage Array SPA port 1 | A | VSAN401 |
+| WWPN of SAN Storage Array SPA port 2 | B | VSAN402 |
+| WWPN of SAN Storage Array SPB port 1 | A | VSAN401 |
+| WWPN of SAN Storage Array SPB port 2 | B | VSAN402 |
 
 13.This completes the SAN Policy configuration, proceed to Part 5 to configure the Server policies.
