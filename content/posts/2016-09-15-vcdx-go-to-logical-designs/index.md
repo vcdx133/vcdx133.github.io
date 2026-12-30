@@ -55,4 +55,4 @@ White boarding techniques:
 
 Here are some examples of what I am talking about:
 
-[![Design_Strategy_Storage](/wp-content/uploads/2014/06/design_strategy_storage.jpg)](/wp-content/uploads/2014/06/design_strategy_storage.jpg) [![Design_Strategy_Network](/wp-content/uploads/2014/06/design_strategy_network.jpg)](/wp-content/uploads/2014/06/design_strategy_network.jpg)
+[![Design_Strategy_Storage](/wp-content/uploads/2026/12/design_strategy_storage.png)](/wp-content/uploads/2026/12/design_strategy_storage.png) [![Design_Strategy_Network](/wp-content/uploads/2026/12/design_strategy_network.png)](/wp-content/uploads/2026/12/design_strategy_network.png)
