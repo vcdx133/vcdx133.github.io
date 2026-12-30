@@ -29,7 +29,7 @@ The performance testing was executed with two tools:
 
 **Iometer – Test configuration**
 
-[![VSAN Home Lab Testing Iometer](/wp-content/uploads/2014/05/vsan-home-lab-testing-iometer.jpg)](/wp-content/uploads/2014/05/vsan-home-lab-testing-iometer.jpg)
+[![VSAN Home Lab Testing Iometer](/wp-content/uploads/2026/12/vsan-home-lab-testing-iometer.png)](/wp-content/uploads/2026/12/vsan-home-lab-testing-iometer.png)
 
 **Iometer – Results**
 
@@ -37,7 +37,7 @@ The performance testing was executed with two tools:
 
 **VMware I/O Analyser – Test configuration**
 
-[![VSAN Home Lab Testing VMware IO Analyser](/wp-content/uploads/2014/05/vsan-home-lab-testing-vmware-io-analyser.jpg)](/wp-content/uploads/2014/05/vsan-home-lab-testing-vmware-io-analyser.jpg)
+[![VSAN Home Lab Testing VMware IO Analyser](/wp-content/uploads/2026/12/vsan-home-lab-testing-vmware-io-analyser.png)](/wp-content/uploads/2026/12/vsan-home-lab-testing-vmware-io-analyser.png)
 
 **VMware I/O Analyser – Results**
 
