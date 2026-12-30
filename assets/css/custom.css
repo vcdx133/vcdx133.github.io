@@ -33,6 +33,10 @@ img.logo { border-radius: 9999px; }
   flex: 1 1 0;
   min-width: 0;
 }
+.article-content .vcdx-badges img:only-child {
+  flex: 1 1 auto;
+  width: 100%;
+}
 
 /* Home profile icon row (replaces the WordPress About button grid) */
 .profile-links {
