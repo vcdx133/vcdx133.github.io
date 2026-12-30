@@ -67,7 +67,7 @@ To install the Nutanix XCP you need to:
 
 **Nutanix XCP Cabling Plan – Rear View**
 
-[![XCP_Install](/wp-content/uploads/2015/06/xcp_install.jpg)](/wp-content/uploads/2015/06/xcp_install.jpg)
+[![XCP_Install](/wp-content/uploads/2026/12/xcp_install.png)](/wp-content/uploads/2026/12/xcp_install.png)
 
 Thank you to [Jon Kohler](https://twitter.com/JonKohler) for **Installation Example 1** (5 x Nutanix XCP Blocks – 20 nodes).
 
