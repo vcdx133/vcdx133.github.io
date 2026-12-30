@@ -34,7 +34,7 @@ I can imagine people reading this and asking, “Why?  It is so expensive!”.�
 - 1 x Iometer Manager running on Windows Server 2008 R2
 - Test 512b, 4K and All-in-one Access Specifications (Two variants: 100% Read 0% Random, 0% Read 100% Random)
 
-[![XtremeIO Lab Testing](/wp-content/uploads/2014/09/xtremeio-lab-testing.jpg)](/wp-content/uploads/2014/09/xtremeio-lab-testing.jpg)
+[![XtremeIO Lab Testing](/wp-content/uploads/2026/12/xtremeio-lab-testing.png)](/wp-content/uploads/2026/12/xtremeio-lab-testing.png)
 
 [![Host Hardware](/wp-content/uploads/2014/09/host-hardware.jpg)](/wp-content/uploads/2014/09/host-hardware.jpg) [![Iometer VM Hardware](/wp-content/uploads/2014/09/iometer-vm-hardware.jpg)](/wp-content/uploads/2014/09/iometer-vm-hardware.jpg) [![XtremIO Datastores](/wp-content/uploads/2014/09/xtremio-datastores.jpg)](/wp-content/uploads/2014/09/xtremio-datastores.jpg) [![XtremIO Volumes](/wp-content/uploads/2014/09/xtremio-volumes.jpg)](/wp-content/uploads/2014/09/xtremio-volumes.jpg)[![Iometer Manager](/wp-content/uploads/2014/09/iometer-manager.jpg)](/wp-content/uploads/2014/09/iometer-manager.jpg)
 
