@@ -23,7 +23,26 @@ However, if you have a Data Center full of physical System p servers (Frame or B
 
 Here is a comparison of vSphere and PowerVM terms.
 
-[![PowerVM_vspheretable](/wp-content/uploads/2014/04/powervm_vspheretable.jpg)](/wp-content/uploads/2014/04/powervm_vspheretable.jpg)
+| Feature | VMware vSphere | IBM PowerVM |
+|---|---|---|
+| Hypervisor | ESXi | Host (with ASM enabled) |
+| Operations Management | vCenter & vCOPs | System Director and HMC |
+| BIOS Virtualisation Support | Intel VT | ASM |
+| Guest OS Container | Virtual Machine (VM) | Virtual Server (VS) |
+| Compute QoS | Resource Pools/Shares | System Pools |
+| VM Resources | Hot Add | DLPAR |
+| Licencing | vSphere Enterprise Plus | PowerVM Enterprise Edition |
+| Basic Management | C# with ESXi | IVM |
+| Memory Management | Ballooning, Swapping, Compression, Sharing | AMS |
+| Guest OS Tools | VMtools | AIX “rmc” agent |
+| Guest Mobility | vMotion | Live Partition Mobility |
+| Host Type | Rack Mounted Server | Frame (P710, 720, 750, 770, 795) |
+| | Blade | Blade (IBM BladeCenter PS7XX [EOL], PureSystems W1700-XX) |
+| Storage HBAs | vmhbaX | fcX |
+| Network Uplinks | vmnicX | entX |
+| Network | VSS<br>VMDirectPath | Virtual I/O Server (VIOS)<br>Shared Ethernet Adapter (SEA)<br>ASM for Virtual Ethernet Switch |
+| Storage | pRDM | Virtual I/O Server (VIOS) with LUNs |
+| | Datastores & VMDKs | Virtual I/O Server (VIOS) with Shared Storage Pools |
 
 **Compute & Management Design**
 
