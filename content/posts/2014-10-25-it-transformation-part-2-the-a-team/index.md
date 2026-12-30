@@ -120,7 +120,7 @@ Which translates into the following common position titles:
 
 Your Architecture Office Organisation Chart will look like this:
 
-[![The_A_Team](/wp-content/uploads/2014/10/the_a_team.jpg)](/wp-content/uploads/2014/10/the_a_team.jpg)
+[![The_A_Team](/wp-content/uploads/2026/12/the_a_team.png)](/wp-content/uploads/2026/12/the_a_team.png)
 
 **Finding people** with all of these characteristics and skills **is very difficult**, so you will have **select people who complement each other**, so that as a team, every skill is covered.
 
@@ -143,7 +143,7 @@ The “Architecture Review Process” has the following steps:
 3. If the Proposed Architecture Design does not comply with the Target Architecture, it is returned to the Project Owner for correction.
 4. If the Proposed Architecture Design complies with the Target Architecture, it is declared Architecture Office Certified and the project can proceed to the implementation phase.
 
-[![IT_Architecture_Review_Process](/wp-content/uploads/2014/10/it_architecture_review_process.jpg)](/wp-content/uploads/2014/10/it_architecture_review_process.jpg)
+[![IT_Architecture_Review_Process](/wp-content/uploads/2026/12/it_architecture_review_process.png)](/wp-content/uploads/2026/12/it_architecture_review_process.png)
 
 **Other Resources**
 
