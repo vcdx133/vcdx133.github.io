@@ -29,7 +29,7 @@ There are a number of design decisions that need to be considered when using vSp
 
 The diagram below provides an overview of the use case.
 
-[![SDRS SIOC FAST](/wp-content/uploads/2014/05/sdrs-sioc-fast.jpg)](/wp-content/uploads/2014/05/sdrs-sioc-fast.jpg)
+[![SDRS SIOC FAST](/wp-content/uploads/2026/12/sdrs-sioc-fast.png)](/wp-content/uploads/2026/12/sdrs-sioc-fast.png)
 
 The use case mechanisms are:
 
