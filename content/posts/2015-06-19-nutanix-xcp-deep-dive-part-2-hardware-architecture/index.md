@@ -58,7 +58,7 @@ The Nutanix Xtreme Computing Platform has the following hardware architecture:
 - The Mid-Plane distributes power to the fans and Node Mainboards via the same printed circuit board that contains the SCSI controller chipset
 - The performance fans are located between the Mid-Plane and Node sleds to suck cold air from the front of the Block and push heated air from the rear of the chassis, cooling each Node sled in the process
 
-[![Nutanix_XCP_Hardware_Architecture](/wp-content/uploads/2015/06/nutanix_xcp_hardware_architecture.jpg)](/wp-content/uploads/2015/06/nutanix_xcp_hardware_architecture.jpg)
+[![Nutanix_XCP_Hardware_Architecture](/wp-content/uploads/2026/12/nutanix_xcp_hardware_architecture.png)](/wp-content/uploads/2026/12/nutanix_xcp_hardware_architecture.png)
 
 **Hardware Design Analysis of the NX-1050 (SuperMicro OEM)**
 
