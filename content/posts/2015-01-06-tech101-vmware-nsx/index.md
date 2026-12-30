@@ -28,7 +28,7 @@ A little bit of history will also clarify things.  VMware acquired Nicira in 20
 
 The diagram below illustrates the NSX architecture, complete with physical infrastructure.  Note, storage virtualisation has been deliberately left out of the diagram since it is not in-scope.  The “P2V” lines denote the possible NSX overlay to physical network integrations.
 
-[![Tech101_NSX](/wp-content/uploads/2015/01/tech101_nsx.jpg)](/wp-content/uploads/2015/01/tech101_nsx.jpg)
+[![Tech101_NSX](/wp-content/uploads/2026/12/tech101_nsx.png)](/wp-content/uploads/2026/12/tech101_nsx.png)
 
 **NSX for vSphere (NSX-v)**
 
