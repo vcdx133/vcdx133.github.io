@@ -14,7 +14,7 @@ tags:
   - "Performance Testing"
   - "Virtual SAN"
   - "VMware I/O Analyser Fling"
-  - "VSAN"
+  - "vSAN"
 wp_id: 481
 showComments: true
 featureimage: "feature.jpg"

@@ -11,7 +11,7 @@ categories:
 tags:
   - "HCI Acceleration Kit"
   - "VMworld 2017 US"
-  - "VSAN"
+  - "vSAN"
 wp_id: 7321
 showComments: true
 featureimage: "feature.jpg"

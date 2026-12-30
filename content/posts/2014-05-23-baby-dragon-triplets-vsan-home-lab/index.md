@@ -13,8 +13,8 @@ tags:
   - "flash drive"
   - "Home Lab"
   - "Hyper-converged Infrastructure"
-  - "VSAN"
-  - "VSAN Beta"
+  - "vSAN"
+  - "vSAN Beta"
 wp_id: 439
 showComments: false
 featureimage: "feature.jpg"

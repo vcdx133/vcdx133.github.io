@@ -14,9 +14,9 @@ tags:
   - "VM Storage Policies"
   - "vmk"
   - "VMware"
-  - "VSAN"
-  - "VSAN Cluster"
-  - "VSAN Observer"
+  - "vSAN"
+  - "vSAN Cluster"
+  - "vSAN Observer"
 wp_id: 2139
 showComments: false
 featureimage: "feature.jpg"

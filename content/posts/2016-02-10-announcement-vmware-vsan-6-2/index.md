@@ -11,7 +11,7 @@ tags:
   - "6.2"
   - "Virtual SAN"
   - "VMware"
-  - "VSAN"
+  - "vSAN"
 wp_id: 5947
 showComments: true
 featureimage: "feature.jpg"
