@@ -44,7 +44,19 @@ Any IT professional who wants to develop their skills when not at work, there ar
 
 **Bill of Materials**
 
-[![Home_Lab_BoM](/wp-content/uploads/2014/05/home_lab_bom.jpg)](/wp-content/uploads/2014/05/home_lab_bom.jpg)
+| **Qty** | **Description** | **Unit Price (SAR)** | **Price (SAR)** | **Price (USD)** |
+|---|---|---|---|---|
+| 3 | Intel CPU 3.4 GHz 4 Core i7 4770 | SAR 1,250 | SAR 3,750 | $1,000 |
+| 3 | ASUS Motherboard Z87 DELUXE/DUAL | SAR 1,325 | SAR 3,975 | $1,060 |
+| 6 | Corsair Memory 8GB DDR3 | SAR 300 | SAR 1,800 | $480 |
+| 3 | Corsair 240GB SSD Drive | SAR 800 | SAR 2,400 | $640 |
+| 3 | Western Digital Green 2TB SATA Drive | SAR 350 | SAR 1,050 | $280 |
+| 3 | Corsair 32GB Flash Memory USB | SAR 115 | SAR 345 | $92 |
+| 3 | Corsair Carbide Series SPEC-01 Tower | SAR 275 | SAR 825 | $220 |
+| 3 | CM 620W Thunder Power Supply | SAR 390 | SAR 1,170 | $312 |
+| 1 | Cisco SG-200-26 | SAR 1,150 | SAR 1,150 | $307 |
+| 6 | 1m Cat-6 Patch Cables | SAR 5 | SAR 30 | $8 |
+|  |  | **Total Price** | SAR 16,495 | $4,399 |
 
 **If you are in Riyadh, Saudi Arabia:** Computer Souq, Olaya Street, Riyadh, KSA: [Softland PC Hardware and Accessories](http://www.softland.com.sa) and [Anas AlZaid Trading Company Networks and Wireless](https://www.daleeli.com/en/profile/Anas-Al-Zaid-Trading-Est./152675) (both stores are directly behind the Golden Tulip on the corner of Makkah and King Fahad Roads).
 
