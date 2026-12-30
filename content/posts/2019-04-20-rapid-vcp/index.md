@@ -27,7 +27,15 @@ You can deduce from the list above, that the VCP plays a big part in how a VMwar
 
 The table below shows that VCP-NV 2019 is the only one to provide a free upgrade with the online “What’s New” course. VCP-DCV 2019 and VCP-CMA 2019 require a hefty fee (might as well read the free documentation and spend $250 to take the new exam instead) and the EUC tracks do not support it, you have to sit the latest exam – no bueno!
 
-[![](/wp-content/uploads/2019/04/vcp-2019-list.png)](/wp-content/uploads/2019/04/vcp-2019-list.png)You may make the argument that VMware will not generate education and certification revenue. My opinion is that every VMware partner makes a significant recurring investment in VMware training and certification to become a partner and maintain that skill-set. VMware wants to increase their revenues year-on-year and the VMware partner eco-system is responsible for a large percentage of those revenues. Remember that some vendors (e.g. Nutanix) provide all of their online and on-site training services for free; they understand that partner training is good for business.
+| **VCP Certification** | **Upgrade with "What's New" course?** | **Cost of "What's New" course?** |
+|---|---|---|
+| VCP-DCV 2019 | Yes | $1,530 |
+| VCP-CMA 2019 | Yes | $850 |
+| VCP-NV 2019 | Yes | Free |
+| VCP-DTM 2019 | No | N/A |
+| VCP-DW 2019 | No | N/A |
+
+You may make the argument that VMware will not generate education and certification revenue. My opinion is that every VMware partner makes a significant recurring investment in VMware training and certification to become a partner and maintain that skill-set. VMware wants to increase their revenues year-on-year and the VMware partner eco-system is responsible for a large percentage of those revenues. Remember that some vendors (e.g. Nutanix) provide all of their online and on-site training services for free; they understand that partner training is good for business.
 
 My hope is that VMware Education modifies their upgrade policies for VCP (and possibly VCAP), to give partners and customers the ability to complete a free online course to maintain their service & solution competencies. [I still have a strong opinion that the Master Service Competencies should also have a mandatory VCDX requirement (including the SDDC Service Competency).](/2018/01/08/vcdx-vmware-premier-partner-level-requirement/)
 
