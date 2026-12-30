@@ -18,6 +18,10 @@ showComments: false
 
 I was on a group VCDX conference call with [Chris Colotti](https://twitter.com/ccolotti), [Matt Vandenbeld](https://twitter.com/vcloudmatt), [Alexander Thoma](https://twitter.com/vcdx026), [Karl Childs](https://twitter.com/karlchilds) and a few other VCDX’s, where the discussion focused on the upcoming PEX VCDX Workshop (formerly known as the bootcamps).  One of the key messages from Chris, Matt and Alex that is going to be delivered to VCDX candidates: **“During the Design and Troubleshooting scenarios, be careful about what questions you ask and make sure you listen to the Panelist’s answer and react to it.” – Matt Vandenbeld**
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 A trend has evolved where candidates are simply asking a lot of questions, shotgun style, and then moving on without reacting to the responses.  If you ask general questions, you will get general answers.  You are there to demonstrate your expertise, not ask as many possible questions in the given time.  So make sure you know your stuff, be prepared and demonstrate your skills.
