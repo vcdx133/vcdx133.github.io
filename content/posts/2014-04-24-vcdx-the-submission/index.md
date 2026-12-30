@@ -17,6 +17,10 @@ showComments: true
 
 You have picked the date for your Defence, where the Design submission is 60 days before.  As the date approaches, you start counting days and estimating hours of effort to complete your submission.  You start pulling all nighters to get things done; there do not seem to be enough hours in each day.  On a regular basis, you will be tempted to give up; it is too much effort, but you have come so far, so you push through and make it happen.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 The VCDX Program will be emailing you reminders and instructions for the submission process.
