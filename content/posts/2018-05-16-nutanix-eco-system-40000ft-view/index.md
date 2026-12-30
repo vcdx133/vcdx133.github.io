@@ -23,16 +23,16 @@ High level description of each Nutanix component with a link to the relevant pro
 
 - [Nutanix Beam: Multi-Cloud Governance SaaS.](https://www.nutanix.com/products/beam/)
 - [Nutanix Xtract: VM and Database migration platform.](https://www.nutanix.com/products/tools-and-technologies/xtract/)
-- [Nutanix X-Ray: Automated test platform.](https://web.archive.org/web/20190716203354/https://next.nutanix.com/nutanix-x-ray-18/x-ray-downloads-and-documentation-27722)
+- [Nutanix X-Ray: Automated test platform.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBIVQf_ssoXQ6eFkJ-8RYJ7AXsg6fn2zxZKugqgkN_is-0)
 - [Nutanix Era: Database Lifecycle Management PaaS.](https://www.nutanix.com/products/era/)
 - [Nutanix Calm: Application Lifecycle Management and Cloud Orchestration.](https://www.nutanix.com/products/calm/)
 - [Nutanix Xi Cloud Services: Native extension to the Nutanix Enterprise Cloud OS.](https://www.nutanix.com/products/xi-cloud-services/)
 - [Nutanix Flow: Advanced Networking and Application Centric Network Security.](https://www.nutanix.com/products/flow/)
 - Nutanix Prism Central: Manager of clusters, also hosts Calm IaaS service and basic Self-Service Portal.
 - [Nutanix AFS: File storage services.](https://www.nutanix.com/products/acropolis/file-services/)
-- [Nutanix ABS: iSCSI Block storage services.](https://web.archive.org/web/20180829223249/https://www.nutanix.com/products/acropolis/block-services/)
+- [Nutanix ABS: iSCSI Block storage services.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvxMrqiA5PRIdyVudjXEpVAWbtrGWjQZ0DXqX3TED1YZ8)
 - Nutanix AOSS: Object storage services.
-- [Nutanix ACS: Container storage services.](https://web.archive.org/web/20180829234003/https://www.nutanix.com/products/acropolis/container-storage/)
+- [Nutanix ACS: Container storage services.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAk2eBD7gJdTaB2n3b-nHVuAb99Pe85ELptRKv5U4gF7TQ)
 - Nutanix LCM: Software and firmware lifecycle management.
 - [Nutanix Prism Element: One-click infrastructure operations.](https://www.nutanix.com/products/prism/)
 - [Nutanix AHV: Cloud optimized hypervisor based upon KVM.](https://www.nutanix.com/products/acropolis/virtualization/)
