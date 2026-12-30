@@ -33,7 +33,43 @@ The performance testing was executed with two tools:
 
 **Iometer – Results**
 
-[![Iometer](/wp-content/uploads/2014/05/iometer4.jpg)](/wp-content/uploads/2014/05/iometer4.jpg)
+**Win2012 Iometer with 3 Ubuntu Dynamo VMs (each with 8 Disks)**
+
+**VMware VSAN 2M IOPS Blog - Test 1**
+
+| 4K 100% Read 80% Random OIO 16 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1<br>Host 2<br>Host 3 | 7,778 | 30.38 | 49ms |
+
+**VMware VSAN 2M IOPS Blog - Test 2**
+
+| 4K 70% Read 80% Random OIO 8 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1<br>Host 2<br>Host 3 | 7,243 | 28.29 | 27ms |
+
+**Equivalent of VMware I/O Analyser"4k_50read_100rand" Workload**
+
+| 4K 50% Read 100% Random OIO 16 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1<br>Host 2<br>Host 3 | 6,636 | 25.92 | 58ms |
+
+**Equivalent of VMware I/O Analyser "MAX IOPS" Workload**
+
+| 512b 100% Read 0% Random OIO 32 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1<br>Host 2<br>Host 3 | 14,174 | 6.92 | 54ms |
+
+**Equivalent of VMware I/O Analyser Fling "4k_100read_0rand" Workload**
+
+| 4K 100% Read 0% Random OIO 16 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1<br>Host 2<br>Host 3 | 12,277 | 47.96 | 31ms |
+
+**Equivalent of VMware I/O Analyser "MAX Throughput" Workload**
+
+| 512K 100% Read 0% Random OIO 32 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1<br>Host 2<br>Host 3 | 547 | 273.94 | 1,399ms |
 
 **VMware I/O Analyser – Test configuration**
 
@@ -41,7 +77,43 @@ The performance testing was executed with two tools:
 
 **VMware I/O Analyser – Results**
 
-[![VMware_IO_Analyser_Fling](/wp-content/uploads/2014/05/vmware_io_analyser_fling.jpg)](/wp-content/uploads/2014/05/vmware_io_analyser_fling.jpg)
+**VMware I/O Analyser Fling**
+
+**"4k_50read_100rand" Workload**
+
+| 4K 50% Read 100% Random OIO 16 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1 | 2,250 | 8.79 | 8ms |
+| Host 2 | 2,134 | 8.33 | 8ms |
+| Host 3 | 2,617 | 10.22 | 7ms |
+|  | 7,001 | 27.34 |  |
+
+**"MAX IOPS" Workload**
+
+| 512b 100% Read 0% Random OIO 32 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1 | 14,853 | 7.25 | 2ms |
+| Host 2 | 14,747 | 7.2 | 2ms |
+| Host 3 | 16,607 | 8.11 | 2ms |
+|  | 46,207 | 22.56 |  |
+
+**"4k_100read_0rand" Workload**
+
+| 4K 100% Read 0% Random OIO 16 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1 | 8,480 | 33.12 | 2ms |
+| Host 2 | 8,580 | 33.52 | 2ms |
+| Host 3 | 11,106 | 43.39 | 2ms |
+|  | 28,166 | 110.03 |  |
+
+**"MAX Throughput" Workload**
+
+| 512K 100% Read 0% Random OIO 32 | IOPS | MBPS | Avg Latency |
+|---|---|---|---|
+| Host 1 | 69 | 34.64 | 466ms |
+| Host 2 | 69 | 34.46 | 461ms |
+| Host 3 | 70 | 35.19 | 469ms |
+|  | 208 | 104.29 |  |
 
 **Observations**
 
