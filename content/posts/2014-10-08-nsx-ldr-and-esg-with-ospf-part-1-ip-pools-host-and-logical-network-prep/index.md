@@ -42,7 +42,7 @@ This is a five part series describing the steps to deploy DLR and ESG with OSPF:
 
 This configuration is the most simple that you can have, whilst having all of the components of NSX deployed.  The idea is to see dynamic routing with logical switches in action for the first time.
 
-[![NSX_DLR_ESG_OSPF_Overview](/wp-content/uploads/2014/10/nsx_dlr_esg_ospf_overview2.jpg)](/wp-content/uploads/2014/10/nsx_dlr_esg_ospf_overview2.jpg)
+[![NSX_DLR_ESG_OSPF_Overview](/wp-content/uploads/2026/12/nsx_dlr_esg_ospf_overview2.png)](/wp-content/uploads/2026/12/nsx_dlr_esg_ospf_overview2.png)
 
 This configuration uses the following NSX features:
 
