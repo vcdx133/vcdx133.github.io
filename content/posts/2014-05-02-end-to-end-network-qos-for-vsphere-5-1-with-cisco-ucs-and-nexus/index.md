@@ -29,7 +29,7 @@ This article builds upon the white papers and blogs that are available (listed b
 
 The diagram below provides an overview of the use case.
 
-[![nwendtoendqos](/wp-content/uploads/2014/04/nwendtoendqos.jpg)](/wp-content/uploads/2014/04/nwendtoendqos.jpg)
+[![nwendtoendqos](/wp-content/uploads/2026/12/nwendtoendqos.png)](/wp-content/uploads/2026/12/nwendtoendqos.png)
 
 The use case mechanisms are:
 
@@ -87,7 +87,7 @@ NOTE: VDS could be replaced with the Cisco Nexus 1000V, however that is outside 
 
 For Example:
 
-[![VDS with UCS vNICs](/wp-content/uploads/2014/05/vds-with-ucs-vnics.jpg)](/wp-content/uploads/2014/05/vds-with-ucs-vnics.jpg)
+[![VDS with UCS vNICs](/wp-content/uploads/2026/12/vds-with-ucs-vnics.png)](/wp-content/uploads/2026/12/vds-with-ucs-vnics.png)
 
 **Network I/O Control**
 
@@ -117,7 +117,7 @@ Multiple VDS with multiple uplinks per VDS can be used to separate traffic types
 
 For Example:
 
-[![NIOC with UCS QoS](/wp-content/uploads/2014/05/nioc-with-ucs-qos.jpg)](/wp-content/uploads/2014/05/nioc-with-ucs-qos.jpg)
+[![NIOC with UCS QoS](/wp-content/uploads/2026/12/nioc-with-ucs-qos.png)](/wp-content/uploads/2026/12/nioc-with-ucs-qos.png)
 
 **Cisco Nexus Switches**
 
@@ -135,7 +135,7 @@ The QoS Map settings will match the Logical End-to-End Network QoS design.  L2
 
 For Example:
 
-[![Nexus vPC](/wp-content/uploads/2014/05/nexus-vpc.jpg)](/wp-content/uploads/2014/05/nexus-vpc.jpg)
+[![Nexus vPC](/wp-content/uploads/2026/12/nexus-vpc.png)](/wp-content/uploads/2026/12/nexus-vpc.png)
 
 Related Resources:
 
