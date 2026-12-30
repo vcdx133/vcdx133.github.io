@@ -51,4 +51,4 @@ During your presentation, you are detailing the highlights of your design and ho
 
 The only caveat to this strategy, is using EOL hardware/software from an ancient project (3 plus years ago).  This makes it difficult to justify the risk of using EOL infrastructure.  My advice, update the solution accordingly before submission.
 
-[![VCDX_Implementation_Plan](/wp-content/uploads/2015/08/vcdx_implementation_plan3.jpg)](/wp-content/uploads/2015/08/vcdx_implementation_plan3.jpg)
+[![VCDX_Implementation_Plan](/wp-content/uploads/2026/12/vcdx_implementation_plan3.png)](/wp-content/uploads/2026/12/vcdx_implementation_plan3.png)
