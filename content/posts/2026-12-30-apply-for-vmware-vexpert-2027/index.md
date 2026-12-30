@@ -49,7 +49,7 @@ The award does not renew automatically, existing vExperts need to submit an appl
 
 Before you can apply, you need an account on the [vExpert application portal](https://vexpert.vmware.com/apply). You can log in or create a new account there.
 
-You can update or edit your vExpert application throughout the year, except during the voting period. When the submission period opens, that is your chance to finalize your application before the deadline. After the submission period ends, applications close for voting. The portal notes that there are two chances to apply each year: the first submission period starts in December and ends in mid-January, and a second period lets those who missed the first, or didn't receive the award, reapply without waiting a whole year.
+You can update or edit your vExpert application throughout the year, except during the voting period. When the submission period opens, that is your chance to finalize your application before the deadline. After the submission period ends, applications close for voting. There are two chances to apply each year: the first submission period starts in December and ends in mid-January, and a second period lets those who missed the first, or didn't receive the award, reapply without waiting a whole year.
 
 If you want help, you can work with a vExpert PRO from your region, listed in the vExpert PRO directory. It is also worth checking the vExpert Best Practice Guide for tips on what to include or leave out of your application and any appeal.
 
