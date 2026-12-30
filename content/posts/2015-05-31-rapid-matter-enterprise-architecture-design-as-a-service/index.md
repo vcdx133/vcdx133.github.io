@@ -64,7 +64,7 @@ featureimage: "feature.jpg"
 
 **Logical Design Concept**
 
-[![RapidMatter_Logical_Design_Concept](/wp-content/uploads/2015/06/rapidmatter_logical_design_concept.jpg)](/wp-content/uploads/2015/06/rapidmatter_logical_design_concept.jpg)
+[![RapidMatter_Logical_Design_Concept](/wp-content/uploads/2026/12/rapidmatter_logical_design_concept.png)](/wp-content/uploads/2026/12/rapidmatter_logical_design_concept.png)
 
 Major functional areas:
 
