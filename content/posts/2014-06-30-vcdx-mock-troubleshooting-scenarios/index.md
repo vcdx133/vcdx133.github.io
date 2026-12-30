@@ -30,4 +30,4 @@ Here they are in PDF format:
 - [VCDX Mock Troubleshooting Scenario 1](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQADc79dgGCURrveWu_p-AcaAcW5EMzSeWyHQnrjtSxCk1E)
 - [VCDX Mock Troubleshooting Scenario 2](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAN5-ZO5ZMQS7TXv-QLt4RVAR9PJzGTHVt9OZ3eQOah9Dc)
 
-There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication and via [Frank Büchsel](https://web.archive.org/web/20141129205411/http://fbuechsel.eu/2014/09/08/vcdx-troubleshooting-mock-scenarios/).
+There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication and via [Frank Büchsel](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCWAIznhOLWS6hFHXn3LPRVAdgGladuHCqvCt-PMmJRZVU).
