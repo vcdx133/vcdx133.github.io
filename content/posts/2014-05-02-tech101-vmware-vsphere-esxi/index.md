@@ -33,7 +33,7 @@ This diagram illustrates the four fundamental layers of vSphere (click on imag
 
 The vSphere Management and Automation layers (vCenter, vCOPs, vCD, vCAC, etc.) are deliberately excluded to keep it simple.
 
-[![vsphere esxi stack](/wp-content/uploads/2014/05/vsphere-esxi-stack.jpg)](/wp-content/uploads/2014/05/vsphere-esxi-stack.jpg)
+[![vsphere esxi stack](/wp-content/uploads/2026/12/vsphere-esxi-stack.png)](/wp-content/uploads/2026/12/vsphere-esxi-stack.png)
 
 The following sites provided the details of each stack and should be used for additional information:
 
