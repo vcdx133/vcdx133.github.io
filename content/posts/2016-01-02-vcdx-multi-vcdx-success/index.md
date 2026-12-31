@@ -23,7 +23,7 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
@@ -35,7 +35,7 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
 - **Desktop Triple VCDX:** DCV, NV, and DTM.
 - **Elite Quadruple VCDX:** DCV, NV, CMA, and DTM.
 
-**[Pre-requisites](http://vcdx.vmware.com/policies-and-procedures)**
+**[Pre-requisites](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdWVIfC8xvT55UuekZV_u0Ac3sKIz-aEYUfXW4GxrNxTQ)**
 
 - Existing VCDX in the VMware eco-system.
 - If you are VCDX-NV (NSX-MH) then you will be required to attend a panel defence.
