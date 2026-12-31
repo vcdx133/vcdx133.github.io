@@ -213,12 +213,12 @@ This is a high level component view of NSX for vSphere.  For a detailed diagram
 **Additional Resources**
 
 - [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
-- [VMware Education will be releasing their VMware NSX Troubleshooting and Operations course soon](http://mylearn.vmware.com/mgrreg/courses.cfm?ui=www_edu&a=one&id_subject=61125?src=vmw_so_vex_rvand_772)
+- VMware Education will be releasing their VMware NSX Troubleshooting and Operations course soon
 - [NSX vSphere Troubleshooting by Sebastien Braun](http://www.yet.org/2014/09/nsxv-troubleshooting/)
-- [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](https://lostdomain.org/vcix-nv-study-guide/)
-- [Troubleshooting NSX-V Controller by Roie Ben Haim](http://www.routetocloud.com/2014/11/troubleshooting-nsx-v-controller/)
-- [NSX-v Troubleshooting L2 Connectivity by Roie Ben Haim](http://www.routetocloud.com/2014/12/nsx-v-troubleshooting-connectivity-in-l2-segment/)
-- [NSX Distributed Firewall Deep Dive by Roie Ben Haim](http://www.routetocloud.com/2015/04/nsx-distributed-firewall-deep-dive/)
-- [NSX-v Troubleshooting Links by Roie Ben Haim](http://www.routetocloud.com/troubleshooting-links/)
-- [NSX Compendium by Network Inferno](http://networkinferno.net/nsx-compendium)
-- [Some useful NSX Troubleshooting Tips by Cormac Hogan](http://cormachogan.com/2014/09/12/some-useful-nsx-troubleshooting-tips/)
+- [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBe8S4IVw0nToftDU9HIaYxAewClEb3T71VgfhuYJJvnhQ)
+- [Troubleshooting NSX-V Controller by Roie Ben Haim](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBVFQAkc6hfT7wOwlErTW9kAThUCAi5yHD_I-3Rs4YkIH8)
+- [NSX-v Troubleshooting L2 Connectivity by Roie Ben Haim](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB4aArtVYHzRofJ47CH798QATdLQ9z29IJbGUfQgcjfRHM)
+- [NSX Distributed Firewall Deep Dive by Roie Ben Haim](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQALSLCZPSz9S5bLg-NM97ulAXZC7-xc132UJ_AL0H8mNWg)
+- [NSX-v Troubleshooting Links by Roie Ben Haim](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBLTRf9ANKyRoBGC7QI0R4yAWqH9jfqFR9wDR8uHtZ_c_4)
+- [NSX Compendium by Network Inferno](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB4GDssMGbuSqlQhHhjbR3jAWoQHpheaIeh09zYIlnnpEU)
+- [Some useful NSX Troubleshooting Tips by Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoyTsUI7aKTaPSTBq-py8fAYHFHmLg0A-vB9-JFsPMtoc)
