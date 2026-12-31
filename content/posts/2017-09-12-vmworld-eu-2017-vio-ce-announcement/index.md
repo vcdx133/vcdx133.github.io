@@ -25,4 +25,4 @@ What is NFV? These are virtualised Carrier/SP services that have historically ru
 - Multi-tenancy and VNF resource reservation
 - Dynamic Resource Scaling
 - Advanced Networking
-- More information here: [VMware Telco NFV Blog – Production Ready OpenStack Cloud, obviously](https://blogs.vmware.com/telco/production-ready-nfv-openstack/), [VIO-CE Press Release](https://www.vmware.com/company/news/releases/vmw-newsfeed.VMware-Offers-Communications-Service-Providers-the-Fastest-Path-to-OpenStack-for-Network-Functions-Virtualization.2186745.html), [VMware Solution Exchange NFV partners](https://marketplace.vmware.com/vsx/content/network-functions-virtualization).
+- More information here: [VMware Telco NFV Blog – Production Ready OpenStack Cloud, obviously](https://blogs.vmware.com/telco/production-ready-nfv-openstack/), VIO-CE Press Release, VMware Solution Exchange NFV partners.
