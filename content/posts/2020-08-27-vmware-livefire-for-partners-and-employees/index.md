@@ -13,16 +13,16 @@ wp_id: 9242
 showComments: false
 ---
 
-VMware offers employees and VMware Partners the opportunity to attend [VMware Livefire advanced training](https://livefire.solutions) each year. These are advanced courses where experts collaborate through training, lab exercises and discussions on how to implement enterprise-level VMware solutions.
+VMware offers employees and VMware Partners the opportunity to attend [VMware Livefire advanced training](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAPlTeLyttBTZDmTUQhniukATP85rx_pgEpBWx3UszlyWI) each year. These are advanced courses where experts collaborate through training, lab exercises and discussions on how to implement enterprise-level VMware solutions.
 
 VMware Livefire course catalog (as of writing – it constantly changes):
 
-- [Cloud Native: Run Modern Applications](https://www.dropbox.com/s/u50sg3i4irzzx0j/Cloud%20Native%20LF%20RMA%20Datasheet%20FY2021.pdf?dl=0)
-- [Multi-Cloud: Advanced Integration](https://www.dropbox.com/s/asdxb8i81ut6zab/MultiCloud%20Livefire%20AI%20Datasheet%20FY2021.pdf?dl=0)
-- [Multi-Cloud: Architecture & Design](https://www.dropbox.com/s/lm7v58y9k401eqq/MultiCloud%20Livefire%20AD%20Datasheet%20FY2021.pdf?dl=0)
-- [NSX-T: Next Generation Cloud Networking](https://www.dropbox.com/s/ubg2gqtf6zrsjja/NSX-T%20LF%20NGCN%20Datasheet%20FY2021.pdf?dl=0)
-- [Digital Workspace: Zero Trust Journey](https://www.dropbox.com/s/b8en698b65efqnf/Digital%20Workspace%20Livefire%20ZTJ%20Datasheet%20FY2021.pdf?dl=0)
-- [Digital Workspace: Architecture & Design](https://www.dropbox.com/s/01uzgomx83gk04y/Digital%20Workspace%20Livefire%20AD%20Datasheet%20FY2019.pdf?dl=0)
+- Cloud Native: Run Modern Applications
+- Multi-Cloud: Advanced Integration
+- Multi-Cloud: Architecture & Design
+- NSX-T: Next Generation Cloud Networking
+- Digital Workspace: Zero Trust Journey
+- Digital Workspace: Architecture & Design
 - Various 1-day offerings that are a small subset of the above 4-day courses
 
 The value of attending:
