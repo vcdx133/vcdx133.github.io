@@ -172,7 +172,7 @@ This is an aggregration of resources for VMware NSX.
 - [Demo: End to end, hop by hop, physical and virtual network flow visibility with NSX by Brad Hedlund](https://bradhedlund.com/2014/09/02/demo-end-to-end-hop-by-hop-physical-and-virtual-network-flow-visibility-with-nsx/)
 - [Video interview: Network Virtualization and VMware NSX with Brad Hedlund (VMworld 2013)](https://bradhedlund.com/2013/08/28/video-interview-network-virtualization-and-vmware-nsx/)
 - [Open Networking Summit 2011 – The Future of Networking and the Past of Protocols by Scott Shenker](https://www.youtube.com/watch?v=YHeyuD89n1Y)
-- [VMworld 2014 – NSX Networking sessions (including vRA/vROps/vRO integration) – **NEW!**](http://www.vmworld.com/community/sessions/2014/)
+- [VMworld 2014 – NSX Networking sessions (including vRA/vROps/vRO integration) – **NEW!**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQFdiPVc1iSor8zDWuhOh4AcA_Ii1hW8xHU_MGtiuzODo)
 
 **NSX Books**
 
