@@ -43,7 +43,7 @@ Some initial pointers:
 - **Reason out loud**, you cannot be graded on your thought process if you are silent.
 - Be mindful of the 15 minute timer, stick to your strategy and be wary of the “Rabbit Hole” – do not get stuck in one section, spinning your wheels, asking questions that do not advance and improve your position.
 
-[![Troubleshooting_Scenario](/wp-content/uploads/2014/06/troubleshooting_scenario.jpg)](/wp-content/uploads/2014/06/troubleshooting_scenario.jpg)
+[![Troubleshooting_Scenario](troubleshooting-scenario-strategy.png)](troubleshooting-scenario-strategy.png)
 
 **Questions to Consider (1-5min)**
 
