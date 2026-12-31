@@ -17,26 +17,26 @@ The following announcements where made at VMworld US 2018 this week.
 
 **In a nutshell:**
 
-- [VMware vSphere Platinum Edition – includes AppDefense (and VMConAWS credits for 5+ CPU purchases).](https://blogs.vmware.com/vsphere/2018/08/under-the-hood-vsphere-platinum.html)
-- [VMware vSphere 6.7 Update 1 released](https://blogs.vmware.com/vsphere/2018/08/under-the-hood-vsphere-6-7-update-1.html) (including [vSAN 6.7 Update 1](https://blogs.vmware.com/virtualblocks/2018/08/27/whats-new-in-vsan-6-7-update-1)).
-- [VMware vRealize Automation 7.5 released.](https://blogs.vmware.com/management/2018/08/whats-new-vrealize-automation-7-5.html)
-- [VMware vRealize Operations 7.0 released.](https://blogs.vmware.com/management/2018/03/self-driving-operations-whats-new-vrealize-operations-6-7.html)
-- [VMware vRealize Log Insight 4.7 released.](https://blogs.vmware.com/management/2018/08/vrealize-log-insight-4-7-september-2018-new-release.html)
-- [VMware vRealize Network Insight 3.9 released.](https://blogs.vmware.com/management/2018/08/vmware-vrealize-network-insight-3-9.html)
+- [VMware vSphere Platinum Edition – includes AppDefense (and VMConAWS credits for 5+ CPU purchases).](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDfdAYcqyISQqVNEuMPPAOAAaf10ZnBW9Bw2XFI9sc0K6w)
+- [VMware vSphere 6.7 Update 1 released](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCInrYiT8rVSY_yUu5pgeDgAQcmVGW9n4x4PpZFbCdo1yw) (including vSAN 6.7 Update 1).
+- [VMware vRealize Automation 7.5 released.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDrG99iM4WOR5n1pUtm6C0mASGHu2vUCpPOxbmEKAk99JU)
+- [VMware vRealize Operations 7.0 released.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDhGVrdN1NVTa6Mej8YcbLUAYkvHL-HF9vGUWEG2tcHKsM)
+- [VMware vRealize Log Insight 4.7 released.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoPQeHq1J3SKXvzki8mSLLAWKzxq-reVIENbpxLP1AqE4)
+- [VMware vRealize Network Insight 3.9 released.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCbKO8SScZgQI-W9bJsxCwWAWenQBD73FyLam4Y2wNxkpY)
 - [VMware NSX-T Data Center 2.3 released.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA-oNmdWqH2Q7U6Xjf8sV_pAWO_I4gd0ZZRfe6d3pZ4x6Y)
 - [VMware Cloud Foundation 3.0 released.](https://blogs.vmware.com/cloud-foundation/2018/08/28/introduction-to-vmware-cloud-foundation-3-0/)
 - VMware Pulse IoT Center 2.0 released.
-- [Amazon RDS will be available to run on vSphere.](https://aws.amazon.com/rds/vmware/)
-- [VMware Cloud on AWS is available in Sydney, Australia. AWS EBS integration is also supported.](https://www.vmware.com/company/news/releases/vmw-newsfeed.VMware-Cloud-on-AWS-Expands-to-Asia-Pacific-Delivers-New-Enterprise-Capabilities.1556650.html)
-- [VMware Cloud Assembly – a new VMC offering that provides multi-cloud provisioning services.](https://cloud.vmware.com/cloud-assembly)
+- [Amazon RDS will be available to run on vSphere.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCxJpbYQD1yS5QioLG4BS1lAWS0w49-nzItgOEPZoiaeqM)
+- VMware Cloud on AWS is available in Sydney, Australia. AWS EBS integration is also supported.
+- VMware Cloud Assembly – a new VMC offering that provides multi-cloud provisioning services.
 - [VMware Cloud Secure State – multi-cloud governance and compliance service.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-eJ7N2omESZ91PmitEjFpAZMJJtATLygkRLfzYLp45Q8)
 - [VMware Cloud Wavefront enhancements – can monitor 100K containers and can monitor serverless applications.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-eJ7N2omESZ91PmitEjFpAZMJJtATLygkRLfzYLp45Q8)
 - [Tech Preview: vSphere ESXi will be supported on 64-bit ARM processors – this will be necessary for IoT/Edge use-cases.](https://www.theregister.co.uk/2018/08/27/vmware_esxi_arm64/)
-- [Tech Preview: Project Dimension is the VMware SDDC offered as a SaaS service. Great fit for IoT/Edge use-cases.](https://blogs.vmware.com/vsphere/2018/08/introducing-project-dimension.html)
+- [Tech Preview: Project Dimension is the VMware SDDC offered as a SaaS service. Great fit for IoT/Edge use-cases.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDA2GlOrpouQaFzDVjHYqqqATXfUg4mMeiLBbjDTXICcMw)
 - [Tech Preview: Project Magna – the AI based “self-driving” data center.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCUoShSg8PWQoXBRnMZ2wODAQBt2094nnZ6gUyH-uFUi0E)
 - [Tech Preview: Project Concord – VMware’s blockchain offering.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCUoShSg8PWQoXBRnMZ2wODAQBt2094nnZ6gUyH-uFUi0E)
 - [Dell Factory Services partnership – Workspace ONE is preinstalled for customers at the factory.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-eJ7N2omESZ91PmitEjFpAZMJJtATLygkRLfzYLp45Q8)
 - [Workspace ONE predictive patching.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-eJ7N2omESZ91PmitEjFpAZMJJtATLygkRLfzYLp45Q8)
 - [Tech Preview: Workspace ONE Trust Network – API framework that allows 3rd party solutions to integrate into Workspace ONE.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-eJ7N2omESZ91PmitEjFpAZMJJtATLygkRLfzYLp45Q8)
-- [Intent to acquire CloudHealth Technologies – which will be folded into their VMC portfolio.](https://www.cloudhealthtech.com/company/press/media-coverage/vmware-announces-intent-acquire-cloudhealth-technologies-global)
+- [Intent to acquire CloudHealth Technologies – which will be folded into their VMC portfolio.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDq0pn5b6uSRK2QhiRbkFNlAdVqrvh8YEutWvWtnFszQHE)
 - [VMware Skyline is GA.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC6gNg5MQ6lSJydY7FRcviVAcfgwrmaNaFbtcRF5wWi3ec)
