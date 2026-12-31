@@ -72,4 +72,4 @@ Azure currently lists all available services in 14 categories. Be aware that eac
 
 - [Pluralsight Azure Courses](https://www.pluralsight.com/search?q=azure)
 - [Microsoft Azure Documentation Portal](https://docs.microsoft.com/en-us/azure/)
-- [VMfocus Azure Series](https://vmfocus.com/azure-concepts/)
+- [VMfocus Azure Series](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSWAy4pXMpRZCmzmL1B0qtAbhFsSm6L60wKFr9kkNc2lE)
