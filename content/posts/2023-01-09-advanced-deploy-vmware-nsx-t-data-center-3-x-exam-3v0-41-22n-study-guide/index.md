@@ -16,7 +16,7 @@ showComments: false
 
 I took the [Advanced Deploy VMware NSX-T Data Center 3.x Exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBXouEAPP07SqHtgUq3pEleAa4ulcK17LwUF5aoTE-1V_Q) recently and these are my recommendations on preparing for this exam. This was a fun exam and I liked the fact that it provides brief objectives in each question and you are responsible for making sure all of the prerequisite settings are met before you can complete the primary task. This truly validates your advanced level of skill with NSX-T Data Center.
 
-This is a configuration based exam which uses the VMware Learning Platform (VLP), which has a very similar feel to the VMware Hands-On Labs. [Use VMware Hands On Lab 2225 NSX-T Advanced Networking as a preparation tool to experience the user interface.](https://labs.hol.vmware.com/HOL/catalogs/catalog/1936)
+This is a configuration based exam which uses the VMware Learning Platform (VLP), which has a very similar feel to the VMware Hands-On Labs. Use VMware Hands On Lab 2225 NSX-T Advanced Networking as a preparation tool to experience the user interface.
 
 NSX-T Data Center is a swiss-army knife of networking and security functionality, so you need to spend the time to prepare, because there are so many use-cases you can be asked to build. [Use the exam blueprint as a tracking tool for monitoring your readiness.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAuFuC3qSelQ4579srGBESbAZ7DDgECFbpQJxiRLmnvG6g)
 
@@ -28,7 +28,7 @@ Copy and paste is disabled and using the right mouse button can be problematic. 
 
 You can grab text from the lab manual into the console, which helps you save a significant amount of time retyping IP addresses and object names. However, this does not work for all NSX-T Manager screens and you will have to manually type these problematic fields.
 
-[VMware NSX-T Data Center 3.1 documentation](https://docs.vmware.com/en/VMware-NSX/index.html) PDFs are provided on the desktop, but do not rely on them, they should only be used as reference material if you need to query a specific setting. You will not have time to read and learn to complete all of the questions.
+[VMware NSX-T Data Center 3.1 documentation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAM_fLV7_vRSaP1-R2ZOyG6AUucceWf3H__vqVaeMmaI90) PDFs are provided on the desktop, but do not rely on them, they should only be used as reference material if you need to query a specific setting. You will not have time to read and learn to complete all of the questions.
 
 Time management is important, if you are unsure on how to complete a task, move onto the next one. Use a text file on the console to track your progress as you work through the exam. Once you reach question 16, check your notes and see which questions you can circle back to.
 
