@@ -73,8 +73,8 @@ It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the
 **Alternatives**
 
 - Server-Side Flash-Cache Acceleration – [VMware vFRC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCPAeByQ6xYRKoS6WA6s8JbARp8Ud8mWezKLIX5Npjie2k), [PernixData FVP](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDJap7GNJ0_Tb0M10YMRg52AeG8SiUsxqq4sawygHqqwbo), [EMC XtremSF/XtremCache](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAPRwNiEQdITYwpN2hYmCfAAf8eAg7dxADTuZXdoL8zzY0), etc.
-- Converged Infrastructure Solutions – [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
-- Other Hyper-Converged solutions – [VMware EVO:Rail](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAzzuYBi74zQIUcON5hpbA0Ab2J_870pJtTJfL5SNZC4sw), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), [Pivot3](http://pivot3.com/), etc.
+- Converged Infrastructure Solutions – [NetApp FlexPod](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAkPzADf8HzT46t0baOodbdAflfK_TvwvWqI9dZkfTxyRo), [VCE vBlock](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
+- Other Hyper-Converged solutions – [VMware EVO:Rail](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAzzuYBi74zQIUcON5hpbA0Ab2J_870pJtTJfL5SNZC4sw), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [Scale Computing](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCSDo-IrnNGQaWWdNLoH-4MAVSq0qRIkIAKX2lU7qWfAsg), [Pivot3](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDydEanqM9qSqcovMBeJtbgAQJKt9aA8U38EX-xOieQ5jg), etc.
 
 **Additional Resources**
 
