@@ -143,7 +143,7 @@ This is an aggregration of resources for VMware NSX.
 - [Thoughts on VMware’s NSX ICM course by vExperienced.co.uk](https://www.vexperienced.co.uk/2014/09/26/thoughts-on-vmwares-nsx-icm-course/)
 - [VCDX Link-O-Rama by Derek Seaman](https://www.derekseaman.com/2014/07/vcdx-link-o-rama.html)
 - [Released! – Pluralsight course “NSX configuration and administration” & “Network Services” by Jason Nash](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBVwnggeiUGTbiJcaklTfsFAWOfulfBSM8spwaI-QrsWcQ)
-- [Pluralsight – Cisco CCNA, CCNP, Nexus 1000V Training](http://www.pluralsight.com/search/?searchTerm=cisco)
+- Pluralsight – Cisco CCNA, CCNP, Nexus 1000V Training
 - [VCP-NV Blueprint Breakdown by vWilmo](https://vwilmo.wordpress.com/2014/10/27/vcp-nv-blueprint-breakdown/)
 - [Free VMware NSX training resources by Josh Odgers](https://www.joshodgers.com/2014/10/27/free-vmware-nsx-training-resources/)
 - [What I am using to learn NSX by Jonathon Frappier](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQChnvMqiUdPQ7wqQ800iHVPAVPSpF_GtMbjP6RnflGeQpc)
@@ -172,7 +172,7 @@ This is an aggregration of resources for VMware NSX.
 - [Demo: End to end, hop by hop, physical and virtual network flow visibility with NSX by Brad Hedlund](https://bradhedlund.com/2014/09/02/demo-end-to-end-hop-by-hop-physical-and-virtual-network-flow-visibility-with-nsx/)
 - [Video interview: Network Virtualization and VMware NSX with Brad Hedlund (VMworld 2013)](https://bradhedlund.com/2013/08/28/video-interview-network-virtualization-and-vmware-nsx/)
 - [Open Networking Summit 2011 – The Future of Networking and the Past of Protocols by Scott Shenker](https://www.youtube.com/watch?v=YHeyuD89n1Y)
-- [VMworld 2014 – NSX Networking sessions (including vRA/vROps/vRO integration) – **NEW!**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQFdiPVc1iSor8zDWuhOh4AcA_Ii1hW8xHU_MGtiuzODo)
+- VMworld 2014 – NSX Networking sessions (including vRA/vROps/vRO integration) – **NEW!**
 
 **NSX Books**
 
@@ -292,7 +292,7 @@ This is an aggregration of resources for VMware NSX.
 - [NSX L2 Bridging by Roie Ben Haim](https://roie9876.wordpress.com/2014/10/21/nsx-l2-bridging/)
 - [NSX Role Based Access Control by Roie Ben Haim](https://roie9876.wordpress.com/2014/10/19/nsx-role-based-access-control/)
 - [VMware NSX Edge Scale Out with Equal-Cost Multi-Path Routing by Roie Ben Haim](https://roie9876.wordpress.com/2014/10/08/vmware-nsx-edge-scale-out-with-equal-cost-multi-path-routing/)
-- [CheckPoint + NSX = 3 by Roie Ben Haim](http://www.routetocloud.com/2014/12/873/)
+- CheckPoint + NSX = 3 by Roie Ben Haim
 - [NSX-V Edge NAT by Roie Ben Haim](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDt0hsJCmt9TJ_YizSO-v72AZYaoaWPjM6fK3uySm9YMZM)
 - [Upgrade NSX-V, The right Way by Roie Ben Haim](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzXxwaLVZPS5_mqz7ASxJMAV0cjoa0eDJkz7H1ThdmOXo)
 
