@@ -37,6 +37,6 @@ This post is applicable to customers using VMware vCenter Server Appliance 6.5.
 
 **Background:**
 
-In vCenter Server for Windows, an administrator will use the Services MMC to manipulate vCenter Server services, however with vCSA, they are administered via CLI. vCSA service manipulation is also documented in [VMware KB 2109887](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDMOy2bpHUkS56UucIhAYE4AcW7Y9fduUNLHzqmrO6iz1I).
+In vCenter Server for Windows, an administrator will use the Services MMC to manipulate vCenter Server services, however with vCSA, they are administered via CLI. vCSA service manipulation is also documented in VMware KB 2109887.
 
 [![](/wp-content/uploads/2017/08/vcsa_services_1.jpeg)](/wp-content/uploads/2017/08/vcsa_services_1.jpeg) [![](/wp-content/uploads/2017/08/vcsa_services_3.jpeg)](/wp-content/uploads/2017/08/vcsa_services_3.jpeg)[![](/wp-content/uploads/2017/08/vcsa_services_4.jpeg)](/wp-content/uploads/2017/08/vcsa_services_4.jpeg)[![](/wp-content/uploads/2017/08/vcsa_services_2.jpeg)](/wp-content/uploads/2017/08/vcsa_services_2.jpeg)
