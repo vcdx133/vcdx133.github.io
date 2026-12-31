@@ -21,11 +21,11 @@ The following announcements where made at VMworld EU 2019 last week. VMware cont
 - [Workspace ONE “Day Zero” enhancements for users.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCAcE7adROOTI_M1UTgmcwzAejwtxHSW7YW_5Py8E2gqpk)
 - [Workspace ONE Zero Trust Security model.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA8H-nTvst8SZqX-JCbK4NgAXgisC5yk11VYUahuBkCE5I)
 - [Workspace ONE integration with Microsoft Endpoint Manager.](https://blogs.vmware.com/euc/2019/11/workspace-one-microsoft-endpoint-manager.html)
-- [Tanzu improvements.](https://cloud.vmware.com/tanzu)
+- Tanzu improvements.
 - [Project Maestro: Cloud Orchestrator for Cloud Service Providers.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAFfY7KAEa3TqWBhZURa7uPAaAocpBNub00Vaxi1MXttAM)
 - [Cloud Director service (vCD SaaS) added to VMC.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDZiEsADKkgSImQjaWeiDYTAdnK-lqqH6hDAPjdSoM7lWE)
 - [NSX Distributed IDS/IPS.](https://blogs.vmware.com/networkvirtualization/2019/11/extending-intrinsic-security.html)
-- [vROps Cloud Beta announced, sign up here.](https://cloud.vmware.com/vrealize-operations-cloud)
-- [Project Magna (Self-Driving Data Center with AI/ML engine) Beta announced, sign up here.](https://www.vmware.com/products/magna.html)
+- vROps Cloud Beta announced, sign up here.
+- [Project Magna (Self-Driving Data Center with AI/ML engine) Beta announced, sign up here.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCapFvD4uw5ToRcj96vagTnAfM3l67n5s02izuuCGTxbFw)
 - [VMware Cloud Foundation 3.9 announced.](https://www.vmware.com/products/cloud-foundation.html)
-- [vRNI 5.1 (and vRNI Cloud) announced.](https://blogs.vmware.com/management/2019/11/announcing-vrealize-network-insight-5-1.html)
+- [vRNI 5.1 (and vRNI Cloud) announced.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBSiAsyUFLDRrxqWFLHdIC3AQyixx2iR0102TanA0Y64HI)
