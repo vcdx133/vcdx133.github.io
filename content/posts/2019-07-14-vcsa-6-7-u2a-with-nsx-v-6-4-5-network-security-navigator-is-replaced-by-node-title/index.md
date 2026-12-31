@@ -32,6 +32,6 @@ This post is applicable to customers using VMware vCenter Server Appliance (vCSA
 
 **Background:**
 
-I have seen this problem using the Google Chrome browser with various versions of vSphere 6.7 and NSX-v. [The VMware vSphere UI design standards are documented here if you are interested in the UI layout.](https://code.vmware.com/web/standards/-/vsphere-web-client-environment)
+I have seen this problem using the Google Chrome browser with various versions of vSphere 6.7 and NSX-v. [The VMware vSphere UI design standards are documented here if you are interested in the UI layout.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD5nfYKiOB0Tov7AlzdoOWpAZAPp9ZNYb6juDlG36OqlwE)
 
 [![](/wp-content/uploads/2019/07/network-security-navigator-error.png)](/wp-content/uploads/2019/07/network-security-navigator-error.png) [![](/wp-content/uploads/2019/07/network-security-navigator-working.png)](/wp-content/uploads/2019/07/network-security-navigator-working.png)
