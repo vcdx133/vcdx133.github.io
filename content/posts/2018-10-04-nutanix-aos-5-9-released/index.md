@@ -27,9 +27,9 @@ This obviously also means that many of the supporting components of the Nutanix 
 
 **Resources:**
 
-- [Download Prism Central](https://portal.nutanix.com/#/page/releases/prismDetails)
-- [Prism Central Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Prism-Central-v59:Release-Notes-Prism-Central-v59)
-- [Download AOS](https://portal.nutanix.com/#/page/releases/nosDetails?targetId=5.9&targetVal=GA)
-- [AOS Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Acr-v59:Release-Notes-Acr-v59)
-- [Download AHV](https://portal.nutanix.com/#/page/static/hypervisorDetails)
-- [AHV Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-AHV-20170830-171:Release-Notes-AHV-20170830-171)
+- Download Prism Central
+- Prism Central Release Notes
+- Download AOS
+- AOS Release Notes
+- Download AHV
+- AHV Release Notes
