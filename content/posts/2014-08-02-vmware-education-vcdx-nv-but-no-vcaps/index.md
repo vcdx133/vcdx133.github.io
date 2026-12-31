@@ -19,7 +19,7 @@ showComments: true
 
 [![VCDX-NV](/wp-content/uploads/2026/12/vcdx-nv-e1406976575658.png)](/wp-content/uploads/2026/12/vcdx-nv-e1406976575658.png) In a previous post I have talked about the expected [VCDX program announcements at VMworld 2014](https://vcdx133.com/2014/07/31/vmworld-2014-vcdx-program-announcements/).  There is now a very strong rumour that the first VCDX-NV candidates will be defending their designs next week.  The first batch of **newly minted VCDX-NVs** will likely be celebrated at the **VMworld US – VCDX/vExpert party**.  This was intimated by the [“VCDX-NV” option present in the VCDX/vExpert party registration](/wp-content/uploads/2014/08/vcdx_party.jpg).
 
-From reading the [VMware NSX Training and Certification page](http://mylearn.vmware.com/mgrReg/plan.cfm?plan=48389&ui=www_edu#cert), it appears that there will be three levels to the **VMware Network Virtualisation Certification Program**:
+From reading the [VMware NSX Training and Certification page](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDZiZ8rdyq0QZOqzYzhyBsjAbeXjSTgbUqc3-Zmis4YJqs), it appears that there will be three levels to the **VMware Network Virtualisation Certification Program**:
 
 - VMware Certified Design Expert – Network Virtualisation (**VCDX-NV**) – VMware equivalent to **Cisco CCAr**
 - VMware Certified Implementation Expert – Network Virtualisation (**VCIX-NV**) – VMware equivalent to **Cisco CCIE**
