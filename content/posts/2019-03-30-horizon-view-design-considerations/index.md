@@ -169,7 +169,7 @@ I have separated the design considerations into the areas specified by the [VCDX
 - Storage replication?
 - Future expansion of storage resources?
 
-***E. Desktop Resource Infrastructure – View Virtual Machine Layer (this is not listed in the blueprint, however it is called out in the [VCDX application form](https://mylearn.vmware.com/register.cfm?course=210581))***
+***E. Desktop Resource Infrastructure – View Virtual Machine Layer (this is not listed in the blueprint, however it is called out in the VCDX application form)***
 
 **Logical Design Decisions**
 
