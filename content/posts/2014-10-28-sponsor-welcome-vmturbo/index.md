@@ -16,13 +16,13 @@ wp_id: 3017
 showComments: false
 ---
 
-[![vmturbo_logo](/wp-content/uploads/2014/10/vmturbo_logo.jpg)](/wp-content/uploads/2014/10/vmturbo_logo.jpg) I am very pleased and proud to announce my first sponsor: [VMTurbo](http://vmturbo.com/product/virtualization-monitoring-software/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=why-pay-vhm&utm_content=250x250).  With fellow vCommunity blogger [Eric Wright](https://twitter.com/DiscoPosse) moving to [VMTurbo](http://vmturbo.com/product/virtualization-monitoring-software/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=why-pay-vhm&utm_content=250x250) recently, I know that [VMTurbo](http://vmturbo.com/product/virtualization-monitoring-software/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=why-pay-vhm&utm_content=250x250) must have some very special products on offer for Eric to join.
+[![vmturbo_logo](/wp-content/uploads/2014/10/vmturbo_logo.jpg)](/wp-content/uploads/2014/10/vmturbo_logo.jpg) I am very pleased and proud to announce my first sponsor: [VMTurbo](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwBDWhSk9dS7MNEIofjuoBAccw0B94I_Xr-P3P2Crvp7E).  With fellow vCommunity blogger [Eric Wright](https://twitter.com/DiscoPosse) moving to [VMTurbo](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwBDWhSk9dS7MNEIofjuoBAccw0B94I_Xr-P3P2Crvp7E) recently, I know that [VMTurbo](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwBDWhSk9dS7MNEIofjuoBAccw0B94I_Xr-P3P2Crvp7E) must have some very special products on offer for Eric to join.
 
-Their core expertise is multi-silo/multi-vendor virtualisation monitoring and control solutions.  I am looking forward to experimenting with [VMTurbo Operations Manager (Free 30 Day Trial)](http://vmturbo.com/downloads/operations-manager-30-day-trial/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=free-tool) and [VMTurbo Virtual Health Monitor (Free)](http://vmturbo.com/downloads/vmturbo-virtual-health-monitor/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=free-tool) in my lab.
+Their core expertise is multi-silo/multi-vendor virtualisation monitoring and control solutions.  I am looking forward to experimenting with [VMTurbo Operations Manager (Free 30 Day Trial)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDTtyHpN0-zTJLZ2bhz6f65ASSo95I6Ev0RiCEmqKhTo8U) and [VMTurbo Virtual Health Monitor (Free)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoiJC16GtxT53SzSY_JN0gAYPHgmih8fS3LuCk__RhTSE) in my lab.
 
 Here are some additional links for further information:
 
-- [VMTurbo Homepage](http://vmturbo.com/product/virtualization-monitoring-software/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=why-pay-vhm&utm_content=250x250)
-- [Free 30 Day Trial – Operations Manager](http://vmturbo.com/downloads/operations-manager-30-day-trial/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=free-tool)
-- [Virtual Health Monitor](http://vmturbo.com/downloads/vmturbo-virtual-health-monitor/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=free-tool)
-- [Microsoft Visio & OmniGraffle Stencils](http://vmturbo.com/resources/datacenter-stencils/?utm_source=vcdx133&utm_medium=cpmdisplay&utm_campaign=stencils)
+- [VMTurbo Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwBDWhSk9dS7MNEIofjuoBAccw0B94I_Xr-P3P2Crvp7E)
+- [Free 30 Day Trial – Operations Manager](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDTtyHpN0-zTJLZ2bhz6f65ASSo95I6Ev0RiCEmqKhTo8U)
+- [Virtual Health Monitor](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAoiJC16GtxT53SzSY_JN0gAYPHgmih8fS3LuCk__RhTSE)
+- [Microsoft Visio & OmniGraffle Stencils](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC03sCWad6mQqYXbrXchzbEAUf9DNB8C1xCsNqqv53r59c)
