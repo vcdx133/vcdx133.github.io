@@ -20,7 +20,7 @@ When you start your first architecture design project, it will likely be **very 
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
@@ -34,6 +34,6 @@ So how do you make the **leap to “VCDX-level” Architecture Design?**  ***Th
 - [**Cross reference everything** to provide a “Reference Matrix”](https://vcdx133.com/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/) or [“Solution Metrics” matrix, as explained in this podcast.](https://vcdx133.com/2015/02/18/vbrownbag-vcdx-series-the-vcdx-submission/)
 - [Find a mentor](https://vcdx133.com/2015/02/26/so-you-wanna-be-a-fighter/) – they can **guide you** to make sure you stick to the right path.
 - Peer Reviews – another set of eyes and another perspective will provide **invaluable feedback**.
-- [Study Group – work with like-minded experts to cross-pollinate and T-Skill.](http://vhipster.com/2014/02/18/running-a-vcdx-study-group-and-some-lessons-learned/)
+- [Study Group – work with like-minded experts to cross-pollinate and T-Skill.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg)
 
 [One thing is for sure, once you swallow the red pill, **you cannot “un-see” the Matrix**.](http://matrix.wikia.com/wiki/Bluepill)  Once you **“become VCDX”**, every design that crosses your desk will be held to a higher standard and, unfortunately, it will mean that most will be returned to the originator for improvement.
