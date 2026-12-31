@@ -27,7 +27,7 @@ There are a number of blog site providers out there, I started with Tumblr which
 
 Check out other blog sites to get an idea of the appearance you want your blog site to have.  A basic WordPress blog site has the following layout:
 
-[![WordPress_Layout](/wp-content/uploads/2014/05/wordpress_layout.jpg)](/wp-content/uploads/2014/05/wordpress_layout.jpg)
+[![WordPress_Layout](wordpress-blog-layout.png)](wordpress-blog-layout.png)
 
 You will have to modify all of these settings to achieve your Blog site design:
 
