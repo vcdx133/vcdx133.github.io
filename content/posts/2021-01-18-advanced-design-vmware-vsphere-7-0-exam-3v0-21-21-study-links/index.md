@@ -41,6 +41,6 @@ I took the [Advanced Design VMware vSphere 7.0 Exam](https://1drv.ms/b/c/453dcf4
 - [vSphere 7.0 Configuration Maximums](https://configmax.vmware.com/guest?vmwareproduct=vSphere&release=vSphere%207.0&categories=1-0,4-0,5-9,5-10,6-0,7-0,8-0,9-0,10-0,11-0,2-0,3-0,70-58,71-0)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://web.archive.org/web/20210124085337/https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBjbdy1a8gORYpbKW_31xMlAXNBSdRvFh4cg09-ScteJ9g)
 - [Visualizing the Conceptual Model for IT Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBIw3od5udzTqVDE1LWmTnHAQHYBTO3aPJKTlAupJSVv8U)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
