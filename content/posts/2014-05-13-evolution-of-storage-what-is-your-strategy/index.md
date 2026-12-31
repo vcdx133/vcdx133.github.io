@@ -85,9 +85,9 @@ Some very interesting Use Cases come to mind for Hyper-converged computing:
 - VDI – hyper-convergence and VDI naturally go hand-in-hand, with scale-out growth. Nutanix have a program where they guarantee the design and will provide additional nodes for free if the implemented solution does not meet the design requirements.
 - SMB/Regional Office/Branch Office – traditionally, vSphere server infrastructure deployed at a regional office would be two tower servers and one small SAN node, or for the budget conscious, DAS on a single physical server. Hyper-convergence gives you redundancy at a very low price.  NOTE: alternative for this is [HP Moonshot](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAALlpURSbGT5uPQXaLUUv6AXw18tmZwnU6X5V5UaL1skA).
 
-Currently I would not use VMware VSAN for Business Critical Applications since it has only just been released as GA, I would wait until Update 1 or higher is available. However, Nutanix and SimpliVity are considered mature products and suitable for BCA.
+Currently I would not use VMware vSAN for Business Critical Applications since it has only just been released as GA, I would wait until Update 1 or higher is available. However, Nutanix and SimpliVity are considered mature products and suitable for BCA.
 
-Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [VMware VSAN](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvMzLuk0GKRL-p-rCLHyahAbfmv95oji66XT98x1mSQmM) (with supported hardware from the [VMware Compatibility Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10)), Scale Computing, etc.
+Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [VMware vSAN](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvMzLuk0GKRL-p-rCLHyahAbfmv95oji66XT98x1mSQmM) (with supported hardware from the [VMware Compatibility Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10)), Scale Computing, etc.
 
 **Possible Strategies:**
 
@@ -102,9 +102,9 @@ Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/pro
 - Steven Poitras – [The Nutanix Bible](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZpTXtOdmoQIWi2I9u8GlpAU7fPuW0Qc55iiuMvWpLcD8)
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/06/nutanix-vdi-example-architecture-for-20k-to-200k-power-user-desktops/) Nutanix VDI Example Architecture
 - [Frank Denneman](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC64AU8MkwSQZH4AJjm2iFvAefmKVUBIWNROyAWVondhZ8) PernixData posts
-- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0) VMware VSAN series
+- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0) VMware vSAN series
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
-- [WikiBon](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCL0tush1h_Ta76GM4wRH88AavrLXIwAnGAa2WI9dLY2pc) VMware VSAN versus the simplicity of Hyper Convergence
+- [WikiBon](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCL0tush1h_Ta76GM4wRH88AavrLXIwAnGAa2WI9dLY2pc) VMware vSAN versus the simplicity of Hyper Convergence
 - [Yellow-Bricks](https://www.yellow-bricks.com/2013/12/11/re-vmware-vsan-vs-the-simplicity-of-hyperconvergence/) response to some of the statements made in the WikiBon post
 - [Data Center Zombie](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBcqoAmulF1TI9lZQkEwVeLAZpHGQeA6_odi9rAtBYQubQ) Nutanix Platform Review
 - DataCenterDan vSphere 5.5 Performance Best Practices – Disk Alignment
