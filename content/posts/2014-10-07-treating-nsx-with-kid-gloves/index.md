@@ -25,8 +25,8 @@ When VMware acquired Nicira and developed the first version of NSX (4.x), they w
 
 - [VMware has established a 100+ customer base for NSX over the past year](https://www.crn.com/news/networking/300073488/vmware-claims-over-150-nsx-customers-brings-sdn-tech-to-channel.htm)
 - [NSX Version 6.1.1 has been released](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD9MzHmNmcUQ5C982dgc8CpAR19QBWvQL5UHV_SGlXYlLE)
-- [NSX training courses are available](http://mylearn.vmware.com/mgrreg/index.cfm?src=vmw_so_vex_rvand_772)
-- [The Network Virtualisation track has been announced and the VCP-NV exam is available](http://mylearn.vmware.com/mgrreg/index.cfm?src=vmw_so_vex_rvand_772)
+- [NSX training courses are available](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdwlyqGjFlSYl3D1dhBpSNAd3UT37iUv8CX4OQAiwKUMA)
+- [The Network Virtualisation track has been announced and the VCP-NV exam is available](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdwlyqGjFlSYl3D1dhBpSNAd3UT37iUv8CX4OQAiwKUMA)
 - [The first VCDX-NV program has been boot-strapped and the first 39 VCDX-NVs minted](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB5iZhjYUb0Tppu5m8MOxX1AbeB18cPyEkXHoaZmaEoKAA)
 - Customers cannot download NSX 6.1.1 for “Evaluation”
 - vExperts and VCDXs cannot access NSX 6.1.1
