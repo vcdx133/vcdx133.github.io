@@ -15,7 +15,7 @@ wp_id: 9491
 showComments: true
 ---
 
-I took the [Advanced Design VMware vSphere 7.0 Exam](https://web.archive.org/web/20210104162814/https://www.vmware.com/education-services/certification/vcap-dcv-design-7x-exam.html) recently and the VMware Exam Guide did not have active resource hyperlinks in the PDF. Here they are, plus some additional ones I used:
+I took the [Advanced Design VMware vSphere 7.0 Exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAS8VGLi7ssRqPnBLVT5R5cAQB9MHH2Rt6HXMiSEBxQAmE) recently and the VMware Exam Guide did not have active resource hyperlinks in the PDF. Here they are, plus some additional ones I used:
 
 - [vSphere Resource Management](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.resmgmt.doc/GUID-98BD5A8A-260A-494F-BAAE-74781F5C4B87.html)
 - [vSphere Networking](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.networking.doc/GUID-35B40B0B-0C13-43B2-BC85-18C9C91BE2D4.html)
@@ -25,7 +25,7 @@ I took the [Advanced Design VMware vSphere 7.0 Exam](https://web.archive.org/web
 - [vSphere Security](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.security.doc/GUID-52188148-C579-4F6A-8335-CFBCE0DD2167.html)
 - [vSAN Planning and Deployment](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vsan-planning.doc/GUID-194D9B44-7593-4D3E-A9DD-A6646C1DCC05.html)
 - [Setup for Windows Server Failover Clustering](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.wsfc.doc/GUID-1A2476C0-CA66-4B80-B6F9-8421B6983808.html)
-- [Performance Best Practices for VMware vSphere 7.0](https://web.archive.org/web/20210118215303/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/techpaper/performance/vsphere-esxi-vcenter-server-70-performance-best-practices.pdf)
+- [Performance Best Practices for VMware vSphere 7.0](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBhafd_mxNXQqR37rF-o7DiAfhVuGwjjb3kRFYsMaqM2wM)
 - [vCenter Server and Host Management](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vcenterhost.doc/GUID-3B5AF2B1-C534-4426-B97A-D14019A8010F.html)
 - [vSphere Virtual Machine Administration](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vm_admin.doc/GUID-55238059-912E-411F-A0E9-A7A536972A91.html)
 - [vSphere Bitfusion 2](https://docs.vmware.com/en/VMware-vSphere-Bitfusion/index.html)
@@ -42,5 +42,5 @@ I took the [Advanced Design VMware vSphere 7.0 Exam](https://web.archive.org/web
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
 - [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://web.archive.org/web/20210124085337/https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
-- [Visualizing the Conceptual Model for IT Architecture](https://web.archive.org/web/20210226155212/https://technicloud.com/2018/08/07/visualizing-the-conceptual-model-for-it-architecture/)
+- [Visualizing the Conceptual Model for IT Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBIw3od5udzTqVDE1LWmTnHAQHYBTO3aPJKTlAupJSVv8U)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
