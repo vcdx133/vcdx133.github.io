@@ -24,25 +24,25 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 
 ### Official VMware Cloud on AWS Resources
 
-- [VMC on AWS Homepage](https://cloud.vmware.com/vmc-aws)
-- [VMC on AWS Pricing, Node Types (i3/i3en), included Software and Add-Ons](https://cloud.vmware.com/vmc-aws/pricing)
-- [VMC on AWS Pricing Calculator](https://cloud.vmware.com/vmc-aws/pricing/calculator)
-- [VMC on AWS Roadmap](https://cloud.vmware.com/vmc-aws/roadmap)
-- [VMC on AWS Solutions (Business, Technology, VMware, etc.)](https://cloud.vmware.com/vmc-aws/solutions#vmware-solutions)
-- [VMC on AWS Resources (Whitepapers, Case Studies, Reference Architectures, etc.)](https://cloud.vmware.com/vmc-aws/resources)
-- [VMC on AWS FAQ](https://cloud.vmware.com/vmc-aws/faq)
-- [VMC on AWS Tech Zone (for deep-diving)](https://vmc.techzone.vmware.com/vmware-cloud-aws-tech-zone)
-- [VMC on AWS Documentation](https://docs.vmware.com/en/VMware-Cloud-on-AWS/index.html)
+- [VMC on AWS Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAnfi2AZvBLQaCyINprtlOrAcmM2I7CH1EAE84Ni0hOQqI)
+- [VMC on AWS Pricing, Node Types (i3/i3en), included Software and Add-Ons](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB3BgQ5TPoESqYXEAgqsckcAegu4GawRr3n-kmygSWFJ18)
+- [VMC on AWS Pricing Calculator](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQByR6oABWKgSYKt3NdLGg4wATvZe8AkgQrm6CTtsHbwp88)
+- [VMC on AWS Roadmap](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDX7AOEinbKS7Bir9IXxv23AZUwE4lyAWFukoysyeDYk8c)
+- [VMC on AWS Solutions (Business, Technology, VMware, etc.)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCfZxgdvYMNSqsvyM5omw_-Aa-iEZocZgvziJ8XWNzLygI)
+- [VMC on AWS Resources (Whitepapers, Case Studies, Reference Architectures, etc.)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAbJ2hkT7XMTIrg3KAB_rymAZ57ntLPrUP2vu1NIgG3ZNM)
+- [VMC on AWS FAQ](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDKDXd9S9UVSoGIx1PklvvjAbiHZr-XNhsx1dnFK4jEMsY)
+- [VMC on AWS Tech Zone (for deep-diving)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAUta4FnJgNSpWHhiN5RziBAaY3_DouRTJm7GEYJdbSFGg)
+- [VMC on AWS Documentation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA-2gBV1PvrQqti2loVn2P6ATDe8YGxSvZt8afNQtHZ2lE)
 - [VMC on AWS Marketplace](https://marketplace.cloud.vmware.com/services/?deployment-platforms=vmc)
-- [VMware Cloud on AWS Blogs](https://cloud.vmware.com/community/vmware-cloud-on-aws/)
+- [VMware Cloud on AWS Blogs](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDWpMhx15WvRaRr2oyBeIVuAdTnICkYi2DgER_6_M0VCDg)
 - [VMware Blogs – Partner News with VMC on AWS tag](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCDeL-cgYkWRr1sYLsO3_GDAW_sSgdaSNaE-DgG0Pe7_jM)
 
 ### Official AWS Resources for VMware Cloud on AWS
 
-- [VMware Cloud on AWS Homepage](https://aws.amazon.com/vmware/)
-- [VMware Cloud on AWS Features](https://aws.amazon.com/vmware/features/)
-- [VMware Cloud on AWS FAQ](https://aws.amazon.com/vmware/faqs/)
-- [VMware Cloud on AWS Resources](https://aws.amazon.com/vmware/resources/)
+- [VMware Cloud on AWS Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCkJXYc0juhQrVMkZHqWhtBATX67sA2I-vudTfpRfETspI)
+- [VMware Cloud on AWS Features](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBm7ukgIpz0S5uk61kkXfMSAYdbMdSt_b1OKr0g-Z7ERm0)
+- [VMware Cloud on AWS FAQ](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCRz_NqZoRnSLdnddVmUiPsAU-8zAsYSHjo9eJqcrIXGvA)
+- [VMware Cloud on AWS Resources](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB4PGkr0UEpRLkKjIfvKmRVAbxXqZWccZd9ZOy69RkzSz0)
 - [VMware Cloud on AWS Partner Blogs](https://aws.amazon.com/search/?searchQuery=vmc#facet_type=blogs&limit=25&page=1&sortResults=modification_date%20desc)
 - [AWS Reference Architecture: Backup and Restore to VMware Cloud on AWS](https://d1.awsstatic.com/VMwareCloudonAWS/VMwareCloudonAWS_DR_RA.pdf)
 - [AWS Reference Architecture: SQL Server on VMware Cloud on AWS](https://d1.awsstatic.com/VMwareCloudonAWS/VMwareCloudonAWS_SQL_Server_RA.pdf)
@@ -64,9 +64,9 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 
 ### VMworld Sessions
 
-- [VMworld 2020 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdS0-1-X2_R59qPJEuYc7ZAYTnQHWVEKZctKDkhcEznAk)
-- [VMworld 2019 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdS0-1-X2_R59qPJEuYc7ZAYTnQHWVEKZctKDkhcEznAk)
-- [VMworld 2018 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdS0-1-X2_R59qPJEuYc7ZAYTnQHWVEKZctKDkhcEznAk)
+- [VMworld 2020 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAYvcGki0gwTIcwlZvvUH0JAcTDYZBtd43dIyJXcVUIyzg)
+- [VMworld 2019 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCVEq4wchRrSrIq6O3zEOTkARHBzXAX4fIfgrsnUBsoNU0)
+- [VMworld 2018 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA7dhoWmlYhQZazWGDoNV5DAXY58ZXdXOWM3dNkuHaWdeY)
 
 ### AWS re:Invent Sessions
 
@@ -75,7 +75,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 ### VMC on AWS Blogs
 
 - [NicoVibert.com](https://nicovibert.com/starthere/)
-- [SimonLong.co.uk – Public Cloud Hosted VMware Solution Matrix](https://www.simonlong.co.uk/blog/public-cloud-hosted-vmware-cloud-foundation-services/)
+- [SimonLong.co.uk – Public Cloud Hosted VMware Solution Matrix](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBeYr3h_lchSreQzh46kQHBASn6g6XicDVkpEmiqDs8WnU)
 - [virtuallyGhetto.com](https://www.virtuallyghetto.com/vmware-cloud-on-aws)
 - [ChrisDooks.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCMOpiSsEbIQrO3D_AebfBGAQPAFc01kv48aSLDTGEoXQk)
 - [VirtualCloudBlog.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBV-E6YNc3FSI8KyOpuzs34AWF5bm-NeZ2RP3XprtNAcIs)
@@ -83,7 +83,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [ESXsi.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC5p2PVJToETJUN0-8lMpTfAV8AuPwxYGuUlCzIsrco310)
 - [VirtualRamp.net](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCEaHNAWOP_S7Z2UPLu1JFvARgNY-jutLX1sscqkgF6fDk)
 - [PramodRane.com](https://www.pramodrane.com/category/vmware/)
-- [Gilles.Cloud](https://www.gilles.cloud/search/label/AWS)
+- [Gilles.Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDuTB3HaaZ5T7NvtPQTd0mwAXm2VYDab6tcSY3tyLai3_8)
 - [HumairAhmed.com](https://humairahmed.com/blog/?tag=vmware-cloud-on-aws)
 - [DavidStamen.com](https://davidstamen.com/tags/vmware-cloud-on-aws/)
 - [VMTechie.blog](https://vmtechie.blog/category/vmc/)
@@ -96,13 +96,13 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 ### 3rd Party Integrations to VMC on AWS
 
 - [Palo Alto Networks with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAk3yw-h3MATItPRQitjZfdAe0bh-Z2MZAURzzVrr8wvSk)
-- [F5 Networks with VMC on AWS](https://www.f5.com/services/resources/reference-architectures/migrating-workloads-to-VMware-cloud-on-AWS)
+- [F5 Networks with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC4ceVQ-FlWSJkMtRG5gduhAbivpJ7uwwRq8V9fLmpoEGs)
 - [Veeam with VMC on AWS](https://helpcenter.veeam.com/docs/backup/vsphere/vmware_cloud_aws.html?ver=100)
 - [Commvault with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD-D9SAir-WQKiyOnUglQC7AbEX3KX3Zwwm5z5LWRZHIVI)
 - [Dell-EMC Avamar with VMC on AWS](https://web.archive.org/web/20210117164837/https://kb.vmware.com/s/article/65196)
 - [Cohesity with VMC on AWS](https://web.archive.org/web/20210117164706/https://kb.vmware.com/s/article/70921)
 - [Rackspace Managed Netapp Cloud Volumes with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBXGgEubhnfT7dDjtomWxR_AQlXNUQsGNPJUg_H8z5oe7E)
-- [Faction Cloud Control Volumes with VMC on AWS](https://get.factioninc.com/custom-proposal/?utm_term=%2Bfaction%20%2Bcloud%20%2Bstorage)
+- [Faction Cloud Control Volumes with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCcBYS0TKuPSo-WmiWtbSvRAarPiM9JlwLjgbGtl571Fb4)
 - [Citrix with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDbXDNOKwTxTqtGK5m1WeYMAUOeM5L4ueWtJ_rkJK84W_k)
 
 ### VMC on AWS Training & Certification
@@ -110,17 +110,17 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [VMware Certified VMC on AWS Master Specialist (5V0-33.19)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDR5ub1dFYZT4xKk5Zh9jonATpfiA4XFP_Sioqj8sHmfmI)
 - [VMware Learning](https://www.vmware.com/learning/connect-learning.html)
 - [A Cloud Guru VMware Cloud on AWS Management Exam (5V0-31.19) Course](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD0eJ7mdI0OToCMBmRWEc3-AWc9rrL1378-oI8m_Qgoc0g)
-- [Pluralsight VMC on AWS Fundamentals Course](https://www.pluralsight.com/courses/vmware-cloud-on-aws-fundamentals)
+- [Pluralsight VMC on AWS Fundamentals Course](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBUz3SWu6MYSqSV9dXNZU29AVU7RX9isUfgt4jX2PzCG8E)
 
 ### Additional VMware Cloud Integrations
 
-- [VMware Cloud](https://cloud.vmware.com/)
+- [VMware Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC1PTF-HEA3SokWlj5UIpiVASAxrOR0wlAHZeW9nCMGJ2U)
 - [VMware Cloud Foundation](https://www.vmware.com/products/cloud-foundation.html)
-- [VMware Cloud Foundation on Dell-EMC VxRail](https://www.delltechnologies.com/en-us/solutions/cloud/vmware-cloud-foundation-on-vxrail.htm#scroll=off)
+- [VMware Cloud Foundation on Dell-EMC VxRail](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA50FSAT2X2QbbuyLaFFsmuAYsdie45vjbyL6DGtxxmGmk)
 
 ### Additional AWS Cloud Integrations
 
-- [Amazon EC2 with VMC on AWS](https://docs.vmware.com/en/VMware-Cloud-on-AWS/services/com.vmware.vmc-aws-operations/GUID-86111F7B-3314-443B-A3B0-B18B920D0429.html)
-- [Amazon S3 with VMC on AWS](https://docs.vmware.com/en/VMware-Cloud-on-AWS/services/com.vmware.vmc-aws-operations/GUID-B501FA3C-EAF9-4005-AC72-155C3F592281.html)
-- [Amazon RDS with VMC on AWS](https://docs.vmware.com/en/VMware-Cloud-on-AWS/solutions/VMware-Cloud-on-AWS.6355e9e6f0ba719c0188be1ba804649c/GUID-A7C727061D3AFF99D06A6165F4090DA9.html)
-- [Amazon RDS on VMware (on-prem vSphere)](https://aws.amazon.com/rds/vmware/)
+- [Amazon EC2 with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBeA0eqnmWxQZsPiMTUmJZqAX1MmPuoddFSwhGc2m7acl8)
+- [Amazon S3 with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDvqsnFe6-NRri2ChsFk3AmAW7UrcM8axS0dNFBiTIWsjo)
+- [Amazon RDS with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDJ8L5KFYZ-R4FYvi8_Uw1gAWb1B2LDCnEGdo4iyYwFmwI)
+- [Amazon RDS on VMware (on-prem vSphere)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCxJpbYQD1yS5QioLG4BS1lAWS0w49-nzItgOEPZoiaeqM)
