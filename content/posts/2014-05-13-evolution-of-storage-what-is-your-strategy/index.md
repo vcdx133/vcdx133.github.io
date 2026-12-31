@@ -43,7 +43,7 @@ This post covers what is available on the market right now and what use cases yo
 
 [![Traditional Monolithic Storage Array](/wp-content/uploads/2026/12/traditional-monolithic-storage-array.png)](/wp-content/uploads/2026/12/traditional-monolithic-storage-array.png)
 
-Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](http://www.brocade.com), [QLogic](http://www.qlogic.com/), etc.
+Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD1LsS-31PsTqcFsmhSyy53AbbkLCqUhVAy190yET2e-G8), [QLogic](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA8whDzr6wATpvvUmbBFiQxAfoE--fDR_UiCKRLQq2Z2IM), etc.
 
 **Server-Side Flash-Cache Acceleration**
 
@@ -63,7 +63,7 @@ I heard an unconfirmed rumour that VMware may be implementing NFS v4.0/4.1 in th
 
 [![Scale Out NAS](/wp-content/uploads/2026/12/scale-out-nas.png)](/wp-content/uploads/2026/12/scale-out-nas.png)
 
-Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.com/), [HP](https://www.hp.com/), [EMC](http://www.emc.com/), etc.
+Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.com/), [HP](https://www.hp.com/), [EMC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDNqyQsciB9S51gTJXG8lf9AT70vkU0MgDhCbTd_EEUE9g), etc.
 
 **Converged Infrastructure**
 
@@ -87,7 +87,7 @@ Some very interesting Use Cases come to mind for Hyper-converged computing:
 
 Currently I would not use VMware VSAN for Business Critical Applications since it has only just been released as GA, I would wait until Update 1 or higher is available. However, Nutanix and SimpliVity are considered mature products and suitable for BCA.
 
-Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [VMware VSAN](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvMzLuk0GKRL-p-rCLHyahAbfmv95oji66XT98x1mSQmM) (with supported hardware from the [VMware Compatibility Guide](http://www.vmware.com/resources/compatibility/search.php?deviceCategory=vsan)), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), etc.
+Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [VMware VSAN](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvMzLuk0GKRL-p-rCLHyahAbfmv95oji66XT98x1mSQmM) (with supported hardware from the [VMware Compatibility Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10)), Scale Computing, etc.
 
 **Possible Strategies:**
 
@@ -102,9 +102,9 @@ Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/pro
 - Steven Poitras – [The Nutanix Bible](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZpTXtOdmoQIWi2I9u8GlpAU7fPuW0Qc55iiuMvWpLcD8)
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/06/nutanix-vdi-example-architecture-for-20k-to-200k-power-user-desktops/) Nutanix VDI Example Architecture
 - [Frank Denneman](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC64AU8MkwSQZH4AJjm2iFvAefmKVUBIWNROyAWVondhZ8) PernixData posts
-- [Cormac Hogan](http://cormachogan.com/vsan/) VMware VSAN series
+- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0) VMware VSAN series
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
-- [WikiBon](http://wikibon.org/wiki/v/VMware_VSAN_vs_the_Simplicity_of_Hyperconvergence) VMware VSAN versus the simplicity of Hyper Convergence
+- [WikiBon](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCL0tush1h_Ta76GM4wRH88AavrLXIwAnGAa2WI9dLY2pc) VMware VSAN versus the simplicity of Hyper Convergence
 - [Yellow-Bricks](https://www.yellow-bricks.com/2013/12/11/re-vmware-vsan-vs-the-simplicity-of-hyperconvergence/) response to some of the statements made in the WikiBon post
 - [Data Center Zombie](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBcqoAmulF1TI9lZQkEwVeLAZpHGQeA6_odi9rAtBYQubQ) Nutanix Platform Review
-- [DataCenterDan](http://www.datacenterdan.com/1/post/2014/05/vsphere-55-bpperformance01-disk-alignment.html) vSphere 5.5 Performance Best Practices – Disk Alignment
+- DataCenterDan vSphere 5.5 Performance Best Practices – Disk Alignment
