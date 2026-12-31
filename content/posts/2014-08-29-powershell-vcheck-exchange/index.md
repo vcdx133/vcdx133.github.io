@@ -67,10 +67,10 @@ This is the real magic of PowerCLI, using sophisticated scripts with program log
 
 - [VMware PowerCLI Product Page](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCqsPsJl7JaSalvy9uHdM2OAenCU22y3rg_0IGIgCsLw-k)
 - [VMware PowerCLI Blog](http://blogs.vmware.com/PowerCLI/?src=vmw_so_vex_rvand_772)
-- [VMware PowerCLI 5.1 Poster](http://blogs.vmware.com/PowerCLI/files/2012/09/PowerCLI_5_1_Poster.pdf)
+- [VMware PowerCLI 5.1 Poster](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBd4zXr-dK-T5FeWUfctCwIAbIyIPtyzCYQvfmbm-vclD4)
 - [VMware vSphere PowerCLI Reference](https://www.amazon.com/dp/0470890797?tag=arnivanlies-20&camp=14573&creative=327641&linkCode=as1&creativeASIN=0470890797&adid=1Z7SWZ0X65ZV4PYEQ2ER&)
 - [VMware Comunity PowerPack](https://www.virtu-al.net/featured-scripts/vmware-powerpack/)
-- [Arnem Van Lieshout](http://www.van-lieshout.com/category/scripts/powershell/)
+- [Arnem Van Lieshout](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAmVE-P4Zz7Q5AzVb1CNcK_AaRFxm2ybnR_eSwcDEa2v48)
 - [Luc Dekens](https://www.lucd.info)
 - [Jonathan Medd](https://www.jonathanmedd.net)
 - [Arne Fokkema](https://ict-freak.nl)
