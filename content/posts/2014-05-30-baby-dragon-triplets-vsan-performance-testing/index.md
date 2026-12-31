@@ -35,13 +35,13 @@ The performance testing was executed with two tools:
 
 **Win2012 Iometer with 3 Ubuntu Dynamo VMs (each with 8 Disks)**
 
-**VMware VSAN 2M IOPS Blog - Test 1**
+**VMware vSAN 2M IOPS Blog - Test 1**
 
 | 4K 100% Read 80% Random OIO 16 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
 | Host 1<br>Host 2<br>Host 3 | 7,778 | 30.38 | 49ms |
 
-**VMware VSAN 2M IOPS Blog - Test 2**
+**VMware vSAN 2M IOPS Blog - Test 2**
 
 | 4K 70% Read 80% Random OIO 8 | IOPS | MBPS | Avg Latency |
 |---|---|---|---|
