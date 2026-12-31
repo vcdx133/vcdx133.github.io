@@ -15,7 +15,7 @@ showComments: false
 
 I took the [Microsoft Certified Azure Network Engineer Associate exam](https://docs.microsoft.com/en-us/learn/certifications/azure-network-engineer-associate/) recently and these are the study resources I used:
 
-- [Pluralsight Microsoft Azure Network Engineer: Design, Implement, and Manage Hybrid Networking (including labs)](https://www.pluralsight.com/courses/microsoft-azure-network-engineer-design-implement-manage-hybrid-networking-cert)
+- [Pluralsight Microsoft Azure Network Engineer: Design, Implement, and Manage Hybrid Networking (including labs)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCHIwEW-99LR6BeJvHc_sreAeoyTnF2afBw0c8emCSzFnU)
 - [Microsoft Learning AZ-700 Designing and Implementing Microsoft Azure Networking Solutions (free)](https://docs.microsoft.com/en-us/learn/paths/design-implement-microsoft-azure-networking-solutions-az-700/)
 - [Official Microsoft Certified Azure Network Engineer Associate Practice Exam](https://www.mindhub.com/az-700-designing-and-implementing-azure-networking-solutions-microsoft-official-practice-test/p/MU-AZ-700)
 - [Microsoft Azure Reference Architectures](https://docs.microsoft.com/en-us/azure/architecture/browse/)
