@@ -32,11 +32,11 @@ This is a lot easier and cheaper than the H1B visa and allows your spouse to wor
 - Have a **photo of each applicant** in JPG format.
 - Complete the **[DS-160 form](https://ceac.state.gov/genniv/) for yourself**, each form has a unique reference code (format AANNNAAANN).  This reference code is used to identify your application and passport through the entire process.
 - Each **Dependent needs their own** [DS-160 form](https://ceac.state.gov/genniv/).  You will classify them as E3 Dependent Spouse or E3 Dependent Child and use your [DS-160](https://ceac.state.gov/genniv/) reference code to link to the primary E3 visa applicant.
-- **[VisaPoint of the US Embassy](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBGaMBxkFI3Q4u5qKKxhDC6AbeW3VU41M6OZ-iGEHhcwZI)** you are planning to attend (make sure you can prove your residency outside of Australia, otherwise you will be required to attend the US Embassy in Canberra, Melbourne or Sydney).
+- **[VisaPoint of the US Embassy](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDKjTNHPEkMQbq16pjF0rSAAZYkB_Tlt83xoT7hR1Dbsv0)** you are planning to attend (make sure you can prove your residency outside of Australia, otherwise you will be required to attend the US Embassy in Canberra, Melbourne or Sydney).
 - Via VisaPoint, **start the eForm application for a Non-Immigrant Visa** with the specific US Embassy you plan to visit.  This form requires the DS-160 codes and passport details of all applicants.
 - **Pay the Application Fee of US$205 per person (including dependents).**  You will probably be required to visit a specific bank and complete the deposit slip for the local US Embassy bank account.  You will receive an email once the deposit is linked to your application number.  You will then be able to book the interview.
 - **Supporting Documents** – Copies of CV, University Degree, Specialty Certifications, Specialty Training Certificates, etc.
-- **Schedule the Interview** via [VisaPoint](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBGaMBxkFI3Q4u5qKKxhDC6AbeW3VU41M6OZ-iGEHhcwZI).
+- **Schedule the Interview** via [VisaPoint](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDKjTNHPEkMQbq16pjF0rSAAZYkB_Tlt83xoT7hR1Dbsv0).
 - **Important – Engage a US Tax Consultant** who specialises in Expatriate affairs to understand how your global income will be taxed in the US.
 
 **The Interview**
@@ -62,7 +62,7 @@ This is a lot easier and cheaper than the H1B visa and allows your spouse to wor
 
 **Checking the Status of your Application and Passport Delivery**
 
-- [Status via Passport Number.](http://www.ustraveldocs.com/sa/sa-niv-passporttrack.asp)
+- [Status via Passport Number.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBJHpsfdyQjRb-e37GaX9clAW1i5eogcYi9EdZUeM2O0xw)
 - [Status via Tracking Number (DS-160 reference).](https://ceac.state.gov/CEACStatTracker/Status.aspx)
 - [Status via Email.](mailto://support@ustraveldocs.com)
 - Your Visa Application status will be **“Issued”** if successful.
