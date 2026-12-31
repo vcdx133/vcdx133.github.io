@@ -45,15 +45,15 @@ This obviously also means that the supporting components of the Nutanix eco-syst
 
 **Resources:**
 
-- [Download Prism Central](https://portal.nutanix.com/#/page/releases/prismDetails?targetId=5.5)
-- [Prism Central Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Prism-Central-v55:Release-Notes-Prism-Central-v55)
-- [Download AOS](https://portal.nutanix.com/#/page/releases/nosDetails?targetId=5.5&targetVal=GA)
-- [AOS Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Acr-v55:Release-Notes-Acr-v55)
-- [Download AHV](https://portal.nutanix.com/#/page/static/hypervisorDetails)
-- [AHV Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-AHV-20170830-58:Release-Notes-AHV-20170830-58)
-- [Download NCC](https://portal.nutanix.com/#/page/static/supportTools)
-- [NCC Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-NCC-v35:rel-Release-Notes-NCC-v35.html)
-- [Download Foundation](https://portal.nutanix.com/#/page/foundation/list)
+- Download Prism Central
+- Prism Central Release Notes
+- Download AOS
+- AOS Release Notes
+- Download AHV
+- AHV Release Notes
+- Download NCC
+- NCC Release Notes
+- Download Foundation
 - [Foundation Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Field-Installation-Guide-Rls-Notes-v3-11:Field-Installation-Guide-Rls-Notes-v3-11)
-- [Download LCM](https://portal.nutanix.com/#/page/foundation/list)
+- Download LCM
 - [LCM Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Field-Installation-Guide-Rls-Notes-v3-11:Field-Installation-Guide-Rls-Notes-v3-11)
