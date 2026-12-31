@@ -33,10 +33,10 @@ VMware EVO SDDC (previously known as EVO:RACK) has been announced.  It will be 
 
 **The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
 
-- [VMworld 2015 Homepage](http://www.vmworld.com/index.jspa?src=vmw_so_vex_rvand_772)
-- [VMworld 2015 Registration](http://www.vmworld.com/registration.jspa?src=vmw_so_vex_rvand_772)
-- [VMworld 2015 Schedule Builder](https://www.vmworld.com/schedulebuilder-login.jspa?src=vmw_so_vex_rvand_772)
-- [VMworld 2015 Agenda](http://www.vmworld.com/community/conference/us/learn/agenda?src=vmw_so_vex_rvand_772)
-- [VMworld 2015 Gatherings](http://www.vmworld.com/en/gatherings.html?src=vmw_so_vex_rvand_772)
-- [VMworld 2015 Official Bloggers](http://www.vmworld.com/en/bloggers.html?src=vmw_so_vex_rvand_772)
-- [VMworld 2015 Social Stream](http://www.vmworld.com/en/social.html?src=vmw_so_vex_rvand_772)
+- [VMworld 2015 Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
+- [VMworld 2015 Registration](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBTqwDBnscxT4rSLA15BiHQAZ2EsRxhAe-lC0SEY5kSfeY)
+- [VMworld 2015 Schedule Builder](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAiXthKNxXFRa1M6us-YFXkAeN5cNSuVMjQ0mu5ozx2dcs)
+- [VMworld 2015 Agenda](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
+- [VMworld 2015 Gatherings](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
+- [VMworld 2015 Official Bloggers](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
+- [VMworld 2015 Social Stream](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBRqf2iT0mBSJ7cKyDZDGUDAV7wi5bD2RixuiIgT_-6v7g)
