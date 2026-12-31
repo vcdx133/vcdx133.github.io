@@ -48,7 +48,7 @@ Which then translate into the following technical requirements:
 
 The diagram below shows the summarised logical design.  End User Computing is included to show inclusion with the IT Service Management layer.
 
-[![Next_Generation_Data_Center_Private_Cloud_Logical_Design](/wp-content/uploads/2014/12/next_generation_data_center_private_cloud_logical_design.jpg)](/wp-content/uploads/2014/12/next_generation_data_center_private_cloud_logical_design.jpg)
+[![Next_Generation_Data_Center_Private_Cloud_Logical_Design](next_generation_data_center_private_cloud_logical_design.png)](next_generation_data_center_private_cloud_logical_design.png)
 
 There are five major layers to this design with the logical building blocks that have the following functions:
 
@@ -96,15 +96,15 @@ Each of these management systems has south-bound APIs to manage the physical and
 
 It is important to calculate the expected compute, network and storage resources per Data Center.  This will be driven/limited by the power and cooling capacity of the data center facility.  Assign each row a function – hyper-converged, converged infrastructure or common services.  Add up the row totals to find the projected data center total from a CPU sockets, CPU cores, RAM, network port, storage and power perspective.
 
-[![Next_Generation_Data_Center_Layout](/wp-content/uploads/2014/12/next_generation_data_center_layout.jpg)](/wp-content/uploads/2014/12/next_generation_data_center_layout.jpg)
+[![Next_Generation_Data_Center_Layout](next_generation_data_center_layout.png)](next_generation_data_center_layout.png)
 
 Build the fundamental hyper-converged rack with hyper-converged servers and multiply that by the number of racks in the row, minus the racks dedicated to the leaf switches.  Hyper-converged infrastructure is the densest hardware configuration, by a factor of approximately 4 times when compared to converged infrastructure.
 
-[![Next_Generation_Data_Center_HC_Infrastructure](/wp-content/uploads/2014/12/next_generation_data_center_hc_infrastructure.jpg)](/wp-content/uploads/2014/12/next_generation_data_center_hc_infrastructure.jpg)
+[![Next_Generation_Data_Center_HC_Infrastructure](next_generation_data_center_hc_infrastructure.png)](next_generation_data_center_hc_infrastructure.png)
 
 Do the same with converged infrastructure pods.
 
-[![Next_Generation_Data_Center_Converged_Infrastructure](/wp-content/uploads/2014/12/next_generation_data_center_converged_infrastructure.jpg)](/wp-content/uploads/2014/12/next_generation_data_center_converged_infrastructure.jpg)
+[![Next_Generation_Data_Center_Converged_Infrastructure](next_generation_data_center_converged_infrastructure.png)](next_generation_data_center_converged_infrastructure.png)
 
 **Public Cloud for the Service Provider**
 
