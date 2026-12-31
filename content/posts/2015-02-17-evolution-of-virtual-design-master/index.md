@@ -22,7 +22,7 @@ showComments: false
 - [An updated logo and slick new website](https://www.virtualdesignmaster.com/), thanks to [Daemon Behr (Season 2 finalist and VCDX candidate)](http://twitter.com/vmug_vancouver)
 - The **#vDM** team ([Eric Wright](https://twitter.com/DiscoPosse), [Melissa Palmer](https://twitter.com/vmiss33) and [Angelo Luciani](https://x.com/vClouder)) are getting ready for a live design competition at [Interop 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDCTEWIm1fSQ6tCkrEqjvz2ATLrhXajkLFRDaWjg5re6no).  [Register here.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD4xV3qnSHOR5yzDLsWzSJ-AWKPcJ7bxJSB4jbV844P1OQ)
 - I will provide the main cash prize (US$500) for **#vDM** Interop 2015.
-- The main design competition will probably start in July and finish just before VMworld US 2015.  [Register here.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDU5Q1aV8qcT54ONZBXbOGtAdTTd1cFk2HeTp4_NYCFTos)
+- The main design competition will probably start in July and finish just before VMworld US 2015.  [Register here.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAIyT-enMUFSoBSiUycypJ1AepgUirKnNWMzuU6a3ryq9Y)
 - [Josh Odgers (VCDX#90) is providing the Grand Prize](https://www.joshodgers.com/2015/02/12/virtual-design-master-2015-grand-prize/)
 - I will provide a runner-up cash prize (US$500).
 - There will be a load of other prizes from sponsors of the show (to be announced).
