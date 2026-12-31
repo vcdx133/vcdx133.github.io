@@ -72,13 +72,13 @@ It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the
 
 **Alternatives**
 
-- Server-Side Flash-Cache Acceleration – [VMware vFRC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCPAeByQ6xYRKoS6WA6s8JbARp8Ud8mWezKLIX5Npjie2k), [PernixData FVP](https://web.archive.org/web/20160913071309/http://www.pernixdata.com/products/fvp-cluster-technology), [EMC XtremSF/XtremCache](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAPRwNiEQdITYwpN2hYmCfAAf8eAg7dxADTuZXdoL8zzY0), etc.
-- Converged Infrastructure Solutions – [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://web.archive.org/web/20150222114426/http://www.vce.com/products/vblock/overview), [HP ConvergedSystem](https://web.archive.org/web/20160629153528/http://h17007.www1.hp.com/pt/en/converged-infrastructure/virtualization.aspx#.U3H_3PmSwvs), [Dell](https://www.dell.com/), etc.
-- Other Hyper-Converged solutions – [VMware EVO:Rail](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAzzuYBi74zQIUcON5hpbA0Ab2J_870pJtTJfL5SNZC4sw), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](https://web.archive.org/web/20140819174609/http://www.simplivity.com/OmniCube/overview.html), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), [Pivot3](http://pivot3.com/), etc.
+- Server-Side Flash-Cache Acceleration – [VMware vFRC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCPAeByQ6xYRKoS6WA6s8JbARp8Ud8mWezKLIX5Npjie2k), [PernixData FVP](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDJap7GNJ0_Tb0M10YMRg52AeG8SiUsxqq4sawygHqqwbo), [EMC XtremSF/XtremCache](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAPRwNiEQdITYwpN2hYmCfAAf8eAg7dxADTuZXdoL8zzY0), etc.
+- Converged Infrastructure Solutions – [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
+- Other Hyper-Converged solutions – [VMware EVO:Rail](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAzzuYBi74zQIUcON5hpbA0Ab2J_870pJtTJfL5SNZC4sw), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [Scale Computing](http://www.scalecomputing.com/products-and-technology/), [Pivot3](http://pivot3.com/), etc.
 
 **Additional Resources**
 
 - [Evolution of Storage – What is your strategy?](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/)
 - [The Nutanix Bible by Steven Poitras](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAADa_azzX_T4HNTfTGcZLsAQTD0AbUcELOSVsK0p0CSM8)
-- [NutanixIndex.com by Andre Leibovici](https://web.archive.org/web/20220331052304/http://nutanixindex.com)
+- [NutanixIndex.com by Andre Leibovici](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQApA2dZtpbbQ4ELZcmvWWwJASGhSngEipgawX6jMH6t3Ew)
 - [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/)
