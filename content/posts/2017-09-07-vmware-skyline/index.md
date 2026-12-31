@@ -14,7 +14,7 @@ wp_id: 7556
 showComments: false
 ---
 
-[VMware Skyline was announced at VMworld US 2017](https://www.vmware.com/support/services/skyline.html), however it did not get much press. I was listening to the [VMware Communities Roundtable podcast](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBckUA4Wd37SJkAI9ctRrPtAfIrgxMGm2mcaStDWgIIhVE) from this week, where Skyline was the subject. I was impressed with the vision of Skyline to be a pro-active and predictive support platform for VMware customers.
+[VMware Skyline was announced at VMworld US 2017](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCNiAmsHELRTozw93KYxhQHAZGZalQ-J-L1-7Wzqfn3hXY), however it did not get much press. I was listening to the [VMware Communities Roundtable podcast](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBckUA4Wd37SJkAI9ctRrPtAfIrgxMGm2mcaStDWgIIhVE) from this week, where Skyline was the subject. I was impressed with the vision of Skyline to be a pro-active and predictive support platform for VMware customers.
 
 What caught my attention, was the intention to leverage analytics and a VVD rules engine to notify customers if they are straying from the flock from a configuration and design perspective. Skyline is deployed as a virtual appliance (Skyline Collector) which securely feeds information and logs back to the VMware mothership.
 
@@ -25,4 +25,4 @@ Obviously, customers will have to be comfortable with VMware having a continuous
 **Additional Resources**
 
 - [VMware Communities Roundtable podcast Episode #403](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBckUA4Wd37SJkAI9ctRrPtAfIrgxMGm2mcaStDWgIIhVE)
-- [VMware Skyline Product page](https://www.vmware.com/support/services/skyline.html)
+- [VMware Skyline Product page](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCNiAmsHELRTozw93KYxhQHAZGZalQ-J-L1-7Wzqfn3hXY)
