@@ -29,8 +29,8 @@ My most popular deep-dive series are:
 2. [Nutanix XCP Deep-Dive Series](https://vcdx133.com/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
 3. [Cisco UCS Configuration Guide for vSphere](https://vcdx133.com/2014/06/25/cisco-ucs-configuration-guide-for-vsphere-part-1-overview/)
 
-Over the past 3 years I have had the honour of being ranked in the [Top vBlog](http://thevpad.com/) hosted by [vSphere-Land.com](https://vsphere-land.com):
+Over the past 3 years I have had the honour of being ranked in the [Top vBlog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC_Z_enogkfQoptq1XgJVA5ASpnTFp-9seJby8nN29tRIo) hosted by [vSphere-Land.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCaQ3IfwJC7RK2ofXR4R0owASQdBIzdywu9-qvsFPnqWLw):
 
 1. [Voted #11 in the Top vBlog 2017](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCLrbIHlpvySYHkjC7tNLoZAdD6xMqEB80nLbiFbVs3Jfo)
 2. [Voted #19 in the Top vBlog 2016](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAgh8OILv_3SbhemJInf9TTAe5KDVhU3UBPiYHmSN-J2kg)
-3. [Voted #37 in the Top vBlog 2015](http://vsphere-land.com/news/top-vblog-2015-full-results.html)
+3. [Voted #37 in the Top vBlog 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
