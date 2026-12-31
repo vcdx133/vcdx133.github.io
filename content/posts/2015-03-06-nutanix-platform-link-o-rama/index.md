@@ -242,23 +242,23 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 **Official Dell XC Web-Scale Converged Appliance Resources (Nutanix OEM)**
 
 - [Dell XC Web-Scale Converged Appliance Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQvnQ4uqe4S6eNYdqnhY1ZARqAqoXd8zhRtqDAu-CNH7I)
-- [Dell XC Solution Brief](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/XC_Series_PowerSolutions_Article_100714.pdf)
-- [Dell XC Solution Datasheet](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SS_XC_Appliance_071415.pdf)
-- [Dell Storage Platform Portfolio](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/Dell_Storage_Family_Portfolio_013015.pdf)
+- Dell XC Solution Brief
+- Dell XC Solution Datasheet
+- Dell Storage Platform Portfolio
 - [Dell XC Technical Brief – System Performance](https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/TB_XC_Appliance_System_Performance_092414.pdf)
-- [Dell XC Technical Brief – System Reliability](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/TB_XC_Appliance_System_Reliability_092414.pdf)
-- [Dell XC Technical Brief – System Scalability](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/TB_XC_Appliance_System_Scalability_092514.pdf)
-- [Dell XC Brochure – Overview of Web-Scale Infrastructure](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/Web-scale-infrastructure_102214.pdf)
-- [ESG Lab Review of Dell XC](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/ESG_Lab_Review-Dell_XC_Appliance-Aug_2015.pdf)
-- [Taneja Group Solution Brief of Dell XC](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/Dell_XC_Web-scale_Solution_Brief_December_2014.pdf)
-- [Dell XC Solution Brief – VDI](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SB_XC_Appliance_VDI_120114.pdf)
-- [Dell XC Solution Brief – Microsoft Cloud](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SB_XC_Appliance_Microsoft_Cloud_102214.pdf)
-- [Dell XC Solution Brief – Health Care](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SB_XC_Appliance_Healthcare_082515.pdf)
-- [Dell XC Solution Brief – Disaster Recovery](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SB_XC_Appliance_Disaster_Recovery_102214.pdf)
+- Dell XC Technical Brief – System Reliability
+- Dell XC Technical Brief – System Scalability
+- Dell XC Brochure – Overview of Web-Scale Infrastructure
+- ESG Lab Review of Dell XC
+- Taneja Group Solution Brief of Dell XC
+- Dell XC Solution Brief – VDI
+- Dell XC Solution Brief – Microsoft Cloud
+- Dell XC Solution Brief – Health Care
+- Dell XC Solution Brief – Disaster Recovery
 - [Dell XC Tech Note – Virtualising SQL Server](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQZ9cPXriEQIUVjaLmc3mIAV292Tpap9uhQ6gy0gEG92E)
 - [Dell XC Reference Architecture – VMware vRealize Automation](https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/XC_Series_vCloud_vRealize_090115.pdf)
 - [Dell XC Reference Architecture – Microsoft Windows Azure Pack](https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/RA_Microsoft_Azure_Pack_032515.pdf)
-- [Dell XC Case Study – Williams F1](http://i.dell.com/sites/doccontent/corporate/case-studies/en/Documents/2015-williams-10022447-migration-converged-infrastructure.pdf)
+- Dell XC Case Study – Williams F1
 
 **Official Lenovo Converged HX Series (Nutanix OEM)**
 
@@ -273,7 +273,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 
 - [Nutanix Education (Nu.School)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBaKEf0F0APQY7HyZIyTxVmAeY2URc88A-XwyHZ3JyRsw8)
 - [Nu.School Education Services Datasheet](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAHRlc244IET5DFzToYrxG-AWkbdPaGfd8sQY9Him2Ihxs)
-- [Nutanix Education on Twitter](https://twitter.com/nutanixedu)
+- Nutanix Education on Twitter
 - [NPX Certification Study Group by Daemon Behr](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDZT3EhLw2dQJ2RA1oDiaN2ASyVPWXcr4Ie5jv-FgaHc6I)
 - [Nutanix Administration Online Plus Course (preparation for NPP4)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBaKEf0F0APQY7HyZIyTxVmAeY2URc88A-XwyHZ3JyRsw8)
 - [How Nutanix Works – Simple Educational Videos from @NutanixEDU by Michael Webster](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSpR8PcacXTKNV2Ixa7TxHAezQA3oRZvK318Fds8dgwrU)
