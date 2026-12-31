@@ -64,9 +64,9 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 
 ### VMworld Sessions
 
-- [VMworld 2020 VMC on AWS Session Playback](https://www.vmworld.com/en/video-library/search.html#products=%22VMware%20Cloud%20on%20AWS%22&year=2020)
-- [VMworld 2019 VMC on AWS Session Playback](https://www.vmworld.com/en/video-library/search.html#products=%22VMware%20Cloud%20on%20AWS%22&year=2019)
-- [VMworld 2018 VMC on AWS Session Playback](https://www.vmworld.com/en/video-library/search.html#products=%22Cloud%20on%20AWS%22&year=2018)
+- [VMworld 2020 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdS0-1-X2_R59qPJEuYc7ZAYTnQHWVEKZctKDkhcEznAk)
+- [VMworld 2019 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdS0-1-X2_R59qPJEuYc7ZAYTnQHWVEKZctKDkhcEznAk)
+- [VMworld 2018 VMC on AWS Session Playback](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdS0-1-X2_R59qPJEuYc7ZAYTnQHWVEKZctKDkhcEznAk)
 
 ### AWS re:Invent Sessions
 
