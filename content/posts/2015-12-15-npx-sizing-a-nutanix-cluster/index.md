@@ -81,6 +81,6 @@ Also be wary exceeding the 24 Slot DIMM limit for dual Haswell processors (ie. m
 
 **Additional Resources**
 
-- [Nutanix XCP Solution Datasheet](http://go.nutanix.com/rs/nutanix/images/Nutanix_Spec_Sheet.pdf)
-- [Dell XC Solution Datasheet](http://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/SS_XC_Appliance_071415.pdf)
+- [Nutanix XCP Solution Datasheet](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBaOi_dVNFAQKE-6zI8CQT-AZIS1SXEtoxy_uN94I4dN0o)
+- Dell XC Solution Datasheet
 - [Lenovo Converged HX Series Nutanix Appliance Datasheet](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDPGrBEzziiSoCAmUIftjI2AcS8wat00SQyQrOhXeRf5pw)
