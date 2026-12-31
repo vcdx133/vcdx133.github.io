@@ -14,14 +14,14 @@ wp_id: 8790
 showComments: false
 ---
 
-Last week I was at [VMware EMPOWER](https://web.archive.org/web/20190822143011/https://www.vmware.com/content/microsites/empower/home.html) and had some interesting conversations with other partners and VMware Education that provided an insight into how quickly the VMware eco-system is evolving. Also included was the announcement of the new [VMware Partner Connect](https://web.archive.org/web/20190409131354/https://www.vmware.com/partners/excel-as-a-partner/partner-connect.html) program and the planned fifth VMware on AWS Master Service Competency.
+Last week I was at [VMware EMPOWER](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAJCMAp0BRLR4OVhNr_NZXEAVpiuLo-g3E0m7ZURfBGjDo) and had some interesting conversations with other partners and VMware Education that provided an insight into how quickly the VMware eco-system is evolving. Also included was the announcement of the new [VMware Partner Connect](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCoyYN82x6CTaolajOmc47cAf2wuC5IIoyFp1kraSFsASI) program and the planned fifth VMware on AWS Master Service Competency.
 
 The summary – with the move to [VMware Cloud](https://vmc.vmware.com) SaaS services, VMware has most definitely moved from a waterfall development approach to agile sprints. Gone are the days of the 2-year development cycle and products are now being released with a quarterly cadence. This means that VMware Education and Certification has to match that cadence. And VMware Partners have to keep up if they want to maintain their Solution and Master Service Competencies. Welcome to the turbo-mode certification treadmill!
 
 The certification and accreditation requirements of these competencies generally looks like (they do vary – check links for exact breakdown):
 
-- [Master Service Competency (5 tracks):](https://web.archive.org/web/20190429072115/https://www.vmware.com/master-services.html) five VCPs, two VCAPs and three verified customer project references per track.
-- [Solution Competency (14 tracks):](https://web.archive.org/web/20210507135646/https://www.vmware.com/content/dam/digitalmarketing/vmware/en/pdf/partners/vmware-solution-competency-guide.pdf) two VSPs, two VTSPs, two VCPs, one VMware course per solution competency.
+- [Master Service Competency (5 tracks):](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDPXhbzbMDkSIOhPTCbAAMKAd8bFIynCRvuIW6c4jKi-ZA) five VCPs, two VCAPs and three verified customer project references per track.
+- [Solution Competency (14 tracks):](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAC14NF5JOCQrgnxya8wuN8AR-WtAYciUKhqlQS_tZ6Hyo) two VSPs, two VTSPs, two VCPs, one VMware course per solution competency.
 
 You can deduce from the list above, that the VCP plays a big part in how a VMware partner proves mastery of skills and solutions. And with the increase in VCP cadence, it will be difficult to keep up. However there is light at the end of the tunnel: VMware allows the upgrade from VCP6-NV to VCP-NV 2019 by completing a free online course. Bingo! This is what we need for every VCP – a free online course that allows you to quickly and cheaply upgrade your VCP from the previous version.
 
@@ -41,8 +41,8 @@ My hope is that VMware Education modifies their upgrade policies for VCP (and po
 
 References:
 
-- [VCP-DCV 2019](https://web.archive.org/web/20190509014738/https://www.vmware.com/education-services/certification/vcp-dcv-2019.html)
-- [VCP-CMA 2019](https://web.archive.org/web/20190825154142/https://www.vmware.com/education-services/certification/vcp-cma-2019.html)
-- [VCP-NV 2019](https://web.archive.org/web/20191014113804/https://www.vmware.com/education-services/certification/vcp-nv-2019.html)
-- [VCP-DTM 2019](https://web.archive.org/web/20190825155346/https://www.vmware.com/education-services/certification/vcp-dtm-2019.html)
-- [VCP-DW 2019](https://web.archive.org/web/20190819120300/https://www.vmware.com/education-services/certification/vcp-dw-2019.html)
+- [VCP-DCV 2019](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCT_K6z6_EGQpmZudF3TqZBAZKy97X0cQCgOG2sOL-Rpms)
+- [VCP-CMA 2019](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBVYZ-KYLURRrfkgjPCOE2cAQ_veVoAqqIdGXzphmeOwiw)
+- [VCP-NV 2019](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDiOtqu0eQ4Sbqg2duAovgoAVrnjGxQsgb2SE1UGuQFS60)
+- [VCP-DTM 2019](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDbNxmd9FyTQ5O0znxgOlxNAQUPuSbvrQ7ZH0XC3o1QNI4)
+- [VCP-DW 2019](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDPCh6aevxKQboJMXG4UmuuAb8qCMt4JhItfLfAtmILltQ)
