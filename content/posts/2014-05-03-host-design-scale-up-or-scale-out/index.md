@@ -53,7 +53,7 @@ Initially, answer the following questions:
 
 The CPU relationship is illustrated in the figure below.
 
-[![Scale Up or Scale Out](/wp-content/uploads/2014/05/scale-up-or-scale-out.jpg)](/wp-content/uploads/2014/05/scale-up-or-scale-out.jpg)Secondly, use the following formulas to select the number of hosts required.  You will use the equations as a sliding scale, and the calculation with the maximum number of hosts is your magic number.  The trick is to select a configuration that provides similar values from each computation:
+[![Scale Up or Scale Out](scale-up-or-scale-out.png)](scale-up-or-scale-out.png)Secondly, use the following formulas to select the number of hosts required.  You will use the equations as a sliding scale, and the calculation with the maximum number of hosts is your magic number.  The trick is to select a configuration that provides similar values from each computation:
 
 1. vCPU to pCore ratio – This is commonly used as a rough estimate for how many hosts are required.  Generally accepted ratios range from 1 to 12, depending upon the application vendor.  The maximum “vCPUs per Core” of vSphere 5.5 is 32.  CPU speed and RAM are not considered here.
 2. Peak GHz calculation
@@ -61,7 +61,7 @@ The CPU relationship is illustrated in the figure below.
 
 The formulas are illustrated in the figure below.  The “Protection” value is the number of tolerated host failures.  You need to build the amount of headroom required into each calculation (eg. 15% of overhead for Memory = Peak\_pRAM\_Per\_Cluster x 1.15).
 
-[![Host Calculation Formulas](/wp-content/uploads/2014/05/host-calculation-formulas2.jpg)](/wp-content/uploads/2014/05/host-calculation-formulas2.jpg)Pay particular attention to the [Configuration Maximums](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSfscLUuzQQ5jGuZDnnNW9ARcIv6uJDryQIPEyqNAsNos) of vSphere; there is no sense designing a 40 node cluster when the configuration maximum is 32, or 7,000 VMs within a cluster when the configuration maximum is 4,000.
+[![Host Calculation Formulas](host-calculation-formulas2.png)](host-calculation-formulas2.png)Pay particular attention to the [Configuration Maximums](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSfscLUuzQQ5jGuZDnnNW9ARcIv6uJDryQIPEyqNAsNos) of vSphere; there is no sense designing a 40 node cluster when the configuration maximum is 32, or 7,000 VMs within a cluster when the configuration maximum is 4,000.
 
 If you are using modern operating systems with modern applications that are NUMA aware with vSphere 5.x, then NUMA is not an issue.  However if you are virtualising non-NUMA aware physical servers or using pre-vSphere 5.x (vNUMA not supported), then you need to ensure that the widest VM fits within the cores of a single socket (with or without HT) and the RAM of a single NUMA node.
 
