@@ -36,7 +36,7 @@ This behaviour has been **around for a very long time**:
 
 - [Isn’t Ctrl-Alt-Delete on Linux \*really\* dangerous?](http://serverfault.com/questions/614051/isnt-ctrl-alt-delete-on-linux-really-dangerous)
 - [Disabling Control-Alt-Delete shutdown is not working](http://askubuntu.com/questions/190631/disabling-control-alt-delete-shutdown-is-not-working)
-- [Don’t Hit Ctrl+Alt+Del On the ESX 4 Console](http://vmetc.com/2009/11/12/dont-hit-ctrlaltdel-on-the-esx-4-console/)
+- [Don’t Hit Ctrl+Alt+Del On the ESX 4 Console](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQACMmE1BcjUR4JAhkpSny83AekHGpf3-GNWwhCFz4ZY1m8)
 
 With a **solution for Linux Operating Systems to ignore the “Control-Alt-Delete”** key sequence:
 
