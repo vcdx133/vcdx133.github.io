@@ -214,11 +214,11 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [#Nutanix Community Edition 4 Node Cluster Nested on ESXi 6.0 by Michael Webster](https://longwhiteclouds.com/2015/07/11/nutanix-community-edition-4-node-cluster-nested-on-esxi-6-0/)
 - [#NextConf running Nutanix Community Edition nested on Fusion by Joep Piscaer](https://www.virtuallifestyle.nl/2015/06/nextconf-running-nutanix-community-edition-nested-on-fusion/)
 - [How to install Nutanix CE into ESXi 6.0 by Albert Chen](https://chenalbert.blogspot.hk/2015/06/how-to-install-nutanix-ce-into-esxi-6.html)
-- [Nutanix Community Edition Primer by Technology UG](https://web.archive.org/web/20171013132425/http://www.technologyug.co.uk/How-To-Guides/Nutanix-Community-Edition-Primer-TechUG-Labs-Q2-20.pdf)
+- [Nutanix Community Edition Primer by Technology UG](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD31kMw1Ho0SbmnNP0vX0wBAV_CDhn_STKzXmVzNZQcC0o)
 - [Nutanix Community Edition and MAC Mini Cluster by XenAppBlog.com](http://xenappblog.com/2015/nutanix-community-edition-and-mac-mini-cluster/)
 - [A first look at Nutanix Community Edition by Viktor van den Berg](https://www.viktorious.nl/2015/06/03/a-first-look-at-nutanix-community-edition/)
 - [Nutanix Community Edition on nested ESXi without SSD by Guy Defryn](https://port5480.blogspot.com/2015/08/nutanix-community-edition-on-nested.html)
-- [Lab setup on Nutanix Community Edition by Gareth Chapman](https://web.archive.org/web/20171216220817/http://gbchapman.com/2015/07/lab-setup-on-nutanixce/)
+- [Lab setup on Nutanix Community Edition by Gareth Chapman](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDCZ66dXW2ITbSvLulmJ3udAVgTVtdzecfMSsQbVX5FM9A)
 
 **Official Nutanix Xtreme Computing Platform Resources**
 
