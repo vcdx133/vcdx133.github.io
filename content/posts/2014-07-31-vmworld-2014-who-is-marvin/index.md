@@ -1,9 +1,11 @@
 ---
-title: "VMworld 2014 – Marvin, I want to meet you!"
+title: "VMworld 2014 - Who is Marvin?"
 date: "2014-07-31T11:08:21+03:00"
 lastmod: "2014-08-07T07:56:22+03:00"
-slug: "vmworld-2014-marvin-i-want-to-meet-you"
-url: "/2014/07/31/vmworld-2014-marvin-i-want-to-meet-you/"
+slug: "vmworld-2014-who-is-marvin"
+url: "/2014/07/31/vmworld-2014-who-is-marvin/"
+aliases:
+  - /2014/07/31/vmworld-2014-marvin-i-want-to-meet-you/
 description: "A few months ago there was a picture of the “Marvin” poster from the “VMware campus” tweeted by @Cocquyt. In a recent post by Technodrone, @maishsk picked up on the VMworld VMCI session, aka “Marvin”: SDDC1767 – Achieve SDDC – Enterprise Grade Elastic IaaS Cloud with VMware Hyper-Converged Infrastru"
 categories:
   - "VMware Explore"
