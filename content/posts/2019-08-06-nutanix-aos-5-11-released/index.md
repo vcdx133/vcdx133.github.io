@@ -35,11 +35,11 @@ This obviously also means that many of the supporting components of the Nutanix 
 
 **Resources:**
 
-- [Download Prism Central](https://portal.nutanix.com/#/page/releases/prismDetails)
-- [Prism Central Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Acr-v5_11:Release-Notes-Acr-v5_11)
-- [Download AOS](https://portal.nutanix.com/#/page/releases/nosDetails?targetId=5.11&targetVal=GA)
-- [AOS Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Acr-v5_11:Release-Notes-Acr-v5_11)
-- [Download AHV](https://portal.nutanix.com/#/page/static/hypervisorDetails)
-- [AHV Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-AHV-20170830-301:Release-Notes-AHV-20170830-301)
-- [Calm 2.7.0 Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Calm-v270:Release-Notes-Calm-v270)
+- Download Prism Central
+- Prism Central Release Notes
+- Download AOS
+- AOS Release Notes
+- Download AHV
+- AHV Release Notes
+- Calm 2.7.0 Release Notes
 - [Nutanix AOS 5.11 Release Blog Post](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDV4DzUdxXnRKq0xjIW4gmaAUx3mRNmwQiSi6HUafBTWzw)
