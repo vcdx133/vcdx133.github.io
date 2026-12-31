@@ -16,7 +16,7 @@ showComments: false
 
 Last week I was at [VMware EMPOWER](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAJCMAp0BRLR4OVhNr_NZXEAVpiuLo-g3E0m7ZURfBGjDo) and had some interesting conversations with other partners and VMware Education that provided an insight into how quickly the VMware eco-system is evolving. Also included was the announcement of the new [VMware Partner Connect](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCoyYN82x6CTaolajOmc47cAf2wuC5IIoyFp1kraSFsASI) program and the planned fifth VMware on AWS Master Service Competency.
 
-The summary – with the move to [VMware Cloud](https://vmc.vmware.com) SaaS services, VMware has most definitely moved from a waterfall development approach to agile sprints. Gone are the days of the 2-year development cycle and products are now being released with a quarterly cadence. This means that VMware Education and Certification has to match that cadence. And VMware Partners have to keep up if they want to maintain their Solution and Master Service Competencies. Welcome to the turbo-mode certification treadmill!
+The summary – with the move to VMware Cloud SaaS services, VMware has most definitely moved from a waterfall development approach to agile sprints. Gone are the days of the 2-year development cycle and products are now being released with a quarterly cadence. This means that VMware Education and Certification has to match that cadence. And VMware Partners have to keep up if they want to maintain their Solution and Master Service Competencies. Welcome to the turbo-mode certification treadmill!
 
 The certification and accreditation requirements of these competencies generally looks like (they do vary – check links for exact breakdown):
 
