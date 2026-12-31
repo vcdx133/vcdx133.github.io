@@ -40,4 +40,4 @@ Here is a list of common courtesies when participating in a Study Group that wil
 
 Additional resources:
 
-- [Study Group](http://vhipster.com/2014/02/18/running-a-vcdx-study-group-and-some-lessons-learned/) tips by vHipster
+- [Study Group](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg) tips by vHipster
