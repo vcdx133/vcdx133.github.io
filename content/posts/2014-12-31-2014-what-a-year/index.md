@@ -16,9 +16,9 @@ showComments: false
 I have been a very busy little bee during 2014:
 
 - [Overcame my fear of public speaking](/2014/10/23/hardening-the-architect/)
-- [Awarded VCDX-133](http://mylearn.vmware.com/mgrReg/plan.cfm?src=vmw_so_vex_rvand_772&plan=15652&ui=www_cert#Van%20Den%20Bedem%20Rene)
+- [Awarded VCDX-133](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBuUqS-h2KRRYfnPxJqU9v_AYO9pGIZGiRWlnb3OWXTryA)
 - [Started blogging (128 posts, 63K views)](/)
-- Awarded [VMware vExpert](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772) and [Cisco Champion](https://communities.cisco.com/people/rvdbedem) status
+- Awarded [VMware vExpert](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCB5Mg_Yx2JQpSPky0fe15BAT_EZ2zh6t5siEsV3P_WGQc) and [Cisco Champion](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBpe-t_IvURT6w_21D0uKatARNO_K_2Ix_ORzKMg0bXVyU) status
 - [Podcast guest](/events/) (vBrownbag, VMware Communities Roundtable, VUPaaS, SearchVMware & vCatchup)
 - [Moved to the largest service provider in the Middle East as Chief Architect](https://www.linkedin.com/pub/rene-van-den-bedem/72/134/27)
 - [Presented at VMworld US](/events/) (official session and vBrownbag TechTalks)
