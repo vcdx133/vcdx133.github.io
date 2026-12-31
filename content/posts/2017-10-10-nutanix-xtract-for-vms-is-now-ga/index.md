@@ -33,7 +33,7 @@ featureimage: "feature.jpg"
 **Additional Information:**
 
 - [Nutanix Xtract Product Page](http://nutanix.com/xtract)
-- [Demo Video](https://youtu.be/fwMy0zVyvC0)
-- [Download](https://portal.nutanix.com/#/page/xtract)
-- [Xtract for VMs 1.0 Release Notes](https://portal.nutanix.com/#/page/docs/details?targetId=Release-Notes-Xtract-for-VMs-v10:Release-Notes-Xtract-for-VMs-v10)
-- [Xtract for VMs 1.0 User Guide](https://portal.nutanix.com/#/page/docs/details?targetId=Xtract-for-VMs-v10:Xtract-for-VMs-v10)
+- Demo Video
+- Download
+- Xtract for VMs 1.0 Release Notes
+- Xtract for VMs 1.0 User Guide
