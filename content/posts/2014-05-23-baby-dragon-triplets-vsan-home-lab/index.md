@@ -22,7 +22,7 @@ featureimage: "feature.jpg"
 
 Allow me to introduce Drogon, Rhaegal and Viserion, my three host, “VSAN Baby Dragon” Home Lab.  Straight from “Game Of Thrones”, if you are wondering what the names mean.  I finally bit the bullet and invested in some new kit to move away from the limited Embedded ESXi lab I was running on my MacBook Air.  I sourced everything from the Computer Souq in Riyadh, since I did not want to wait for shipping, which can be expensive.  I have provided the details for anyone who wants a vSphere lab that works without the head scratching.
 
-**WARNING: If you are not technically proficient, do not go down this route.  Spend the extra money and buy a VMware VSAN compliant model from a Vendor (HP, IBM, Cisco, Dell, etc.).  Otherwise you may end up with an expensive pile of parts that does not work.**
+**WARNING: If you are not technically proficient, do not go down this route.  Spend the extra money and buy a VMware vSAN compliant model from a Vendor (HP, IBM, Cisco, Dell, etc.).  Otherwise you may end up with an expensive pile of parts that does not work.**
 
 Any IT professional who wants to develop their skills when not at work, there are a number of options:
 
