@@ -37,14 +37,14 @@ There is currently no partner award/partner level recognition to having DECM-EA 
 
 You need three recent projects that must be submitted in PDF format, including the solution documentation, executive presentation, etc. Each project needs to be a single PDF, so you will have to stitch your PDFs together. At least one of these projects must include Dell EMC technologies and that will be the one you must defend.
 
-You must have one of the following certifications to submit. [CCDE](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/expert/ccde.html), [NPX](https://go.nutanix.com/npx-application.html) and [VCIX6/VCDX-DTM](https://www.vmware.com/education-services/certification.html) are not recognized as prerequisites at the moment, which may change at a later time.
+You must have one of the following certifications to submit. [CCDE](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/expert/ccde.html), [NPX](https://go.nutanix.com/npx-application.html) and [VCIX6/VCDX-DTM](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4) are not recognized as prerequisites at the moment, which may change at a later time.
 
-- [Dell EMC Certified Specialist – Systems Administrator, Converged Infrastructure](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](https://www.vmware.com/education-services/certification.html)
-- [Dell EMC Certified Specialist – Systems Administrator, Hyper Converged Infrastructure](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](https://www.vmware.com/education-services/certification.html)
+- [Dell EMC Certified Specialist – Systems Administrator, Converged Infrastructure](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- [Dell EMC Certified Specialist – Systems Administrator, Hyper Converged Infrastructure](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
 - [Dell EMC Certified Specialist – Cloud Architecture, Cloud Infrastructure](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
-- [VCIX6-DCV, VCIX6-CMA/VCIX7-CMA or VCIX6-NV](https://www.vmware.com/education-services/certification.html)
-- [CCAr](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/architect/ccar.html)
-- [IBM Certified Architect – Level 2 Expert](https://www-03.ibm.com/services/learning/ites.wss/zz-en?pageType=badges&id=ae968d1f-6173-4669-b065-87d6457504f3)
+- [VCIX6-DCV, VCIX6-CMA/VCIX7-CMA or VCIX6-NV](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- CCAr
+- IBM Certified Architect – Level 2 Expert
 - [Open Group Certified Architect (Open CA) – Distinguished](https://www.opengroup.org/certifications/professional/open-ca)
 - [HPE Master ASE – Data Center and Cloud Architect V1 or V2](https://certification-learning.hpe.com/TR/certifications)
 
@@ -52,9 +52,9 @@ You must have the following certifications to be awarded DECM-EA if you pass the
 
 - [Dell EMC Certified Expert – Systems Administrator, Multi Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
 - [Dell EMC Certified Expert – Cloud Architecture, Cloud Services](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
-- [VCDX6-DCV, VCDX-CMA/VCDX7-CMA or VCDX6-NV](https://www.vmware.com/education-services/certification.html)
-- [CCAr](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/architect/ccar.html)
-- [IBM Certified Architect – Level 2 Expert](https://www-03.ibm.com/services/learning/ites.wss/zz-en?pageType=badges&id=ae968d1f-6173-4669-b065-87d6457504f3)
+- [VCDX6-DCV, VCDX-CMA/VCDX7-CMA or VCDX6-NV](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- CCAr
+- IBM Certified Architect – Level 2 Expert
 - [Open Group Certified Architect (Open CA) – Distinguished](https://www.opengroup.org/certifications/professional/open-ca)
 - [HPE Master ASE – Data Center and Cloud Architect V1 or V2](https://certification-learning.hpe.com/TR/certifications)
 
@@ -69,7 +69,7 @@ You must have the following certifications to be awarded DECM-EA if you pass the
 
 ***Submission Process***
 
-- All payments are through the [Dell EMC Education portal](http://education.emc.com/). Screenshots of the receipt are uploaded in the next step to provide proof of payment.
+- All payments are through the Dell EMC Education portal. Screenshots of the receipt are uploaded in the next step to provide proof of payment.
 - Dell EMC uses [Submittable](http://submittable.com/) as the application workflow tool. The entire process is two workflows; the first is the application and once accepted, you execute a second workflow to schedule the board review.
 - Dell EMC also uses [CertTracker](http://certmetrics.com/) to validate your Dell-EMC and non-Dell-EMC certifications (under “Exams”, “Other Requirements”). Your Dell EMC Education ID is a required field in the Submittable board review workflow.
 
