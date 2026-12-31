@@ -133,7 +133,7 @@ Host Factory Default Procedure:
 
 **Future Additions**
 
-- Additional SSDs to test [VMware vFRC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDlK8dL1JDaSbgfWjV6Z5EbAS5f7xlnQaRDEKGcv0ojkIw) and [PernixData FVP](https://web.archive.org/web/20160320171031/http://www.pernixdata.com/products) with Shared Storage (iSCSI)
+- Additional SSDs to test [VMware vFRC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDlK8dL1JDaSbgfWjV6Z5EbAS5f7xlnQaRDEKGcv0ojkIw) and [PernixData FVP](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAcsUfNE5GRRaFP068OFLAcASBay1slvJIztWOIecFE6rk) with Shared Storage (iSCSI)
 - QNAP TS-569 Pro NAS (iSCSI/NFS)
 - Motherboard has 3 PCIe 3.0 slots, 4 PCIe 2.0 slots and room for 6 drives.  So you can add additional Network and Storage hardware that supports PCIe and Serial ATA.
 - The Motherboard, Power Supply and Tower Case have space for additional fans if you increase the cooling load of the Tower.
@@ -158,6 +158,6 @@ vSphere Web Client Cluster Summary (note the high RAM utilisation due to VSAN)
 **Other Home Lab resources**
 
 - Adult Dragon home labs: [Michael Webster](https://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDoApAaGCdqTriEfn6EN5oyAbpST-pMZIYZvPbD8BZCgtY), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
-- Junior Dragon home labs: [Frank Denneman](https://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](https://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](https://web.archive.org/web/20190925172152/http://gosddc.com/homelab/), [Craig Kilborn](http://vmfocus.com/lab/)
+- Junior Dragon home labs: [Frank Denneman](https://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](https://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAcNPa82mHyR5Q7kOVY_pqZAcRioV5ojnTerawB0gvfC_4), [Craig Kilborn](http://vmfocus.com/lab/)
 - Baby Dragon home labs: [Erik Bussink](https://www.bussink.ch/?p=1450), [Eric Shanks](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQABqZpRw7iJQbifFUnhqUqiARsntkorRuVZ2VBzQCBddkQ), [Chris Wahl](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCEFcD6jygsQ7RDKW7AABG-AUlFaH-sAZPvoMd7oT5gfHI), [Brian Suhr](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBcxGpQHpndT6QEYU6B5z1TAYeb0JX7VpsifWPtO4n6WsY), [Phillip Jaenke](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC1-DaABWCTQKmKsyXIyjyTAeg0I_yoreu-fUt3JlxlXX8), [William Lam](https://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](https://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
 - Configuration Guides: [Erik Bussink](https://www.bussink.ch/?p=1123), [Florian Grehl](https://www.virten.net/2013/12/vsan-lab-with-vmware-workstation-10/), [Cormac Hogan](http://cormachogan.com/vsan/), [Duncan Epping](https://www.yellow-bricks.com/virtual-san/), [Rawlinson Rivera](http://www.punchingclouds.com)
