@@ -17,17 +17,17 @@ showComments: true
 
 I took the [Advanced Design VMware NSX-T 3.0 Exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDnnzgdg6kmQotkl0dPSg5eAVXbYBFDnU1jqJCx-1eQpu0) recently and these are the study links I used:
 
-- [NSX-T 3.0 Reference Design Guide](https://nsx.techzone.vmware.com/resource/nsx-t-reference-design-guide-3-0)
+- [NSX-T 3.0 Reference Design Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCnFyHxQPMUR6N9192pIUv6ASvTUCc1v8lrZ0oTS6QewHM)
 - [NSX-T 3.0 Data Center Installation Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/installation/GUID-3E0C4CEC-D593-4395-84C4-150CD6285963.html)
 - [NSX-T 3.0 Data Center Administration Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/administration/GUID-FBFD577B-745C-4658-B713-A3016D18CB9A.html)
 - [NSX-T 3.0 Data Center Upgrade Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/upgrade/GUID-E04242D7-EF09-4601-8906-3FA77FBB06BD.html)
 - [NSX-T 3.0 Data Center Migration Coordinator Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/migration/GUID-7899A104-2662-4FC9-87B2-F4688FAEBBBA.html)
-- [NSX-T 3.0 Data Center – NSX Container Plug-in for Kubernetes and Cloud Foundry – Installation & Administration Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/ncp-kubernetes/GUID-FB641321-319D-41DC-9D16-37D6BA0BC0DE.html)
-- [NSX-T 3.0 Data Center – NSX Container Plug-in for OpenShift – Installation & Administration Guide](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/ncp-openshift/GUID-1D75FE92-051C-4E30-8903-AF832E854AA7.html)
-- [NSX-T 3.0 Release Notes](https://docs.vmware.com/en/VMware-NSX-T-Data-Center/3.0/rn/VMware-NSX-T-Data-Center-30-Release-Notes.html)
+- [NSX-T 3.0 Data Center – NSX Container Plug-in for Kubernetes and Cloud Foundry – Installation & Administration Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCqUBid8ln0TromSpGp1wAGAXCtCh5HV9jIzYfkpZhnOKc)
+- [NSX-T 3.0 Data Center – NSX Container Plug-in for OpenShift – Installation & Administration Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD2bTbH3Qf2QLX3woKckJTxAceLeqA5Hth-E1O9Td6QqDk)
+- [NSX-T 3.0 Release Notes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQATW-LmKJXJQoV6Aq1sKL31Af0uAMtxe8t5aybyYaBC5SI)
 - [NSX-T 3.0 Configuration Maximums](https://configmax.esp.vmware.com/guest?vmwareproduct=VMware%20NSX&release=NSX-T%20Data%20Center%203.0.0&categories=17-0)
-- [vCloud NFV 3.2.1 Reference Architecture](https://docs.vmware.com/en/VMware-vCloud-NFV/3.2.1/vmware-vcloud-nfv-reference-architecture-321/GUID-3778DD61-0221-4066-B962-E2A7F694C132.html)
-- [Tuning vCloud NFV 3.2.1 for Data Plane Intensive Workloads](https://docs.vmware.com/en/VMware-vCloud-NFV-OpenStack-Edition/3.3/vmwa-vcloud-nfv-performance-tuning-guide/GUID-2B34AD95-F8F9-4837-9521-D426E2E01B9F.html)
+- [vCloud NFV 3.2.1 Reference Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD6C-5KS8qlS7HhbNMB7sz_AVR1JyWTA-CMR4gWXZl9RNU)
+- [Tuning vCloud NFV 3.2.1 for Data Plane Intensive Workloads](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD9jY9lTiQwQIwn3mGRYwvUASjZPcE94nqbxDC0_U2_FK0)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
 - [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBjbdy1a8gORYpbKW_31xMlAXNBSdRvFh4cg09-ScteJ9g)
