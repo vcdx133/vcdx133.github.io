@@ -18,7 +18,7 @@ showComments: false
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
@@ -34,7 +34,7 @@ Just preparing the **design submission was tough**, I got through the architectu
 
 I spent two weeks before the design submission **feverishly deconstructing and reconstructing my design**.  I made the submission time **with minutes to spare** and then spent the next month **fretting about being accepted**.  I did not think I would make the cut, so I took a **four week break from the preparation process**.
 
-When I received the “Invitation to Defend at VMworld 2013 Barcelona” email from Mark Brunstad, I was back into the deep-end.  I spent a lot of time **building my presentation and practicing in front of my peers**, which in hindsight was not enough.  I have to give kudos to my then VMware TAM, [Shiv Diddee](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB5DKXNpW5aQZUaPgpON7juAbTAeuoPh01SJshJuaTV7js), for connecting me to reviewers within the region.
+When I received the “Invitation to Defend at VMworld 2013 Barcelona” email from Mark Brunstad, I was back into the deep-end.  I spent a lot of time **building my presentation and practicing in front of my peers**, which in hindsight was not enough.  I have to give kudos to my then VMware TAM, Shiv Diddee, for connecting me to reviewers within the region.
 
 I went to Barcelona **thinking I was prepared, which I was not**.  But that is the process of becoming an Enterprise Architect, **you learn from your mistakes**.  Needless to say, I defended, failed miserably and was **made aware of the holes in my game**.
 
