@@ -70,7 +70,7 @@ Listen to the VMware related podcasts available on iTunes when driving or workin
 - [vBrownBag](https://itunes.apple.com/us/podcast/professionalvmware-vbrownbag/id468638808?mt=2)
 - [VUPaaS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD01padlzyPRZCMvCHmoQBBAQIH_PVz4OiIrwODkcSHE-g)
 - [Packet Pushers](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2&ign-mpt=uo%3D4)
-- Recordings from previous [VMworld sessions](http://www.vmworld.com/community/sessions/2013) (need valid login)
+- Recordings from previous [VMworld sessions](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAH373jSlk2TJ2onQtepnCLASJDhjYw8nKl96y8kDdwV5w) (need valid login)
 
 Excellent online resources that I used:
 
