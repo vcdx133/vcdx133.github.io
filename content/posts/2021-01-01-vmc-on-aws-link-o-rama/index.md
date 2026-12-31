@@ -33,7 +33,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [VMC on AWS FAQ](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDKDXd9S9UVSoGIx1PklvvjAbiHZr-XNhsx1dnFK4jEMsY)
 - [VMC on AWS Tech Zone (for deep-diving)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAUta4FnJgNSpWHhiN5RziBAaY3_DouRTJm7GEYJdbSFGg)
 - [VMC on AWS Documentation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA-2gBV1PvrQqti2loVn2P6ATDe8YGxSvZt8afNQtHZ2lE)
-- [VMC on AWS Marketplace](https://marketplace.cloud.vmware.com/services/?deployment-platforms=vmc)
+- VMC on AWS Marketplace
 - [VMware Cloud on AWS Blogs](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDWpMhx15WvRaRr2oyBeIVuAdTnICkYi2DgER_6_M0VCDg)
 - [VMware Blogs – Partner News with VMC on AWS tag](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCDeL-cgYkWRr1sYLsO3_GDAW_sSgdaSNaE-DgG0Pe7_jM)
 
@@ -43,7 +43,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [VMware Cloud on AWS Features](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBm7ukgIpz0S5uk61kkXfMSAYdbMdSt_b1OKr0g-Z7ERm0)
 - [VMware Cloud on AWS FAQ](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCRz_NqZoRnSLdnddVmUiPsAU-8zAsYSHjo9eJqcrIXGvA)
 - [VMware Cloud on AWS Resources](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB4PGkr0UEpRLkKjIfvKmRVAbxXqZWccZd9ZOy69RkzSz0)
-- [VMware Cloud on AWS Partner Blogs](https://aws.amazon.com/search/?searchQuery=vmc#facet_type=blogs&limit=25&page=1&sortResults=modification_date%20desc)
+- VMware Cloud on AWS Partner Blogs
 - [AWS Reference Architecture: Backup and Restore to VMware Cloud on AWS](https://d1.awsstatic.com/VMwareCloudonAWS/VMwareCloudonAWS_DR_RA.pdf)
 - [AWS Reference Architecture: SQL Server on VMware Cloud on AWS](https://d1.awsstatic.com/VMwareCloudonAWS/VMwareCloudonAWS_SQL_Server_RA.pdf)
 - [AWS Reference Architecture: SharePoint on VMware Cloud on AWS](https://d1.awsstatic.com/VMwareCloudonAWS/SharePoint-Hybrid_Reference-Architecture.pdf)
@@ -59,8 +59,8 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 
 ### Official VMware Cloud on AWS Outposts Resources
 
-- [VMC on AWS Outposts Homepage](https://cloud.vmware.com/vmc-aws-outposts)
-- [VMC on AWS Outposts FAQ](https://cloud.vmware.com/vmc-aws-outposts/faq#general)
+- VMC on AWS Outposts Homepage
+- VMC on AWS Outposts FAQ
 
 ### VMworld Sessions
 
@@ -82,7 +82,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [OracleCloudBlog.com – Public Cloud Hosted VMware Solution Matrix](https://oc-blog.com/2020/12/01/comparing-vmware-solutions-on-aws-azure-gcp-and-oci/)
 - [ESXsi.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC5p2PVJToETJUN0-8lMpTfAV8AuPwxYGuUlCzIsrco310)
 - [VirtualRamp.net](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCEaHNAWOP_S7Z2UPLu1JFvARgNY-jutLX1sscqkgF6fDk)
-- [PramodRane.com](https://www.pramodrane.com/category/vmware/)
+- PramodRane.com
 - [Gilles.Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDuTB3HaaZ5T7NvtPQTd0mwAXm2VYDab6tcSY3tyLai3_8)
 - [HumairAhmed.com](https://humairahmed.com/blog/?tag=vmware-cloud-on-aws)
 - [DavidStamen.com](https://davidstamen.com/tags/vmware-cloud-on-aws/)
@@ -99,8 +99,8 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [F5 Networks with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC4ceVQ-FlWSJkMtRG5gduhAbivpJ7uwwRq8V9fLmpoEGs)
 - [Veeam with VMC on AWS](https://helpcenter.veeam.com/docs/backup/vsphere/vmware_cloud_aws.html?ver=100)
 - [Commvault with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD-D9SAir-WQKiyOnUglQC7AbEX3KX3Zwwm5z5LWRZHIVI)
-- [Dell-EMC Avamar with VMC on AWS](https://web.archive.org/web/20210117164837/https://kb.vmware.com/s/article/65196)
-- [Cohesity with VMC on AWS](https://web.archive.org/web/20210117164706/https://kb.vmware.com/s/article/70921)
+- Dell-EMC Avamar with VMC on AWS
+- Cohesity with VMC on AWS
 - [Rackspace Managed Netapp Cloud Volumes with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBXGgEubhnfT7dDjtomWxR_AQlXNUQsGNPJUg_H8z5oe7E)
 - [Faction Cloud Control Volumes with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCcBYS0TKuPSo-WmiWtbSvRAarPiM9JlwLjgbGtl571Fb4)
 - [Citrix with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDbXDNOKwTxTqtGK5m1WeYMAUOeM5L4ueWtJ_rkJK84W_k)
