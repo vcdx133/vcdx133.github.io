@@ -15,8 +15,8 @@ showComments: false
 
 I took the [AWS Certified DevOps Engineer – Professional](https://aws.amazon.com/certification/certified-devops-engineer-professional/) exam recently and these are the study resources I used:
 
-- [A Cloud Guru AWS Certified DevOps Engineer Professional Course (including practice exam & labs)](https://acloudguru.com/course/aws-certified-devops-professional-exam-prep-course)
-- [Official AWS Certified DevOps Engineer Pro Practice Exam](https://www.aws.training/certification)
+- [A Cloud Guru AWS Certified DevOps Engineer Professional Course (including practice exam & labs)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQASvcQPPU-1SIPG0ysIm3ihAcr-4hxpzZ22j0dOL60v3dU)
+- Official AWS Certified DevOps Engineer Pro Practice Exam
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)
 - [AWS Well Architected Framework](https://aws.amazon.com/architecture/well-architected/)
