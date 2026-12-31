@@ -50,7 +50,7 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 - Stretched Clusters/Metro Clusters
 - Storage Array Types – Active/Active, Active/Passive, ALUA
 - Global Cache
-- VMware VSAN
+- VMware vSAN
 - Nutanix – NDFS
 - SimpliVity – OmniStack
 - VMware vFRC
@@ -78,4 +78,4 @@ Resources you may want to consider:
 Validate these scenarios:
 
 - My customer has a requirement for a Monster VM with a single vDisk of 200TB.  My design is using Fiber Channel storage to meet this requirement.  Will it work?
-- My customer has an Air-Gap requirement for PCI compliance.  I want to use VMware VSAN for a 2 node cluster with Business Critical Apps.  Will it work?
+- My customer has an Air-Gap requirement for PCI compliance.  I want to use VMware vSAN for a 2 node cluster with Business Critical Apps.  Will it work?
