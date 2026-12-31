@@ -17,7 +17,7 @@ showComments: false
 
 Over the last month I have been working with my colleagues within RoundTower to build the [“Cut the Noise” podcast](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w).  [“Cut the Noise”](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w) is the platform that RoundTower uses for providing advice to our customers as their trusted advisors.
 
-This podcast can be streamed from [iTunes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAInSjB-GNcSbvsyXyK319UAe4VlYyik7m4elKXjUp8JnU), [SoundCloud](https://soundcloud.com/ctn-podcast), [Google Play](https://play.google.com/music/listen#/sww) and [Stitcher](http://www.stitcher.com/podcast/cut-the-noise-podcast).
+This podcast can be streamed from [iTunes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAInSjB-GNcSbvsyXyK319UAe4VlYyik7m4elKXjUp8JnU), [SoundCloud](https://soundcloud.com/ctn-podcast), Google Play and [Stitcher](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDt2wuHE483QJOZDqe6k2fSAXECdbuzgfMvBQe8QazWkWQ).
 
 The intention is to release a 30-45 minute podcast episode every month where we have an honest, interesting and transparent conversation with our guests regarding their area of expertise.
 
