@@ -19,10 +19,10 @@ I thought [2014 was big](/2014/12/31/2014-what-a-year/), now 2015 has exceeded a
 
 - [First non-Nutanix person to be awarded NPX](/2015/12/23/npx-the-journey-to-number-8/)
 - [Awarded Double VCDX with the NV and DCV tracks](http://vcdx.vmware.com/?src=vmw_so_vex_rvand_772)
-- [Voted #37 in the Top vBlog 2015](http://vsphere-land.com/news/top-vblog-2015-full-results.html)
+- [Voted #37 in the Top vBlog 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDQo7zyhHZMS64D7vW-jb1UAT-10HWibkvVXVcP3j7DCbI)
 - [Continued blogging (91 posts, 386K views)](/)
-- Continued membership with the [VMware vExpert](https://communities.vmware.com/vexpert.jspa?src=vmw_so_vex_rvand_772&sortOrder=1&sortField=0&name=rene+van+den+bedem&location=&description=) and [Cisco Champion](http://communities.cisco.com/people/rvdbedem) programs
-- Awarded [EMC Elect 2015](https://community.emc.com/community/connect/emc_elect/blog/2015/02/22/the-emc-elect-of-2015--official-list) and [Nutanix Technology Champion (for 2016)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAZ3bHsKRNJQLSK_GWh3wPyAayszj54bN1oDuW8oL8GJts) membership
+- Continued membership with the [VMware vExpert](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCc_ptaxke9R56m8yQxXAitAZN08Arn5aGDxHfNu7b96_0) and [Cisco Champion](http://communities.cisco.com/people/rvdbedem) programs
+- Awarded [EMC Elect 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzf5Wuc80kSIik46B-mgHHAWGj7vNfaMNED2tz9VQF37I) and [Nutanix Technology Champion (for 2016)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAZ3bHsKRNJQLSK_GWh3wPyAayszj54bN1oDuW8oL8GJts) membership
 - Podcast guest on vBrownbag:
   - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
   - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
