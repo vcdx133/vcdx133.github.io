@@ -23,7 +23,7 @@ The essential VCDX study plan for security.
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
@@ -68,10 +68,10 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 
 Resources you may want to consider:
 
-- [Security of the VMware vSphere Hypervisor Whitepaper](http://blogs.vmware.com/vsphere/2014/02/security-vmware-hypervisor-whitepaper.html) (recently updated by Mike Foley of VMware)
-- [VMware Free Compliance Checkers for VCM](https://my.vmware.com/web/vmware/evalcenter?p=compliance-chk)
-- Mike Foley’s [blog](http://blogs.vmware.com/vsphere/author/mfoley)
-- Security blog launch [point](http://www.gfi.com/blog/15-great-security-blogs-to-check-out/)
+- [Security of the VMware vSphere Hypervisor Whitepaper](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAh9B4B5I5iTpJ7yVT-dD5kAZoinejZnGyHzo7-CJ9MJUA) (recently updated by Mike Foley of VMware)
+- [VMware Free Compliance Checkers for VCM](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDHzMBtQTk4RIlsEein8X-NAUwZu8JSIUb8vStB7FeuZso)
+- Mike Foley’s [blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBEZ12L0fjGQoHXcglwkRpBAQPlViQlSR-Wzy8iff_VDbQ)
+- Security blog launch [point](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDLD3KM19sCSpcH41mvMh1wAZaHoiulWgkr8lSuaZMfB1g)
 - Another Security blog [collation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCqdq_HTjV0SIMG80r8HjyYAWb6Q58_lrV1t0iSvtyE2GU)
 
 Validate these scenarios:
