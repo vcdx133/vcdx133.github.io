@@ -28,4 +28,4 @@ If you want to know more, go to your favorite storage vendor website and downloa
 - [Pure Storage FlashArray with VMware vSphere Best Practices](https://support.purestorage.com/Solutions/VMware_Platform_Guide/001VMwareBestPractices)
 - Dell-EMC VMAX & PowerMax with VMware vSphere Best Practices
 - Dell-EMC Unity with VMware vSphere Best Practices
-- [HPE 3PAR StoreServ Storage with VMware vSphere 6.5 Best Practices](https://web.archive.org/web/20190910083512/https://h20195.www2.hpe.com/v2/GetDocument.aspx?docname=4aa4-3286enw)
+- [HPE 3PAR StoreServ Storage with VMware vSphere 6.5 Best Practices](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBbytVJ6X-ESKF_1eWLcYVVAbCRdsg2tk70QiXUXi2Iki4)
