@@ -70,7 +70,7 @@ On the eve of my NPX defence, I spent 5 hours reorganising my presentation to se
 
 Here is an example slide with the blueprint sequence on the right-hand side acting as a “Table of Contents” to assist in tracking:
 
-[![npx_solution_design_presentation_ppt_example](/wp-content/uploads/2016/01/npx_solution_design_presentation_ppt_example.jpg)](/wp-content/uploads/2016/01/npx_solution_design_presentation_ppt_example.jpg)
+[![npx_solution_design_presentation_ppt_example](npx_solution_design_presentation_ppt_example.png)](npx_solution_design_presentation_ppt_example.png)
 
 Slides 1 to 27 should take you around 30 minutes to complete whilst talking without interruption.  You must practice this until you can present it without looking at the slide deck.  You need to know this back-to-front, inside-and-out.  Each Highlight slide should have 4 or 5 decision points with the justification and three levels of detail that you will deliver clearly and concisely.
 
