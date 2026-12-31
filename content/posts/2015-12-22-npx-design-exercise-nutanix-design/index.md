@@ -126,8 +126,8 @@ You may have time to ask about:
 **Additional Resources:**
 
 - [Josh Odgers](https://www.joshodgers.com/2014/03/08/vcdx-defence-essentials-part-2-preparing-for-the-design-scenario/) VCDX Defence Essentials – Part 2- Preparing for the Design Scenario
-- [Nutanix Acropolis Hypervisor Best Practices Guide](http://go.nutanix.com/acropolis-hypervisor-best-practices-guide.html)
+- [Nutanix Acropolis Hypervisor Best Practices Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA039UtjnHsSKX7djWU7-QaAbtSFEpSQxRmgBlusKXA0Zk)
 - [The Nutanix Bible by Steven Poitras](https://nutanixbible.com)
 - [Nutanix Acropolis App Mobility Fabric Guide](https://portal.nutanix.com/#/page/docs/details?targetId=AMF_Guide-Acr_v4_5:AMF_Guide-Acr_v4_5)
-- [Nutanix Acropolis Advanced Administration Guide (need valid support contract)](https://portal.nutanix.com/#/page/docs/details?targetId=Advanced_Admin-Acr_v4_5:Advanced_Admin-Acr_v4_5)
+- Nutanix Acropolis Advanced Administration Guide (need valid support contract)
 - [Nutanix Community Edition Homepage](https://www.nutanix.com/products/community-edition/)
