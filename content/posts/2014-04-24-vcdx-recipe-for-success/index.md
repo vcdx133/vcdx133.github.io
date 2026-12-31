@@ -32,7 +32,7 @@ After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved th
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
@@ -57,7 +57,7 @@ Rather than reiterate what other bloggers have already said about the VCDX progr
 Read the current VMware vSphere publications, in particular (be careful about the version: 5.0/5.1/5.5/6.0; issues described in 5.0 are fixed in 5.1/5.5/6.0):
 
 - [Mastering VMware vSphere](https://www.amazon.com/Mastering-VMware-vSphere-Scott-Lowe/dp/1118661141), by Scott Lowe
-- [vSphere High Performance Cookbook](http://www.packtpub.com/vsphere-high-performance-cookbook/book#author), by Prasenjit Sarkar
+- [vSphere High Performance Cookbook](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQARGqJtihxtTpxtmvg2WNVvAZgfol5_TQnSkwMxJB-pJ8Y), by Prasenjit Sarkar
 - [Networking for VMware Administrators](https://www.amazon.com/Networking-VMware-Administrators-Press-Technology/dp/0133511081), by Christopher Wahl & Steven Pantol
 - [vSphere Design](https://www.amazon.com/VMware-vSphere-Design-Forbes-Guthrie/dp/1118407911), by Forbes Guthrie, Scott Lowe & Maish Saidel-Keesing
 - [Storage Implementation in vSphere 5.0](https://www.amazon.com/Storage-Implementation-vSphere-VMware-Press/dp/0321799933) (Vol.1), by Mostafa Khalil
@@ -80,13 +80,13 @@ Excellent online resources that I used:
 - [Brian Suhr](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA1KPSDgSeuRZ1WoSKWsrAwAeDF1_jqq8JkkAr47BwpQqA "Virtualize Tips") maintains the VCDX Google Spreadsheet and a collation of the VCDX journey blogs from the past 5 years
 - Frank Denneman’s [blog](https://frankdenneman.nl/ "frankdenneman.nl") for detailed vSphere breakdowns
 - Duncan Epping’s [blog](https://www.yellow-bricks.com/ "Yellow-Bricks") for detailed vSphere breakdowns
-- Cormac Hogan’s [blog](http://cormachogan.com/ "cormachogan.com") for detailed storage breakdowns
+- Cormac Hogan’s [blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAiG_CSKE1KQ4e3qJBdRlftAeRcWrTBoZtSaQjdqchXltA) for detailed storage breakdowns
 - Brad Hedlund’s [blog](https://bradhedlund.com/ "bradhedlund.com") for Cisco Networking and VMware NSX
 - Gregg Robertson’s [blog](https://thesaffageek.co.uk/2014/04/28/vcdx-prep-round-2/ "The Saffa Geek") for VCAP and VCDX preparation **(Comprehensive list of resources)**
-- Matt Vandenbeld has a cool [blog](http://blog.pluralsight.com/vmare-vsphere-integration-points) post on vSphere integration points
-- [Study Group tips](http://vhipster.com/2014/02/18/running-a-vcdx-study-group-and-some-lessons-learned/) by vHipster
-- [vSphere-Land](http://vsphere-land.com/category/top-10-list) for top 10 links per technology stack
-- [CCAr to CCDE/CCIE comparison](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDxoLxmBUeTTIeRqyJPXffAAdACzeF_ySYVx4ulu7K26mQ) – Session BRKCRT-8862 for valuable insights that relate to VCDX, VCAP and VCP (you will have to create an ID – free – and login to search for the session)
+- Matt Vandenbeld has a cool [blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCNBjrX0PkKR6Rq8r4IcFsBAVLbs9qpEL4DFheNuXXDlbg) post on vSphere integration points
+- [Study Group tips](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg) by vHipster
+- [vSphere-Land](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAr7WqS6I-KQpBaCAHqdMEiAWBgVyj3eQ86z2Dorfft5oc) for top 10 links per technology stack
+- CCAr to CCDE/CCIE comparison – Session BRKCRT-8862 for valuable insights that relate to VCDX, VCAP and VCP (you will have to create an ID – free – and login to search for the session)
 - [Zachman Framework](https://en.wikipedia.org/wiki/Zachman_framework "Zachman Framework") – VCDX/VCAP/CCAr/CCDE architecture/design frameworks are based upon the [Zachman Framework (Corporate site)](http://www.zachman.com) (Whitepaper linked in VCAP Blueprints also)
 - Derek Seaman’s VCDX Link-O-Rama resource collection
 
