@@ -19,6 +19,12 @@ showComments: false
 
 This is the **VMware vRealize Automation Design Deep-Dive**.  I have aggregated all of the design considerations that [Gregg Robertson, VCDX#205](https://twitter.com/GreggRobertson5), [Andrea Siviero, VCDX#240](https://twitter.com/asivix) and [myself](https://twitter.com/vcdx133) needed to answer for our VMware vRealize Automation architecture design.  Brevity and bullet-points are used to keep the information concise and readable.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 I have separated the design decisions into the areas specified by the [VCDX7-CMA blueprint](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-ASTLMopDSKaOKHyZxlaMAervePFH560YB9Stwh-fg1E). Be aware that [VCDX7-CMA](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-ASTLMopDSKaOKHyZxlaMAervePFH560YB9Stwh-fg1E) allows for vCD, vRA and vIO, but the design logic of this article follows a VMware SDDC solution selection (vRealize Suite, vSphere, NSX-v).
