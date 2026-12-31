@@ -45,7 +45,7 @@ The next question is: “How do I make the right selection?”  “What tools s
 
 Initially, answer the following questions:
 
-- What is the workload? (i.e. Choppy or steady? OLTP or OLAP?) – At least two months of performance data should be collected to capture daily, weekly and monthly cycles.  Use [VMware Capacity Planner](http://www.vmware.com/products/capacity-planner).
+- What is the workload? (i.e. Choppy or steady? OLTP or OLAP?) – At least two months of performance data should be collected to capture daily, weekly and monthly cycles.  Use [VMware Capacity Planner](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCMVC9MtA3USJmvz_NfLz4bAZELfuKeSwKsRMrWTN-6vLY).
 - What is the budget? – This constraint can directly conflict with the workload requirement.
 - Are there Space/Power/Cooling constraints in the Data Center?
 - What is the level of protection required? (i.e. Assuming vSphere HA is used – N+1, N+2, etc.)
