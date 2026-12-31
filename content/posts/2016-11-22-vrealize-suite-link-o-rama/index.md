@@ -167,11 +167,11 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 
 - Coming soon.
 
-[**vRA posts by Michael Rudloff**](https://web.archive.org/web/20230922183038/http://open902.com/)
+[**vRA posts by Michael Rudloff**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-i8TBiNwSRqfgnRhOznWUAdWJ7iap2-ALW8U7tkiVZJI)
 
 - Coming soon.
 
-**[vRA posts by Ben King](https://web.archive.org/web/20180122171927/http://www.bkdatacentre.com/category/vmware/)**
+**[vRA posts by Ben King](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBo0VL-jXStQqrgacvowxjRAWmXHVA2xLZYVDBRlLg3KC8)**
 
 - Coming soon.
 
