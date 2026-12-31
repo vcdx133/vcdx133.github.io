@@ -15,7 +15,7 @@ wp_id: 7039
 showComments: false
 ---
 
-[Turbonomic](http://turbonomic.com) and [RoundTower Technologies](http://roundtower.com) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
+[Turbonomic](http://turbonomic.com) and [RoundTower Technologies](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCrzahIaJ1mS5hYA7NWwzloAY6_hcbnMRqYQDPmzVVlIeI) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
 
 [Eric Wright](https://twitter.com/discoposse) and [myself](https://twitter.com/vcdx133) worked together on producing the [**Turbonomic Technical Poster**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I). Click on the link to download. Any feedback or questions you may have are welcomed. You will also be able to collect your hardcopy from the Turbonomic boot at industry events such as VMworld.
 
