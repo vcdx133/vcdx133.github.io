@@ -21,11 +21,11 @@ The Nutanix XLAB licensing for Partners feature in Nutanix Support is now live. 
 Up until now, Nutanix Partners could consume Nutanix software in four ways:
 
 - [Community Edition](https://portal.nutanix.com/#/page/docs/details?targetId=Nutanix-Community-Edition-Getting-Started:Nutanix-Community-Edition-Getting-Started) – crowd-sourced support, used for functional demonstrations and learning, available to everyone, runs with AHV only and you supply the hardware (no HCL, cross your fingers and pray).
-- [Nutanix Demo environment](https://demo.nutanix.com) – ready built, limited use-cases, demonstration only, shared environment consumed as a service (similar to VMware HOL), available to all partners.
+- Nutanix Demo environment – ready built, limited use-cases, demonstration only, shared environment consumed as a service (similar to VMware HOL), available to all partners.
 - NFR (Not For Resale) – includes support, heavily discounted software, including NX hardware if needed, available to all partners.
 - MOU (Memorandum of Understanding) – loaner hardware tied to sales objectives for a fixed period of time and must be returned to Nutanix at the end, licensing and support is not included, all partners can apply.
 
-Now we have a fifth option, [XLAB](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA28KwA88pUS4_nJ9qR7XcgAd_ubA-8gNBeEvmYKn3BGmE):
+Now we have a fifth option, XLAB:
 
 - Gives you access to Acropolis Ultimate, Prism Pro, Flow, Calm, Files, Era and Buckets licensing.
 - Depending upon your Partner level, the quantities allowed vary (Master, Scaler or Authorized Distributor).
