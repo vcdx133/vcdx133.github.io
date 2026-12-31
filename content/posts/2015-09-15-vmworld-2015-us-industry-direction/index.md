@@ -20,7 +20,7 @@ VMworld merely confirmed what I have believed for quite some time now; that we, 
 - [Rise of the Super Architect](https://vcdx133.com/2014/07/15/rise-of-the-super-architect/)
 - [Evolution of the Super Administrator](https://vcdx133.com/2014/10/08/cisco-champion-blog-post/)
 
-Cloud-native applications are already here in the **“Public Cloud space”** and the **“Enterprise space”** is merely playing catch-up.  Hence, VMworld had their first Hackathon, introduced the “unofficial” DevOps track (kudos to [Eric Nielsen](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDv7aErs4pvQry-drdl10lTAUfL2MEkXKxrib698f5jShA) for championing both) and [“VMware vSphere Integrated Containers” with the “Photon Platform”](https://vcdx133.com/2015/08/31/vmworld-announcement-cloud-native-apps/) was the most significant announcement.
+Cloud-native applications are already here in the **“Public Cloud space”** and the **“Enterprise space”** is merely playing catch-up.  Hence, VMworld had their first Hackathon, introduced the “unofficial” DevOps track (kudos to Eric Nielsen for championing both) and [“VMware vSphere Integrated Containers” with the “Photon Platform”](https://vcdx133.com/2015/08/31/vmworld-announcement-cloud-native-apps/) was the most significant announcement.
 
 **What do you need to do to evolve?**  I will use my last year of efforts as an example:
 
@@ -41,9 +41,9 @@ I do not think that you need to become an expert in each area.  But you do need
 **The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
 
 - [VMworld 2015 Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
-- [VMworld 2015 Registration](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBTqwDBnscxT4rSLA15BiHQAZ2EsRxhAe-lC0SEY5kSfeY)
-- [VMworld 2015 Schedule Builder](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAiXthKNxXFRa1M6us-YFXkAeN5cNSuVMjQ0mu5ozx2dcs)
+- VMworld 2015 Registration
+- VMworld 2015 Schedule Builder
 - [VMworld 2015 Agenda](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
 - [VMworld 2015 Gatherings](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
 - [VMworld 2015 Official Bloggers](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
-- [VMworld 2015 Social Stream](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBRqf2iT0mBSJ7cKyDZDGUDAV7wi5bD2RixuiIgT_-6v7g)
+- VMworld 2015 Social Stream
