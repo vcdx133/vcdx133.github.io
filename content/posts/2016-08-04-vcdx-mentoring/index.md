@@ -20,7 +20,7 @@ I get a lot of requests to mentor VCDX candidates and I am happy to assist, if y
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
@@ -53,6 +53,6 @@ Now that we have defined our working relationship, I would be very happy to part
 4. Send me your Architecture Design – Risk Analysis and Appendices as a PDF export.  I will review it and provide comments by email.
 5. You should now contact your trusted reviewers and see if they have the time to review your architecture design.  Make sure you give everyone time to complete this before the submission date.  This includes incorporating reviewer feedback into your design.
 6. Send me your Supporting documentation as a PDF export.  I will review it and provide comments by email.
-7. Assuming you have taken action on all of my feedback, you should now complete the VCDX Application Form and [submit your design to the VCDX Program](https://bit.ly/1Am6xaF).
+7. Assuming you have taken action on all of my feedback, you should now complete the VCDX Application Form and submit your design to the VCDX Program.
 8. Send me your Presentation as a PDF export.  I will review it and provide comments by email.
 9. After you have practiced pressure testing and mock defences with your study group and you feel confident and ready for the live panel defence, reach out to me a few weeks before you defend and we can have a few one hour sessions via WebEx (if I have time).
