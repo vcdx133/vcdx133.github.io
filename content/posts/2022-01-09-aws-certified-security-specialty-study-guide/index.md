@@ -18,7 +18,7 @@ I took the AWS Certified Security – Specialty exam recently and these are the 
 /wp:post-content
 wp:list
 
-- [A Cloud Guru AWS Certified Security Specialty Course (including practice exam & labs)](https://web.archive.org/web/20220116101957/https://acloudguru.com/course/aws-certified-security-specialty)
+- [A Cloud Guru AWS Certified Security Specialty Course (including practice exam & labs)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQATYe7rOtXzS49crOOXbIsOAX90frhI61hSvjQEENA9DcE)
 - [Official AWS Certified Security Specialty Practice Exam](https://www.aws.training/certification)
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)
