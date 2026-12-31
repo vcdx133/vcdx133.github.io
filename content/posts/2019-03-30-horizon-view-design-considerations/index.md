@@ -19,6 +19,12 @@ showComments: false
 
 This is the **VMware Horizon View Design Deep-Dive**.  I have aggregated all of the design considerations that [Wayne Conrad](https://twitter.com/wjconrad) and [myself](https://twitter.com/vcdx133) needed to answer for our VMware Horizon View architecture design.  Brevity and bullet-points are used to keep the information concise and readable. They are phrased as questions the architect needs to answer.
 
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
+</div>
+
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 I have separated the design considerations into the areas specified by the [VCDX-DTM blueprint](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCpy6HHwkApQ5H703iwRmnVAaktslZlp4UeHb-rHpcZzUs). This was before the new [VCDX-DTM 2019](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB7zwqICz2dSr9O3IIspPsDAa7gjzsKhOQwZBZDZzHnFk8) blueprint was released, which has been re-organized to include new components and areas.
