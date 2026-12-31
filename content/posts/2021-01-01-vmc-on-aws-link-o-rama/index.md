@@ -78,10 +78,10 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [SimonLong.co.uk – Public Cloud Hosted VMware Solution Matrix](https://www.simonlong.co.uk/blog/public-cloud-hosted-vmware-cloud-foundation-services/)
 - [virtuallyGhetto.com](https://www.virtuallyghetto.com/vmware-cloud-on-aws)
 - [ChrisDooks.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCMOpiSsEbIQrO3D_AebfBGAQPAFc01kv48aSLDTGEoXQk)
-- [VirtualCloudBlog.com](https://web.archive.org/web/20201205215538/https://virtualcloudblog.com/category/vmware/vmware-cloud/)
+- [VirtualCloudBlog.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBV-E6YNc3FSI8KyOpuzs34AWF5bm-NeZ2RP3XprtNAcIs)
 - [OracleCloudBlog.com – Public Cloud Hosted VMware Solution Matrix](https://oc-blog.com/2020/12/01/comparing-vmware-solutions-on-aws-azure-gcp-and-oci/)
 - [ESXsi.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC5p2PVJToETJUN0-8lMpTfAV8AuPwxYGuUlCzIsrco310)
-- [VirtualRamp.net](https://web.archive.org/web/20230725232826/https://www.virtualramp.net/)
+- [VirtualRamp.net](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCEaHNAWOP_S7Z2UPLu1JFvARgNY-jutLX1sscqkgF6fDk)
 - [PramodRane.com](https://www.pramodrane.com/category/vmware/)
 - [Gilles.Cloud](https://www.gilles.cloud/search/label/AWS)
 - [HumairAhmed.com](https://humairahmed.com/blog/?tag=vmware-cloud-on-aws)
@@ -103,7 +103,7 @@ This is an aggregation of resources for **VMware Cloud on AWS** and the 3rd part
 - [Cohesity with VMC on AWS](https://web.archive.org/web/20210117164706/https://kb.vmware.com/s/article/70921)
 - [Rackspace Managed Netapp Cloud Volumes with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBXGgEubhnfT7dDjtomWxR_AQlXNUQsGNPJUg_H8z5oe7E)
 - [Faction Cloud Control Volumes with VMC on AWS](https://get.factioninc.com/custom-proposal/?utm_term=%2Bfaction%20%2Bcloud%20%2Bstorage)
-- [Citrix with VMC on AWS](https://web.archive.org/web/20210128043401/https://citrixready.citrix.com/vmware/vmware-cloud-on-aws.html)
+- [Citrix with VMC on AWS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDbXDNOKwTxTqtGK5m1WeYMAUOeM5L4ueWtJ_rkJK84W_k)
 
 ### VMC on AWS Training & Certification
 
