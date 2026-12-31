@@ -121,9 +121,9 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 **Additional Resources**
 
 - [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
-- [VMware Education will be releasing their **VMware NSX Design and Deploy** course soon](http://mylearn.vmware.com/mgrreg/courses.cfm?ui=www_edu&a=one&id_subject=61127?src=vmw_so_vex_rvand_772)
-- [VMware NSX for vSphere (NSX-V) Network Virtualization Design Guide Version 2.1](https://communities.vmware.com/servlet/JiveServlet/previewBody/27683-102-3-37383/NSXvSphereDesignGuidev2.1.pdf?src=vmw_so_vex_rvand_772)
-- [Pluralsight course “NSX configuration and administration” & “Network Services” by Jason Nash](http://www.pluralsight.com/author/jason-nash)
-- [Reference Design: Deploying NSX with Cisco UCS and Nexus 9000 Infrastructure by VMware](https://communities.vmware.com/docs/DOC-29373?src=vmw_so_vex_rvand_772)
-- [VMware Brocade Network Virtualization Technical Paper by VMware](https://communities.vmware.com/docs/DOC-28347?src=vmw_so_vex_rvand_772)
-- [Network Virtualization with Dell Infrastructure and VMware Reference Architecture by VMware](https://communities.vmware.com/docs/DOC-27684?src=vmw_so_vex_rvand_772)
+- VMware Education will be releasing their **VMware NSX Design and Deploy** course soon
+- [VMware NSX for vSphere (NSX-V) Network Virtualization Design Guide Version 2.1](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCRw7-1zU4lTK4Uvztjmoi4AePKRAjy8IMuDQnuD5faXL8)
+- [Pluralsight course “NSX configuration and administration” & “Network Services” by Jason Nash](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBVwnggeiUGTbiJcaklTfsFAWOfulfBSM8spwaI-QrsWcQ)
+- [Reference Design: Deploying NSX with Cisco UCS and Nexus 9000 Infrastructure by VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCLw-AKKiLrSLnoulZ4MTJ9ARdyvzhMuNt0icqnu3itvPA)
+- [VMware Brocade Network Virtualization Technical Paper by VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwCLsKlySeQ6SU2BnAJf4dAcJtr5LBG-1po2TeUztDoTU)
+- [Network Virtualization with Dell Infrastructure and VMware Reference Architecture by VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBeWF7Zy7P5S68qmv5imPzBAX0GIfBJtkeUgkYxtGMcGLg)
