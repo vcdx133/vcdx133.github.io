@@ -17,7 +17,7 @@ showComments: false
 
 It has been a busy year for me, working with the **“Dream Team”** to design a complete Private Cloud solution with most of the VMware Eco-system.  Hence, we have a lot to talk about at VMworld this year.
 
-[If you are interested in hearing about how **great architects design and implement real solutions for the real world**, then consider voting for these sessions:](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBhIOy2IgaiR5wMWkahKM-kASyKM7v8f7vf5J5QIr_r_94)
+If you are interested in hearing about how **great architects design and implement real solutions for the real world**, then consider voting for these sessions:
 
 - **Session 4442 – The iPhone of SDDC**, Track: Software-Defined Data Center, Subtrack: Cloud Management
 - **Session 4496 – Merging the Silos**, Track: Software-Defined Data Center, Subtrack: Operations Transformation
