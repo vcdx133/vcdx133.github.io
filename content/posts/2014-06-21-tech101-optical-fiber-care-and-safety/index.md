@@ -61,8 +61,8 @@ Here is a picture of CLETOP fiber cleaners (male and female) and a WWG Optical P
 **Additional Information:**
 
 - [Cisco 10Gigabit Ethernet SFP Module Data Sheet](http://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.pdf)
-- [Modulation techniques for 100Gb systems](http://www.ece.queensu.ca/Current-Students/Graduate/Course-Homepages/ELEC863_Winter2011/files/Lach_OFT_2011a.pdf)
+- [Modulation techniques for 100Gb systems](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC6Z2shASFBRZ5yHZaO7x-RAcByOJ7gyN_b3uVjb7m_Q0s)
 - [RP Photonics Encyclopedia](https://www.rp-photonics.com/fibers.html)
-- [Alcatel-Lucent DWDM Article](https://www.google.com.sa/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CBwQFjAA&url=http%3A%2F%2Falcatel-lucent.com%2Fwps%2FDocumentStreamerServlet%3FLMSG_CABINET%3DDocs_and_Resource_Ctr%26LMSG_CONTENT_FILE%3DCase_Studies%2FLH__DWDM_HeavyReading.pdf%26lu_lang_code%3Den_WW&ei=ihClU__vJoHkOr-igYgG&usg=AFQjCNFTAlDRi8uECODRlcnrmt0enhksDg)
+- Alcatel-Lucent DWDM Article
 - [HubTechInsight](https://hubtechinsider.wordpress.com/2009/06/04/the-advantages-and-disadvantages-of-fiber-optics/) – Advantages and Disadvantages of Fiber Optics
-- [Cross-section of Submarine Fiber Cable](http://assets2.motherboard.tv/content-images/contentimage/no-slug/284ccab4ca387be16caa273652d018c2.jpg)
+- [Cross-section of Submarine Fiber Cable](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA7GsGNyyH7RZlO6MBNEasDARjvE1_TS1i_lq6Bs9YgYL0)
