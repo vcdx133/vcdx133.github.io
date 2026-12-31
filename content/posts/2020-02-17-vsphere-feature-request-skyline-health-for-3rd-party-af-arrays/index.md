@@ -25,7 +25,7 @@ Settings such as:
 
 If you want to know more, go to your favorite storage vendor website and download their best practices guide for VMware vSphere:
 
-- [Pure Storage FlashArray with VMware vSphere Best Practices](https://support.purestorage.com/Solutions/VMware_Platform_Guide/001VMwareBestPractices)
+- [Pure Storage FlashArray with VMware vSphere Best Practices](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDf95ednL7hTKmKYBOra5IUAbSrorkhfkSlEHbc8_Il-78)
 - Dell-EMC VMAX & PowerMax with VMware vSphere Best Practices
 - Dell-EMC Unity with VMware vSphere Best Practices
-- [HPE 3PAR StoreServ Storage with VMware vSphere 6.5 Best Practices](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBbytVJ6X-ESKF_1eWLcYVVAbCRdsg2tk70QiXUXi2Iki4)
+- HPE 3PAR StoreServ Storage with VMware vSphere 6.5 Best Practices
