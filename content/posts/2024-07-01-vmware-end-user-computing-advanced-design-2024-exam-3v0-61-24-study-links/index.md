@@ -45,6 +45,6 @@ These are the study links I used (all links worked at time of publishing):
 - [App Volumes Architecture](https://techzone.omnissa.com/resource/app-volumes-architecture)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://web.archive.org/web/20240623204825/https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAEcIAS0famRJvGohi7l1KmARE8OcEhaCm4aefSoYfY6d0)
 - [Visualizing the Conceptual Model for IT Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBut2vkSd9tQKskJLY3bNpzAejNw6PWfz6XP9Ch5oqUEag)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
