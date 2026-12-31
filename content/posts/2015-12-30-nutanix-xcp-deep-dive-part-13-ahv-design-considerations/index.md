@@ -320,8 +320,8 @@ This post will be updated with additional information as part of the [NPX Link-O
 
 **Additional Resources**
 
-- [Nutanix Acropolis Hypervisor Best Practices Guide](http://go.nutanix.com/acropolis-hypervisor-best-practices-guide.html)
+- [Nutanix Acropolis Hypervisor Best Practices Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA039UtjnHsSKX7djWU7-QaAbtSFEpSQxRmgBlusKXA0Zk)
 - [The Nutanix Bible by Steven Poitras](https://nutanixbible.com)
 - [Nutanix Acropolis App Mobility Fabric Guide](https://portal.nutanix.com/#/page/docs/details?targetId=AMF_Guide-Acr_v4_5:AMF_Guide-Acr_v4_5)
-- [Nutanix Acropolis Advanced Administration Guide (need valid support contract)](https://portal.nutanix.com/#/page/docs/details?targetId=Advanced_Admin-Acr_v4_5:Advanced_Admin-Acr_v4_5)
+- Nutanix Acropolis Advanced Administration Guide (need valid support contract)
 - [Nutanix Community Edition Homepage](https://www.nutanix.com/products/community-edition/)
