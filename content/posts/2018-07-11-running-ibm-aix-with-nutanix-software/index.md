@@ -44,6 +44,6 @@ Some caveats and additional information:
 
 **Additional Resources**
 
-- [Announcement Blog](https://www.ibm.com/blogs/systems/simplify-aix-environment-hyperconverged-infrastructure/)
-- [IBM Software Announcement](http://www-01.ibm.com/common/ssi/ShowDoc.wss?docURL=/common/ssi/rep_ca/0/897/ENUS218-200/index.html&lang=en&request_locale=en)
-- [Partnership Page](https://www.nutanix.com/ibm/)
+- [Announcement Blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBuYWjjChPST5QYK5HIryCuAa7Z8iuSdB5Azu6NL3z_HYc)
+- [IBM Software Announcement](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB3h71JzaCQQKuXEtBL5Sm_AZ-ZPlasw5ZsBdYTw46EeLg)
+- [Partnership Page](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDiosp7gFfWRZShsKrAXwSQAXLyy3tCVvmOjzjeuMT14fQ)
