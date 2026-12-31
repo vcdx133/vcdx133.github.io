@@ -17,7 +17,7 @@ wp_id: 1384
 showComments: false
 ---
 
-Yesterday I was very lucky to be a guest on the [VMware Communities Roundtable Podcast](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQANaTnvqgMlTJCyJGqEX7ECAdEMCjPH8-lCRV2sxEfi5ew) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) to talk about my joint VMworld session with [Paul Chambre](https://twitter.com/paulchambre):
+Yesterday I was very lucky to be a guest on the [VMware Communities Roundtable Podcast](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) to talk about my joint VMworld session with [Paul Chambre](https://twitter.com/paulchambre):
 
 - MGT2240 – Automate Your Cloud’s Configuration and Compliance Audits to Find Unexpected Changes and Save Time – Thursday, 28 Aug, 10:30am to 11:30am.
 
