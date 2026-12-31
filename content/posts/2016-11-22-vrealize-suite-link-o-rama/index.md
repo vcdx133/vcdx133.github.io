@@ -81,9 +81,9 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [vCAC: Prevent tenants to become inaccessible due to expiring SSO internal password](https://www.viktorious.nl/2014/06/10/vcac-prevent-tenants-become-inaccessible-due-expiring-sso-internal-password/)
 - [How to edit the vCAC 6 appliance database](https://www.viktorious.nl/2014/02/19/how-edit-vcac-6-appliance-database/)
 
-**[vRA posts by Grant Orchard](http://grandorchard.com)**
+**vRA posts by Grant Orchard**
 
-- [The Unofficial vRA Guide (learnvra.com)](https://web.archive.org/web/20191210054917/http://learnvra.com/)
+- The Unofficial vRA Guide (learnvra.com)
 - [The Little Black Book of vCAC](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAkAJimmCzNRp32zEV5F4E2AaX_-HOKBXzjPPtlvTKUbp4)
 - [A Visual Guide to vRA7 Permissions](https://grantorchard.com/vcac/concepts/a-visual-guide-to-vra7-permissions/)
 - [vRA without Windows – The Business Group API](https://grantorchard.com/vcac/concepts/vra-without-windows-business-group-api/)
