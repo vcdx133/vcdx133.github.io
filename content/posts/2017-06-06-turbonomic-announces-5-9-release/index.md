@@ -26,7 +26,7 @@ featureimage: "feature.jpg"
 
 Additional Turbonomic Resources:
 
-- [**Turbonomic Technical Poster**](https://greencircle.vmturbo.com/docs/DOC-4743-the-turbonomic-poster-quick-links-and-tips-for-your-turbonomic-environment)
-- **[Turbonomic Automation Platform with VMware vSphere Reference Architecture](https://greencircle.vmturbo.com/docs/DOC-4507-powered-by-turbonomic-reference-architecture-for-vmware-vsphere)**
+- [**Turbonomic Technical Poster**](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
+- **[Turbonomic Automation Platform with VMware vSphere Reference Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDIyAHJWO3eQaYbrOZ6YmlSAeemGtWrjF3EZcblutVZoHI)**
 
 [![](/wp-content/uploads/2017/06/tap_5-9.jpeg)](/wp-content/uploads/2017/06/tap_5-9.jpeg)
