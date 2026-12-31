@@ -44,4 +44,4 @@ This post is applicable to customers using IBM BladeCenter HS22 and HS22V blades
 
 **Background:**
 
-In ESXi 5.1 the “vmklinux” driver, “be2net” is used for Emulex adapters.  With the upgrade to ESXi 5.5, the new “native” driver, “elxnet” is used instead, also described in documentation available from [Emulex](http://www.emulex.com/downloads/oem-qualified/ibm/vfafc-software-kits/ocm6319-bc-vmware/overview/).  The driver installed for Emulex adapter **OCm10102-F-X (IBM P/N 49Y4234, Firmware version 4.0.1062.0)** by the upgrade process is a supported driver, but does not function.  I opened a case with VMware GSS, who have now opened a PR for VMware Engineering to investigate.
+In ESXi 5.1 the “vmklinux” driver, “be2net” is used for Emulex adapters.  With the upgrade to ESXi 5.5, the new “native” driver, “elxnet” is used instead, also described in documentation available from Emulex.  The driver installed for Emulex adapter **OCm10102-F-X (IBM P/N 49Y4234, Firmware version 4.0.1062.0)** by the upgrade process is a supported driver, but does not function.  I opened a case with VMware GSS, who have now opened a PR for VMware Engineering to investigate.
