@@ -15,7 +15,7 @@ wp_id: 9608
 showComments: false
 ---
 
-I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](https://web.archive.org/web/20211019234414/https://www.vmware.com/education-services/certification/vmware-cloud-on-aws.html) recently and these are the study links I used:
+I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCtUdFdHLWwQKU_faIc26shAV8l2k6t6Fll29OyTFd0zXQ) recently and these are the study links I used:
 
 - [VMware Cloud on AWS Homepage](https://www.vmware.com/products/vmc-on-aws.html)
 - [VMware Cloud on AWS TechZone](https://vmc.techzone.vmware.com/vmware-cloud-aws)
