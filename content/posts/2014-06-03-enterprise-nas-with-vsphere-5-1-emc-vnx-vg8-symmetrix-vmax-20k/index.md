@@ -150,12 +150,12 @@ This is a verified configuration that works.
 
 **Additional information**
 
-- [Cormac Hogan](http://cormachogan.com/2012/11/26/nfs-best-practices-part-1-networking/) NFS Best Practices series
+- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCgxyrAscQ1TZ3nhkB8yO0zAXbleiVeKtSygAm0SuXfzAI) NFS Best Practices series
 - [Wahl Network](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAEneRiRcYcS4yEoSJj50etAZEpSzCUDsOgdj1Cq1Yrscg) NFS on vSphere Deepdive series
-- [VMware vSphere 5.1](https://web.archive.org/web/20140608073142/http://pubs.vmware.com/vsphere-51/index.jsp#Welcome/welcome.html) documentation
+- [VMware vSphere 5.1](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAuKZHsK0uTSIzW2YgfNr3DARhejAtd1SKHdK25zLoyhb4) documentation
 - [VMware NAS best practices](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDGV8Gs4XwdS418NXsqbBXZAX19dfOXcJ6GLvG4UxqNF7I) whitepaper (ESXi 3.5/4)
 - VMware vSphere 5.5 Update 1 NFS APD [KB 2076392](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDkTnwiTVLESIrRWs0fz8OsAYhU6pJCY8Ls2EQOU0hg-Dk)
-- [Virtual Geek](http://virtualgeek.typepad.com/virtual_geek/2009/06/a-multivendor-post-to-help-our-mutual-nfs-customers-using-vmware.html) Multivendor NFS post with vSphere
+- [Virtual Geek](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD_4raPrlOfQ5k2VMWhu_XHAQK5nBz4iptU9TL3D0pCpPg) Multivendor NFS post with vSphere
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2012/04/10/etherchannel-and-ip-hash-or-load-based-teaming/) EtherChannel and IP Hash or Load Based Teaming?
 - [Long White Virtual Clouds](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCeJK1t-CCBT5xpegB4TjkEAWSgTbAtxt8oNy_vLf35sKA) TCP Delayed Ack and vSphere IP Based Storage
 - [Scott Lowe](https://blog.scottlowe.org/2010/01/31/emc-celerra-optimizations-for-vmware-on-nfs/) EMC Celerra Optimisations on vSphere
