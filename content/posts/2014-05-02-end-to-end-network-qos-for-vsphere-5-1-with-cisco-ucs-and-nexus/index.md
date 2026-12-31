@@ -146,7 +146,7 @@ For Example:
 
 Related Resources:
 
-- [VMware vSphere Networking](https://web.archive.org/web/20140504012900/http://pubs.vmware.com/vsphere-51/index.jsp#com.vmware.vsphere.networking.doc/GUID-35B40B0B-0C13-43B2-BC85-18C9C91BE2D4.html)
+- [VMware vSphere Networking](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCLlenEYT4zS4_vhvN1OA5VAe1S9JCZUmnLt94rE-Pc2SA)
 - [Cisco UCS main-page](http://www.cisco.com/c/en/us/products/servers-unified-computing/index.html)
 - [Cisco Nexus main-page](http://www.cisco.com/c/en/us/products/switches/nexus-7000-series-switches/index.html)
 - [Brad Hedlund](https://bradhedlund.com/2010/09/15/vmware-10ge-qos-designs-cisco-ucs-nexus/)
