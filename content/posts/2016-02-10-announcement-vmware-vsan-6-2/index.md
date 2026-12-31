@@ -1,5 +1,5 @@
 ---
-title: "Announcement – VMware VSAN 6.2"
+title: "Announcement – VMware vSAN 6.2"
 date: "2016-02-10T10:55:35+03:00"
 lastmod: "2017-09-07T08:29:07-04:00"
 slug: "announcement-vmware-vsan-6-2"
