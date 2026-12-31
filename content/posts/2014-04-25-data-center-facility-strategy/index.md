@@ -64,4 +64,4 @@ Data Center Facility Components:
 - [Schneider-Electric](http://www.schneider-electric.com/solutions/ww/en/seg/4663983-data-centres/4872884-enterprise-data-centre)
 - CH2M HILL
 - [Google Container Data Centers](https://www.youtube.com/watch?v=zRwPSFpLX8I)
-- [Microsoft Container Data Centers](https://www.youtube.com/watch?v=hOxA1l1pQIw)
+- Microsoft Container Data Centers
