@@ -73,6 +73,6 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 2. Accept any SSL Certificate exceptions.
 3. Enter the credentials (username “root” and the password configured during the installation process).
 4. The Navigator screen should be presented with the Host, Manage and Monitor options.
-5. [To download and install the latest ESXi Embedded Host Client, visit the VMware Fling page.](https://labs.vmware.com/flings/esxi-embedded-host-client#summary)
+5. [To download and install the latest ESXi Embedded Host Client, visit the VMware Fling page.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDPXy0eVlu2RIsm-L_UNT5KAcCwkEaAVcBY3Ncp8naLEYk)
 
 [![esxi6-5_h1](/wp-content/uploads/2017/03/esxi6-5_h1.jpeg)](/wp-content/uploads/2017/03/esxi6-5_h1.jpeg) [![esxi6-5_h2](/wp-content/uploads/2017/03/esxi6-5_h2.jpeg)](/wp-content/uploads/2017/03/esxi6-5_h2.jpeg)
