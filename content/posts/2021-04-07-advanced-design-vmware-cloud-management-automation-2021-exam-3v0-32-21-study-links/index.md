@@ -27,6 +27,6 @@ I took the [Advanced Design VMware Cloud Management & Automation 2021 Exam](http
 - [VMware vRealize Automation 8.2 Release Notes](https://docs.vmware.com/en/vRealize-Automation/8.2/rn/vRealize-Automation-82-releasenotes.html)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://web.archive.org/web/20210422135915/https://www.jeffreykusters.nl/2018/06/25/breaking-down-the-conceptual-design-rcars-and-amprs-vcdx-style/)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAWDHv13-6_Rab6NNpviBDoActS10FD7bJfGqOKO_5GiS8)
 - [Visualizing the Conceptual Model for IT Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDVvmslYFG1Rawv8A3duXIOAWmWXA7ttqosaIsmyHolvd8)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
