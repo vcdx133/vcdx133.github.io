@@ -129,16 +129,16 @@ Investigate performance increases with VMDirectPath I/O and RDMs.
 Related blogs:
 
 - [Michael Webster](https://longwhiteclouds.com/2012/03/15/storage-io-control-with-emc-fast-auto-tiering-is-supported/)
-- [Blocks and Bytes](http://blocksandbytes.com/2012/06/15/vblock-tip-vsphere-5-sioc-emc-fast-vp-and-storage-drs/)
-- [Stretch Cloud](http://stretch-cloud.info/2012/07/emc-fast-and-vmware-sdrs-io-metric-redundant-employee/)
+- [Blocks and Bytes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCwB7A6R28_TJQ8_IrXQ0q-AQe2iwhI0tV4slidC9uE5A4)
+- [Stretch Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDsFe_3AX_zQLRxt5WeZZUWAfntajU8uuEI9Tit1onwBbs)
 - [Tony Pittman](https://tpittman.wordpress.com/2012/02/07/laying-out-vnx-fast-vp-storage-pools/)
-- [Virtual Geek](http://virtualgeek.typepad.com/virtual_geek/2010/07/vsphere-41-sioc-and-array-auto-tiering.html)
+- [Virtual Geek](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBPcF3yJ57vQ6-v__VfkS6HAfS2pv_OeKtyW-jqcWmkXnU)
 - [Josh Odgers](https://www.joshodgers.com/architectural-decisions/)
-- [Cormac Hogan](http://cormachogan.com/?s=sioc&submit=Search)
+- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvVqEVIfqxRa6kNX8zbLNKAYVMNFVGi5_Sa5Q8DSDALX4)
 
 EMC Documentation:
 
-- [Using EMC Symmetrix Storage in VMware vSphere Environments](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0CC4QFjAA&url=http%3A%2F%2Fwww.emc.co.uk%2Fcollateral%2Fhardware%2Fsolution-overview%2Fh2529-vmware-esx-svr-w-symmetrix-wp-ldv.pdf&ei=Cl5JU-i5BtDQ7Aau0oHYAw&usg=AFQjCNFtxaMRh3mHedNcngw_V-wV8PTs1w&bvm=bv.64542518,d.ZGU)
-- [UniSphere for VMAX Configuration Guide](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=4&cad=rja&uact=8&ved=0CEAQFjAD&url=http%3A%2F%2Fwww.scribd.com%2Fdoc%2F133352843%2FUnisphere-for-VMAX-Product-Guide-V1-5-1&ei=S19JU7HdEIeM7Qb5voCYCg&usg=AFQjCNHhscSD7rJPUEiT9Bkyzac9FRoOdw&bvm=bv.64542518,d.bGQ)
+- [Using EMC Symmetrix Storage in VMware vSphere Environments](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
+- [UniSphere for VMAX Configuration Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBFouCT7Cp3SYTu4mcBeCkuAdOaNMDMnAJOonf1siD135Y)
 
 If you have any additional insights or comments about these use cases, please add them and share your thoughts.
