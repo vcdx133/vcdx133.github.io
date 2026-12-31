@@ -27,7 +27,7 @@ I thought [2014 was big](/2014/12/31/2014-what-a-year/), now 2015 has exceeded a
   - [vBrownbag VCDX Panel Discussion](https://1drv.ms/u/c/453dcf4b2d7a3d20/IQCxyvE1RMThSY4Wwg3r5lEZAWaK0TPdG4vcSLOa4UDJZg4?e=sckJ3s)
   - [vBrownbag VCDX session “What is required in a #VCDX Submission”](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDkd580x0MJR5whNw2ZFwsXATHBpKmojTWn60APPsEjmDY?e=kIYQe2)
   - [#vBrownbag #VCDX series – Art of Infrastructure Design](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQCYTCWHVHYlRJp_pf4Q4j_OAfvj1pUzL4G0gVIeRb_-k5k?e=OUScnC)
-- Attended [VMworld US 2015](http://www.vmworld.com/index.jspa?src=vmw_so_vex_rvand_772) as an Official Blogger for the second time
+- Attended [VMworld US 2015](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg) as an Official Blogger for the second time
 - Continued sponsoring the [Virtual Design Master](https://virtualdesignmaster.com) competition
 - Mentored multiple VCDX candidates and was stoked to see three be awarded VCDX
 - Founded [RapidMatter.com](https://rapidmatter.github.io/) – would like to take this further in 2016
