@@ -20,14 +20,14 @@ If you fail your first VCDX panel defense (in-person), you will be given the opt
 <img src="/wp-content/uploads/2026/12/vcdx-badges-combined.png" alt="VMware Certified Design Expert (retired) and VMware Certified Distinguished Expert, VMware Cloud Foundation Architect (new)" width="928" height="195">
 </div>
 
-> **_NOTE:_** The **[VMware Certified Design Expert](https://docs.broadcom.com/doc/vmw-certified-design-expert-program-overview)** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
+> **_NOTE:_** The **VMware Certified Design Expert** program has been retired and replaced by the **[VMware Certified Distinguished Expert](https://www.broadcom.com/support/education/vmware/certification/vcdx)** program. The **VCDX** acronym is retained, and has shifted from technology-based tracks to role-based VMware Cloud Foundation (VCF) tracks: Architect, Administrator, and Support. This content is still relevant if you are pursuing the VCDX VCF-Architect role certification.
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 The guidelines of the VCDX Remote Defense:
 
 - The remote defense technology is Zoom (at the time of writing).
-- You will be asked to share your Desktop and verify that only your presentation and Whiteboard software are running ([awwapp.com](https://awwapp.com) in my case).
+- You will be asked to share your Desktop and verify that only your presentation and Whiteboard software are running ([awwapp.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDkyB6CiCdpR4itKbaGKu8jAe4tVg2gZXwIjrgD9L3u0jw) in my case).
 - You will be asked to enable your WebCam, so that the panelists can see you. The panelists will not enable their WebCams.
 - You will be asked to show that your smart phone is powered off.
 - You will be asked to do a security scan of your office via the WebCam. You must be alone in your office.
@@ -39,7 +39,7 @@ The guidelines of the VCDX Remote Defense:
 The platform I used during the VCDX Remote Defense:
 
 - MacBook Pro 13″ 2017 running macOS 10.14.1 with Microsoft Office for Mac 16.19 and Mozilla Firefox 63.0.1.
-- iPad Pro running iOS 12.1 with Apple Pencil for the Whiteboard software (linked to my Desktop Firefox session via the [awwapp.com](https://awwapp.com) Internet Share function). This allowed me to sketch my diagrams by hand, rather than use the mouse from my desktop.
+- iPad Pro running iOS 12.1 with Apple Pencil for the Whiteboard software (linked to my Desktop Firefox session via the [awwapp.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDkyB6CiCdpR4itKbaGKu8jAe4tVg2gZXwIjrgD9L3u0jw) Internet Share function). This allowed me to sketch my diagrams by hand, rather than use the mouse from my desktop.
 - Beats Solo headset with integrated microphone.
 - Connected to high speed Internet via Wifi.
 
