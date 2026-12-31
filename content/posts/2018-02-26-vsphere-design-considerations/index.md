@@ -21,7 +21,7 @@ This is the **VMware vSphere Design Deep-Dive**.  I have aggregated all of the 
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-I have separated the design decisions into the areas specified by the [VCDX6-DCV blueprint](https://mylearn.vmware.com/lcms/web/portals/certification/VCDX_Blueprints/VCDX6-DCV-Blueprint-v1.pdf).
+I have separated the design decisions into the areas specified by the VCDX6-DCV blueprint.
 
 ***Business Goals/Problems***
 
