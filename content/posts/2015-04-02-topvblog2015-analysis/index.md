@@ -1,9 +1,11 @@
 ---
-title: "#TopvBlog2015 Analysis Part 1"
+title: "#TopvBlog2015 Analysis"
 date: "2015-04-02T14:00:17+03:00"
 lastmod: "2017-09-08T10:53:12-04:00"
-slug: "topvblog2015-analysis-part-1"
-url: "/2015/04/02/topvblog2015-analysis-part-1/"
+slug: "topvblog2015-analysis"
+url: "/2015/04/02/topvblog2015-analysis/"
+aliases:
+  - /2015/04/02/topvblog2015-analysis-part-1/
 description: "You may be aware that the full results of the Top vBlog 2015 voting by Eric Siebert at vSphere-land.com are out (sponsored by Infinio). Part 1 is an analysis of my blog performance from a statistics perspective, since I have access to all of my blog data. Part 2 is based upon the Top 25 … Continue r"
 categories:
   - "VMware"
