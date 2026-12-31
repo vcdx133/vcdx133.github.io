@@ -117,4 +117,4 @@ Whatever your blog interest is, try to write about what is popular and in demand
 
 After two years your readership is reaching 2,000 views per day, then you can approach “advertisers” to list banner advertising on your blog site.  This allows you to generate income from your efforts.  Example: [BuySellAds.com](https://BuySellAds.com)
 
-Thanks to [Craig Kilborn](https://twitter.com/craig_kilborn) at [VMFocus.com](https://vmfocus.com) for a lot of these tips.
+Thanks to [Craig Kilborn](https://twitter.com/craig_kilborn) at [VMFocus.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDB_cX3goUsR5ZDcMvT_wRwAVLhd7w6QDR7L1LotDwe5gM) for a lot of these tips.
