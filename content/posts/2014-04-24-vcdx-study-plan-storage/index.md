@@ -64,15 +64,15 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 
 Resources you may want to consider:
 
-- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAiG_CSKE1KQ4e3qJBdRlftAeRcWrTBoZtSaQjdqchXltA) VSAN, vSphere Storage
+- [Cormac Hogan](/events/watch/?v=IQAiG_CSKE1KQ4e3qJBdRlftAeRcWrTBoZtSaQjdqchXltA) VSAN, vSphere Storage
 - [Duncan Epping](https://www.yellow-bricks.com/) VSAN, vSphere Storage
 - [Frank Denneman](https://frankdenneman.nl/) PernixData, vSphere Storage
-- [Steven Poitras](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCZpTXtOdmoQIWi2I9u8GlpAU7fPuW0Qc55iiuMvWpLcD8) – The Nutanix Bible
-- [Software Defined Storage for Dummies](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAa7BwREdfATYd7w5cffXfLATbWJyK1si3sHwahsRMwLdE) eBook by Nutanix
-- [Storage Protocol Comparison White Paper](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBiZQYm3VrORZxTLLyH9JPZAZKoMllimDcrvhHYD5Uq9HA) by VMware
-- [Using EMC Symmetrix Storage in VMware vSphere Environments](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
-- [Storage Implementation in vSphere 5.0](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAQ9BDLcLoaRL657PRjWKxMASA1ibBzaLSHLHsc3kAUedM) (Vol.1), by Mostafa Khalil
-- [EMC Networked Storage Concepts and Protocols](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBFnVpQQZeWToJ8wV5b1qJdAV26iO0JbDaAWai_EuWZE6Q)
+- [Steven Poitras](/events/watch/?v=IQCZpTXtOdmoQIWi2I9u8GlpAU7fPuW0Qc55iiuMvWpLcD8) – The Nutanix Bible
+- [Software Defined Storage for Dummies](/events/watch/?v=IQAa7BwREdfATYd7w5cffXfLATbWJyK1si3sHwahsRMwLdE) eBook by Nutanix
+- [Storage Protocol Comparison White Paper](/events/watch/?v=IQBiZQYm3VrORZxTLLyH9JPZAZKoMllimDcrvhHYD5Uq9HA) by VMware
+- [Using EMC Symmetrix Storage in VMware vSphere Environments](/events/watch/?v=IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
+- [Storage Implementation in vSphere 5.0](/events/watch/?v=IQAQ9BDLcLoaRL657PRjWKxMASA1ibBzaLSHLHsc3kAUedM) (Vol.1), by Mostafa Khalil
+- [EMC Networked Storage Concepts and Protocols](/events/watch/?v=IQBFnVpQQZeWToJ8wV5b1qJdAV26iO0JbDaAWai_EuWZE6Q)
 - [Storage Field Day](https://techfieldday.com/sfd/)
 
 Validate these scenarios:
