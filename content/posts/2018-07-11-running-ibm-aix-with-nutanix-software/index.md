@@ -44,6 +44,6 @@ Some caveats and additional information:
 
 **Additional Resources**
 
-- [Announcement Blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBuYWjjChPST5QYK5HIryCuAa7Z8iuSdB5Azu6NL3z_HYc)
-- [IBM Software Announcement](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB3h71JzaCQQKuXEtBL5Sm_AZ-ZPlasw5ZsBdYTw46EeLg)
-- [Partnership Page](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDiosp7gFfWRZShsKrAXwSQAXLyy3tCVvmOjzjeuMT14fQ)
+- [Announcement Blog](/events/watch/?v=IQBuYWjjChPST5QYK5HIryCuAa7Z8iuSdB5Azu6NL3z_HYc)
+- [IBM Software Announcement](/events/watch/?v=IQB3h71JzaCQQKuXEtBL5Sm_AZ-ZPlasw5ZsBdYTw46EeLg)
+- [Partnership Page](/events/watch/?v=IQDiosp7gFfWRZShsKrAXwSQAXLyy3tCVvmOjzjeuMT14fQ)
