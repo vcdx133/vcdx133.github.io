@@ -20,11 +20,11 @@ wp_id: 2464
 showComments: false
 ---
 
-The current Elite Architecture Design Certifications are: [VMware Certified Design eXpert (VCDX)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdwlyqGjFlSYl3D1dhBpSNAd3UT37iUv8CX4OQAiwKUMA) and [Cisco Certified Architect (CCAr)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBeXvF-QyI-SoW-KzoEu6hbAahCZF7fmowBhkLgu1uijt8).
+The current Elite Architecture Design Certifications are: [VMware Certified Design eXpert (VCDX)](/events/watch/?v=IQDdwlyqGjFlSYl3D1dhBpSNAd3UT37iUv8CX4OQAiwKUMA) and [Cisco Certified Architect (CCAr)](/events/watch/?v=IQBeXvF-QyI-SoW-KzoEu6hbAahCZF7fmowBhkLgu1uijt8).
 
 At VMworld 2014 US, there was a lot of **speculation about the integrity and future** of the VCDX program with [Mark Brunstad](https://twitter.com/markbrunstad) and [John Arrasjid](https://twitter.com/vcdx001) moving to greener pastures.  With [Chris Colotti](https://twitter.com/ccolotti) taking over as Principal Architect and VCDX Evangelist, I think the **VCDX Program is in good hands**.  This will be further reinforced once the **new VCDX Program Manager is announced**.
 
-The VCDX program has evolved into multiple tracks (Data Center, Cloud, Desktop & Network) and is rumoured to be **adding the “Storage & Availability” and “Management” tracks in the future**.  The VCAP certifications (Data Center, Cloud, Desktop) will also be transmuted to the VCIX certification (CCIE equivalent) alongside the Network Virtualisation track.  The addition of the [VCDX Fast Track](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdwlyqGjFlSYl3D1dhBpSNAd3UT37iUv8CX4OQAiwKUMA) and [John Arrasjid](https://twitter.com/vcdx001)‘s upcoming publication **“Art of Infrastructure Design, A Practical Guide for IT Architects”** will continue to cement VMware’s position in this space.
+The VCDX program has evolved into multiple tracks (Data Center, Cloud, Desktop & Network) and is rumoured to be **adding the “Storage & Availability” and “Management” tracks in the future**.  The VCAP certifications (Data Center, Cloud, Desktop) will also be transmuted to the VCIX certification (CCIE equivalent) alongside the Network Virtualisation track.  The addition of the [VCDX Fast Track](/events/watch/?v=IQDdwlyqGjFlSYl3D1dhBpSNAd3UT37iUv8CX4OQAiwKUMA) and [John Arrasjid](https://twitter.com/vcdx001)‘s upcoming publication **“Art of Infrastructure Design, A Practical Guide for IT Architects”** will continue to cement VMware’s position in this space.
 
 With **[Mark Brunstad](https://twitter.com/markbrunstad) moving to Nutanix and a plethora of VCDX holders currently working there**, I predict the **next generation of elite design certification will come from Nutanix**, which will complement and possibly supercede the programs of Cisco and VMware.
 
