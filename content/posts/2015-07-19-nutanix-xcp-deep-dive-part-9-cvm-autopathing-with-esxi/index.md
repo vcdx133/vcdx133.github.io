@@ -1,10 +1,12 @@
 ---
-title: "Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi"
+title: "Nutanix XCP Deep-Dive – Part 9 – CVM Autopathing with ESXi"
 date: "2015-07-19T11:55:30+03:00"
 lastmod: "2017-10-07T19:33:37-04:00"
-slug: "nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi"
-url: "/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/"
-description: "This is Part 17 of the Nutanix XCP Deep-Dive, covering Nutanix Cluster Autopathing with ESXi."
+slug: "nutanix-xcp-deep-dive-part-9-cvm-autopathing-with-esxi"
+url: "/2015/07/19/nutanix-xcp-deep-dive-part-9-cvm-autopathing-with-esxi/"
+aliases:
+  - /2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/
+description: "This is Part 9 of the Nutanix XCP Deep-Dive, covering Nutanix Cluster Autopathing with ESXi."
 categories:
   - "NPX"
 tags:
@@ -22,28 +24,19 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-This is Part 17 of the Nutanix XCP Deep-Dive, covering Nutanix Cluster Autopathing with ESXi.
+This is Part 9 of the Nutanix XCP Deep-Dive, covering Nutanix Cluster Autopathing with ESXi.
 
-This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere, AHV and Hyper-V deployments:
+This will be a multi-part series, describing how to design, install, configure and troubleshoot an advanced Nutanix XCP solution from start to finish for vSphere and AHV deployments:
 
 - [Nutanix XCP Deep-Dive – Part 1 – Overview](https://vcdx133.com/2015/06/18/nutanix-xcp-deep-dive-part-1-overview/)
 - [Nutanix XCP Deep-Dive – Part 2 – Hardware Architecture](https://vcdx133.com/2015/06/19/nutanix-xcp-deep-dive-part-2-hardware-architecture/)
 - [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](https://vcdx133.com/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
 - [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](https://vcdx133.com/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
 - [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](https://vcdx133.com/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
-- Nutanix XCP Deep-Dive – Part 6 – Installing ESXi with Foundation
-- Nutanix XCP Deep-Dive – Part 7 – Installing AHV Manually
-- Nutanix XCP Deep-Dive – Part 8 – Installing AHV with Foundation
-- Nutanix XCP Deep-Dive – Part 9 – Installing Hyper-V Manually with Phoenix
-- Nutanix XCP Deep-Dive – Part 10 – Installing Hyper-V with Foundation
-- Nutanix XCP Deep-Dive – Part 11 – Benchmark Performance Testing
-- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
-- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
-- Nutanix XCP Deep-Dive – Part 14 – Hyper-V Design Considerations
-- Nutanix XCP Deep-Dive – Part 15 – Data Center Facility Design Considerations
-- [Nutanix XCP Deep-Dive – Part 16 – The Risks](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
-- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](https://vcdx133.com/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
-- Nutanix XCP Deep-Dive – Part 18 – more to come as the series evolves (Cloud Connect to AWS and Azure, Prism Central, APIs, Metro, DR, etc.)
+- [Nutanix XCP Deep-Dive – Part 6 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-6-esxi-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 7 – AHV Design Considerations](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-7-ahv-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 8 – The Risks](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-8-the-risks/)
+- [Nutanix XCP Deep-Dive – Part 9 – CVM Autopathing with ESXi](https://vcdx133.com/2015/07/19/nutanix-xcp-deep-dive-part-9-cvm-autopathing-with-esxi/)
 
 You may have heard about the Nutanix Controller VM Autopathing feature, which redirects the NFS traffic of an ESXi host with a failed local CVM to a remote CVM.  The CVM Genesis process monitors this via the “**ha\_service.py”** process/script and modifies the ESXi routing table via the **“hypervisor\_ha.py”** process/script.
 
