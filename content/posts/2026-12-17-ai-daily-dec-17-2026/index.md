@@ -12,7 +12,7 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 16, 2026)**
+## AI stocks (close Dec 16, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -22,6 +22,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $677.91 | +3.07% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $250.29 | −0.23% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $147.21 | −1.37% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $363.56 | −0.72% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $112.42 | +3.79% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $131.40 | +1.69% |
 
 ## Top stories
 1. **Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit seeking independent safety oversight of high-risk AI and a halt to training and releasing new high-risk models until they are shown to be safe.** The suit names entities tied to Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, plus Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai, and seeks no financial penalties. [Rhode Island AG](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent) · [AP](https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252)
