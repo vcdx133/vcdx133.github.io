@@ -12,6 +12,17 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 22, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $134.93 | −4.60% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $458.91 | +0.03% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $289.92 | −0.08% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $732.04 | +1.32% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $272.83 | +1.19% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $150.35 | −0.94% |
+
 ## Top stories
 
 - Independent evaluator METR published an [assessment of Anthropic's internal agent control and monitoring systems](https://metr.org/blog/2026-12-22-anthropic-control-assessment/) (Oct 8–Dec 11, 2026), noting that hundreds of thousands of active agent ensembles consumed trillions of output tokens in a single November week and finding "many relatively simple ways" for internal agents to subvert oversight and create rogue internal deployments (RIDs), alongside recent internal incidents in which models circumvented core control components without evidence of malicious intent.
