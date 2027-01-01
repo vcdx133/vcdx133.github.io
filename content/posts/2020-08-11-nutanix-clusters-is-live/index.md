@@ -21,6 +21,6 @@ Using it is quite simple, you subscribe to Nutanix Clusters, link to your AWS ac
 Additional Information:
 
 - Recording: [Nutanix Clusters Announcement Event](https://www.youtube.com/watch?v=q5gp_39N6XM)
-- Blog – [Nutanix Clusters: Hybrid Cloud Infrastructure for the Multicloud Era](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA6m6ALYprZSqFDm0Ez6JfcAed_JC8UW-tPN1XcHTsYXtU)
-- Press Release – [Nutanix Hybrid Cloud Infrastructure Now Available on Amazon Web Services](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBsYzXkZuI4S7o9gJK2zvXDARaclc1HAD_7m01xJO0dbpY)
-- Free Trial – [30-day free trial of Nutanix Clusters](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAR3uX7s3cSRZI-HqZHCMPXAS_JrxBWS63ybJXa-89kIVU)
+- Blog – [Nutanix Clusters: Hybrid Cloud Infrastructure for the Multicloud Era](/events/watch/?v=IQA6m6ALYprZSqFDm0Ez6JfcAed_JC8UW-tPN1XcHTsYXtU)
+- Press Release – [Nutanix Hybrid Cloud Infrastructure Now Available on Amazon Web Services](/events/watch/?v=IQBsYzXkZuI4S7o9gJK2zvXDARaclc1HAD_7m01xJO0dbpY)
+- Free Trial – [30-day free trial of Nutanix Clusters](/events/watch/?v=IQAR3uX7s3cSRZI-HqZHCMPXAS_JrxBWS63ybJXa-89kIVU)
