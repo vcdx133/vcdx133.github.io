@@ -182,5 +182,5 @@ If you request information/tests/tool output, make sure you can explain how to a
 
 - [VCDX – Troubleshooting Scenario Strategy](https://vcdx133.com/2014/06/20/vcdx-troubleshooting-scenario-strategy/)
 - [Josh Odgers](https://www.joshodgers.com/2014/03/10/vcdx-defence-essentials-part-3-preparing-for-the-troubleshooting-scenario/) VCDX Defence Essentials – Part 3- Preparing for the Troubleshooting Scenario
-- [Wahl Network](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCLBpYbYS2yTaq6soe7PrHpAZ1X7-c9UxX-lyHADkwSjfo) – Using Sphere Elimination for Troubleshooting
+- [Wahl Network](/events/watch/?v=IQCLBpYbYS2yTaq6soe7PrHpAZ1X7-c9UxX-lyHADkwSjfo) – Using Sphere Elimination for Troubleshooting
 - [Kepner-Tregoe Method of Root Cause Analysis](http://www.kepner-tregoe.com/training-workshops/our-workshops/root-cause-analysis/)
