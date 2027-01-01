@@ -12,7 +12,7 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 7, 2026)**
+## AI stocks (close Dec 7, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -22,6 +22,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $650.60 | +3.98% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $255.26 | +0.29% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $128.20 | −2.89% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $368.12 | −10.36% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $94.80 | −2.79% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $115.68 | −8.19% |
 
 ## Top stories
 1. **OpenAI, Microsoft, Nvidia and Notion back "Interoperable Context."** In a Dec 7 letter, the companies commit to adopting and extending existing standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins, and to developing new ones together where none exist, so knowledge bases, skills, plugins and instructions can move between agents. The letter says conversation histories, memories and personalization may reasonably stay private to an agent or platform. [Interoperable Context](https://interoperable-context.org/en/letter) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
