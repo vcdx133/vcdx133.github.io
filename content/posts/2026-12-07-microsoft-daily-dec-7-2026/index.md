@@ -14,6 +14,8 @@ showComments: false
 
 Microsoft disclosed an actively exploited, critical Exchange Server Subscription Edition zero-day on Sunday with only an emergency mitigation and no patch, while MSFT shares fell 3.6% on Friday after a report that OpenAI missed its internal revenue target.
 
+**MSFT:** closed at $450.00 on Dec 4, 2026 (−$17.11 / −3.66% on the day; −8.69% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/)
+
 ### Top stories
 
 - **Exchange OWA zero-day, no patch yet.** [CVE-2026-145693](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-145693) is an Exchange Server spoofing (XSS) flaw rated Critical, CVSS 9.3, with exploitation detected. A crafted email opened in Outlook Web Access can run JavaScript in the user's browser. It affects Exchange SE at any update level; Exchange Online is not affected, and Exchange 2016/2019 are out of support and "permanently vulnerable" ([Exchange Team](https://techcommunity.microsoft.com/blog/exchange/addressing-the-exchange-server-december-2026-vulnerability-cve-2026-145693/4579588)).
