@@ -24,8 +24,8 @@ I previously posted about my [“Baby Dragon Triplets” VSAN Home Lab](/2014/05
 
 The performance testing was executed with two tools:
 
-- [VMware I/O Analyser Fling](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDpWlrtpEy1QIvB3fA1e8AMAbZXHVjFxfyZGjAKCoPBwUg) – **Excellent tool that collects esxtop data as well; if you need fast and easy storage performance testing, keep this in your toolkit.**
-- Iometer configured as per the [VMware 2M IOPS with VSAN](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD5CSd1SsoKTJzmPWPYqDzRAcQIPMm3myL-LGBw0aaJcFc) announcement
+- [VMware I/O Analyser Fling](/events/watch/?v=IQDpWlrtpEy1QIvB3fA1e8AMAbZXHVjFxfyZGjAKCoPBwUg) – **Excellent tool that collects esxtop data as well; if you need fast and easy storage performance testing, keep this in your toolkit.**
+- Iometer configured as per the [VMware 2M IOPS with VSAN](/events/watch/?v=IQD5CSd1SsoKTJzmPWPYqDzRAcQIPMm3myL-LGBw0aaJcFc) announcement
 
 **Iometer – Test configuration**
 
