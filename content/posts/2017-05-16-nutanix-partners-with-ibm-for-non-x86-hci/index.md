@@ -19,7 +19,11 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![](/wp-content/uploads/2017/05/untitled.jpg)](/wp-content/uploads/2017/05/untitled.jpg) Nutanix has partnered with IBM to bring their Enterprise Cloud Platform software to the IBM Power System eco-system by supporting Acropolis and AHV on [IBM OpenPOWER LC server hardware](/events/watch/?v=IQD1j95aefB-TIvDbT7HOVABAaE2mlv5eKB8f8tzMVQhpjc).
+<div class="vcdx-badges">
+<img src="/wp-content/uploads/2027/01/ibm-linux-nutanix-combined.png" alt="Linux and Nutanix logos" width="928" height="195">
+</div>
+
+Nutanix has partnered with IBM to bring their Enterprise Cloud Platform software to the IBM Power System eco-system by supporting Acropolis and AHV on [IBM OpenPOWER LC server hardware](/events/watch/?v=IQD1j95aefB-TIvDbT7HOVABAaE2mlv5eKB8f8tzMVQhpjc).
 
 For those of you that wrestle with the transformation of non-x86 to x86 platforms, you will appreciate how this will simplify the consolidation process. In particular, this will allow you to simplify from an Application Transformation, Database or Guest OS migration to a Hypervisor/Hardware Migration. Which reduces risk, complexity, timeline and cost. The diagram below illustrates an example of non-x86 to x86 transformation.
 
