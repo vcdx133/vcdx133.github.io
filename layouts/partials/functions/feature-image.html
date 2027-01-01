@@ -1,6 +1,6 @@
 {{/* Approved category heroes take precedence over featureimage / feature.jpg.
-   Precedence: Microsoft > NPX > VCDX > AI/SI > Architecture > Tesla > Generic.
-   Generic is used when the post has none of the six named categories. */}}
+   Precedence: Microsoft > NPX > VCDX > AI/SI > Architecture > Tesla > SpaceX > Generic.
+   Generic is used when the post has none of the seven named categories. */}}
 {{ $result := "" }}
 {{ if and (eq .Kind "page") (eq .Section "posts") }}
   {{ $hasMS := false }}
@@ -9,6 +9,7 @@
   {{ $hasAISI := false }}
   {{ $hasArch := false }}
   {{ $hasTesla := false }}
+  {{ $hasSpaceX := false }}
   {{ range .Params.categories }}
     {{ $c := lower (trim . " ") }}
     {{ if eq $c "microsoft" }}{{ $hasMS = true }}{{ end }}
@@ -17,6 +18,7 @@
     {{ if or (eq $c "ai/si") (eq $c "ai-si") }}{{ $hasAISI = true }}{{ end }}
     {{ if or (eq $c "architecture design & strategy") (eq $c "architecture design and strategy") (eq $c "architecture-design-strategy") }}{{ $hasArch = true }}{{ end }}
     {{ if eq $c "tesla" }}{{ $hasTesla = true }}{{ end }}
+    {{ if eq $c "spacex" }}{{ $hasSpaceX = true }}{{ end }}
   {{ end }}
   {{ if $hasMS }}
     {{ $result = "img/heroes/hero-microsoft.png" }}
@@ -30,6 +32,8 @@
     {{ $result = "img/heroes/hero-architecture.png" }}
   {{ else if $hasTesla }}
     {{ $result = "img/heroes/hero-tesla.png" }}
+  {{ else if $hasSpaceX }}
+    {{ $result = "img/heroes/hero-spacex.png" }}
   {{ else }}
     {{ $result = "img/heroes/hero-generic.png" }}
   {{ end }}
