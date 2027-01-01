@@ -15,7 +15,7 @@ wp_id: 6410
 showComments: false
 ---
 
-Yesterday, Episode 2 of the RoundTower [“Cut the Noise” podcast](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w) was released.  This podcast can be streamed from [iTunes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAEgT-18E_USozG11y1BtGHARsn7EbjtepkYqDd0Bqa4W4), [SoundCloud](https://soundcloud.com/ctn-podcast), Google Play and [Stitcher](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDt2wuHE483QJOZDqe6k2fSAXECdbuzgfMvBQe8QazWkWQ).
+Yesterday, Episode 2 of the RoundTower [“Cut the Noise” podcast](/events/watch/?v=IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w) was released.  This podcast can be streamed from [iTunes](/events/watch/?v=IQAEgT-18E_USozG11y1BtGHARsn7EbjtepkYqDd0Bqa4W4), [SoundCloud](https://soundcloud.com/ctn-podcast), Google Play and [Stitcher](/events/watch/?v=IQDt2wuHE483QJOZDqe6k2fSAXECdbuzgfMvBQe8QazWkWQ).
 
 Show summary: [Michael Webster](https://twitter.com/vcdxnz001), Manager – Business Critical Apps Team, and [Josh Odgers](https://twitter.com/josh_odgers), Staff Solution Architect, from Nutanix join [Byron Schaller](https://twitter.com/byronschaller) and [myself](https://twitter.com/vcdx133) from RoundTower to discuss all things Home Lab, Performance and Nutanix.
 
