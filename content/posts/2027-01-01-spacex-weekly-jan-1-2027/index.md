@@ -19,18 +19,17 @@ SpaceX opened a Grok 5 beta on December 31, a day after its shares fell 2.27% on
 ### Top stories
 
 - **Claude report hits SPCX:** SPCX closed at $151.00 on December 30, down $3.50 or 2.27%, after the New York Times reported that SpaceX engineers used Anthropic's Claude to train Grok for more than a year. Musk said he cut Anthropic off himself over "tainted data." [Gotrade](https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-31-2026/) · [Investor's Business Daily](https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/)
-- **Grok 5 beta:** On December 31, SpaceXSI, the former xAI, opened a Grok 5 beta, saying it beats public models on its SpaceX and Tesla engineering tests; Artificial Analysis scored it 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61). [SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)
-- **Lunarlink:** SpaceX announced Lunarlink on December 29, a day after asking the FCC to approve up to 605 satellites: up to 288 around the Moon and up to 317 between Earth and the Moon, with no launch dates given. [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/)
+- **Grok 5 beta:** On December 31, SpaceXSI, the former xAI, opened a Grok 5 beta, saying it beats public models on its SpaceX and Tesla engineering tests; Artificial Analysis scored it 60, behind Claude Opus 5.6 (65) and GPT-6.3 Astra (61); API pricing is $2 per million input tokens and $6 per million output tokens, 50% off during the beta. [SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)
+- **Lunarlink:** SpaceX announced Lunarlink on December 29, a day after asking the FCC to approve up to 605 satellites: up to 288 around the Moon and up to 317 between Earth and the Moon, with no launch dates given; it would also provide navigation and timing plus lunar imagery, launched on Starship, and NASA has not said whether it would use it. [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/)
 - **No-bid Pentagon deal:** Military.com reported on December 31 that the Pentagon's AI office signed a September 22 no-bid agreement with SpaceX worth up to $2.84 billion; $20 million has been obligated. [Military.com](https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel)
 
 ### Reusable Launch Vehicles & Propulsion
 
-- Falcon 9 launched 27 Starlink satellites from Vandenberg on December 26, after an earlier countdown was stopped by an aircraft in the hazard area. [Spaceflight Now](https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/)
-- SpaceX said on December 31 that it flew 136 Falcon missions (133 Falcon 9, three Falcon Heavy) and five Starship flights in 2026, set a 37-flight booster reuse record, and caught both Starship stages on the year's final flight. [Drive Tesla](https://driveteslacanada.ca/news/spacex-2026-launches/)
+- Falcon 9 launched 27 Starlink satellites from Vandenberg on December 26, after an earlier countdown was stopped by an aircraft in the hazard area; it was the first Falcon 9 Starlink mission since October 30, and in between, Starship deployed 50 Starlink V3 satellites. [Spaceflight Now](https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/)
+- SpaceX said on December 31 that it flew 136 Falcon missions (133 Falcon 9, three Falcon Heavy) and five Starship flights in 2026, set a 37-flight booster reuse record, and caught both Starship stages on the year's final flight; the same recap said Dragon carried eight astronauts to the International Space Station and flew two NASA cargo missions in 2026. [Drive Tesla](https://driveteslacanada.ca/news/spacex-2026-launches/)
 
 ### Satellite Broadband & Orbital Infrastructure
 
-- The December 26 launch was the first Falcon 9 Starlink mission since October 30; in between, Starship deployed 50 Starlink V3 satellites. [Spaceflight Now](https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/)
 - Nigerian regulator data reported December 30 show Starlink ended September with 108,072 active ISP customers, Nigeria's largest ISP with about 26% of that market. [Radarr Africa](https://radarr.africa/starlink-overtakes-spectranet-as-nigerias-biggest-isp-with-108072-customers/)
 - Starlink engineering VP Michael Nicolls said near-gigabit home broadband is expected in 2027, one to two years earlier than previously expected, as V3 satellites roll out. [Tech Digest](https://www.techdigest.tv/2026/12/starlink-eyes-near-gigabit-home-broadband-in-2027-ahead-of-schedule.html)
 
@@ -42,12 +41,10 @@ SpaceX opened a Grok 5 beta on December 31, a day after its shares fell 2.27% on
 
 ### Human Spaceflight & Deep-Space Exploration
 
-- Lunarlink would also provide navigation and timing plus lunar imagery, launched on Starship; NASA has not said whether it would use it. [NASASpaceflight](https://www.nasaspaceflight.com/2026/12/spacex-605-satellite-lunarlink-network-moon-space/)
-- SpaceX's December 31 recap said Dragon carried eight astronauts to the International Space Station and flew two NASA cargo missions in 2026. [Drive Tesla](https://driveteslacanada.ca/news/spacex-2026-launches/)
+No material news this week beyond the top stories.
 
 ### Artificial Intelligence & Orbital Compute
 
-- Grok 5 API pricing is $2 per million input tokens and $6 per million output tokens, 50% off during the beta. [SiliconANGLE](https://siliconangle.com/2026/12/31/spacexsi-opens-grok-5-beta-claiming-top-results-on-spacex-and-tesla-engineering-tests/)
 - Cochise County, Arizona, received four appeals against land-use approval for SpaceX's proposed Colossus 3 data center, with no hearing scheduled as of December 29. [KJZZ](https://www.kjzz.org/text/business/2026-12-29/cochise-county-will-hear-four-appeals-of-land-use-approval-for-space-x-colossus-3-data-center)
 - On December 31 the FCC authorized Starcloud's plan for up to 88,000 orbital data-center satellites, its second such approval after SpaceX's Starmind. [GeekWire](https://www.geekwire.com/2026/fcc-authorizes-starcloud-88000-data-center-satellites/)
 
