@@ -19,7 +19,7 @@ wp_id: 1394
 showComments: false
 ---
 
-The [vBrownbag TechTalk schedule](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA49ZUG6NsgSqNMXlvphkZRAedT0SRl7kFdvt3T-MHKKgg) has just been posted online for VMworld US 2014.  These will be held in the “Hang Space” on the “Community Stage”, which is to your left as you walk through the doors.  It looks like there will be a lot of interesting things going on during the event:
+The [vBrownbag TechTalk schedule](/events/watch/?v=IQA49ZUG6NsgSqNMXlvphkZRAedT0SRl7kFdvt3T-MHKKgg) has just been posted online for VMworld US 2014.  These will be held in the “Hang Space” on the “Community Stage”, which is to your left as you walk through the doors.  It looks like there will be a lot of interesting things going on during the event:
 
 - vExpert Daily & HP Sessions
 - vBrownbag TechTalks – featuring Rene Van Den Bedem, Julian Wood, Vaughn Stewart, Andrew Nelson, Eric Wright, Shannon Snowden, Brian Trainor, Matt Brender, Anthony Spiteri, Byron Schaller, Fabio Rapposelli, Edward Haletky, Sean Crookston, Sean Massey, Brian Graf, Tim Gleed, David Espejo, James Green, Steve Flanders, Craig Waters, Keith Norbie, Tony Foster, David Klee and Chris Sears
@@ -32,9 +32,9 @@ So if you happen to be in the Hang Space relaxing, keep an eye out for the vario
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 
-- [VMworld 2014 Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
-- [VMworld 2014 Registration](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
-- [VMworld 2014 Schedule Builder](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
-- [VMworld 2014 Agenda](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
-- [VMworld 2014 Gatherings](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
+- [VMworld 2014 Homepage](/events/watch/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
+- [VMworld 2014 Registration](/events/watch/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
+- [VMworld 2014 Schedule Builder](/events/watch/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
+- [VMworld 2014 Agenda](/events/watch/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
+- [VMworld 2014 Gatherings](/events/watch/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
 - [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
