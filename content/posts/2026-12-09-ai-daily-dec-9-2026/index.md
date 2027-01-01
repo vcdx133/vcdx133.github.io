@@ -12,7 +12,7 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 8, 2026)**
+## AI stocks (close Dec 8, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -22,6 +22,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $660.62 | +1.54% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $259.43 | +1.63% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $135.13 | +5.41% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $364.70 | −0.93% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $97.18 | +2.51% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $116.80 | +0.97% |
 
 ## Top stories
 1. **AI-found "NemesIIS" (CVE-2026-142748), a critical unauthenticated remote-code-execution flaw in ASP.NET on .NET Framework, is already being exploited. Patch and restart.** Searchlight Cyber found it using OpenAI's Daybreak models and Codex, and OpenAI used Codex to map exposure across Exchange and SharePoint and test interim mitigations before Microsoft shipped the fix in its Dec 8 .NET Framework update. After VulnCheck published a proof of concept, Searchlight says GreyNoise recorded exploitation in the wild. Classic ASP.NET on IIS is affected (ASP.NET Core and .NET 5+ are not), so install the update and restart. [OpenAI](https://openai.com/index/vulnerability-response-with-ai/) · [Searchlight Cyber write-up](https://www.slcyber.io/research/nemesiis-writeup) · [CERT-EU advisory](https://cert.europa.eu/publications/security-advisories/2026-024)
