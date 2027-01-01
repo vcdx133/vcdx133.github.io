@@ -19,12 +19,12 @@
   url = "/2015/03/06/nutanix-platform-link-o-rama/"
   weight = 37
 [[main]]
-  name = "TNDG"
-  url = "/2019/04/23/the-nutanix-design-guide/"
+  name = "Timer"
+  url = "https://timer.vcdx133.com/"
   weight = 38
 [[main]]
-  name = "Timer"
-  url = "/timer/"
+  name = "TNDG"
+  url = "/2019/04/23/the-nutanix-design-guide/"
   weight = 39
 [[main]]
   name = "Events"
