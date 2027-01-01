@@ -12,7 +12,16 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 8, 2026):** NVDA $129.86 (−0.77%), MSFT $476.88 (+3.99%), GOOGL $284.55 (−1.11%), META $660.62 (+1.54%), AMZN $259.43 (+1.63%), SPCX $135.13 (+5.41%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+**AI stocks (close Dec 8, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $129.86 | −0.77% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $476.88 | +3.99% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $284.55 | −1.11% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $660.62 | +1.54% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $259.43 | +1.63% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $135.13 | +5.41% |
 
 ## Top stories
 1. **AI-found "NemesIIS" (CVE-2026-142748), a critical unauthenticated remote-code-execution flaw in ASP.NET on .NET Framework, is already being exploited. Patch and restart.** Searchlight Cyber found it using OpenAI's Daybreak models and Codex, and OpenAI used Codex to map exposure across Exchange and SharePoint and test interim mitigations before Microsoft shipped the fix in its Dec 8 .NET Framework update. After VulnCheck published a proof of concept, Searchlight says GreyNoise recorded exploitation in the wild. Classic ASP.NET on IIS is affected (ASP.NET Core and .NET 5+ are not), so install the update and restart. [OpenAI](https://openai.com/index/vulnerability-response-with-ai/) · [Searchlight Cyber write-up](https://www.slcyber.io/research/nemesiis-writeup) · [CERT-EU advisory](https://cert.europa.eu/publications/security-advisories/2026-024)
