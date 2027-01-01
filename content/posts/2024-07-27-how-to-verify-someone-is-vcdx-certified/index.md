@@ -14,7 +14,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-Last week, Broadcom deactivated the public [VMware Certified Design Expert (VCDX) directory](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBZtHqpLpv2Q4sJgarP4Dn7Aa3-dlQkgZcQEmurf4ljj_M). It now points to a [Broadcom digital property covering the VCDX program](https://vcdx.vmware.com).
+Last week, Broadcom deactivated the public [VMware Certified Design Expert (VCDX) directory](/events/watch/?v=IQBZtHqpLpv2Q4sJgarP4Dn7Aa3-dlQkgZcQEmurf4ljj_M). It now points to a [Broadcom digital property covering the VCDX program](https://vcdx.vmware.com).
 
 [![](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.48.17.png)](/wp-content/uploads/2024/07/screenshot-2024-07-27-at-11.48.17.png)
 
