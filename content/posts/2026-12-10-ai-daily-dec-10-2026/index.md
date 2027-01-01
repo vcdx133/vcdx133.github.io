@@ -11,7 +11,7 @@ tags:
   - "AI Disclaimer"
 showComments: false
 ---
-**AI stocks (close Dec 9, 2026)**
+## AI stocks (close Dec 9, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -21,6 +21,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $651.17 | −1.43% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $257.55 | −0.72% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $137.98 | +2.11% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $349.02 | −4.30% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $99.35 | +2.23% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $118.47 | +1.43% |
 
 ## Top stories
 1. **Google takes its Gemini agent global for businesses and adds "minis," specialized coworker agents inside Workspace.** Sundar Pichai says the agent now plugs into Workspace and external cloud data, admins can add Anthropic's Claude models alongside Google's today, with OpenAI models coming in preview next week, and personal minis (coming in the next few weeks) run under the user's own credentials and only touch the data they're granted. [Google](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) · [Google Workspace blog](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) · [TechCrunch](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
