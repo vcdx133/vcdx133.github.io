@@ -18,7 +18,7 @@ I took the AWS Certified Database – Specialty exam recently and these are the 
 /wp:post-content
 wp:list
 
-- [A Cloud Guru AWS Certified Database Specialty Course (including practice exam & labs)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDnI5r0bRB3RZKsYTPlm9IHARrXhueAWDj3NHRiYipHd-4)
+- [A Cloud Guru AWS Certified Database Specialty Course (including practice exam & labs)](/events/watch/?v=IQDnI5r0bRB3RZKsYTPlm9IHARrXhueAWDj3NHRiYipHd-4)
 - Official AWS Certified Database Specialty Practice Exam
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)
