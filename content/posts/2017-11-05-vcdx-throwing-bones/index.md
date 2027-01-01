@@ -12,6 +12,7 @@ tags:
   - "NPX"
   - "Throwing Bones"
   - "VCDX"
+hero: "vcdx"
 wp_id: 7863
 showComments: false
 ---
