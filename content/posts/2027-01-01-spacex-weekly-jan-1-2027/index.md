@@ -14,8 +14,6 @@ showComments: false
 
 SpaceX opened a Grok 5 beta on December 31, a day after its shares fell 2.27% on a New York Times report that its engineers used Anthropic's Claude to help train Grok, and it asked the FCC to approve Lunarlink, up to 605 satellites for the Moon.
 
-**SPCX:** closed at $152.34 on Dec 31, 2026 (+$1.34 / +0.89% on the day; −1.66% over the past week), the last trading day of 2026, up 12.8% on the $135 IPO price. [Orbital Alpha](https://www.orbitalpha.cloud/spacex-ipo) · [StatMuse](https://www.statmuse.com/money/ask/how-did-spacex-for-the-past-2-weeks)
-
 ### Top stories
 
 - **Claude report hits SPCX:** SPCX closed at $151.00 on December 30, down $3.50 or 2.27%, after the New York Times reported that SpaceX engineers used Anthropic's Claude to train Grok for more than a year. Musk said he cut Anthropic off himself over "tainted data." [Gotrade](https://www.heygotrade.com/en/news/spacex-spcx-stock-news-december-31-2026/) · [Investor's Business Daily](https://www.investors.com/news/spacex-anthropic-ai-tesla-elon-musk-claude-openai/)
