@@ -13,6 +13,7 @@ tags:
   - "DECM-EA"
   - "NPX"
   - "VCDX"
+hero: "vcdx"
 wp_id: 8777
 showComments: true
 ---
