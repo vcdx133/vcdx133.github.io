@@ -12,6 +12,7 @@ tags:
   - "Enhanced Design Decisions"
   - "NPX"
   - "VCDX"
+hero: "vcdx"
 wp_id: 7867
 showComments: true
 featureimage: "feature.jpg"
