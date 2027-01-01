@@ -12,7 +12,16 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 4, 2026):** NVDA $138.81 (−7.81%), MSFT $450.00 (−3.66%), GOOGL $285.39 (−2.17%), META $625.70 (−0.29%), AMZN $254.52 (−1.65%), SPCX $132.01 (−4.85%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+**AI stocks (close Dec 4, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $138.81 | −7.81% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $450.00 | −3.66% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $285.39 | −2.17% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $625.70 | −0.29% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $254.52 | −1.65% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $132.01 | −4.85% |
 
 ## Top stories
 1. **The NSA is weighing restrictions on AI-powered cryptography work.** Reuters' sources say the options include requiring US security clearances for sensitive cryptography work by AI-industry staff, limiting commercial users' ability to hunt for weaknesses in cryptographic algorithms, and giving the NSA first look at significant findings. The same sources say Google, OpenAI and Anthropic have already paused that research at the NSA's request. Separately, Sam Altman said on The a16z Show that the government "correctly has decided" it gets to set the rules. [CNBC/Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) · [BBC](https://www.bbc.co.uk/news/articles/c60mdjxzvrero)
