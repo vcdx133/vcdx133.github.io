@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 18, 2026):** NVDA $141.22 (+2.50%), MSFT $452.15 (+2.95%), GOOGL $282.49 (+0.92%), META $712.46 (+1.23%), AMZN $264.38 (+1.91%), SPCX $154.00 (+1.04%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 
 - OpenAI released four manuscripts (~2,570 pages, including an 896-page main paper) and Lean v4.34.1 proofs (`openai/math`, commit `25d68c071b48`) from an unnamed internal model claiming to prove the rank part of the $1 million Millennium Prize Birch and Swinnerton-Dyer conjecture; MIT mathematician Andrew Sutherland reported early December 20 (12:50 AM Eastern) that all 40 isolated kernel checks passed across the 19,775-module (2,266,284 code-line) Lean exports for OpenAI's five comparator challenges, though external number theorists have not yet verified the proof against the official Clay Mathematics Institute statement. [MIT](https://math.mit.edu/~drew/openai-bsd/) | [HOL](https://hol.org/blog/openai-bsd-rank-claim)
