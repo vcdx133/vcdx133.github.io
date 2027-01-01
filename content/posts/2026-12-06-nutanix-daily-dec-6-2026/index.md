@@ -14,8 +14,6 @@ showComments: false
 
 Nutanix issued Critical and High security advisories this week, including CVE-2026-99362 (“NFS2ROOT”) in Foundation Central, and on December 3 announced Nutanix Element for smaller AHV environments. That followed November 24 first-quarter fiscal 2027 results — revenue and ARR both up 15% — and a plan for CEO Rajiv Ramaswami to step down by April 30, 2027 at the latest.
 
-**NTNX:** closed at $48.07 on Dec 4, 2026 (+$0.49 / +1.03% on the day; +3.38% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
-
 ### Top stories
 
 1. **Security advisories through December 5**, led by SA-0068, Critical, December 5, covering CVE-2026-99362 (“NFS2ROOT”) in Foundation Central 1.x and 2.x. NVD rates the underlying Linux nfsd out-of-bounds write 9.8 Critical; CVEMesh, a secondary source, said it is under investigation with no fix yet and that other Nutanix products are not impacted. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list) · [NVD](https://nvd.nist.gov/vuln/detail/CVE-2026-99362) · [CVEMesh](https://cvemesh.com/research)
