@@ -12,7 +12,7 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 15, 2026)**
+## AI stocks (close Dec 15, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -22,6 +22,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $657.72 | −0.22% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $250.87 | −0.95% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $149.25 | +1.57% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $366.18 | +1.00% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $108.32 | +9.86% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $129.22 | +4.88% |
 
 ## Top stories
 1. **On Monday, December 14, Cloudflare signed a seven-year agreement worth more than $8.6 billion with an unnamed U.S.-based AI company, made up of a $7.9 billion CPU compute contract and more than $750 million in cloud services.** Cloudflare raised its Q4 revenue target to $875–876 million and plans to spend about $2.3 billion on new equipment. [Cloudflare](https://www.cloudflare.com/press/press-releases/2026/cloudflare-announces-86-billion-agreement-with-leading-ai-company/) · [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-5086044)
