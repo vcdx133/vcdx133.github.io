@@ -20,7 +20,7 @@ NHTSA expanded its Tesla door handle investigation to about 3.7 million vehicles
 
 - **Door handle probe widened:** On December 28, NHTSA upgraded its probe of Tesla's electronic door handles to an engineering analysis and expanded it from 174,290 cars to an estimated 3.7 million, covering the Model S, 3, X, Y and Cybertruck; 29 of 34 complaints say someone was trapped. [Electrek](https://electrek.co/2026/12/29/nhtsa-tesla-door-handle-probe-3-7-million-cars/) · [Al Jazeera/Reuters](https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country)
 - **Q4 delivery consensus:** Tesla's company-compiled consensus of 28 analysts, published December 29, averages 481,871 Q4 deliveries, 2,030 short of the 483,901 needed to beat 2023's record year; results are expected Saturday, January 2. [EVXL](https://evxl.co/2026/12/30/tesla-own-q4-consensus-481871-short-of-record-year/)
-- **Optimus Gen 3 shown:** On December 31 Tesla posted a video of Optimus Gen 3 robots playing soccer and carrying a sofa, saying they ran autonomously on onboard cameras and compute. [Forbes](https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/)
+- **Optimus Gen 3 shown:** On December 31 Tesla posted a video of Optimus Gen 3 robots playing soccer and carrying a sofa, saying they ran autonomously on onboard cameras and compute; the robots were also shown sorting groceries, Tesla says early production has started in Fremont, and Musk expects outside deliveries around the end of 2027. [Forbes](https://www.forbes.com/sites/johnkoetsier/2026/12/31/tesla-finally-shows-optimus-gen-3-soccer-sofas-and-sorting-groceries/) · [Yahoo Finance/Investing.com](https://ca.finance.yahoo.com/news/tesla-gen-3-optimus-robot-214814669.html)
 
 ### Passenger & Commercial Vehicles
 
@@ -52,7 +52,7 @@ NHTSA expanded its Tesla door handle investigation to about 3.7 million vehicles
 
 ### Robotics
 
-- Optimus Gen 3 was shown playing soccer, carrying a sofa and sorting groceries; Tesla says early production has started in Fremont, and Musk expects outside deliveries around the end of 2027. [Yahoo Finance/Investing.com](https://ca.finance.yahoo.com/news/tesla-gen-3-optimus-robot-214814669.html)
+No material news this week beyond the top stories.
 
 ### Raw Materials & Battery Supply Chain
 
