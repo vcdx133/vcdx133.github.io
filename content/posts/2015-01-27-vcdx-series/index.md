@@ -96,7 +96,7 @@ This post aggregates all of my **VCDX Deep-Dive** content since 2014.
 - [Host Design – Scale Up or Scale Out?](https://vcdx133.com/2014/05/03/host-design-scale-up-or-scale-out/)
 - [PCI-DSS Compliance with vSphere](https://vcdx133.com/2014/05/15/pci-dss-compliance-with-vsphere/)
 - [NSX-v – Design Deep Dive](https://vcdx133.com/2015/05/18/nsx-v-design-deep-dive/)
-- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 6 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-6-esxi-design-considerations/)
 - [vSAN Design Considerations](https://vcdx133.com/2017/02/13/vsan-design-considerations/)
 - [vRA Design Considerations](https://vcdx133.com/2018/02/05/vra-design-considerations/)
 - [vSphere Design Considerations](https://vcdx133.com/2018/02/26/vsphere-design-considerations/)
