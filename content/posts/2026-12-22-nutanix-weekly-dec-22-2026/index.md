@@ -11,6 +11,8 @@ showComments: false
 
 Nutanix widened its Critical ConntrackFrag6 advisory (SA-0069) to AOS, Prism Central, AHV and NDB, and downgraded recent AOS and Prism Central eMudhra fixes to partial. Nutanix also won a spot on an $820 million U.S. Army virtualization IDIQ.
 
+**NTNX:** closed at $50.61 on Dec 21, 2026 (+$0.79 / +1.59% on the day; +13.68% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
+
 ### Top stories
 
 1. **Critical advisory updates (Dec 15–18).** Nutanix expanded [SA-0069](https://download.nutanix.com/alerts/Security_Advisory_0069.pdf) (ConntrackFrag6, CVE-2026-139281, v1.2, Dec 17) to confirm AOS 7.5.2.x/7.6.1.x, Prism Central 7.5.2.x/7.6.1.x, AHV 11.0.x/11.2.x and NDB 2.12.x are impacted alongside NKP and Foundation Central. IPv6 is disabled by default on AHV; block IPv6 elsewhere while fixes are pending (FC 3.x est. end of January 2027). In [SA-0060](https://download.nutanix.com/alerts/Security_Advisory_0060.pdf) (eMudhra, v1.6, Dec 18), AOS and PC 7.5.2.6, 7.6.0.13 and 7.6.1 moved to partial fixes because bundled Python certifi certificates still need updates; apply KB-23088 for full mitigation.
