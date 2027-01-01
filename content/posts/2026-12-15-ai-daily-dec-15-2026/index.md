@@ -12,7 +12,16 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 14, 2026):** NVDA $123.62 (−3.07%), MSFT $428.19 (−2.66%), GOOGL $266.59 (−0.84%), META $659.14 (−4.10%), AMZN $253.28 (+0.35%), SPCX $146.95 (+1.51%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+**AI stocks (close Dec 14, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $123.62 | −3.07% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $428.19 | −2.66% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $266.59 | −0.84% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $659.14 | −4.10% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $253.28 | +0.35% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $146.95 | +1.51% |
 
 ## Top stories
 1. **Nvidia has told Chinese customers it is suspending shipments of several AI chips it is permitted to sell to China under U.S. export controls, including the L20, RTX Pro 5000 and RTX Pro 6000D, two people familiar with the matter told Reuters.** The move comes as Nvidia faces bipartisan U.S. scrutiny over alleged diversion of powerful AI chips to China. [Reuters via CNBC](https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html)
