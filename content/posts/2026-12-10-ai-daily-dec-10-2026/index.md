@@ -11,7 +11,16 @@ tags:
   - "AI Disclaimer"
 showComments: false
 ---
-**AI stocks (close Dec 9, 2026):** NVDA $132.82 (+2.28%), MSFT $457.89 (−3.98%), GOOGL $282.54 (−0.71%), META $651.17 (−1.43%), AMZN $257.55 (−0.72%), SPCX $137.98 (+2.11%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+**AI stocks (close Dec 9, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $132.82 | +2.28% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $457.89 | −3.98% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $282.54 | −0.71% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $651.17 | −1.43% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $257.55 | −0.72% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $137.98 | +2.11% |
 
 ## Top stories
 1. **Google takes its Gemini agent global for businesses and adds "minis," specialized coworker agents inside Workspace.** Sundar Pichai says the agent now plugs into Workspace and external cloud data, admins can add Anthropic's Claude models alongside Google's today, with OpenAI models coming in preview next week, and personal minis (coming in the next few weeks) run under the user's own credentials and only touch the data they're granted. [Google](https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/) · [Google Workspace blog](https://workspace.google.com/blog/product-announcements/introducing-the-gemini-agent-and-minis-in-google-workspace) · [TechCrunch](https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/)
