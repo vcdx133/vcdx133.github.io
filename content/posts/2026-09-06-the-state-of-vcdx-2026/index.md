@@ -27,7 +27,7 @@ featureimage: "feature.jpg"
 
 The VMware Certified Design Expert (original VCDX) program has been retired. Original VCDX has been replaced by the VMware Certified Distinguished Expert (revamped VCDX) program, which was [announced in 2025](https://blogs.vmware.com/cloud-foundation/2025/11/13/the-next-evolution-of-vmware-certified-distinguished-expert-vcdx-certification/). The rest of this article will use **original VCDX** and **revamped VCDX** to distinguish between the old and new.
 
-**Update –** Revamped VCDX was launched on August 15, 2026, and VCDX-VCF Architect credentials were assigned on November 13, 2026, to the first revamped VCDX candidate that passed earlier in the week (VCDX#304) and the original VCDXs that met the VCP/VCAP VCF certification requirements.
+**Update –** Revamped VCDX was launched on August 15, 2026, and VCDX VCF-Architect credentials were assigned on November 13, 2026, to the first revamped VCDX candidate that passed earlier in the week (VCDX#304) and the original VCDXs that met the VCP/VCAP VCF certification requirements.
 
 The original VCDX program had four technology tracks: Data Center Virtualization (VMware vSphere), Cloud Management Automation (VMware vCloud Director and VMware vRealize/Aria Automation), Network Virtualization (VMware NSX), and Desktop/End User Computing (VMware Horizon and VMware Workspace ONE). The certification pre-requisites included technology specific VCP, VCIX (VCAP deploy exam via live lab administration), and a VCAP design exam before submitting an architectural design package to the VCDX program before being invited to a panel defense.
 
@@ -45,7 +45,7 @@ This diagram was sourced from [NTPRO.NL](https://www.ntpro.nl/blog/archives/3845
 
 There were reports on [LinkedIn of a revamped VCDX VCF Architect defense panel being held at VMware Explore 2026 last week](https://lnkd.in/p/euAr-3cy). The [revamped VCDX VCF Architect Credly badge has been published by Broadcom](https://www.credly.com/org/broadcom/badge/vmware-certified-distinguished-expert-vmware-cloud-), but I have not seen it awarded to anyone yet (myself included). The revamped VCDX VCF Administrator and VCDX VCF Support badges do not exist yet. Original VCDX holders will be grandfathered into revamped VCDX when they complete the VCP and VCAP certification requirements; they will not need to defend before a panel again (see program overview PDF link in next section below).
 
-**Update –** Revamped VCDX was launched on August 15, 2026, and VCDX-VCF Architect credentials were assigned on November 13, 2026, to the first revamped VCDX candidate that passed earlier in the week (VCDX#304) and the original VCDXs that met the VCP/VCAP VCF certification requirements.
+**Update –** Revamped VCDX was launched on August 15, 2026, and VCDX VCF-Architect credentials were assigned on November 13, 2026, to the first revamped VCDX candidate that passed earlier in the week (VCDX#304) and the original VCDXs that met the VCP/VCAP VCF certification requirements.
 
 The three role-based VCF VCP exams are available (Architect, Administrator, and Support). Five of the eight technology VCF VCAP exams (Network, Storage, VKS, Automation, and Operations) are available, and the three role-based VCF VCAP exams are available (Architect, Administrator, and Support). Pearson VUE also lists the revamped VCDX Architect Candidate exam (4V0-01.26) as available (not sure if this is another exam or a way to apply for the panel defense).
 
@@ -59,7 +59,6 @@ Visit these Broadcom resources:
 - **Update –** [Revamped VCDX Architect Design Portfolio Guidance](https://docs.broadcom.com/docs/vcdx-architect-design-document)
 - **Update –** [Revamped VCDX Application Form](https://broadcomcx.pdx1.qualtrics.com/jfe9/preview/previewId/f3f112cf-9371-455a-900e-e42d7023f4b0/SV_8BvyTnLv3htHe3s?Q_CHL=preview&Q_SurveyVersionID=current)
 - **Update –** [Revamped VCDX Architect Exam Blueprint](https://docs.broadcom.com/docs/vcdx-architect-exam-blueprint)
-- **Update –** [Revamped VCDX FAQ](https://docs.broadcom.com/docs/vcdx-certification-program-overview)
 - [Revamped VCDX 2025 Blog Post](https://blogs.vmware.com/cloud-foundation/2025/11/13/the-next-evolution-of-vmware-certified-distinguished-expert-vcdx-certification/)
 - [Revamped VCDX 2026 Blog Post](https://blogs.vmware.com/cloud-foundation/2026/08/31/elevate-your-enterprise-value-with-new-vcap-and-vcdx-certifications/)
 - [VMware Cloud Foundation VCP and VCAP exams](https://www.broadcom.com/support/education/vmware/certification)
@@ -112,5 +111,5 @@ Their Broadcom academic transcript will list it and their Credly badge for the r
 
 Some examples:
 
-- [VCDX-VCF Architect Credly badge](https://www.credly.com/badges/15b28936-1e26-49ed-8620-a19c5862ddd5)
-- [VCDX-VCF Architect credential in Broadcom academic transcript (filter for “VMware Certified Distinguished Expert”)](https://cp.certmetrics.com/vmware/en/public/transcript/33L6R3W2CF442P5V)
+- [VCDX VCF-Architect Credly badge](https://www.credly.com/badges/15b28936-1e26-49ed-8620-a19c5862ddd5)
+- [VCDX VCF-Architect credential in Broadcom academic transcript (filter for “VMware Certified Distinguished Expert”)](https://cp.certmetrics.com/vmware/en/public/transcript/33L6R3W2CF442P5V)
