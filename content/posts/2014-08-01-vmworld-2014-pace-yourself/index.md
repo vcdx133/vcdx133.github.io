@@ -42,9 +42,9 @@ This will be my second VMworld and I want to pass on some tips that I learned fr
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 
-- [VMworld 2014 Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
-- [VMworld 2014 Registration](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
-- [VMworld 2014 Schedule Builder](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
-- [VMworld 2014 Agenda](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
-- [VMworld 2014 Gatherings](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
+- [VMworld 2014 Homepage](/events/watch/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
+- [VMworld 2014 Registration](/events/watch/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
+- [VMworld 2014 Schedule Builder](/events/watch/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
+- [VMworld 2014 Agenda](/events/watch/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
+- [VMworld 2014 Gatherings](/events/watch/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
 - [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
