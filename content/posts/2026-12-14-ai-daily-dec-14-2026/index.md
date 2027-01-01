@@ -11,7 +11,16 @@ tags:
   - "AI Disclaimer"
 showComments: false
 ---
-**AI stocks (close Dec 11, 2026):** NVDA $127.53 (+1.56%), MSFT $439.91 (−0.38%), GOOGL $268.85 (−1.15%), META $687.34 (+5.85%), AMZN $252.39 (+1.00%), SPCX $144.76 (+3.98%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+**AI stocks (close Dec 11, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $127.53 | +1.56% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $439.91 | −0.38% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $268.85 | −1.15% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $687.34 | +5.85% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $252.39 | +1.00% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $144.76 | +3.98% |
 
 ## Top stories
 1. **A new wave of AI-powered hacks hit NASA, the U.S. Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, after a weakness in Microsoft's IIS web server software was disclosed, according to data reviewed by Reuters.** Reuters could not immediately determine how severe the intrusions were. [Reuters via Investing.com](https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889)
