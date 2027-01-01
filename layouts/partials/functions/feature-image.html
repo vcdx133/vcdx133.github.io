@@ -1,41 +1,58 @@
 {{/* Approved category heroes take precedence over featureimage / feature.jpg.
    Precedence: Microsoft > NPX > VCDX > AI/SI > Architecture > Tesla > SpaceX > Generic.
-   Generic is used when the post has none of the seven named categories. */}}
+   Generic is used when the post has none of the seven named categories.
+   Per-post override: if front matter sets `hero` (e.g. hero: "vcdx") and
+   assets/img/heroes/hero-<value>.png exists, that image is used and the
+   category logic is skipped. */}}
 {{ $result := "" }}
 {{ if and (eq .Kind "page") (eq .Section "posts") }}
-  {{ $hasMS := false }}
-  {{ $hasNPX := false }}
-  {{ $hasVCDX := false }}
-  {{ $hasAISI := false }}
-  {{ $hasArch := false }}
-  {{ $hasTesla := false }}
-  {{ $hasSpaceX := false }}
-  {{ range .Params.categories }}
-    {{ $c := lower (trim . " ") }}
-    {{ if eq $c "microsoft" }}{{ $hasMS = true }}{{ end }}
-    {{ if eq $c "npx" }}{{ $hasNPX = true }}{{ end }}
-    {{ if eq $c "vcdx" }}{{ $hasVCDX = true }}{{ end }}
-    {{ if or (eq $c "ai/si") (eq $c "ai-si") }}{{ $hasAISI = true }}{{ end }}
-    {{ if or (eq $c "architecture design & strategy") (eq $c "architecture design and strategy") (eq $c "architecture-design-strategy") }}{{ $hasArch = true }}{{ end }}
-    {{ if eq $c "tesla" }}{{ $hasTesla = true }}{{ end }}
-    {{ if eq $c "spacex" }}{{ $hasSpaceX = true }}{{ end }}
+  {{ $override := "" }}
+  {{ with .Params.hero }}
+    {{ $name := lower (trim (printf "%v" .) " ") }}
+    {{ if $name }}
+      {{ $path := printf "img/heroes/hero-%s.png" $name }}
+      {{ if resources.Get $path }}
+        {{ $override = $path }}
+      {{ end }}
+    {{ end }}
   {{ end }}
-  {{ if $hasMS }}
-    {{ $result = "img/heroes/hero-microsoft.png" }}
-  {{ else if $hasNPX }}
-    {{ $result = "img/heroes/hero-npx.png" }}
-  {{ else if $hasVCDX }}
-    {{ $result = "img/heroes/hero-vcdx.png" }}
-  {{ else if $hasAISI }}
-    {{ $result = "img/heroes/hero-ai-si.png" }}
-  {{ else if $hasArch }}
-    {{ $result = "img/heroes/hero-architecture.png" }}
-  {{ else if $hasTesla }}
-    {{ $result = "img/heroes/hero-tesla.png" }}
-  {{ else if $hasSpaceX }}
-    {{ $result = "img/heroes/hero-spacex.png" }}
+  {{ if $override }}
+    {{ $result = $override }}
   {{ else }}
-    {{ $result = "img/heroes/hero-generic.png" }}
+    {{ $hasMS := false }}
+    {{ $hasNPX := false }}
+    {{ $hasVCDX := false }}
+    {{ $hasAISI := false }}
+    {{ $hasArch := false }}
+    {{ $hasTesla := false }}
+    {{ $hasSpaceX := false }}
+    {{ range .Params.categories }}
+      {{ $c := lower (trim . " ") }}
+      {{ if eq $c "microsoft" }}{{ $hasMS = true }}{{ end }}
+      {{ if eq $c "npx" }}{{ $hasNPX = true }}{{ end }}
+      {{ if eq $c "vcdx" }}{{ $hasVCDX = true }}{{ end }}
+      {{ if or (eq $c "ai/si") (eq $c "ai-si") }}{{ $hasAISI = true }}{{ end }}
+      {{ if or (eq $c "architecture design & strategy") (eq $c "architecture design and strategy") (eq $c "architecture-design-strategy") }}{{ $hasArch = true }}{{ end }}
+      {{ if eq $c "tesla" }}{{ $hasTesla = true }}{{ end }}
+      {{ if eq $c "spacex" }}{{ $hasSpaceX = true }}{{ end }}
+    {{ end }}
+    {{ if $hasMS }}
+      {{ $result = "img/heroes/hero-microsoft.png" }}
+    {{ else if $hasNPX }}
+      {{ $result = "img/heroes/hero-npx.png" }}
+    {{ else if $hasVCDX }}
+      {{ $result = "img/heroes/hero-vcdx.png" }}
+    {{ else if $hasAISI }}
+      {{ $result = "img/heroes/hero-ai-si.png" }}
+    {{ else if $hasArch }}
+      {{ $result = "img/heroes/hero-architecture.png" }}
+    {{ else if $hasTesla }}
+      {{ $result = "img/heroes/hero-tesla.png" }}
+    {{ else if $hasSpaceX }}
+      {{ $result = "img/heroes/hero-spacex.png" }}
+    {{ else }}
+      {{ $result = "img/heroes/hero-generic.png" }}
+    {{ end }}
   {{ end }}
 {{ end }}
 {{ if not $result }}
