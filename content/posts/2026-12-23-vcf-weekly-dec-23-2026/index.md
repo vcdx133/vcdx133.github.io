@@ -15,6 +15,8 @@ showComments: false
 
 Broadcom issued two critical VMware advisories this week: VMSA-2026-0013.1 (CVSS 9.9 Kubernetes SSRF, with patched VKr releases added December 22) and VMSA-2026-0012.1 (13 flaws, three CVSS 9.3, no workarounds). Alongside vCenter and ESX 9.1.2.0100 Express Patches, AWS expanded Amazon EVS with 60 TB hosts and a sizing tool, while Japan's iNet replaced VMware with HPE Morpheus.
 
+**AVGO (Broadcom):** closed at $388.94 on Dec 22, 2026 (−$10.85 / −2.71% on the day; +11.14% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/AVGO/history/)
+
 ### Top stories
 
 #### Security
