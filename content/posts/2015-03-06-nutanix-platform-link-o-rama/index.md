@@ -88,10 +88,10 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Nutanix XCP Deep-Dive – Part 3 – Platform Installation](https://vcdx133.com/2015/06/21/nutanix-xcp-deep-dive-part-3-platform-installation/)
 - [Nutanix XCP Deep-Dive – Part 4 – Building a Nutanix SE Toolkit](https://vcdx133.com/2015/06/26/nutanix-xcp-deep-dive-part-4-nutanix-se-toolkit/)
 - [Nutanix XCP Deep-Dive – Part 5 – Installing ESXi Manually with Phoenix](https://vcdx133.com/2015/07/22/nutanix-xcp-deep-dive-part-5-installing-esxi-manually-with-phoenix/)
-- [Nutanix XCP Deep-Dive – Part 12 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/)
-- [Nutanix XCP Deep-Dive – Part 13 – AHV Design Considerations](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/)
-- [Nutanix XCP Deep-Dive – Part 16 – The Risks](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-16-the-risks/)
-- [Nutanix XCP Deep-Dive – Part 17 – CVM Autopathing with ESXi](https://vcdx133.com/2015/07/19/nutanix-xcp-deep-dive-part-17-cvm-autopathing-with-esxi/)
+- [Nutanix XCP Deep-Dive – Part 6 – ESXi Design Considerations](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-6-esxi-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 7 – AHV Design Considerations](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-7-ahv-design-considerations/)
+- [Nutanix XCP Deep-Dive – Part 8 – The Risks](https://vcdx133.com/2015/07/29/nutanix-xcp-deep-dive-part-8-the-risks/)
+- [Nutanix XCP Deep-Dive – Part 9 – CVM Autopathing with ESXi](https://vcdx133.com/2015/07/19/nutanix-xcp-deep-dive-part-9-cvm-autopathing-with-esxi/)
 - [My VCDX Deep Dive Series also has content that is applicable to the NPX certification program](https://vcdx133.com/2015/01/27/vcdx-series/)
 
 **Nutanix Xtreme Computing Platform Design**
