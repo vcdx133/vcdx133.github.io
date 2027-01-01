@@ -15,6 +15,8 @@ showComments: false
 
 VMware sued third-party support provider Rimini Street on December 3, alleging unlicensed copying of vSphere 7 and 8 and a stalled licence audit. There is still no new VMware security advisory, so VMSA-2026-0011 remains the patch priority, starting with vCenter.
 
+**AVGO (Broadcom):** closed at $317.18 on Dec 4, 2026 (−$26.90 / −7.82% on the day; +1.55% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/AVGO/history/)
+
 ### Top stories
 
 1. **VMware v. Rimini Street:** VMware's filing in the U.S. District Court for the Northern District of California (case 5:2026cv15306) alleges Rimini copied vSphere 7 and 8 in the U.S. and distributed the copies to affiliates in Brazil and India. It also says Rimini stopped responding to an audit on September 25, 2026. One of Rimini's VMware agreements, covering vSphere+ and Site Recovery Manager, expires December 16. Rimini called it "an apparent contract dispute" and declined further comment. [The Register](https://www.theregister.com/virtualization/2026/12/07/vmware-sues-rimini-street-for-alleged-license-breaches/5314878) · [Justia docket](https://dockets.justia.com/docket/california/candce/5:2026cv15306/485658)
