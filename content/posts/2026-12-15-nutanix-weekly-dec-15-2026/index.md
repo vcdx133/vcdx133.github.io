@@ -14,6 +14,8 @@ showComments: false
 
 Nutanix listed seven Critical security advisories with Dec 8 to Dec 12 dates. Two are new this week (SA-0062 and SA-0069, the latter for NKP and Foundation Central); the other five, including the Brotli decoder flaw (SA-0061), are revisions of earlier advisories. Nutanix's list shows the last-updated date. On the product side, NDB 2.12 added Oracle AI Database 26ai support and a SQL Server migration tool.
 
+**NTNX:** closed at $44.52 on Dec 14, 2026 (−$0.26 / −0.58% on the day; −3.36% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
+
 ### Top stories
 
 1. **Seven Critical advisories carry Dec 8–12 dates.** SA-0069 (ConntrackFrag6, CVE-2026-139281) covers NKP and Foundation Central. SA-0066 (NGINX HTTP/2) covers Foundation Central, NKP, NCM and Nutanix Enterprise AI. SA-0061 (Brotli decoder out-of-bounds write) covers all versions of AHV, AOS, Prism Central, NKP, NC2, GC2 and Data Lens. These three are dated Dec 11–12 on Nutanix's list, which shows last-updated dates; SA-0069 is new this week, while SA-0061 (first listed Dec 2) and SA-0066 (first listed Nov 26) are revisions. [Nutanix advisory list](https://portal.nutanix.com/page/documents/security-advisories/list)
