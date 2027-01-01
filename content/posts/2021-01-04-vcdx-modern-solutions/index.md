@@ -11,6 +11,7 @@ categories:
   - "VCDX"
 tags:
   - "VCDX"
+hero: "vcdx"
 wp_id: 9334
 showComments: false
 ---
