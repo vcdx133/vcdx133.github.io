@@ -300,7 +300,7 @@
         </div>
 
         <div class="toggles">
-          <label class="toggle" title="Warning chime at 10:00 remaining (not on Breaks) and a chime when each segment ends"><input type="checkbox" id="chime" checked> Chime</label>
+          <label class="toggle" title="One drum beat when each segment starts and at 10:00 remaining (not on Breaks); two beats when each segment ends"><input type="checkbox" id="chime" checked> Chime</label>
           <button type="button" class="btn small" id="test-chimes" title="Play the 10-minute warning chime, then the end-of-segment chime" aria-label="Test chimes: plays the 10-minute warning chime, then the end-of-segment chime">Test chimes</button>
           <label class="toggle" id="overtime-toggle-wrap"><input type="checkbox" id="overtime"> Count overtime on last segment</label>
         </div>
@@ -500,7 +500,11 @@
     // Chimes: end-of-segment when one or more segments ended; otherwise the
     // 10-minute warning, once per segment, only for segments longer than 10 minutes and never on Breaks.
     if (ended > 0) {
-      if (state.chime) playEndChime();
+      if (state.chime) {
+        var endLen = playEndChime();
+        // Next segment began counting down: one drum beat after the end beats.
+        if (state.status === 'running') playStartBeat(endLen + 0.4);
+      }
     } else if (state.status === 'running') {
       var dd = segMs(state.index);
       var rem = dd - segElapsed(now);
@@ -611,8 +615,10 @@
       return;
     } else {
       unlockAudio();
+      var fresh = state.accum === 0;        // segment starting from full time, not a resume
       state.startedAt = now;
       state.status = 'running';
+      if (fresh && state.chime) playStartBeat();
     }
     render();
   }
@@ -637,7 +643,10 @@
     state.baseBefore = before;
     state.accum = 0;
     delete state.warned[i];
-    if (state.status === 'running') state.startedAt = Date.now();
+    if (state.status === 'running') {
+      state.startedAt = Date.now();
+      if (state.chime) playStartBeat();    // segment starts counting down
+    }
     else if (state.status === 'done') state.status = 'paused';
     render();
   }
@@ -720,6 +729,13 @@
     if (!unlockAudio()) return (delay || 0) + 1.8;
     var t = audioCtx.currentTime + 0.02 + (delay || 0);
     deepBeat(t, 0.55);
+    return (delay || 0) + 1.8;
+  }
+  // Segment starts counting down: one long deep beat (same drum as the warning).
+  function playStartBeat(delay) {
+    logSound('start');
+    if (!unlockAudio()) return (delay || 0) + 1.8;
+    deepBeat(audioCtx.currentTime + 0.02 + (delay || 0), 0.55);
     return (delay || 0) + 1.8;
   }
   // End of segment: two long deep beats.
