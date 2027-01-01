@@ -64,7 +64,7 @@ Visit these Broadcom resources:
 - [VMware Cloud Foundation VCP and VCAP exams](https://www.broadcom.com/support/education/vmware/certification)
 - [Revamped VCDX certification page](https://www.broadcom.com/support/education/vmware/certification/vcdx-application-defense)
 - [Revamped VCDX certification program overview (PDF)](https://www.vmware.com/docs/vcdx-certification-program-overview)
-- [VMware Cloud Foundation Certification Paths (currently 2025 version)](https://docs.broadcom.com/doc/vmw-certification-paths)
+- [VMware Cloud Foundation Certification Paths (currently 2026 version)](https://docs.broadcom.com/doc/vmw-certification-paths)
 
 **Is the revamped VCDX at the same level of validation as the original VCDX?**
 
