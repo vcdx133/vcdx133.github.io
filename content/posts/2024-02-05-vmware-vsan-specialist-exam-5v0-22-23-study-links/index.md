@@ -18,12 +18,12 @@ showComments: false
 
 I took the [VMware vSAN Specialist Exam](https://www.vmware.com/learning/certification/vsan-specialist.html) recently and these are the preparation resources I used:
 
-- [VMware vSAN 8.0 Release Notes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC-nqMIeIUrRofqFQtZA7kQAeYOZkXhuYmCW5WkZnmejpA)
-- [VMware vSAN Planning & Deployment Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDC0dqugeUnSrlnHGbf_PFoAW0tLgH1IHHGaGp_AGoO-1E)
+- [VMware vSAN 8.0 Release Notes](/events/watch/?v=IQC-nqMIeIUrRofqFQtZA7kQAeYOZkXhuYmCW5WkZnmejpA)
+- [VMware vSAN Planning & Deployment Guide](/events/watch/?v=IQDC0dqugeUnSrlnHGbf_PFoAW0tLgH1IHHGaGp_AGoO-1E)
 - [VMware vSAN Network Design Guide](https://docs.vmware.com/en/VMware-vSphere/8.0/vsan-network-design-guide/GUID-40DE7266-BBE8-49DB-907E-DF2DE16AA716.html)
 - [VMware vSAN Administration Guide](https://docs.vmware.com/en/VMware-vSphere/8.0/vsan-administration/GUID-AEF15062-1ED9-4E2B-BA12-A5CE0932B976.html)
 - [VMware vSAN Monitoring & Troubleshooting Guide](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vsan-monitoring.doc/GUID-B5123101-975F-494F-95DB-D15C9A91B8F1.html)
-- [VMware vSAN FAQ](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAbTDloprp2TJketpkapKvpAebpz6m4oTFcgeve_RPhays)
+- [VMware vSAN FAQ](/events/watch/?v=IQAbTDloprp2TJketpkapKvpAebpz6m4oTFcgeve_RPhays)
 - [VMware vSAN 8.0 Configuration Maximums](https://configmax.esp.vmware.com/guest?vmwareproduct=vSphere&release=vSphere%208.0&categories=7-0)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
