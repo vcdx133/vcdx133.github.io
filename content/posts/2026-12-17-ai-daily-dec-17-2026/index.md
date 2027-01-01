@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 16, 2026):** NVDA $123.28 (+3.41%), MSFT $422.29 (0.00%), GOOGL $266.00 (+1.31%), META $677.91 (+3.07%), AMZN $250.29 (−0.23%), SPCX $147.21 (−1.37%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 1. **Rhode Island, Kentucky, New Mexico and New Hampshire filed a federal lawsuit seeking independent safety oversight of high-risk AI and a halt to training and releasing new high-risk models until they are shown to be safe.** The suit names entities tied to Alphabet, Anthropic, Google, OpenAI, Meta and SpaceX, plus Chinese firms Alibaba, DeepSeek, Moonshot AI and Z.ai, and seeks no financial penalties. [Rhode Island AG](https://riag.ri.gov/press-releases/attorney-general-neronha-bipartisan-coalition-sue-ai-companies-seeking-independent) · [AP](https://apnews.com/article/artificial-intelligence-lawsuit-states-highrisk-c04a27399f3094ae1889776549b9e252)
 2. **Google introduced Gemini Titanium, a frontier cybersecurity model available only to approved partners through Fairwind Beacon, a new, more tightly vetted tier of its Fairwind cyber defense program.** [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/)
