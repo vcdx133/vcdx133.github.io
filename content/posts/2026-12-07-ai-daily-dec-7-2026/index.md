@@ -12,7 +12,7 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 4, 2026)**
+## AI stocks (close Dec 4, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -22,6 +22,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $625.70 | −0.29% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $254.52 | −1.65% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $132.01 | −4.85% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $410.65 | −3.32% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $97.52 | −9.44% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $126.00 | +4.10% |
 
 ## Top stories
 1. **The NSA is weighing restrictions on AI-powered cryptography work.** Reuters' sources say the options include requiring US security clearances for sensitive cryptography work by AI-industry staff, limiting commercial users' ability to hunt for weaknesses in cryptographic algorithms, and giving the NSA first look at significant findings. The same sources say Google, OpenAI and Anthropic have already paused that research at the NSA's request. Separately, Sam Altman said on The a16z Show that the government "correctly has decided" it gets to set the rules. [CNBC/Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) · [BBC](https://www.bbc.co.uk/news/articles/c60mdjxzvrero)
