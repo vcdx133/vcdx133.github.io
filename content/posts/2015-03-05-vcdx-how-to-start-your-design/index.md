@@ -34,6 +34,6 @@ So how do you make the **leap to “VCDX-level” Architecture Design?**  ***Th
 - [**Cross reference everything** to provide a “Reference Matrix”](https://vcdx133.com/2014/07/09/vcdx-how-do-i-measure-if-my-customer-requirements-are-being-met/) or [“Solution Metrics” matrix, as explained in this podcast.](https://vcdx133.com/2015/02/18/vbrownbag-vcdx-series-the-vcdx-submission/)
 - [Find a mentor](https://vcdx133.com/2015/02/26/so-you-wanna-be-a-fighter/) – they can **guide you** to make sure you stick to the right path.
 - Peer Reviews – another set of eyes and another perspective will provide **invaluable feedback**.
-- [Study Group – work with like-minded experts to cross-pollinate and T-Skill.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg)
+- [Study Group – work with like-minded experts to cross-pollinate and T-Skill.](/events/watch/?v=IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg)
 
 [One thing is for sure, once you swallow the red pill, **you cannot “un-see” the Matrix**.](http://matrix.wikia.com/wiki/Bluepill)  Once you **“become VCDX”**, every design that crosses your desk will be held to a higher standard and, unfortunately, it will mean that most will be returned to the originator for improvement.
