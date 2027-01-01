@@ -34,7 +34,7 @@ showComments: true
 
 When the QSA arrives, he will typically have 7 to 10 days scheduled with your organisation; to save time, you should have all of your documentation, interviews and evidence prepared.  It is important that you understand the PCI DSS compliance requirements and do not waste the time of the QSA.  The Data Security Standard can be open to interpretation and you must justify your design decisions and demonstrate your operational processes and procedures to the QSA.  Ideally, the QSA would like to see a physically separate “PCI” infrastructure with the encryption of all Cardholder data, when it is being stored, processed or transmitted.  Some organisations do this, but in the real world it is somewhere in between with some physical separation and a lot of logical segregation with compensating controls.  However, here is the compliance risk: if your PCI and non-PCI workloads are deemed to be on a common infrastructure without any logical separation or compensating controls, then the entire “shared” infrastructure will be treated as a “PCI Asset”.  Which of course will turn into an operational nightmare, because instead of scanning and patching a small number (eg. 20) of assets, this will be large number (eg. 200 assets) which will increase your attack surface and the time required to maintain it.
 
-At VMworld 2013 Barcelona last year, I talked to a guy from [CatBird](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDUnnHrIrULSZi3WMiFgY-OAaxGVKiFfvqYE_k0qo7e0ug) who claimed to have the methodology and products that would allow a single vSphere cluster of mixed workloads to achieve PCI DSS compliance with a QSA (see use case below).  Every QSA I have dealt with has always required physically separate hosts, however, that is probably changing with vCNS.  My experiences with outsourcing PCI DSS compliance has been troubled and my current stance is that you should own the process and make sure it is incorporated into your current operational processes.  Do not treat it as a yearly “chore”; your patching and vulnerability scans should be every quarter or bi-monthly.  If you are certifying for the first time, by all means bring in consulting experts to assist you, but aim to perform the annual recertification on your own steam.
+At VMworld 2013 Barcelona last year, I talked to a guy from [CatBird](/events/watch/?v=IQDUnnHrIrULSZi3WMiFgY-OAaxGVKiFfvqYE_k0qo7e0ug) who claimed to have the methodology and products that would allow a single vSphere cluster of mixed workloads to achieve PCI DSS compliance with a QSA (see use case below).  Every QSA I have dealt with has always required physically separate hosts, however, that is probably changing with vCNS.  My experiences with outsourcing PCI DSS compliance has been troubled and my current stance is that you should own the process and make sure it is incorporated into your current operational processes.  Do not treat it as a yearly “chore”; your patching and vulnerability scans should be every quarter or bi-monthly.  If you are certifying for the first time, by all means bring in consulting experts to assist you, but aim to perform the annual recertification on your own steam.
 
 These lessons learned can also assist in achieving compliance with the following security standards:
 
@@ -66,13 +66,13 @@ Another great use case, is dedicated clusters for DMZ and PCI with Hyper-Converg
 
 Useful links:
 
-- [VMware Security & Compliance Blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCKNMd9iyDDSY82uGuldX7zAfURm3ugEFat-gug_N5ZLSs) – PCI DSS 3.0 Compliance Toolkit
-- [VMware Architecture Design Guide for Payment Card Industry](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD7reuutMhQS4xmwIJSNiLWAb9jUNjWz_BRAyJibv9P848)
-- [VMware Payment Card Industry Solution Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCM3GGhTWBzTLpXgt3iIkucATOClTri_wXxb_i875vKIOc)
-- [VMware PCI DSS 2.0 Validated Reference Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBvzu4B4A6KSJhH7eEE9lFuAVddUheXSvPQ7JKdyAjBtd0)
-- [VMware Compliance Checker for PCI](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBp1bWMHh5nSLOPmTtcM6S2AavVUMIu-4G65u5pu-05V7s)
-- [Coalfire PCI DSS Compliance and VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDXnhhOVVTSToWMioVuEHw9ATVeI169t5luxMhgNvv9TrU)
+- [VMware Security & Compliance Blog](/events/watch/?v=IQCKNMd9iyDDSY82uGuldX7zAfURm3ugEFat-gug_N5ZLSs) – PCI DSS 3.0 Compliance Toolkit
+- [VMware Architecture Design Guide for Payment Card Industry](/events/watch/?v=IQD7reuutMhQS4xmwIJSNiLWAb9jUNjWz_BRAyJibv9P848)
+- [VMware Payment Card Industry Solution Guide](/events/watch/?v=IQCM3GGhTWBzTLpXgt3iIkucATOClTri_wXxb_i875vKIOc)
+- [VMware PCI DSS 2.0 Validated Reference Architecture](/events/watch/?v=IQBvzu4B4A6KSJhH7eEE9lFuAVddUheXSvPQ7JKdyAjBtd0)
+- [VMware Compliance Checker for PCI](/events/watch/?v=IQBp1bWMHh5nSLOPmTtcM6S2AavVUMIu-4G65u5pu-05V7s)
+- [Coalfire PCI DSS Compliance and VMware](/events/watch/?v=IQDXnhhOVVTSToWMioVuEHw9ATVeI169t5luxMhgNvv9TrU)
 - [Payment Card Industry Security Standards Documents](https://www.pcisecuritystandards.org/security_standards/documents.php?agreements=pcidss&association=pcidss)
-- [PCI DSS 2.0 Standard](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAuBcsouecwTIyYZvh0tSMNAUa3pGE9XsL2DFC8lGV5ihA)
-- [PCI DSS 3.0 Standard](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC5J-g20VtEQKgSuWXvOwFVAbTHuewVw2_UcDFtcz5ylqE)
+- [PCI DSS 2.0 Standard](/events/watch/?v=IQAuBcsouecwTIyYZvh0tSMNAUa3pGE9XsL2DFC8lGV5ihA)
+- [PCI DSS 3.0 Standard](/events/watch/?v=IQC5J-g20VtEQKgSuWXvOwFVAbTHuewVw2_UcDFtcz5ylqE)
 - [Approved Companies and Providers](https://www.pcisecuritystandards.org/approved_companies_providers/index.php)
