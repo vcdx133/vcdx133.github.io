@@ -45,7 +45,7 @@ The next question is: “How do I make the right selection?”  “What tools s
 
 Initially, answer the following questions:
 
-- What is the workload? (i.e. Choppy or steady? OLTP or OLAP?) – At least two months of performance data should be collected to capture daily, weekly and monthly cycles.  Use [VMware Capacity Planner](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCMVC9MtA3USJmvz_NfLz4bAZELfuKeSwKsRMrWTN-6vLY).
+- What is the workload? (i.e. Choppy or steady? OLTP or OLAP?) – At least two months of performance data should be collected to capture daily, weekly and monthly cycles.  Use [VMware Capacity Planner](/events/watch/?v=IQCMVC9MtA3USJmvz_NfLz4bAZELfuKeSwKsRMrWTN-6vLY).
 - What is the budget? – This constraint can directly conflict with the workload requirement.
 - Are there Space/Power/Cooling constraints in the Data Center?
 - What is the level of protection required? (i.e. Assuming vSphere HA is used – N+1, N+2, etc.)
@@ -61,7 +61,7 @@ The CPU relationship is illustrated in the figure below.
 
 The formulas are illustrated in the figure below.  The “Protection” value is the number of tolerated host failures.  You need to build the amount of headroom required into each calculation (eg. 15% of overhead for Memory = Peak\_pRAM\_Per\_Cluster x 1.15).
 
-[![Host Calculation Formulas](host-calculation-formulas2.png)](host-calculation-formulas2.png)Pay particular attention to the [Configuration Maximums](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDSfscLUuzQQ5jGuZDnnNW9ARcIv6uJDryQIPEyqNAsNos) of vSphere; there is no sense designing a 40 node cluster when the configuration maximum is 32, or 7,000 VMs within a cluster when the configuration maximum is 4,000.
+[![Host Calculation Formulas](host-calculation-formulas2.png)](host-calculation-formulas2.png)Pay particular attention to the [Configuration Maximums](/events/watch/?v=IQDSfscLUuzQQ5jGuZDnnNW9ARcIv6uJDryQIPEyqNAsNos) of vSphere; there is no sense designing a 40 node cluster when the configuration maximum is 32, or 7,000 VMs within a cluster when the configuration maximum is 4,000.
 
 If you are using modern operating systems with modern applications that are NUMA aware with vSphere 5.x, then NUMA is not an issue.  However if you are virtualising non-NUMA aware physical servers or using pre-vSphere 5.x (vNUMA not supported), then you need to ensure that the widest VM fits within the cores of a single socket (with or without HT) and the RAM of a single NUMA node.
 
