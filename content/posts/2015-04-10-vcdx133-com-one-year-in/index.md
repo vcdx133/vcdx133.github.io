@@ -60,5 +60,4 @@ Additional Resources:
 - [Tech101 – Successful Blogging](https://vcdx133.com/2014/07/22/tech101-successful-blogging/)
 - [Tech101 – Ads with Hosted WordPress](https://vcdx133.com/2015/01/29/tech101-ads-with-hosted-wordpress/)
 - [Tech101 – Easy To Read Blogs](https://vcdx133.com/2015/02/25/tech101-easy-to-read-blogs/)
-- [#TopvBlog2015 Analysis Part 1](https://vcdx133.com/2015/04/02/topvblog2015-analysis-part-1/)
-- #TopvBlog2015 Analysis Part 2
+- [#TopvBlog2015 Analysis Part 1](https://vcdx133.com/2015/04/02/topvblog2015-analysis/)
