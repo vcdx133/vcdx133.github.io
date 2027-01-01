@@ -13,6 +13,8 @@ showComments: false
 ---
 Microsoft warned of an unpatched Windows SMB signing flaw and published mitigations, while researchers detailed Storm-3429 abusing stolen Ivanti credentials in customers' Entra ID tenants.
 
+**MSFT:** closed at $466.63 on Dec 24, 2026 (+$6.42 / +1.40% on the day; +6.25% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/)
+
 ### Top stories
 
 - **Unpatched Windows SMB signing flaw.** On Dec 23, Microsoft released advisory [ADV260003](https://msrc.microsoft.com/update-guide/vulnerability/ADV260003) for CVE-2026-126983 (Important, CVSS 7.4), an SMB 3.1.1 AES-GMAC signing nonce-reuse flaw that lets an on-path attacker forge signed requests to read, modify or delete files without a server account. It affects Windows 11 23H2–26H2 and Windows Server 2022 and 2025; Microsoft says it is publicly disclosed but not exploited and recommends SMB encryption, removing AES-GMAC from the signing order, or disabling SMB Multichannel until a fix ships ([BleepingComputer](https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/)).
