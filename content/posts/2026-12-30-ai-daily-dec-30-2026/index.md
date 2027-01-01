@@ -12,6 +12,17 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 29, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $140.11 | −1.23% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $461.84 | −0.41% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $285.55 | −1.59% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $722.07 | −0.97% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $273.99 | −0.02% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $154.50 | +0.02% |
+
 ## Top stories
 
 - **Google says an attacker copied code from two Gemini models:** Google said a cyber intrusion on December 24 and 25 into a standalone cloud testing environment, through a vulnerability involving an employee credential, let the attacker copy code from Gemini 4 Hydrogen and Gemini 4 Carbon; it found no signs of model tampering or access to customer, user or training data, or to its unreleased models, and is working with law enforcement ([Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)).
