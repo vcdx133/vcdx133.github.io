@@ -23,7 +23,7 @@ I took the [VMware HCI Master Specialist Exam](https://www.vmware.com/learning/c
 - [VMware vSAN 7.0 Administration Guide](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vsan.doc/GUID-AEF15062-1ED9-4E2B-BA12-A5CE0932B976.html)
 - [VMware vSAN 7.0 Monitoring & Troubleshooting Guide](https://docs.vmware.com/en/VMware-vSphere/7.0/com.vmware.vsphere.vsan-monitoring.doc/GUID-B5123101-975F-494F-95DB-D15C9A91B8F1.html)
 - [VMware vSAN Stretched Cluster Guide](https://core.vmware.com/resource/vsan-stretched-cluster-guide)
-- [VMware Storage – Troubleshooting vSAN Performance](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCBbO-nLFEeRpN7tInUi4GEAXHJj7yoezMcJipMkRZcScI)
+- [VMware Storage – Troubleshooting vSAN Performance](/events/watch/?v=IQCBbO-nLFEeRpN7tInUi4GEAXHJj7yoezMcJipMkRZcScI)
 - [VMware vSAN 7.0 Configuration Maximums](https://configmax.esp.vmware.com/guest?vmwareproduct=vSphere&release=vSphere%207.0&categories=7-0)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
