@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 18, 2026):** NVDA $141.22 (+2.50%), MSFT $452.15 (+2.95%), GOOGL $282.49 (+0.92%), META $712.46 (+1.23%), AMZN $264.38 (+1.91%), SPCX $154.00 (+1.04%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 
 - Google DeepMind introduced Gemini Helium, a fast, lower-cost model priced at $1.50 per million input tokens and $7.50 per million output tokens (1M-token context window) that scores 55 on the Artificial Analysis Intelligence Index v5.1 at xhigh thinking and, at its default thinking setting, uses over 40% fewer output tokens than Gemini Hydrogen. [Google](https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/)
