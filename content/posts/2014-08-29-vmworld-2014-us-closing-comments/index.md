@@ -19,10 +19,10 @@ showComments: false
 
 This was my first time at VMworld US and I was impressed with the level of planning and attention to detail.  The highlights of the conference where:
 
-- **vCommunity Hang Space** – [vBrownbag TechTalks](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA49ZUG6NsgSqNMXlvphkZRAedT0SRl7kFdvt3T-MHKKgg), VMware Community and Blogger’s area, VMware Foundation “Give Back” event
+- **vCommunity Hang Space** – [vBrownbag TechTalks](/events/watch/?v=IQA49ZUG6NsgSqNMXlvphkZRAedT0SRl7kFdvt3T-MHKKgg), VMware Community and Blogger’s area, VMware Foundation “Give Back” event
 - **Hands On Labs** – 10,000 labs were taken this year.  They just get better and better.
 - **Sessions** – lot of cool content was presented this year.
-- **[Thursday’s General Session](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBQVANMo_0pT6QnxPG4mixDAdA3s9kdNJ8zd8THZqbTqTs)** was very interesting and informative.
+- **[Thursday’s General Session](/events/watch/?v=IQBQVANMo_0pT6QnxPG4mixDAdA3s9kdNJ8zd8THZqbTqTs)** was very interesting and informative.
 - [**Announcements**](https://vcdx133.com/2014/08/25/vmworld-us-2014-keynote-announcements/) about [EVO:RAIL](https://www.yellow-bricks.com/2014/08/25/introducing-vmware-evo-rail-new-hyper-converged-offering/) and Open Stack support within vSphere.
 - **Solutions Exchange** – loads of new technology out there.
 - **[TAM Day](https://vcdx133.com/2014/08/25/vmworld-us-2014-10th-annual-tam-day/)** was fantastic.
@@ -38,9 +38,9 @@ Overall VMworld 2014 US was a great success, because it allowed 22,000 people wh
 
 **The clock is ticking, register for VMworld EU 2014, plan your travel and reserve your sessions:**
 
-- [VMworld 2014 Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
-- [VMworld 2014 Registration](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
-- [VMworld 2014 Schedule Builder](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
-- [VMworld 2014 Agenda](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
-- [VMworld 2014 Gatherings](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
+- [VMworld 2014 Homepage](/events/watch/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
+- [VMworld 2014 Registration](/events/watch/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
+- [VMworld 2014 Schedule Builder](/events/watch/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
+- [VMworld 2014 Agenda](/events/watch/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
+- [VMworld 2014 Gatherings](/events/watch/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
 - [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)
