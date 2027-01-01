@@ -43,8 +43,8 @@ featureimage: "feature.jpg"
 - Must prove **mastery of two hypervisors** (candidate choices: **vSphere, KVM or Hyper-V**)
 - Must be a **Nutanix Platform Professional (NPP)**
 - Recommend being a **Nutanix Support Specialist (NSS)**
-- **RECOMMENDED Primary Skill Benchmark (select one):** [Microsoft MCM/MCSM/MCA/MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [Cisco CCAr/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [CCC PCSA](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCz-VO3gdNwTIIg3GOO7pBXAdHwSsGGhwutL4HH9IWJBRY), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [VCDX](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBJhXk01K5BQ701GtmEB6jnAf9uvVGD0JIEEfhjrR4SolM) (with [TOGAF](http://www.opengroup.org/subjectareas/enterprise/togaf) or [Zachman](http://zachman.com) in some cases) –  **Check matrix below.**
-- **RECOMMENDED Secondary Skill Benchmark (select one):** [VCDX-NV, VCAPs/VCIX](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBJhXk01K5BQ701GtmEB6jnAf9uvVGD0JIEEfhjrR4SolM), [Microsoft MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [CCIE/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [Citrix CCIA](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAA0n3JAs1RTKAxiB4_wr_iAdx_zmqbp-Kmxau3Fm6bNNM), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [AWS CSA-P](https://aws.amazon.com/certification/) – **Check matrix below.**
+- **RECOMMENDED Primary Skill Benchmark (select one):** [Microsoft MCM/MCSM/MCA/MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [Cisco CCAr/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [CCC PCSA](/events/watch/?v=IQCz-VO3gdNwTIIg3GOO7pBXAdHwSsGGhwutL4HH9IWJBRY), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [VCDX](/events/watch/?v=IQBJhXk01K5BQ701GtmEB6jnAf9uvVGD0JIEEfhjrR4SolM) (with [TOGAF](http://www.opengroup.org/subjectareas/enterprise/togaf) or [Zachman](http://zachman.com) in some cases) –  **Check matrix below.**
+- **RECOMMENDED Secondary Skill Benchmark (select one):** [VCDX-NV, VCAPs/VCIX](/events/watch/?v=IQBJhXk01K5BQ701GtmEB6jnAf9uvVGD0JIEEfhjrR4SolM), [Microsoft MCSE](https://www.microsoft.com/learning/en-us/certification-overview.aspx), [CCIE/CCDE](http://www.cisco.com/web/learning/certifications/index.html), [Citrix CCIA](/events/watch/?v=IQAA0n3JAs1RTKAxiB4_wr_iAdx_zmqbp-Kmxau3Fm6bNNM), [Red Hat RHCA](http://www.redhat.com/en/services/all-certifications-and-exams) or [AWS CSA-P](https://aws.amazon.com/certification/) – **Check matrix below.**
 - **NPX Program Application** – VCDX-DCV style Design Submission **PLUS:**
   - *1st* *Hypervisor choice*
   - Built upon the **Nutanix Platform**
@@ -66,7 +66,7 @@ When you look at the **RECOMMENDED Primary and Secondary Skill Benchmarks** belo
 
 Nutanix will start the process of minting the first NPX’s in Q3 2015 and the first open defences will likely be in Q4 2015.  Legitimate candidates can apply for mentoring now and will be accepted after being qualified.
 
-[*The following information is a cut-and-paste directly from the blueprint.*](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
+[*The following information is a cut-and-paste directly from the blueprint.*](/events/watch/?v=IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
 
 **Nutanix Platform Expert (NPX) Program Readiness Self-Evaluation**
 
@@ -98,9 +98,9 @@ Nutanix will start the process of minting the first NPX’s in Q3 2015 and the f
 
 - [Questions to npx@nutanix.com](mailto:npx@nutanix.com)
 - [NPX Home Page](http://go.nutanix.com/npx-application.html)
-- [NPX Program Forum](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB6C1WCI1_6QKBeleU_OX_yAe72ICgs8LHJcuykAEp3awg)
-- [NPX Design Review Preparation Guide (Blueprint)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
+- [NPX Program Forum](/events/watch/?v=IQB6C1WCI1_6QKBeleU_OX_yAe72ICgs8LHJcuykAEp3awg)
+- [NPX Design Review Preparation Guide (Blueprint)](/events/watch/?v=IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
 - [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/)
 - [Phd. in Architecture Design?](https://vcdx133.com/2015/01/30/phd-in-architecture-design/)
 - [The Next Elite Architecture Certification](https://vcdx133.com/2014/10/03/the-next-elite-architecture-certification/)
-- [Nutanix .NEXT Community Podcast (Episode #6)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBPYhXgZx4ORLcJCOorJu2gAXtXq5_HGWP5K_27FOY_e-I)
+- [Nutanix .NEXT Community Podcast (Episode #6)](/events/watch/?v=IQBPYhXgZx4ORLcJCOorJu2gAXtXq5_HGWP5K_27FOY_e-I)
