@@ -13,7 +13,7 @@ wp_id: 9242
 showComments: false
 ---
 
-VMware offers employees and VMware Partners the opportunity to attend [VMware Livefire advanced training](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAPlTeLyttBTZDmTUQhniukATP85rx_pgEpBWx3UszlyWI) each year. These are advanced courses where experts collaborate through training, lab exercises and discussions on how to implement enterprise-level VMware solutions.
+VMware offers employees and VMware Partners the opportunity to attend [VMware Livefire advanced training](/events/watch/?v=IQAPlTeLyttBTZDmTUQhniukATP85rx_pgEpBWx3UszlyWI) each year. These are advanced courses where experts collaborate through training, lab exercises and discussions on how to implement enterprise-level VMware solutions.
 
 VMware Livefire course catalog (as of writing – it constantly changes):
 
