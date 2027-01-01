@@ -21,10 +21,10 @@ VMware have also added the TAM-day schedule to the builder, which is a first (on
 
 **The clock is ticking, register for VMworld 2015 US, plan your travel and reserve your sessions:**
 
-- [VMworld 2015 Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
+- [VMworld 2015 Homepage](/events/watch/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
 - VMworld 2015 Registration
 - VMworld 2015 Schedule Builder
-- [VMworld 2015 Agenda](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
-- [VMworld 2015 Gatherings](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
-- [VMworld 2015 Official Bloggers](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
+- [VMworld 2015 Agenda](/events/watch/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
+- [VMworld 2015 Gatherings](/events/watch/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
+- [VMworld 2015 Official Bloggers](/events/watch/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
 - VMworld 2015 Social Stream
