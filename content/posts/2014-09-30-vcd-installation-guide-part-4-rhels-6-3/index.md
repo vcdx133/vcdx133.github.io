@@ -147,7 +147,7 @@ You are now ready to begin with the vCD Application install in [Part 5](https://
 
 **Other Resources**
 
-- [Pluralsight courses “vCloud Director 5.1 – Install and Configure” and “vCloud Director 5.1 – Manage & Monitor” by Chris Wahl](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAtWAzJ1VLASb7R6AjruC6gAU9M_B9yOT6HvWAfIUnqyZs)
+- [Pluralsight courses “vCloud Director 5.1 – Install and Configure” and “vCloud Director 5.1 – Manage & Monitor” by Chris Wahl](/events/watch/?v=IQAtWAzJ1VLASb7R6AjruC6gAU9M_B9yOT6HvWAfIUnqyZs)
 - [vCloud Director 101 series by David Hill](http://www.davidhill.co/2012/02/vmware-vcloud-director-101-overview-part-1/)
 - [vCloud Director Journey series by Mike Laverick](http://www.mikelaverick.com/cloud-journal-archive/)
-- [vCloud Director Installation Guide by Brian Smith](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD1vVCBHGcoQaIkMbi8_o8wAYE1A8o8KXWzrHagLgPMgk8)
+- [vCloud Director Installation Guide by Brian Smith](/events/watch/?v=IQD1vVCBHGcoQaIkMbi8_o8wAYE1A8o8KXWzrHagLgPMgk8)
