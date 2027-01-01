@@ -35,7 +35,7 @@ If you are VCDX certified and considering going for Multi-VCDX (double, triple o
 - **Desktop Triple VCDX:** DCV, NV, and DTM.
 - **Elite Quadruple VCDX:** DCV, NV, CMA, and DTM.
 
-**[Pre-requisites](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDdWVIfC8xvT55UuekZV_u0Ac3sKIz-aEYUfXW4GxrNxTQ)**
+**[Pre-requisites](/events/watch/?v=IQDdWVIfC8xvT55UuekZV_u0Ac3sKIz-aEYUfXW4GxrNxTQ)**
 
 - Existing VCDX in the VMware eco-system.
 - If you are VCDX-NV (NSX-MH) then you will be required to attend a panel defence.
