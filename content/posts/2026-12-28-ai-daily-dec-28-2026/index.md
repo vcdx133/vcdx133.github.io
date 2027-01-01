@@ -12,6 +12,17 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 24, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $141.83 | +0.72% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $466.63 | +1.40% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $292.91 | +1.21% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $736.89 | +0.91% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $274.21 | +0.35% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $155.15 | +0.15% |
+
 ## Top stories
 
 - **Trump will let the China AI chip export bill become law without his signature:** President Trump said on Sunday, December 27, that he would allow a bill meant to curb China's access to advanced AI chips to become law without signing it ([Reuters](https://www.reuters.com/world/us/trump-says-he-will-let-export-control-bill-become-law-without-his-signature-2026-12-27/)), after a message sent on his behalf warned congressional Republicans the controls "could end up, literally, in World War III," according to Axios ([TechCrunch](https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/)).
