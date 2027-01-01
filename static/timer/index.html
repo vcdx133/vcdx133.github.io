@@ -1,0 +1,832 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>VCDX VCF-Architect &amp; NPX Defense Timer | VCDX133</title>
+<meta name="description" content="Defense timer for the VCDX VCF-Architect Live Evaluation Panel (60 minutes) and the NPX Design Review (200 minutes including breaks).">
+<meta name="theme-color" content="#1E293B">
+<meta name="color-scheme" content="dark">
+<link rel="canonical" href="https://vcdx133.com/timer/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="vcdx133.com">
+<meta property="og:title" content="VCDX VCF-Architect &amp; NPX Defense Timer">
+<meta property="og:description" content="Defense timer for the VCDX VCF-Architect Live Evaluation Panel and the NPX Design Review.">
+<meta property="og:url" content="https://vcdx133.com/timer/">
+<meta property="og:image" content="https://vcdx133.com/img/heroes/hero-vcdx.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32x32.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  /* Colours from the Blowfish "ocean" scheme used by vcdx133.com (dark appearance). */
+  :root {
+    --bg: #1E293B;          /* slate-800, neutral-800 */
+    --bg-deep: #0F172A;     /* slate-900 */
+    --surface: #243247;
+    --surface-2: #334155;   /* slate-700 */
+    --border: #334155;
+    --border-soft: rgba(148, 163, 184, .22);
+    --text: #F8FAFC;
+    --text-2: #CBD5E1;      /* slate-300 */
+    --muted: #94A3B8;       /* slate-400 */
+    --primary: #3B82F6;     /* blue-500 */
+    --primary-soft: #60A5FA;/* blue-400 */
+    --accent: #22D3EE;      /* cyan-400 */
+    --amber: #FBBF24;
+    --red: #F87171;
+    --green: #34D399;
+    --radius: 1rem;
+    --font: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    --mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    min-height: 100vh;
+    background:
+      radial-gradient(1200px 600px at 80% -10%, rgba(34, 211, 238, .08), transparent 60%),
+      radial-gradient(900px 500px at 0% 110%, rgba(59, 130, 246, .10), transparent 60%),
+      var(--bg);
+    color: var(--text);
+    font-family: var(--font);
+    -webkit-font-smoothing: antialiased;
+    display: flex;
+    flex-direction: column;
+  }
+  a { color: var(--primary-soft); }
+  button { font: inherit; color: inherit; }
+  :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+  /* Top bar */
+  .topbar {
+    display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+    padding: .75rem clamp(1rem, 3vw, 2.5rem);
+    border-bottom: 1px solid var(--border-soft);
+  }
+  .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; color: var(--text); min-width: 0; }
+  .brand img { width: 40px; height: 40px; border-radius: 9999px; display: block; }
+  .brand span { font-weight: 700; font-size: 1.05rem; letter-spacing: .01em; white-space: nowrap; }
+  .brand small { color: var(--muted); font-weight: 500; margin-left: .35rem; }
+  .topbar-actions { display: flex; align-items: center; gap: .5rem; }
+
+  /* Track switch */
+  .switch {
+    display: inline-flex; padding: 4px; gap: 4px;
+    background: var(--bg-deep); border: 1px solid var(--border-soft); border-radius: 9999px;
+  }
+  .switch button {
+    border: 0; background: transparent; color: var(--text-2);
+    padding: .45rem 1rem; border-radius: 9999px; cursor: pointer; font-weight: 600; font-size: .95rem;
+    transition: background .15s, color .15s;
+    white-space: nowrap;
+  }
+  .switch button:hover { color: var(--text); }
+  .switch button[aria-checked="true"] { background: var(--primary); color: #fff; box-shadow: 0 2px 10px rgba(59,130,246,.35); }
+
+  main { flex: 1; width: 100%; max-width: 1280px; margin: 0 auto; padding: clamp(.75rem, 2vw, 1.75rem) clamp(1rem, 3vw, 2.5rem) 1.5rem; }
+
+  /* Heading */
+  .heading { display: flex; align-items: center; gap: clamp(.9rem, 2vw, 1.5rem); margin-bottom: clamp(.75rem, 2vw, 1.5rem); }
+  .badge-wrap {
+    flex: 0 0 auto; height: clamp(64px, 8vw, 104px);
+    display: grid; place-items: center;
+  }
+  .badge-wrap img { width: clamp(64px, 8vw, 104px); }
+  .badge-wrap img.wide { width: auto; height: clamp(64px, 8vw, 104px); max-width: 60vw; }
+  .badge-wrap img { height: 100%; object-fit: contain; display: block; border-radius: .5rem; }
+  .badge-wrap img[hidden] { display: none; }
+  @media (max-width: 640px) { .heading:has(img.wide:not([hidden])) { flex-direction: column; align-items: flex-start; } .badge-wrap img.wide { height: 56px; max-width: 100%; } }
+  .eyebrow { margin: 0 0 .2rem; color: var(--accent); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+  h1 { margin: 0; font-size: clamp(1.25rem, 2.6vw, 2.1rem); font-weight: 800; line-height: 1.15; letter-spacing: -.01em; }
+  .subtitle { margin: .35rem 0 0; color: var(--muted); font-size: clamp(.85rem, 1.3vw, 1rem); }
+
+  .layout { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(280px, 1fr); gap: clamp(1rem, 2vw, 1.75rem); align-items: stretch; }
+
+  .card {
+    background: linear-gradient(180deg, rgba(36, 50, 71, .9), rgba(30, 41, 59, .9));
+    border: 1px solid var(--border-soft); border-radius: var(--radius);
+    box-shadow: 0 10px 30px rgba(2, 6, 23, .25);
+  }
+
+  /* Timer panel */
+  .timer-card { padding: clamp(1rem, 2.5vw, 2rem); display: flex; flex-direction: column; align-items: center; text-align: center; position: relative; overflow: hidden; }
+  .timer-card::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px; background: var(--primary); transition: background .3s; }
+  .timer-card.warn::before { background: var(--amber); }
+  .timer-card.danger::before, .timer-card.overtime::before { background: var(--red); }
+  .timer-card.done::before { background: var(--green); }
+
+  .seg-meta { display: flex; align-items: center; gap: .6rem; color: var(--muted); font-size: .9rem; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .status-pill { padding: .15rem .6rem; border-radius: 9999px; border: 1px solid var(--border-soft); font-size: .75rem; letter-spacing: .08em; }
+  .status-pill.running { color: var(--green); border-color: rgba(52, 211, 153, .45); }
+  .status-pill.paused { color: var(--amber); border-color: rgba(251, 191, 36, .45); }
+  .status-pill.done { color: var(--green); border-color: rgba(52, 211, 153, .45); }
+  .segment-name { margin: .5rem 0 0; font-size: clamp(1.3rem, 3vw, 2.2rem); font-weight: 700; color: var(--text); }
+  .segment-name.break { color: var(--accent); }
+
+  .clock {
+    font-family: var(--mono); font-variant-numeric: tabular-nums;
+    font-weight: 600; letter-spacing: -.02em; line-height: 1;
+    font-size: clamp(4.5rem, 17vw, 13rem);
+    margin: clamp(.5rem, 2vh, 1.5rem) 0;
+    color: var(--text);
+   
+    white-space: nowrap;
+  }
+  .clock.long { font-size: clamp(3.6rem, 13.5vw, 10.5rem); }
+  .timer-card.warn .clock { color: var(--amber); }
+  .timer-card.danger .clock, .timer-card.overtime .clock { color: var(--red); }
+  .timer-card.danger .clock { animation: pulse 1s ease-in-out infinite; }
+  .timer-card.paused .clock { opacity: .7; }
+  @keyframes pulse { 50% { opacity: .55; } }
+  @media (prefers-reduced-motion: reduce) { .timer-card.danger .clock { animation: none; } }
+
+  .warn-text { min-height: 1.4em; margin: 0 0 .6rem; font-weight: 600; font-size: clamp(.9rem, 1.4vw, 1.05rem); color: var(--muted); }
+  .timer-card.warn .warn-text { color: var(--amber); }
+  .timer-card.danger .warn-text, .timer-card.overtime .warn-text { color: var(--red); }
+  .timer-card.done .warn-text { color: var(--green); }
+
+  .seg-progress { width: 100%; height: 8px; border-radius: 9999px; background: var(--bg-deep); overflow: hidden; margin-bottom: clamp(.9rem, 2vh, 1.4rem); }
+  .seg-progress > div { height: 100%; width: 0; background: var(--primary); transition: background .3s; }
+  .timer-card.warn .seg-progress > div { background: var(--amber); }
+  .timer-card.danger .seg-progress > div, .timer-card.overtime .seg-progress > div { background: var(--red); }
+
+  .controls { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem; width: 100%; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: .45rem;
+    border: 1px solid var(--border-soft); background: var(--surface-2); color: var(--text);
+    border-radius: .7rem; padding: .7rem 1.1rem; font-weight: 600; cursor: pointer;
+    min-height: 48px; transition: background .15s, border-color .15s, transform .05s;
+  }
+  .btn:hover:not(:disabled) { border-color: var(--primary-soft); background: #3b4a63; }
+  .btn:active:not(:disabled) { transform: translateY(1px); }
+  .btn:disabled { opacity: .4; cursor: not-allowed; }
+  .btn.primary { background: var(--primary); border-color: var(--primary); color: #fff; min-width: 9.5rem; font-size: 1.1rem; }
+  .btn.primary:hover:not(:disabled) { background: #2563EB; }
+  .btn svg { width: 1.15em; height: 1.15em; flex: 0 0 auto; }
+  .btn.icon { padding: .55rem; min-height: 40px; width: 42px; background: transparent; }
+
+  .btn.small { min-height: 34px; padding: .3rem .75rem; font-size: .85rem; border-radius: .5rem; }
+  .page-foot a { color: var(--primary-soft); text-decoration: underline; text-underline-offset: 2px; }
+  .credits { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: .25rem 1.25rem; margin-left: auto; text-align: right; }
+  .toggles { display: flex; flex-wrap: wrap; justify-content: center; gap: .5rem 1.25rem; margin-top: 1rem; color: var(--text-2); font-size: .9rem; }
+  .toggle { display: inline-flex; align-items: center; gap: .45rem; cursor: pointer; user-select: none; }
+  .toggle input { width: 1.05rem; height: 1.05rem; accent-color: var(--primary); cursor: pointer; }
+
+  /* Side panel */
+  .side { display: flex; flex-direction: column; gap: clamp(1rem, 2vw, 1.25rem); }
+  .overall { padding: 1rem 1.15rem; }
+  .overall h2, .timeline-card h2 { margin: 0 0 .75rem; font-size: .8rem; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); font-weight: 700; }
+  .overall-grid { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .stat .label { color: var(--muted); font-size: .8rem; }
+  .stat .value { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: clamp(1.3rem, 2.4vw, 1.8rem); font-weight: 600; }
+  .overall-bar { display: flex; height: 10px; border-radius: 9999px; overflow: hidden; background: var(--bg-deep); margin-top: .9rem; }
+  .overall-bar > div { height: 100%; }
+  .overall-bar .elapsed { background: var(--primary); }
+
+  .timeline-card { padding: 1rem 1.15rem; flex: 1; }
+  ol.timeline { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: .5rem; }
+  ol.timeline li { margin: 0; }
+  .seg {
+    width: 100%; text-align: left; cursor: pointer;
+    display: grid; grid-template-columns: 2rem 1fr auto; align-items: center; gap: .7rem;
+    padding: .7rem .8rem; border-radius: .7rem;
+    border: 1px solid var(--border-soft); background: rgba(15, 23, 42, .35); color: var(--text-2);
+    transition: border-color .15s, background .15s;
+  }
+  .seg:hover { border-color: var(--primary-soft); }
+  .seg .num { width: 2rem; height: 2rem; border-radius: 9999px; display: grid; place-items: center; font-weight: 700; font-size: .85rem; background: var(--surface-2); color: var(--text-2); }
+  .seg .name { font-weight: 600; color: var(--text); display: block; }
+  .seg .sub { display: block; font-size: .8rem; color: var(--muted); margin-top: .1rem; }
+  .seg .dur { font-family: var(--mono); font-variant-numeric: tabular-nums; font-size: .9rem; color: var(--muted); white-space: nowrap; }
+  .seg.break .name { color: var(--text-2); font-style: italic; }
+  .seg.done .num { background: rgba(52, 211, 153, .18); color: var(--green); }
+  .seg.done { opacity: .75; }
+  .seg.current { border-color: var(--primary); background: rgba(59, 130, 246, .14); box-shadow: inset 3px 0 0 var(--primary); }
+  .seg.current .num { background: var(--primary); color: #fff; }
+  .seg.current.warn { border-color: var(--amber); box-shadow: inset 3px 0 0 var(--amber); }
+  .seg.current.warn .num { background: var(--amber); color: #1f2937; }
+  .seg.current.danger { border-color: var(--red); box-shadow: inset 3px 0 0 var(--red); }
+  .seg.current.danger .num { background: var(--red); color: #1f2937; }
+  .seg .mini { grid-column: 2 / 4; height: 4px; border-radius: 9999px; background: var(--bg-deep); overflow: hidden; margin-top: .2rem; display: none; }
+  .seg.current .mini { display: block; }
+  .seg .mini > div { height: 100%; background: var(--primary); width: 0; }
+
+  footer.page-foot {
+    padding: .75rem clamp(1rem, 3vw, 2.5rem) 1.1rem; color: var(--muted); font-size: .82rem;
+    display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1.5rem;
+    border-top: 1px solid var(--border-soft);
+  }
+  kbd { font-family: var(--mono); font-size: .78rem; padding: .05rem .35rem; border-radius: .3rem; border: 1px solid var(--border-soft); background: var(--bg-deep); color: var(--text-2); }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+  /* Fullscreen: give the clock more room */
+  :fullscreen main { max-width: 1600px; }
+  :fullscreen .clock { font-size: clamp(5rem, 20vw, 17rem); }
+  :fullscreen .clock.long { font-size: clamp(4rem, 16vw, 14rem); }
+
+  @media (max-width: 900px) {
+    .layout { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 560px) {
+    .topbar { flex-wrap: wrap; justify-content: center; }
+    .brand small { display: none; }
+    .heading { align-items: center; }
+    .controls .btn { flex: 1 1 auto; padding: .65rem .8rem; }
+    .controls .btn.primary { flex-basis: 100%; order: -1; }
+    .btn .lbl-long { display: none; }
+    footer.page-foot .keys { display: none; }
+  }
+  @media (min-width: 561px) { .btn .lbl-short { display: none; } }
+</style>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="https://vcdx133.com/" title="vcdx133.com">
+      <img src="assets/site-logo.png" alt="VCDX133 logo" width="40" height="40">
+      <span>vcdx133.com <small>· Defense Timer</small></span>
+    </a>
+    <div class="topbar-actions">
+      <div class="switch" role="radiogroup" aria-label="Certification track">
+        <button type="button" role="radio" id="track-vcdx" data-track="vcdx" aria-checked="true">VCDX VCF-Architect</button>
+        <button type="button" role="radio" id="track-npx" data-track="npx" aria-checked="false">NPX</button>
+      </div>
+      <button type="button" class="btn icon" id="fullscreen" aria-label="Full screen" title="Full screen (F)">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3"/><path d="M21 8V5a2 2 0 0 0-2-2h-3"/><path d="M3 16v3a2 2 0 0 0 2 2h3"/><path d="M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="heading">
+      <div class="badge-wrap">
+        <img id="badge-vcdx" src="assets/vcdx-vcf-architect-badge.png" alt="VMware Certified Distinguished Expert, VMware Cloud Foundation Architect badge" width="596" height="596">
+        <img id="badge-npx" class="wide" src="assets/npx-logos-combined.png" alt="NPX logos: NPX shield, NPX wordmark and Nutanix Certified Expert, Platform Architect badge" width="1207" height="240" hidden>
+      </div>
+      <div>
+        <p class="eyebrow" id="eyebrow">Defense Timer</p>
+        <h1 id="title">VCDX VCF-Architect – Live Evaluation Panel (60 minutes)</h1>
+        <p class="subtitle" id="subtitle"></p>
+      </div>
+    </section>
+
+    <div class="layout">
+      <section class="card timer-card" id="timer-card" aria-labelledby="segment-name">
+        <div class="seg-meta">
+          <span id="seg-index">Segment 1 of 1</span>
+          <span class="status-pill" id="status">Ready</span>
+        </div>
+        <h2 class="segment-name" id="segment-name">Live Evaluation Panel</h2>
+        <div class="clock" id="clock" role="timer" aria-live="off">60:00</div>
+        <p class="warn-text" id="warn-text" aria-live="polite"></p>
+        <div class="seg-progress" aria-hidden="true"><div id="seg-progress-fill"></div></div>
+
+        <div class="controls">
+          <button type="button" class="btn" id="prev" title="Previous segment (←)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 20 9 12l10-8v16z"/><path d="M5 19V5"/></svg>
+            <span class="lbl-long">Previous</span><span class="lbl-short">Prev</span>
+          </button>
+          <button type="button" class="btn primary" id="start" title="Start / Pause (Space)">
+            <svg id="start-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <span id="start-label">Start</span>
+          </button>
+          <button type="button" class="btn" id="next" title="Next segment (→)">
+            <span class="lbl-long">Next</span><span class="lbl-short">Next</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 4 10 8-10 8V4z"/><path d="M19 5v14"/></svg>
+          </button>
+          <button type="button" class="btn" id="reset" title="Reset (R)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            Reset
+          </button>
+        </div>
+
+        <div class="toggles">
+          <label class="toggle" title="Warning chime at 10:00 remaining (not on Breaks) and a chime when each segment ends"><input type="checkbox" id="chime" checked> Chime</label>
+          <button type="button" class="btn small" id="test-chimes" title="Play the 10-minute warning chime, then the end-of-segment chime" aria-label="Test chimes: plays the 10-minute warning chime, then the end-of-segment chime">Test chimes</button>
+          <label class="toggle" id="overtime-toggle-wrap"><input type="checkbox" id="overtime"> Count overtime on last segment</label>
+        </div>
+      </section>
+
+      <aside class="side">
+        <section class="card overall" aria-label="Overall time">
+          <h2 id="overall-heading">Overall</h2>
+          <div class="overall-grid">
+            <div class="stat"><div class="label">Elapsed</div><div class="value" id="overall-elapsed">0:00:00</div></div>
+            <div class="stat"><div class="label">Remaining</div><div class="value" id="overall-remaining">1:00:00</div></div>
+          </div>
+          <div class="overall-bar" aria-hidden="true"><div class="elapsed" id="overall-fill" style="width:0%"></div></div>
+        </section>
+
+        <section class="card timeline-card" aria-label="Segments">
+          <h2 id="timeline-heading">Segments</h2>
+          <ol class="timeline" id="timeline"></ol>
+        </section>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="page-foot">
+    <span class="keys">Shortcuts: <kbd>Space</kbd> start/pause · <kbd>←</kbd> <kbd>→</kbd> previous/next segment · <kbd>R</kbd> reset · <kbd>F</kbd> full screen</span>
+    <span class="credits">
+      <span class="credit">Evolution of the original “<a href="https://vcdx133.com/viewer/?v=IQDzGWUFs6WOQbyYp37D53pqAZsw8VnaQ99RBQb6tqerSTI" target="_blank" rel="noopener">VCDX Timer</a>” by <a href="https://twitter.com/amitchell01" target="_blank" rel="noopener">Andrew Mitchell</a> and “<a href="https://vcdx133.com/2015/12/13/npx-mock-timer/" target="_blank" rel="noopener">NPX Timer</a>” by <a href="https://x.com/vcdx133" target="_blank" rel="noopener">Rene van den Bedem</a>.</span>
+    </span>
+  </footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var MIN = 60 * 1000;
+  var TRACKS = {
+    vcdx: {
+      key: 'vcdx',
+      label: 'VCDX VCF-Architect',
+      title: 'VCDX VCF-Architect – Live Evaluation Panel (60 minutes)',
+      subtitle: 'One 60-minute segment.',
+      segments: [
+        { name: 'Live Evaluation Panel', minutes: 60 }
+      ]
+    },
+    npx: {
+      key: 'npx',
+      label: 'NPX',
+      title: 'NPX – Design Review (200 minutes)',
+      subtitle: 'Solution Design Presentation 90 · Break 10 · Hands-on Exercise 30 · Break 10 · Design Exercise 60 (minutes).',
+      segments: [
+        { name: 'Solution Design Presentation', minutes: 90 },
+        { name: 'Break', minutes: 10, brk: true },
+        { name: 'Hands-on Exercise', minutes: 30 },
+        { name: 'Break', minutes: 10, brk: true },
+        { name: 'Design Exercise', minutes: 60 }
+      ]
+    }
+  };
+  var WARN_MS = 5 * MIN;   // amber at 5 minutes
+  var CHIME_WARN_MS = 10 * MIN; // warning chime at 10 minutes remaining
+  var DANGER_MS = 1 * MIN; // red at 1 minute
+
+  // ---- State -------------------------------------------------------------
+  // Timing is derived from Date.now(): while running, elapsed = accumulated + (now - startedAt).
+  var state = {
+    track: 'vcdx',
+    status: 'idle',      // idle | running | paused | done
+    index: 0,            // current segment
+    baseBefore: 0,       // ms of segments before the current one
+    accum: 0,            // ms elapsed in the current segment while not running
+    startedAt: 0,        // Date.now() when the current run began
+    overtime: false,
+    warned: {},          // segment index -> true once the 10-minute warning has sounded for it
+    chime: true
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+  var el = {
+    card: $('timer-card'), clock: $('clock'), segName: $('segment-name'), segIndex: $('seg-index'),
+    status: $('status'), warn: $('warn-text'), fill: $('seg-progress-fill'),
+    start: $('start'), startLabel: $('start-label'), startIcon: $('start-icon'),
+    prev: $('prev'), next: $('next'), reset: $('reset'),
+    timeline: $('timeline'), title: $('title'), subtitle: $('subtitle'),
+    oElapsed: $('overall-elapsed'), oRemaining: $('overall-remaining'), oFill: $('overall-fill'),
+    oHeading: $('overall-heading'), tHeading: $('timeline-heading'),
+    chime: $('chime'), overtime: $('overtime'), fullscreen: $('fullscreen'),
+    badgeV: $('badge-vcdx'), badgeN: $('badge-npx')
+  };
+
+  function track() { return TRACKS[state.track]; }
+  function segs() { return track().segments; }
+  function segMs(i) { return segs()[i].minutes * MIN; }
+  function totalMs() { return segs().reduce(function (a, s) { return a + s.minutes * MIN; }, 0); }
+  function isLast() { return state.index === segs().length - 1; }
+
+  function segElapsed(now) {
+    if (state.status === 'running') return state.accum + (now - state.startedAt);
+    return state.accum;
+  }
+
+  // Move forward through segments whose time has run out (handles a tab that was
+  // in the background for longer than one segment). Returns how many ended.
+  function advanceExpired(now) {
+    if (state.status !== 'running') return 0;
+    var ended = 0;
+    while (true) {
+      var e = segElapsed(now);
+      var d = segMs(state.index);
+      if (e < d) break;
+      if (isLast()) {
+        if (state.overtime) break;          // keep counting up past zero
+        state.accum = d;
+        state.status = 'done';
+        ended++;
+        break;
+      }
+      // Carry the overshoot into the next segment so no time is lost.
+      var overshoot = e - d;
+      state.baseBefore += d;
+      state.index++;
+      state.accum = overshoot;
+      state.startedAt = now;
+      ended++;
+    }
+    return ended;
+  }
+
+  // ---- Formatting --------------------------------------------------------
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  // Segment clock: mm:ss, or h:mm:ss once an hour or more remains.
+  function fmtSeg(ms, forceHours) {
+    var neg = ms < 0;
+    var s = Math.ceil(Math.abs(ms) / 1000);
+    if (neg) s = Math.floor(Math.abs(ms) / 1000);
+    var h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), sec = s % 60;
+    var hours = s > 3600 || (forceHours && s >= 3600);
+    var out = hours ? h + ':' + pad(m) + ':' + pad(sec) : pad(Math.floor(s / 60)) + ':' + pad(sec);
+    return (neg && s > 0 ? '+' : '') + out;
+  }
+  function fmtLong(ms) {
+    var s = Math.max(0, Math.ceil(ms / 1000));
+    return Math.floor(s / 3600) + ':' + pad(Math.floor((s % 3600) / 60)) + ':' + pad(s % 60);
+  }
+  function fmtLongFloor(ms) {
+    var s = Math.max(0, Math.floor(ms / 1000));
+    return Math.floor(s / 3600) + ':' + pad(Math.floor((s % 3600) / 60)) + ':' + pad(s % 60);
+  }
+
+  // ---- Rendering ---------------------------------------------------------
+  function buildTimeline() {
+    el.timeline.innerHTML = '';
+    var t = 0;
+    segs().forEach(function (s, i) {
+      var li = document.createElement('li');
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'seg' + (s.brk ? ' break' : '');
+      b.dataset.index = String(i);
+      var startMin = t, endMin = t + s.minutes; t = endMin;
+      b.innerHTML =
+        '<span class="num">' + (i + 1) + '</span>' +
+        '<span><span class="name"></span><span class="sub"></span></span>' +
+        '<span class="dur">' + s.minutes + ' min</span>' +
+        '<span class="mini"><div></div></span>';
+      b.querySelector('.name').textContent = s.name;
+      b.querySelector('.sub').textContent = segs().length > 1
+        ? 'Starts at ' + fmtLongFloor(startMin * MIN).replace(/^0:/, '') + ' · ends at ' + fmtLongFloor(endMin * MIN).replace(/^0:/, '')
+        : 'Single segment';
+      b.setAttribute('aria-label', 'Go to segment ' + (i + 1) + ': ' + s.name + ', ' + s.minutes + ' minutes');
+      b.addEventListener('click', function () { goTo(i); });
+      li.appendChild(b);
+      el.timeline.appendChild(li);
+    });
+  }
+
+  function renderTrack() {
+    var tr = track();
+    document.title = tr.title + ' | Defense Timer | VCDX133';
+    el.title.textContent = tr.title;
+    el.subtitle.textContent = tr.subtitle;
+    el.badgeV.hidden = state.track !== 'vcdx';
+    el.badgeN.hidden = state.track !== 'npx';
+    document.querySelectorAll('.switch button').forEach(function (b) {
+      b.setAttribute('aria-checked', b.dataset.track === state.track ? 'true' : 'false');
+    });
+    el.oHeading.textContent = 'Overall · ' + (totalMs() / MIN) + ' minutes';
+    el.tHeading.textContent = segs().length > 1 ? 'Design Review timeline' : 'Segment';
+    buildTimeline();
+  }
+
+  var lastLevel = '';
+  function render() {
+    var now = Date.now();
+    var ended = advanceExpired(now);
+    // Chimes: end-of-segment when one or more segments ended; otherwise the
+    // 10-minute warning, once per segment, only for segments longer than 10 minutes and never on Breaks.
+    if (ended > 0) {
+      if (state.chime) playEndChime();
+    } else if (state.status === 'running') {
+      var dd = segMs(state.index);
+      var rem = dd - segElapsed(now);
+      if (dd > CHIME_WARN_MS && !segs()[state.index].brk && rem <= CHIME_WARN_MS && rem > 0 && !state.warned[state.index]) {
+        state.warned[state.index] = true;
+        if (state.chime) playWarningChime();
+      }
+    }
+
+    var d = segMs(state.index);
+    var e = segElapsed(now);
+    var remaining = d - e;                 // negative only in overtime
+    var inOvertime = remaining < 0;
+    var seg = segs()[state.index];
+
+    var level = '';
+    if (state.status === 'done') level = 'done';
+    else if (inOvertime) level = 'overtime';
+    else if (state.status !== 'idle' && remaining <= DANGER_MS) level = 'danger';
+    else if (state.status !== 'idle' && remaining <= WARN_MS) level = 'warn';
+
+    el.card.className = 'card timer-card' + (level ? ' ' + level : '') + (state.status === 'paused' ? ' paused' : '');
+    el.card.dataset.level = level || 'normal';
+    el.card.dataset.status = state.status;
+
+    var clockText = fmtSeg(remaining, d > 60 * MIN);
+    el.clock.textContent = clockText;
+    el.clock.classList.toggle('long', clockText.replace('+', '').length > 5);
+    el.segName.textContent = seg.name;
+    el.segName.classList.toggle('break', !!seg.brk);
+    el.segIndex.textContent = 'Segment ' + (state.index + 1) + ' of ' + segs().length;
+
+    var statusText = { idle: 'Ready', running: 'Running', paused: 'Paused', done: 'Finished' }[state.status];
+    el.status.textContent = statusText;
+    el.status.className = 'status-pill ' + state.status;
+
+    var msg = '';
+    if (state.status === 'done') msg = 'Time is up. ' + track().label + ' session complete.';
+    else if (inOvertime) msg = 'Overtime: ' + fmtSeg(-remaining).replace('+', '') + ' over';
+    else if (level === 'danger') msg = 'Less than 1 minute remaining';
+    else if (level === 'warn') msg = 'Less than 5 minutes remaining';
+    else if (state.status === 'paused') msg = 'Paused';
+    el.warn.textContent = msg;
+
+    var pct = Math.max(0, Math.min(100, (e / d) * 100));
+    el.fill.style.width = pct + '%';
+
+    // Overall
+    var overallElapsed = Math.min(state.baseBefore + e, state.overtime ? Infinity : totalMs());
+    var overallRemaining = Math.max(0, totalMs() - (state.baseBefore + e));
+    el.oElapsed.textContent = fmtLongFloor(overallElapsed);
+    el.oRemaining.textContent = fmtLong(overallRemaining);
+    el.oFill.style.width = Math.min(100, (overallElapsed / totalMs()) * 100) + '%';
+
+    // Controls
+    var startLabel = state.status === 'running' ? 'Pause' : state.status === 'paused' ? 'Resume' : state.status === 'done' ? 'Restart' : 'Start';
+    el.startLabel.textContent = startLabel;
+    el.startIcon.innerHTML = state.status === 'running'
+      ? '<path d="M6 5h4v14H6zM14 5h4v14h-4z"/>'
+      : '<path d="M8 5v14l11-7z"/>';
+    el.prev.disabled = state.index === 0 && e < 1000 && state.status === 'idle';
+    el.next.disabled = isLast() && state.status === 'done';
+    el.next.querySelector('.lbl-long').textContent = isLast() ? 'Finish' : 'Next';
+
+    // Timeline
+    var items = el.timeline.querySelectorAll('.seg');
+    items.forEach(function (b, i) {
+      var cls = 'seg' + (segs()[i].brk ? ' break' : '');
+      if (i < state.index || (i === state.index && state.status === 'done')) cls += ' done';
+      if (i === state.index && state.status !== 'done') {
+        cls += ' current';
+        if (level === 'warn') cls += ' warn';
+        if (level === 'danger' || level === 'overtime') cls += ' danger';
+        b.setAttribute('aria-current', 'step');
+      } else {
+        b.removeAttribute('aria-current');
+      }
+      b.className = cls;
+      var num = b.querySelector('.num');
+      num.textContent = (i < state.index || (i === state.index && state.status === 'done')) ? '✓' : String(i + 1);
+      if (i === state.index) b.querySelector('.mini > div').style.width = pct + '%';
+    });
+    lastLevel = level;
+  }
+
+  // Repaint loop: only schedules paints; all values come from Date.now().
+  var rafId = 0, timerId = 0;
+  function loop() { render(); }
+  function startLoop() {
+    stopLoop();
+    timerId = window.setInterval(loop, 200);
+  }
+  function stopLoop() { if (timerId) { clearInterval(timerId); timerId = 0; } if (rafId) { cancelAnimationFrame(rafId); rafId = 0; } }
+  document.addEventListener('visibilitychange', function () { render(); });
+  window.addEventListener('focus', function () { render(); });
+  window.addEventListener('pageshow', function () { render(); });
+
+  // ---- Actions -----------------------------------------------------------
+  function startPause() {
+    var now = Date.now();
+    if (state.status === 'running') {
+      state.accum = segElapsed(now);
+      state.status = 'paused';
+      advanceExpiredPaused();
+    } else if (state.status === 'done') {
+      resetAll();
+      startPause();
+      return;
+    } else {
+      unlockAudio();
+      state.startedAt = now;
+      state.status = 'running';
+    }
+    render();
+  }
+  function advanceExpiredPaused() { /* paused time never advances segments */ }
+
+  function resetAll() {
+    state.status = 'idle';
+    state.index = 0;
+    state.baseBefore = 0;
+    state.accum = 0;
+    state.startedAt = 0;
+    state.warned = {};
+    render();
+  }
+
+  // Jump to a segment; keeps running if it was running, otherwise shows it ready (paused stays paused at full time).
+  function goTo(i) {
+    i = Math.max(0, Math.min(segs().length - 1, i));
+    var before = 0;
+    for (var k = 0; k < i; k++) before += segMs(k);
+    state.index = i;
+    state.baseBefore = before;
+    state.accum = 0;
+    delete state.warned[i];
+    if (state.status === 'running') state.startedAt = Date.now();
+    else if (state.status === 'done') state.status = 'paused';
+    render();
+  }
+
+  function nextSeg() {
+    render();
+    if (isLast()) {
+      if (state.status === 'idle') return;
+      // Finish: jump to the end of the last segment.
+      state.accum = segMs(state.index);
+      state.status = 'done';
+      render();
+      return;
+    }
+    goTo(state.index + 1);
+  }
+
+  function prevSeg() {
+    render();
+    var e = segElapsed(Date.now());
+    if (state.status === 'done') { goTo(state.index); return; }
+    if (e > 3000 || state.index === 0) { goTo(state.index); return; } // restart current segment first
+    goTo(state.index - 1);
+  }
+
+  function setTrack(key, updateUrl) {
+    if (!TRACKS[key]) key = 'vcdx';
+    state.track = key;
+    state.status = 'idle'; state.index = 0; state.baseBefore = 0; state.accum = 0; state.startedAt = 0;
+    state.warned = {};
+    if (updateUrl !== false) {
+      try {
+        var u = new URL(window.location.href);
+        u.searchParams.set('track', key);
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
+      } catch (err) { /* file:// in some browsers */ }
+    }
+    renderTrack();
+    render();
+  }
+
+  // ---- Chimes (Web Audio, no sound files) ----------------------------------
+  var audioCtx = null;
+  function unlockAudio() {
+    try {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+    } catch (e) { audioCtx = null; }
+    return audioCtx;
+  }
+  function tone(freq, at, dur, gain, type) {
+    var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+    o.type = type || 'sine';
+    o.frequency.value = freq;
+    g.gain.setValueAtTime(0.0001, at);
+    g.gain.exponentialRampToValueAtTime(gain, at + 0.015);
+    g.gain.exponentialRampToValueAtTime(0.0001, at + dur);
+    o.connect(g); g.connect(audioCtx.destination);
+    o.start(at); o.stop(at + dur + 0.05);
+  }
+  // Deep low-tom beat: pitch drops from 100 Hz to 50 Hz with a long, soft decay.
+  function deepBeat(at, gain) {
+    [[1, 1.0], [1.6, 0.35], [2.3, 0.15]].forEach(function (p) {
+      var o = audioCtx.createOscillator(), g = audioCtx.createGain();
+      o.type = 'sine';
+      o.frequency.setValueAtTime(100 * p[0], at);
+      o.frequency.setTargetAtTime(50 * p[0], at, 0.055);
+      var peak = gain * p[1];
+      g.gain.setValueAtTime(0.0001, at);
+      g.gain.linearRampToValueAtTime(peak, at + 0.004);
+      g.gain.setTargetAtTime(0.0001, at + 0.004, 0.33 / (1 + 0.5 * (p[0] - 1)));
+      o.connect(g); g.connect(audioCtx.destination);
+      o.start(at); o.stop(at + 1.9);
+    });
+  }
+  var BEAT_GAP = 0.9;   // seconds between long beats
+  // 10-minute warning: one long deep beat.
+  function playWarningChime(delay) {
+    logSound('warning');
+    if (!unlockAudio()) return (delay || 0) + 1.8;
+    var t = audioCtx.currentTime + 0.02 + (delay || 0);
+    deepBeat(t, 0.55);
+    return (delay || 0) + 1.8;
+  }
+  // End of segment: two long deep beats.
+  function playEndChime(delay) {
+    logSound('end');
+    if (!unlockAudio()) return (delay || 0) + BEAT_GAP + 1.8;
+    var t = audioCtx.currentTime + 0.02 + (delay || 0);
+    deepBeat(t, 0.55);
+    deepBeat(t + BEAT_GAP, 0.55);
+    return (delay || 0) + BEAT_GAP + 1.8;
+  }
+  var soundLog = [];
+  function logSound(kind) {
+    soundLog.push({ kind: kind, at: Date.now(), segment: state.index });
+  }
+  function testChimes() {
+    unlockAudio();
+    var w = playWarningChime(0);
+    playEndChime(w + 0.5);   // short pause between the two sounds
+  }
+
+  // ---- Fullscreen --------------------------------------------------------
+  function toggleFullscreen() {
+    var d = document, root = d.documentElement;
+    if (d.fullscreenElement || d.webkitFullscreenElement) {
+      (d.exitFullscreen || d.webkitExitFullscreen).call(d);
+    } else {
+      var req = root.requestFullscreen || root.webkitRequestFullscreen;
+      if (req) { var p = req.call(root); if (p && p.catch) p.catch(function () {}); }
+    }
+  }
+
+  // ---- Wiring ------------------------------------------------------------
+  el.start.addEventListener('click', startPause);
+  el.reset.addEventListener('click', resetAll);
+  el.next.addEventListener('click', nextSeg);
+  el.prev.addEventListener('click', prevSeg);
+  el.fullscreen.addEventListener('click', toggleFullscreen);
+  $('test-chimes').addEventListener('click', function () { testChimes(); this.blur(); });
+  document.querySelectorAll('.switch button').forEach(function (b) {
+    b.addEventListener('click', function () { setTrack(b.dataset.track); b.blur(); });
+  });
+  el.chime.addEventListener('change', function () {
+    state.chime = el.chime.checked;
+    if (state.chime) unlockAudio();
+    try { localStorage.setItem('defenseTimer.chimeDefaultOn', state.chime ? '1' : '0'); } catch (e) {}
+  });
+  el.overtime.addEventListener('change', function () {
+    state.overtime = el.overtime.checked;
+    try { localStorage.setItem('defenseTimer.overtime', state.overtime ? '1' : '0'); } catch (e) {}
+    render();
+  });
+
+  document.addEventListener('keydown', function (ev) {
+    if (ev.metaKey || ev.ctrlKey || ev.altKey) return;
+    var t = ev.target;
+    var tag = t && t.tagName;
+    if (ev.code === 'Space' || ev.key === ' ') {
+      if (tag === 'INPUT' && t.type !== 'checkbox') return;
+      if (tag === 'BUTTON' && t.id !== 'start' && t.getAttribute('role') !== 'radio') {
+        // Let Space activate a focused button normally, except the track switch.
+        if (!t.classList.contains('seg')) return;
+      }
+      ev.preventDefault();
+      startPause();
+      return;
+    }
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT') return;
+    if (ev.key === 'ArrowRight') { ev.preventDefault(); nextSeg(); }
+    else if (ev.key === 'ArrowLeft') { ev.preventDefault(); prevSeg(); }
+    else if (ev.key === 'r' || ev.key === 'R') { resetAll(); }
+    else if (ev.key === 'f' || ev.key === 'F') { toggleFullscreen(); }
+  });
+
+  // ---- Init --------------------------------------------------------------
+  try {
+    var savedChime = localStorage.getItem('defenseTimer.chimeDefaultOn');
+    state.chime = savedChime === null ? true : savedChime === '1';
+    state.overtime = localStorage.getItem('defenseTimer.overtime') === '1';
+  } catch (e) {}
+  el.chime.checked = state.chime;
+  el.overtime.checked = state.overtime;
+
+  var initial = 'vcdx';
+  try {
+    var q = new URLSearchParams(window.location.search).get('track');
+    if (q && TRACKS[q.toLowerCase()]) initial = q.toLowerCase();
+  } catch (e) {}
+  setTrack(initial, false);
+  startLoop();
+
+  // Expose a tiny read-only hook for automated checks.
+  window.defenseTimer = {
+    snapshot: function () {
+      var now = Date.now();
+      return {
+        track: state.track, status: state.status, index: state.index,
+        segment: segs()[state.index].name,
+        remainingMs: segMs(state.index) - segElapsed(now),
+        segments: segs().map(function (s) { return s.name + ' ' + s.minutes; }),
+        totalMinutes: totalMs() / MIN,
+        chime: state.chime,
+        sounds: soundLog.slice(),
+        audioState: audioCtx ? audioCtx.state : 'none'
+      };
+    }
+  };
+})();
+</script>
+</body>
+</html>
