@@ -42,4 +42,4 @@ This obviously also means that many of the supporting components of the Nutanix 
 - Download AHV
 - AHV Release Notes
 - Calm 2.7.0 Release Notes
-- [Nutanix AOS 5.11 Release Blog Post](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDV4DzUdxXnRKq0xjIW4gmaAUx3mRNmwQiSi6HUafBTWzw)
+- [Nutanix AOS 5.11 Release Blog Post](/events/watch/?v=IQDV4DzUdxXnRKq0xjIW4gmaAUx3mRNmwQiSi6HUafBTWzw)
