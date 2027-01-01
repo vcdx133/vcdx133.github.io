@@ -15,7 +15,7 @@ showComments: false
 
 I took the [AWS Certified Advanced Networking – Specialty exam](https://aws.amazon.com/certification/certified-advanced-networking-specialty/) recently and these are the study resources I used:
 
-- [A Cloud Guru AWS Certified Advanced Networking Specialty Course (including labs and practice exam)](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCdkh-lKawQTbnrc7ancZxWAXD-BR60zTdFpMWuRCN_Zfo)
+- [A Cloud Guru AWS Certified Advanced Networking Specialty Course (including labs and practice exam)](/events/watch/?v=IQCdkh-lKawQTbnrc7ancZxWAXD-BR60zTdFpMWuRCN_Zfo)
 - Official AWS Certified AN-S Practice Exam
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)
