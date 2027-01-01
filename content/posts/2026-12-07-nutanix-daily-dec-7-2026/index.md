@@ -14,6 +14,8 @@ showComments: false
 
 Nutanix's Critical NFS2ROOT advisory for Foundation Central (SA-0068) is still the newest item on its advisory list. Monday-morning (Dec 7) coverage focused on the channel-led delivery model for Nutanix Element and on AHV running against existing NetApp ONTAP arrays.
 
+**NTNX:** closed at $48.07 on Dec 4, 2026 (+$0.49 / +1.03% on the day; +3.38% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
+
 ### Top stories
 
 1. **SA-0068 (Critical, December 5) is still the newest advisory.** It covers CVE-2026-99362 ("NFS2ROOT") in Foundation Central 1.x and 2.x, and no later advisory had been posted as of Monday morning. There is no published fixed Foundation Central release yet, so restrict access to TCP port 2049 on Foundation Central hosts. [Nutanix advisory list](https://portal.nutanix.com/page/security/security-advisories/list) · [U-M Safe Computing](https://safecomputing.umich.edu/security-alerts/nfs2root-linux-nfs-vulnerability-allows-remote-root-access)
