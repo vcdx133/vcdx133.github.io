@@ -15,6 +15,8 @@ showComments: false
 
 CISA added the vCenter authentication bypass CVE-2026-123903 to its Known Exploited Vulnerabilities catalog on December 15, after Hive Pro described an AI-assisted attacker taking over an unpatched vCenter's SSO directory in under a second. Broadcom's VMware-led infrastructure software segment grew 28% to $8.9 billion in fiscal Q4.
 
+**AVGO (Broadcom):** closed at $349.95 on Dec 15, 2026 (+$1.83 / +0.53% on the day; +12.15% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/AVGO/history/)
+
 ### Top stories
 
 1. **vCenter CVE-2026-123903 is exploited (CVSS 9.8, VMSA-2026-0011):** CISA added it to KEV on December 15 and gave federal agencies until Friday, December 18. Hive Pro says an AI-assisted actor used a public proof of concept on November 29 against an internet-facing, unpatched vCenter 8.0.0 in Japan, created a rogue "Service Monitor" administrator, dumped the SSO directory and took the SAML token-signing key. Fixed builds are vCenter 9.1.2, 9.0.2.0300 and 8.0 U3m (VCF 5.2.5 on 5.x), with no workaround; the 9.1.1.0200 and 9.0.2.0200 builds from VMSA-2026-0009 do not fix it. [CISA](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog) · [The Register](https://www.theregister.com/security/2026/12/15/critical-vmware-vcenter-auth-bypass-bug-exploited-to-hijack-sso-directory-and-steal-secrets/5316858) · [Hive Pro](https://www.hivepro.com/threat-advisory/ai-driven-actor-hijacks-vcenter-sso-via-cve-2026-123903) · [Community tracker](https://stephanmctighe.com/news/)
