@@ -68,11 +68,11 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 
 Resources you may want to consider:
 
-- [Security of the VMware vSphere Hypervisor Whitepaper](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAh9B4B5I5iTpJ7yVT-dD5kAZoinejZnGyHzo7-CJ9MJUA) (recently updated by Mike Foley of VMware)
-- [VMware Free Compliance Checkers for VCM](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDHzMBtQTk4RIlsEein8X-NAUwZu8JSIUb8vStB7FeuZso)
-- Mike Foley’s [blog](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBEZ12L0fjGQoHXcglwkRpBAQPlViQlSR-Wzy8iff_VDbQ)
-- Security blog launch [point](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDLD3KM19sCSpcH41mvMh1wAZaHoiulWgkr8lSuaZMfB1g)
-- Another Security blog [collation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCqdq_HTjV0SIMG80r8HjyYAWb6Q58_lrV1t0iSvtyE2GU)
+- [Security of the VMware vSphere Hypervisor Whitepaper](/events/watch/?v=IQAh9B4B5I5iTpJ7yVT-dD5kAZoinejZnGyHzo7-CJ9MJUA) (recently updated by Mike Foley of VMware)
+- [VMware Free Compliance Checkers for VCM](/events/watch/?v=IQDHzMBtQTk4RIlsEein8X-NAUwZu8JSIUb8vStB7FeuZso)
+- Mike Foley’s [blog](/events/watch/?v=IQBEZ12L0fjGQoHXcglwkRpBAQPlViQlSR-Wzy8iff_VDbQ)
+- Security blog launch [point](/events/watch/?v=IQDLD3KM19sCSpcH41mvMh1wAZaHoiulWgkr8lSuaZMfB1g)
+- Another Security blog [collation](/events/watch/?v=IQCqdq_HTjV0SIMG80r8HjyYAWb6Q58_lrV1t0iSvtyE2GU)
 
 Validate these scenarios:
 
