@@ -72,13 +72,13 @@ It comes in a **number of OEM Hardware flavours** (Dell and Supermicro) with the
 
 **Alternatives**
 
-- Server-Side Flash-Cache Acceleration – [VMware vFRC](/events/watch/?v=IQCPAeByQ6xYRKoS6WA6s8JbARp8Ud8mWezKLIX5Npjie2k), [PernixData FVP](/events/watch/?v=IQDJap7GNJ0_Tb0M10YMRg52AeG8SiUsxqq4sawygHqqwbo), [EMC XtremSF/XtremCache](/events/watch/?v=IQAPRwNiEQdITYwpN2hYmCfAAf8eAg7dxADTuZXdoL8zzY0), etc.
-- Converged Infrastructure Solutions – [NetApp FlexPod](/events/watch/?v=IQAkPzADf8HzT46t0baOodbdAflfK_TvwvWqI9dZkfTxyRo), [VCE vBlock](/events/watch/?v=IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](/events/watch/?v=IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
-- Other Hyper-Converged solutions – [VMware EVO:Rail](/events/watch/?v=IQAzzuYBi74zQIUcON5hpbA0Ab2J_870pJtTJfL5SNZC4sw), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](/events/watch/?v=IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [Scale Computing](/events/watch/?v=IQCSDo-IrnNGQaWWdNLoH-4MAVSq0qRIkIAKX2lU7qWfAsg), [Pivot3](/events/watch/?v=IQDydEanqM9qSqcovMBeJtbgAQJKt9aA8U38EX-xOieQ5jg), etc.
+- Server-Side Flash-Cache Acceleration – [VMware vFRC](/viewer/?v=IQCPAeByQ6xYRKoS6WA6s8JbARp8Ud8mWezKLIX5Npjie2k), [PernixData FVP](/viewer/?v=IQDJap7GNJ0_Tb0M10YMRg52AeG8SiUsxqq4sawygHqqwbo), [EMC XtremSF/XtremCache](/viewer/?v=IQAPRwNiEQdITYwpN2hYmCfAAf8eAg7dxADTuZXdoL8zzY0), etc.
+- Converged Infrastructure Solutions – [NetApp FlexPod](/viewer/?v=IQAkPzADf8HzT46t0baOodbdAflfK_TvwvWqI9dZkfTxyRo), [VCE vBlock](/viewer/?v=IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](/viewer/?v=IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
+- Other Hyper-Converged solutions – [VMware EVO:Rail](/viewer/?v=IQAzzuYBi74zQIUcON5hpbA0Ab2J_870pJtTJfL5SNZC4sw), [Maxta](https://www.maxta.com/), [SimpliVity OmniCube](/viewer/?v=IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [Scale Computing](/viewer/?v=IQCSDo-IrnNGQaWWdNLoH-4MAVSq0qRIkIAKX2lU7qWfAsg), [Pivot3](/viewer/?v=IQDydEanqM9qSqcovMBeJtbgAQJKt9aA8U38EX-xOieQ5jg), etc.
 
 **Additional Resources**
 
 - [Evolution of Storage – What is your strategy?](https://vcdx133.com/2014/05/13/evolution-of-storage-what-is-your-strategy/)
-- [The Nutanix Bible by Steven Poitras](/events/watch/?v=IQAADa_azzX_T4HNTfTGcZLsAQTD0AbUcELOSVsK0p0CSM8)
-- [NutanixIndex.com by Andre Leibovici](/events/watch/?v=IQApA2dZtpbbQ4ELZcmvWWwJASGhSngEipgawX6jMH6t3Ew)
+- [The Nutanix Bible by Steven Poitras](/viewer/?v=IQAADa_azzX_T4HNTfTGcZLsAQTD0AbUcELOSVsK0p0CSM8)
+- [NutanixIndex.com by Andre Leibovici](/viewer/?v=IQApA2dZtpbbQ4ELZcmvWWwJASGhSngEipgawX6jMH6t3Ew)
 - [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/)

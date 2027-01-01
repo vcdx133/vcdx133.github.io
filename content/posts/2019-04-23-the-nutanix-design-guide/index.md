@@ -16,7 +16,7 @@ showComments: true
 featureimage: "feature.jpg"
 ---
 
-Since October last year, [RoundTower Technologies](/events/watch/?v=IQDjQWPMhZrWQovz-xWfpwlaATYVbMaZZf1nN7lUjUJ3V9w) has been collaborating with [Nutanix](https://twitter.com/nutanix) on the First Edition of “The Nutanix Design Guide”. This book was written to explain the “Why?” of Nutanix and to present a 40,000ft view of the Nutanix Enterprise Cloud eco-system. This book has something for everyone, even if you have just been introduced to Nutanix or are an experienced Nutant. At 264 pages, this tome has a pleasing weight, when held in your hand.
+Since October last year, [RoundTower Technologies](/viewer/?v=IQDjQWPMhZrWQovz-xWfpwlaATYVbMaZZf1nN7lUjUJ3V9w) has been collaborating with [Nutanix](https://twitter.com/nutanix) on the First Edition of “The Nutanix Design Guide”. This book was written to explain the “Why?” of Nutanix and to present a 40,000ft view of the Nutanix Enterprise Cloud eco-system. This book has something for everyone, even if you have just been introduced to Nutanix or are an experienced Nutant. At 264 pages, this tome has a pleasing weight, when held in your hand.
 
 It was a community effort, with [Angelo Luciani](https://x.com/vClouder) and myself as co-editors/co-authors and 15 other Nutants authoring content (including 6 NPXs) to complete the final book. [Dheeraj Pandey](https://twitter.com/dheeraj) was also kind enough to write the Foreword. We are incredibly proud of the final product which included hundreds of hours of collective effort. Listen to this [Nutanix Podcast Episode](https://soundcloud.com/nutanixnext/the-nutanix-design-guide-book-at-next) to hear more.
 
@@ -24,7 +24,7 @@ How do you get a copy?
 
 Easy, a physical copy will be provided at strategic locations around the event when you attend [Nutanix .NEXT US in Anaheim](https://www.nutanix.com/next/) (there will be a book signing on the Wednesday with Dheeraj and team) or contact your Nutanix/RoundTower Account Executive for a copy.
 
-**[DOWNLOAD THE NUTANIX DESIGN GUIDE – FIRST EDITION PDF](/events/watch/?v=IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)**
+**[DOWNLOAD THE NUTANIX DESIGN GUIDE – FIRST EDITION PDF](/viewer/?v=IQAQUMaXmgDuSK41HwW0WwEaAQad2b4ojD6JDkIAB-Ojkws)**
 
 You are most welcome! We hope you find value and enjoy reading it.
 

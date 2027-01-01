@@ -27,7 +27,7 @@ showComments: true
 
 **NSX User Interface:**
 
-- Support for vSphere Client (HTML5): Introduces VMware NSX UI Plug-in for vSphere Client (HTML5). For a list of supported functionality, please see [VMware NSX for vSphere UI Plug-in Functionality in vSphere Client](/events/watch/?v=IQBp9Ylk9Y9XTJNGo9vuV7gBAc2dQ_M6M2YKVdDF6_MOw9Y).
+- Support for vSphere Client (HTML5): Introduces VMware NSX UI Plug-in for vSphere Client (HTML5). For a list of supported functionality, please see [VMware NSX for vSphere UI Plug-in Functionality in vSphere Client](/viewer/?v=IQBp9Ylk9Y9XTJNGo9vuV7gBAc2dQ_M6M2YKVdDF6_MOw9Y).
 - HTML5 Compatibility with vSphere Web Client (Flash): NSX functionality developed in HTML5 (for example, Dashboard) remains compatible with both vSphere Client and vSphere Web Client, offering seamless experience for users who are unable to transition immediately to vSphere Client.
 - Improved Navigation Menu: Reduced number of clicks to access key functionality, such as Grouping Objects, Tags, Exclusion List and System Configuration.
 
@@ -58,5 +58,5 @@ showComments: true
 
 **Resources:**
 
-- [Download NSX-v 6.4.0](/events/watch/?v=IQCeAOsy6Jq7SKdYMVPJTm8iAX0YKNHKcYdNFY2KdJRfbXI)
-- [NSX-v 6.4.0 Release Notes](/events/watch/?v=IQD6Z1oMEvT2R5fKhF3ysuXVARMTqYZfIVyme37qAWEIDVQ)
+- [Download NSX-v 6.4.0](/viewer/?v=IQCeAOsy6Jq7SKdYMVPJTm8iAX0YKNHKcYdNFY2KdJRfbXI)
+- [NSX-v 6.4.0 Release Notes](/viewer/?v=IQD6Z1oMEvT2R5fKhF3ysuXVARMTqYZfIVyme37qAWEIDVQ)

@@ -39,6 +39,6 @@ Here is a summary of their technology announcements, with links to the detailed 
 - [VM Affinity/Anti-Affinity/Host Rules](https://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-x-fit/)
 - [Acropolis File Services](https://www.joshodgers.com/2016/06/15/whats-next-2016-acropolis-file-services-afs/)
 - [All-Flash configuration for all node types](https://www.joshodgers.com/2016/06/15/whats-next-2016-all-flash-everywhere/)
-- [Acropolis Container Services](/events/watch/?v=IQBR_tWM1TEvQa1-JjLjYj-9AeS6omVSF_V8icUQyrtru8w)
+- [Acropolis Container Services](/viewer/?v=IQBR_tWM1TEvQa1-JjLjYj-9AeS6omVSF_V8icUQyrtru8w)
 - [ESXi Management from PRISM](https://www.joshodgers.com/2016/06/21/whats-next-2016-esxi-management-from-prism/)
-- [Acropolis 4.7 and Asterix features overview by Andre Leibovici](/events/watch/?v=IQCHLVIOx5NsSJH_Zj7kz2pIARhq12qD8ueXLzLrh2CCLQI)
+- [Acropolis 4.7 and Asterix features overview by Andre Leibovici](/viewer/?v=IQCHLVIOx5NsSJH_Zj7kz2pIARhq12qD8ueXLzLrh2CCLQI)

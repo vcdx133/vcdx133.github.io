@@ -17,7 +17,7 @@ This will be my third VMworld and I want to pass on some tips that maximised my 
 
 - The **VMware Communities Roundtable Podcast** announces a lot of VMworld news and activities during July and August – listen if you have the time.
 - **DevOps** is now becoming an unofficial track – filter these sessions with the keyword “DevOps”.
-- On the day of the Keynote, the Official VMworld Bloggers will release their posts about new VMware announcements – keep an eye out at [VMworld 2015 Official Bloggers](/events/watch/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ).
+- On the day of the Keynote, the Official VMworld Bloggers will release their posts about new VMware announcements – keep an eye out at [VMworld 2015 Official Bloggers](/viewer/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ).
 - Keep up with what is happening via **#VMworld** on Twitter.
 - The **sessions related to announcements under NDA are in “stealth mode”** until the day of the Keynote – keep an eye on the Schedule Builder to attend these sessions once they become visible.
 - **Fully booked sessions** – you can attend them by waiting in line outside the hall 15 minutes before the start time, a lot of people will **no-show**.
@@ -47,10 +47,10 @@ This will be my third VMworld and I want to pass on some tips that maximised my 
 
 **The clock is ticking, register for VMworld US 2015, plan your travel and reserve your sessions:**
 
-- [VMworld 2015 Homepage](/events/watch/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
+- [VMworld 2015 Homepage](/viewer/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
 - VMworld 2015 Registration
 - VMworld 2015 Schedule Builder
-- [VMworld 2015 Agenda](/events/watch/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
-- [VMworld 2015 Gatherings](/events/watch/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
-- [VMworld 2015 Official Bloggers](/events/watch/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
+- [VMworld 2015 Agenda](/viewer/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
+- [VMworld 2015 Gatherings](/viewer/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
+- [VMworld 2015 Official Bloggers](/viewer/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
 - VMworld 2015 Social Stream

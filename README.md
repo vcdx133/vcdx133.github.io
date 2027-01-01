@@ -33,7 +33,7 @@ post-build step and deploys with `actions/deploy-pages`
 
 ## URLs kept
 
-Posts `/YYYY/MM/DD/slug/`, `/category/slug/`, `/tag/slug/`, `/events/`, `/feed/`,
+Posts `/YYYY/MM/DD/slug/`, `/category/slug/`, `/tag/slug/`, `/events/`, `/viewer/`, `/feed/`,
 `/author/vcdx133/` (alias of `/posts/`), `/sitemap.xml`, `/robots.txt`.
 Not generated: WordPress date archives (`/YYYY/`, `/YYYY/MM/`) — not in the live sitemap.
 

@@ -23,10 +23,10 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 
 - [NPX Home Page](http://go.nutanix.com/npx-application.html)
 - [NPX Directory](https://www.nutanix.com/npx-certification/)
-- [NPX Program Forum](/events/watch/?v=IQB6C1WCI1_6QKBeleU_OX_yAe72ICgs8LHJcuykAEp3awg)
-- [NPX Design Review Preparation Guide (Blueprint)](/events/watch/?v=IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
+- [NPX Program Forum](/viewer/?v=IQB6C1WCI1_6QKBeleU_OX_yAe72ICgs8LHJcuykAEp3awg)
+- [NPX Design Review Preparation Guide (Blueprint)](/viewer/?v=IQD88yx74KrHR7sH0rgIOq7kAaVmI6NQ6XQDJXfmP-T_1Ow)
 - [Nutanix NEXT Community Website](https://next.nutanix.com/)
-- [Nutanix .NEXT Community Podcast (Episode #6)](/events/watch/?v=IQAzrexSLqfLTqH3DeakaBMVAYfUxNaDgtFQGSZOR2TX-y0)
+- [Nutanix .NEXT Community Podcast (Episode #6)](/viewer/?v=IQAzrexSLqfLTqH3DeakaBMVAYfUxNaDgtFQGSZOR2TX-y0)
 - [Questions to npx@nutanix.com](mailto:npx@nutanix.com)
 
 **Meet the NPXs**
@@ -58,10 +58,10 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 
 **New to the Nutanix Xtreme Computing Platform?**
 
-- [Software-Defined Storage for Dummies by Nutanix](/events/watch/?v=IQAjohiqrBiRT7DLbqPsgvsaAYKs8rVzoXCUNaBOaBbABBU)
-- [What is Web-scale IT? Video by Nutanix](/events/watch/?v=IQCAkWjPI_gtQZDsl3BWY5pzAespEbS7BvDC6XVYdZNwjCY)
-- [Nutanix Analyst Reports](/events/watch/?v=IQDygupRv2nRQKtfuB6o7YA0AQtXrPWQIWWGguCHbex15lk)
-- [The Nutanix Bible by Steven Poitras](/events/watch/?v=IQAdkIv0fhDqRJJwBe_Nmo45Ac4qeVJlRd-hcsF87-qTLSE)
+- [Software-Defined Storage for Dummies by Nutanix](/viewer/?v=IQAjohiqrBiRT7DLbqPsgvsaAYKs8rVzoXCUNaBOaBbABBU)
+- [What is Web-scale IT? Video by Nutanix](/viewer/?v=IQCAkWjPI_gtQZDsl3BWY5pzAespEbS7BvDC6XVYdZNwjCY)
+- [Nutanix Analyst Reports](/viewer/?v=IQDygupRv2nRQKtfuB6o7YA0AQtXrPWQIWWGguCHbex15lk)
+- [The Nutanix Bible by Steven Poitras](/viewer/?v=IQAdkIv0fhDqRJJwBe_Nmo45Ac4qeVJlRd-hcsF87-qTLSE)
 - [Evaluating A HyperConverged Virtualization Platform – Questions To Ask by Michael Webster](https://longwhiteclouds.com/2014/08/01/evaluating-a-hyperconverged-virtualization-platform-questions-to-ask/)
 - [Nutanix Sizing Calculator](https://go.nutanix.com/size-your-datacenter.html)
 
@@ -129,7 +129,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [SQL and Oracle On Nutanix Papers Hot Of The Press by Michael Webster](https://longwhiteclouds.com/2014/03/28/sql-and-oracle-on-nutanix-papers-hot-of-the-press/)
 - [Using Nutanix Container Reservations and a FreeSpace Container for Availability and Capacity Planning by Michael Webster](https://longwhiteclouds.com/2014/03/09/using-nutanix-container-reservations-and-a-freespace-container-for-availability-and-capacity-planning/)
 - [Fight the FUD: Data Corruption, Torn IO, Write Ordering and More by Michael Webster](https://longwhiteclouds.com/2014/11/14/fight-the-fud-data-corruption-torn-io-write-ordering-and-more/)
-- [Sizing Microsoft Lync Server 2013 on Nutanix by Derek Seaman](/events/watch/?v=IQDcNhFpyKQuTJBeMovAtSdtAZIg8IPw8qnqUu4rhx2MVzw)
+- [Sizing Microsoft Lync Server 2013 on Nutanix by Derek Seaman](/viewer/?v=IQDcNhFpyKQuTJBeMovAtSdtAZIg8IPw8qnqUu4rhx2MVzw)
 - [Nutanix and Veeam HyperV Best Practices by Derek Seaman](https://www.derekseaman.com/2014/07/nutanix-veeam-best-practices.html)
 - [Veeam Best Practices for VMware on Nutanix by Derek Seaman](https://www.derekseaman.com/2014/04/veeam-best-practices-vmware-nutanix.html)
 - [Nutanix VM Flash Mode by Magnus Andersson](https://magander.se/nutanix-vm-flash-mode/)
@@ -137,7 +137,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 **Nutanix Xtreme Computing Platform Troubleshooting**
 
 - [Running Quick Diagnostics Performance Test On Nutanix with Diagnostics.py by Michael Webster](https://longwhiteclouds.com/2015/01/31/running-quick-diagnostics-performance-test-on-nutanix-with-diagnostics-py/)
-- [Nutanix SQL Server DB VAAI Clone Performance by Michael Webster](/events/watch/?v=IQCRRcpi2Pf-SZOpPrLPoJVoAbawXtKR13mAVtgXNrRJKCI)
+- [Nutanix SQL Server DB VAAI Clone Performance by Michael Webster](/viewer/?v=IQCRRcpi2Pf-SZOpPrLPoJVoAbawXtKR13mAVtgXNrRJKCI)
 - [vSphere 5.5 U1 NFS APD Fix out by Derek Seaman](https://www.derekseaman.com/2014/06/vsphere-5-5-u1-nfs-apd-fix-out.html)
 - [Problem connection vCenter Orchestrator to vRealize Automation by Magnus Andersson](https://magander.se/problem-connection-vcenter-orchestrator-vrealize-automation/)
 
@@ -158,7 +158,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Peak Performance vs Real World Performance by Josh Odgers](https://www.joshodgers.com/2015/04/17/peak-performance-vs-real-world-performance/)
 - [Advanced Storage Performance Monitoring with Nutanix by Josh Odgers](https://www.joshodgers.com/2015/06/25/advanced-storage-performance-monitoring-with-nutanix/)
 - [What if my VMs storage exceeds the capacity of a Nutanix node? by Josh Odgers](https://www.joshodgers.com/2015/10/16/what-if-my-vms-storage-exceeds-the-capacity-of-a-nutanix-node/)
-- [NOS 4.5 Delivers Increased Read Performance from SATA by Josh Odgers](/events/watch/?v=IQBSzRw30bppSrHGlzu90RGLAZHnzUW_nxjNCnvsK8ZJdTg)
+- [NOS 4.5 Delivers Increased Read Performance from SATA by Josh Odgers](/viewer/?v=IQBSzRw30bppSrHGlzu90RGLAZHnzUW_nxjNCnvsK8ZJdTg)
 - [How to view a VMs Active Working Set in PRISM by Josh Odgers](https://www.joshodgers.com/2015/10/09/how-to-view-a-vms-active-working-set-in-prism/)
 - [NOS 4.5 Delivers Increased Read Performance from SATA by Josh Odgers](https://www.joshodgers.com/2015/08/04/nos-4-5-delivers-increased-read-performance-from-sata/)
 - In-Kernel or Not: Hyper-Converged Storage Services Hokey Pokey by Jon Kohler
@@ -172,10 +172,10 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Nutanix and vSphere deployment via vCenter Orchestrator by Magnus Andersson](https://magander.se/nutanix-and-vsphere-deployment-via-vcenter-orchestrator/)
 - [Create Nutanix Container via vCloud Automation Center by Magnus Andersson](https://magander.se/create-nutanix-container-via-vcloud-automation-center/)
 - [Greenfield vCloud Automation Center Deployment on Nutanix Magnus Andersson](https://magander.se/greenfield-vcloud-automation-center-deployment-on-nutanix/)
-- [Advanced Nutanix – PowerShell Edition: Ordered PD Restore by Steven Poitras](/events/watch/?v=IQDq06ICI2sXTaBs_7aUYC3bAc70uT3lDz4PNGWZDeUuZ1o)
-- [Advanced Nutanix – PowerShell Edition: Produce vDisk Report by Steven Poitras](/events/watch/?v=IQDToWZUXQUSRYp8fLZNcxX-AfQDMXLAkPRIl2upDWbFJY0)
-- [Advanced Nutanix: Using Nutanix PowerShell CMDlets to Manually Fingerprint vDisks by Steven Poitras](/events/watch/?v=IQAr218X6ElzQaG-OwAlUj8zAVZaG_d4xfW-4wjLh__4ZXo)
-- [Advanced Nutanix: Create SCVMM Cluster by Steven Poitras](/events/watch/?v=IQB_yW2jNxtkSYvgDYBy90IeAQJQAc0u4N8bd9QKSSV6n6w)
+- [Advanced Nutanix – PowerShell Edition: Ordered PD Restore by Steven Poitras](/viewer/?v=IQDq06ICI2sXTaBs_7aUYC3bAc70uT3lDz4PNGWZDeUuZ1o)
+- [Advanced Nutanix – PowerShell Edition: Produce vDisk Report by Steven Poitras](/viewer/?v=IQDToWZUXQUSRYp8fLZNcxX-AfQDMXLAkPRIl2upDWbFJY0)
+- [Advanced Nutanix: Using Nutanix PowerShell CMDlets to Manually Fingerprint vDisks by Steven Poitras](/viewer/?v=IQAr218X6ElzQaG-OwAlUj8zAVZaG_d4xfW-4wjLh__4ZXo)
+- [Advanced Nutanix: Create SCVMM Cluster by Steven Poitras](/viewer/?v=IQB_yW2jNxtkSYvgDYBy90IeAQJQAc0u4N8bd9QKSSV6n6w)
 - [Rapid Provisioning of SQL Server Test Environments with Nutanix by Michael Webster](https://longwhiteclouds.com/2015/08/07/rapid-provisioning-of-sql-server-test-environments-with-nutanix/)
 
 **Acropolis Hypervisor (AHV)**
@@ -196,7 +196,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Why Nutanix Acropolis hypervisor (AHV) is the next generation hypervisor – Part 7 – Agility (Time to value) by Josh Odgers](https://www.joshodgers.com/2015/11/13/why-nutanix-acropolis-hypervisor-ahv-is-the-next-generation-hypervisor-part-7-agility-time-to-value/)
 - [Why Nutanix Acropolis hypervisor (AHV) is the next generation hypervisor – Part 8 – Analytics (Performance / Capacity Management) by Josh Odgers](https://www.joshodgers.com/2015/11/13/why-nutanix-acropolis-hypervisor-ahv-is-the-next-generation-hypervisor-part-8-analytics-performance-capacity-management/)
 - [Why Nutanix Acropolis hypervisor (AHV) is the next generation hypervisor – Part 10 – Cost by Josh Odgers](https://www.joshodgers.com/2015/11/13/why-nutanix-acropolis-hypervisor-ahv-is-the-next-generation-hypervisor-part-10-cost/)
-- [Accessing QEMU CLI on CentOS 7 by Jon Kohler](/events/watch/?v=IQBopPaIkOL_RIY4OJ-M6pkVAUCaRqL_bnXBd56ZxFgtWR0)
+- [Accessing QEMU CLI on CentOS 7 by Jon Kohler](/viewer/?v=IQBopPaIkOL_RIY4OJ-M6pkVAUCaRqL_bnXBd56ZxFgtWR0)
 - [Acropolis Virtual Machine High Availability – Part I by Magnus Andersson](https://magander.se/acropolis-virtual-machine-high-availability-part-i/)
 - [Acropolis Virtual Machine High Availability – Part II by Magnus Andersson](https://magander.se/acropolis-virtual-machine-high-availability-part-ii/)
 - [Nutanix Acropolis Hypervisor Best Practice Guide by Magnus Andersson](https://magander.se/nutanix-acropolis-hypervisor-best-practice-guide/)
@@ -212,36 +212,36 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Nutanix Community Edition Homepage](https://www.nutanix.com/products/community-edition/)
 - [Nutanix Community – 6 Nested Virtualization Resources To Get You Started With Community Edition by Angelo Luciani](https://www.nutanix.com/2015/08/03/6-nested-virtualization-resources-to-get-you-started-with-community-edition/)
 - [#Nutanix Community Edition 4 Node Cluster Nested on ESXi 6.0 by Michael Webster](https://longwhiteclouds.com/2015/07/11/nutanix-community-edition-4-node-cluster-nested-on-esxi-6-0/)
-- [#NextConf running Nutanix Community Edition nested on Fusion by Joep Piscaer](/events/watch/?v=IQB6lBlVOoruSrKe2KyPoLg-AaIub1HrxDJwQOzc2EV0I44)
+- [#NextConf running Nutanix Community Edition nested on Fusion by Joep Piscaer](/viewer/?v=IQB6lBlVOoruSrKe2KyPoLg-AaIub1HrxDJwQOzc2EV0I44)
 - [How to install Nutanix CE into ESXi 6.0 by Albert Chen](https://chenalbert.blogspot.hk/2015/06/how-to-install-nutanix-ce-into-esxi-6.html)
-- [Nutanix Community Edition Primer by Technology UG](/events/watch/?v=IQD31kMw1Ho0SbmnNP0vX0wBAV_CDhn_STKzXmVzNZQcC0o)
+- [Nutanix Community Edition Primer by Technology UG](/viewer/?v=IQD31kMw1Ho0SbmnNP0vX0wBAV_CDhn_STKzXmVzNZQcC0o)
 - [Nutanix Community Edition and MAC Mini Cluster by XenAppBlog.com](http://xenappblog.com/2015/nutanix-community-edition-and-mac-mini-cluster/)
 - [A first look at Nutanix Community Edition by Viktor van den Berg](https://www.viktorious.nl/2015/06/03/a-first-look-at-nutanix-community-edition/)
 - [Nutanix Community Edition on nested ESXi without SSD by Guy Defryn](https://port5480.blogspot.com/2015/08/nutanix-community-edition-on-nested.html)
-- [Lab setup on Nutanix Community Edition by Gareth Chapman](/events/watch/?v=IQDCZ66dXW2ITbSvLulmJ3udAVgTVtdzecfMSsQbVX5FM9A)
+- [Lab setup on Nutanix Community Edition by Gareth Chapman](/viewer/?v=IQDCZ66dXW2ITbSvLulmJ3udAVgTVtdzecfMSsQbVX5FM9A)
 
 **Official Nutanix Xtreme Computing Platform Resources**
 
 - [Nutanix Corporate Homepage](https://nutanix.com/)
 - [Nutanix Resources](https://www.nutanix.com/resources/)
 - [Nutanix Customer Case Studies](http://www.nutanix.com/resources/case-studies/)
-- [Nutanix Videos](/events/watch/?v=IQCM_A-Of4KfQ7Q5N8X2DWkQAVuEWz9zvr5Irp8PYuQQLKc)
-- [Nutanix Analyst Reports](/events/watch/?v=IQDygupRv2nRQKtfuB6o7YA0AQtXrPWQIWWGguCHbex15lk)
-- [Nutanix Webinars](/events/watch/?v=IQCvQiZHiskXTZRSrHMI7ebrAeNqIU6xpK2e_fm53ziuOtg)
-- [Nutanix Datasheets](/events/watch/?v=IQAPiA0z7pC4S7TsZfMpHb5YAdW819Kkk24Oym8B42m4FtU)
-- [Nutanix Best Practice Guides](/events/watch/?v=IQDs51KY9DXcQpOfYIRLXFXaAck9LE4h5mN9_gQ54vUGCcw)
-- [Nutanix Reference Architectures](/events/watch/?v=IQAE_xTEietfS42ZUAC3jEAxAYPjOKExOCB3p_SNNwT0Xxo)
-- [Nutanix Solution Briefs](/events/watch/?v=IQD8jYVbBgIKSJlnNlzV-_PsAfsRKCzq6N7Wcj2Vqr8gcvc)
-- [Nutanix Solution Notes](/events/watch/?v=IQCEWlpsjiNGSaFB9nnSVljEAdnF295NJO6uPHUQDTvc3-g)
-- [Nutanix Tech Notes](/events/watch/?v=IQDW2ASG4kvSSKNsLycYpfClAfKIH7vN9DT5yFNCDyddGVM)
-- [Nutanix White Papers and eBooks](/events/watch/?v=IQBbbNk6E3wTQZupabDWxov6AQhoqBmpoRxnYH4Vdm--sDU)
+- [Nutanix Videos](/viewer/?v=IQCM_A-Of4KfQ7Q5N8X2DWkQAVuEWz9zvr5Irp8PYuQQLKc)
+- [Nutanix Analyst Reports](/viewer/?v=IQDygupRv2nRQKtfuB6o7YA0AQtXrPWQIWWGguCHbex15lk)
+- [Nutanix Webinars](/viewer/?v=IQCvQiZHiskXTZRSrHMI7ebrAeNqIU6xpK2e_fm53ziuOtg)
+- [Nutanix Datasheets](/viewer/?v=IQAPiA0z7pC4S7TsZfMpHb5YAdW819Kkk24Oym8B42m4FtU)
+- [Nutanix Best Practice Guides](/viewer/?v=IQDs51KY9DXcQpOfYIRLXFXaAck9LE4h5mN9_gQ54vUGCcw)
+- [Nutanix Reference Architectures](/viewer/?v=IQAE_xTEietfS42ZUAC3jEAxAYPjOKExOCB3p_SNNwT0Xxo)
+- [Nutanix Solution Briefs](/viewer/?v=IQD8jYVbBgIKSJlnNlzV-_PsAfsRKCzq6N7Wcj2Vqr8gcvc)
+- [Nutanix Solution Notes](/viewer/?v=IQCEWlpsjiNGSaFB9nnSVljEAdnF295NJO6uPHUQDTvc3-g)
+- [Nutanix Tech Notes](/viewer/?v=IQDW2ASG4kvSSKNsLycYpfClAfKIH7vN9DT5yFNCDyddGVM)
+- [Nutanix White Papers and eBooks](/viewer/?v=IQBbbNk6E3wTQZupabDWxov6AQhoqBmpoRxnYH4Vdm--sDU)
 - [Nutanix Global Services](https://www.nutanix.com/services/)
 - [Nutanix .NEXT Community](https://next.nutanix.com/)
-- [Nutanix on Twitter](/events/watch/?v=IQDCrZqPIuMxSLoktT8ZIu66AenyG5C_sbPplmUvVX3Zmlg)
+- [Nutanix on Twitter](/viewer/?v=IQDCrZqPIuMxSLoktT8ZIu66AenyG5C_sbPplmUvVX3Zmlg)
 
 **Official Dell XC Web-Scale Converged Appliance Resources (Nutanix OEM)**
 
-- [Dell XC Web-Scale Converged Appliance Homepage](/events/watch/?v=IQAQvnQ4uqe4S6eNYdqnhY1ZARqAqoXd8zhRtqDAu-CNH7I)
+- [Dell XC Web-Scale Converged Appliance Homepage](/viewer/?v=IQAQvnQ4uqe4S6eNYdqnhY1ZARqAqoXd8zhRtqDAu-CNH7I)
 - Dell XC Solution Brief
 - Dell XC Solution Datasheet
 - Dell Storage Platform Portfolio
@@ -255,28 +255,28 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - Dell XC Solution Brief – Microsoft Cloud
 - Dell XC Solution Brief – Health Care
 - Dell XC Solution Brief – Disaster Recovery
-- [Dell XC Tech Note – Virtualising SQL Server](/events/watch/?v=IQAQZ9cPXriEQIUVjaLmc3mIAV292Tpap9uhQ6gy0gEG92E)
+- [Dell XC Tech Note – Virtualising SQL Server](/viewer/?v=IQAQZ9cPXriEQIUVjaLmc3mIAV292Tpap9uhQ6gy0gEG92E)
 - [Dell XC Reference Architecture – VMware vRealize Automation](https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/XC_Series_vCloud_vRealize_090115.pdf)
 - [Dell XC Reference Architecture – Microsoft Windows Azure Pack](https://i.dell.com/sites/doccontent/shared-content/data-sheets/en/Documents/RA_Microsoft_Azure_Pack_032515.pdf)
 - Dell XC Case Study – Williams F1
 
 **Official Lenovo Converged HX Series (Nutanix OEM)**
 
-- [Lenovo Converged HX Series Homepage](/events/watch/?v=IQBNmpjAXqp2S4IxE5f02rD_ARrDrRjVlZeTZkqJsDhRUhI)
-- [Lenovo-Nutanix Partnership Website](/events/watch/?v=IQDws9cyF3YiSJLBQ_wznBMbAWjBGkqmdncS7o1TPPDxQls)
-- [Lenovo Converged HX Series Nutanix Appliance Datasheet](/events/watch/?v=IQDPGrBEzziiSoCAmUIftjI2AcS8wat00SQyQrOhXeRf5pw)
-- [Lenovo-Nutanix Hyperconverged White Paper](/events/watch/?v=IQASotflbBWTRoso_8BB1P7jAeBbzCedinE3UZ5lxGQ8erk)
-- [Lenovo-Nutanix Partnership FAQ](/events/watch/?v=IQDpxFDEUvj2SbUGvzR46qDUAdWSL6rPsdQrbzC1O2te-1Y)
-- [Lenovo and Nutanix: Mapping the route to leadership hyperconverged infrastructure (infographic)](/events/watch/?v=IQAdP0w9wc7NQqgJrokT-gE0AeRkLVUMsX1lPrmSr4T96r4)
+- [Lenovo Converged HX Series Homepage](/viewer/?v=IQBNmpjAXqp2S4IxE5f02rD_ARrDrRjVlZeTZkqJsDhRUhI)
+- [Lenovo-Nutanix Partnership Website](/viewer/?v=IQDws9cyF3YiSJLBQ_wznBMbAWjBGkqmdncS7o1TPPDxQls)
+- [Lenovo Converged HX Series Nutanix Appliance Datasheet](/viewer/?v=IQDPGrBEzziiSoCAmUIftjI2AcS8wat00SQyQrOhXeRf5pw)
+- [Lenovo-Nutanix Hyperconverged White Paper](/viewer/?v=IQASotflbBWTRoso_8BB1P7jAeBbzCedinE3UZ5lxGQ8erk)
+- [Lenovo-Nutanix Partnership FAQ](/viewer/?v=IQDpxFDEUvj2SbUGvzR46qDUAdWSL6rPsdQrbzC1O2te-1Y)
+- [Lenovo and Nutanix: Mapping the route to leadership hyperconverged infrastructure (infographic)](/viewer/?v=IQAdP0w9wc7NQqgJrokT-gE0AeRkLVUMsX1lPrmSr4T96r4)
 
 **Nutanix Xtreme Computing Platform Education & Certification Resources**
 
-- [Nutanix Education (Nu.School)](/events/watch/?v=IQBaKEf0F0APQY7HyZIyTxVmAeY2URc88A-XwyHZ3JyRsw8)
-- [Nu.School Education Services Datasheet](/events/watch/?v=IQAHRlc244IET5DFzToYrxG-AWkbdPaGfd8sQY9Him2Ihxs)
+- [Nutanix Education (Nu.School)](/viewer/?v=IQBaKEf0F0APQY7HyZIyTxVmAeY2URc88A-XwyHZ3JyRsw8)
+- [Nu.School Education Services Datasheet](/viewer/?v=IQAHRlc244IET5DFzToYrxG-AWkbdPaGfd8sQY9Him2Ihxs)
 - Nutanix Education on Twitter
-- [NPX Certification Study Group by Daemon Behr](/events/watch/?v=IQDZT3EhLw2dQJ2RA1oDiaN2ASyVPWXcr4Ie5jv-FgaHc6I)
-- [Nutanix Administration Online Plus Course (preparation for NPP4)](/events/watch/?v=IQBaKEf0F0APQY7HyZIyTxVmAeY2URc88A-XwyHZ3JyRsw8)
-- [How Nutanix Works – Simple Educational Videos from @NutanixEDU by Michael Webster](/events/watch/?v=IQDSpR8PcacXTKNV2Ixa7TxHAezQA3oRZvK318Fds8dgwrU)
+- [NPX Certification Study Group by Daemon Behr](/viewer/?v=IQDZT3EhLw2dQJ2RA1oDiaN2ASyVPWXcr4Ie5jv-FgaHc6I)
+- [Nutanix Administration Online Plus Course (preparation for NPP4)](/viewer/?v=IQBaKEf0F0APQY7HyZIyTxVmAeY2URc88A-XwyHZ3JyRsw8)
+- [How Nutanix Works – Simple Educational Videos from @NutanixEDU by Michael Webster](/viewer/?v=IQDSpR8PcacXTKNV2Ixa7TxHAezQA3oRZvK318Fds8dgwrU)
 - [Notes 4 Engineers: Oracle RAC Monster VM vMotion on Nutanix by Michael Webster & Alastair Cooke](https://longwhiteclouds.com/2014/06/09/notes-4-engineers-oracle-rac-monster-vm-vmotion-on-nutanix/)
 - [TechEd 2014: Building a web-scale Private Cloud by Derek Seaman](https://www.derekseaman.com/2014/05/teched-2014-building-web-scale-private-cloud.html)
 
@@ -300,7 +300,7 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Oracle Databases on Web-Scale Infrastructure by Michael Webster](https://longwhiteclouds.com/2014/09/21/oracle-databases-on-web-scale-infrastructure/)
 - [@VMware Completes Software Defined Enterprise and Shakes Up Software Defined Storage by Michael Webster](https://longwhiteclouds.com/2014/03/09/vmware-completes-software-defined-enterprise-and-shakes-up-software-defined-storage/)
 - [Storage I/O Control (SIOC) configuration for Nutanix by Josh Odgers](https://www.joshodgers.com/2015/02/16/storage-io-control-sioc-configuration-for-nutanix/)
-- [How to configure Network I/O Control (NIOC) for Nutanix (or any IP Storage) by Josh Odgers](/events/watch/?v=IQCh3j2IVcVJSpHykNVRK3eZAacMEuQ6hZnWjMGd3FiBPUo)
+- [How to configure Network I/O Control (NIOC) for Nutanix (or any IP Storage) by Josh Odgers](/viewer/?v=IQCh3j2IVcVJSpHykNVRK3eZAacMEuQ6hZnWjMGd3FiBPUo)
 - [Cost vs Reward for the Nutanix Controller VM (CVM) by Josh Odgers](https://www.joshodgers.com/2014/10/21/cost-vs-reward-for-the-nutanix-controller-vm-cvm/)
 - [Unlimited VMs per datastore? Its not a myth with Nutanix! by Josh Odgers](https://www.joshodgers.com/2014/01/30/unlimited-vms-per-datastore-its-not-a-myth-with-nutanix/)
 - [Fight the FUD! – Not all VAAI-NAS storage solutions are created equal by Josh Odgers](https://www.joshodgers.com/2014/11/28/fight-the-fud-not-all-vaai-nas-storage-solutions-are-created-equal/)
@@ -324,5 +324,5 @@ This is the NPX Study Guide Link-O-Rama for the **NPX Certification Program**. T
 - [Nutanix Cluster, Storage Pool and Container setup by Magnus Andersson](https://magander.se/nutanix-cluster-storage-pool-and-container-setup/)
 - [vSphere NFS and VAAI monitoring by Magnus Andersson](https://magander.se/vsphere-nfs-and-vaai-monitoring/)
 - [Nutanix Erasure Coding customer feedback by Magnus Andersson](https://magander.se/nutanix-erasure-coding-customer-feedback/)
-- [Automatically Email Nutanix NCC Results by Jon Kohler](/events/watch/?v=IQDxqI6NtszvT6qc-sic1XvVAfwUvOOClaGTrKmDasQqbMg)
-- [Investigating Nutanix Pulse ASUP’s Caught in Email Filter by Jon Kohler](/events/watch/?v=IQBhqGlY5gnARa9giQpTcb4vAYys195rBgTrps6AJiVEZdQ)
+- [Automatically Email Nutanix NCC Results by Jon Kohler](/viewer/?v=IQDxqI6NtszvT6qc-sic1XvVAfwUvOOClaGTrKmDasQqbMg)
+- [Investigating Nutanix Pulse ASUP’s Caught in Email Filter by Jon Kohler](/viewer/?v=IQBhqGlY5gnARa9giQpTcb4vAYys195rBgTrps6AJiVEZdQ)

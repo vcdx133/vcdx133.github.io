@@ -88,7 +88,7 @@ This is a list of the bare minimum Production/DR environment blueprints:
 - Management and Monitoring
 - Also consider separate blueprints for Development, SIT, UAT and Pre-Production environments
 
-Here is an example of a [Private Cloud Blueprint](/events/watch/?v=IQBqGg-KQXBkTJEUAf2Uow9sAZgp-JigRv3HcCAOuhoqoec).
+Here is an example of a [Private Cloud Blueprint](/viewer/?v=IQBqGg-KQXBkTJEUAf2Uow9sAZgp-JigRv3HcCAOuhoqoec).
 
 **Baseline Posters**
 
@@ -98,7 +98,7 @@ You should have at least one summary Baseline poster:
 
 - “As is” IT Services Baseline – Application, System Integration, Compute, Network, Storage, Backup / Recovery / Archive, BC / DR, Security, Cloud Management Platform, EUC, Management and Monitoring, etc.
 
-Here is an example of a [Baseline Summary Poster](/events/watch/?v=IQAQ4Kp6RsKzTaxxitbJ5oilAXnxYN3rA-9AqmE_XPIVFh8).
+Here is an example of a [Baseline Summary Poster](/viewer/?v=IQAQ4Kp6RsKzTaxxitbJ5oilAXnxYN3rA-9AqmE_XPIVFh8).
 
 **Review Cycle**
 

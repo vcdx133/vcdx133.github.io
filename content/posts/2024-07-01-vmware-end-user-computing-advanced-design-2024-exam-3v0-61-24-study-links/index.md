@@ -13,11 +13,11 @@ wp_id: 9932
 showComments: false
 ---
 
-I took the [VMware End-User Computing Advanced Design 2024 Exam](/events/watch/?v=IQDjqhXswephTa4792CwVDUsAYkjlI3ANvJY8un0y1uz8oY) recently.
+I took the [VMware End-User Computing Advanced Design 2024 Exam](/viewer/?v=IQDjqhXswephTa4792CwVDUsAYkjlI3ANvJY8un0y1uz8oY) recently.
 
 It took me two tries to pass this exam. It was one of the most poorly constructed exams I have seen from VMware. I suspect with the Broadcom acquisition, this exam build was rushed. I did not see the usual polish and quality that VMware is known for. Examples include, substandard grammar, bad spelling, obtuse and confusing questions. If I was not motivated by upgrading my VCDX-EUC certification to 2024, I would not have bothered with the resit.
 
-In addition, [Objective 3.3 of the blueprint](/events/watch/?v=IQAEV-hCoQ8kSa2KFi64akSDARdWllva8D768OpYGtuOL34) did not appear in any of the questions I saw. Frankly, that part of the blueprint did not make any sense to me.
+In addition, [Objective 3.3 of the blueprint](/viewer/?v=IQAEV-hCoQ8kSa2KFi64akSDARdWllva8D768OpYGtuOL34) did not appear in any of the questions I saw. Frankly, that part of the blueprint did not make any sense to me.
 
 Reserve some patience for the Broadcom/VMware/Omnissa link clicking extravaganza to find URLs that actually work. Obviously Omnissa is a newly spun-off company from Broadcom for the EUC portfolio, and there are many questions that need to be answered:
 
@@ -45,6 +45,6 @@ These are the study links I used (all links worked at time of publishing):
 - [App Volumes Architecture](https://techzone.omnissa.com/resource/app-volumes-architecture)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/events/watch/?v=IQAEcIAS0famRJvGohi7l1KmARE8OcEhaCm4aefSoYfY6d0)
-- [Visualizing the Conceptual Model for IT Architecture](/events/watch/?v=IQBut2vkSd9tQKskJLY3bNpzAejNw6PWfz6XP9Ch5oqUEag)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/viewer/?v=IQAEcIAS0famRJvGohi7l1KmARE8OcEhaCm4aefSoYfY6d0)
+- [Visualizing the Conceptual Model for IT Architecture](/viewer/?v=IQBut2vkSd9tQKskJLY3bNpzAejNw6PWfz6XP9Ch5oqUEag)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.

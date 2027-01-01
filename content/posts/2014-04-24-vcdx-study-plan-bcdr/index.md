@@ -83,9 +83,9 @@ Here is the list (in no particular order, I typed them as they occurred to me):
 
 Resources you may want to consider:
 
-- [VMware DR blogs](/events/watch/?v=IQCgEzxM0EIMRoU6VZj1qoO9AcJl1TRyz5UXNJgBwCc1Ts4)
-- [Forrester DR blogs](/events/watch/?v=IQDuAubH39KgR6C55bhCeRvZASc_3co_6wWeEOJzvgAVOzI)
-- [Storagecraft DR blog](/events/watch/?v=IQA6GehiCyyHT6x8ajcPdXJLAY_KvxQ4j2M9SPIh_zSKEV0)
+- [VMware DR blogs](/viewer/?v=IQCgEzxM0EIMRoU6VZj1qoO9AcJl1TRyz5UXNJgBwCc1Ts4)
+- [Forrester DR blogs](/viewer/?v=IQDuAubH39KgR6C55bhCeRvZASc_3co_6wWeEOJzvgAVOzI)
+- [Storagecraft DR blog](/viewer/?v=IQA6GehiCyyHT6x8ajcPdXJLAY_KvxQ4j2M9SPIh_zSKEV0)
 
 Validate these scenarios:
 

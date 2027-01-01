@@ -15,7 +15,7 @@ wp_id: 8442
 showComments: false
 ---
 
-Earlier this week I defended the [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](/events/watch/?v=IQCvLIT4LKx9SIaaG_7GoFSfAb31xKvUpuhIOPYPfCPd8ak) qualification at Dell Technologies World. Unfortunately, I did not pass. A combination of an old design and not being as well versed in Cloud-native technologies as I believed led to that result. My intention is to use a more recent project as my base when I resubmit in 2019.
+Earlier this week I defended the [Dell EMC Certification Master – Enterprise Architect (DECM-EA)](/viewer/?v=IQCvLIT4LKx9SIaaG_7GoFSfAb31xKvUpuhIOPYPfCPd8ak) qualification at Dell Technologies World. Unfortunately, I did not pass. A combination of an old design and not being as well versed in Cloud-native technologies as I believed led to that result. My intention is to use a more recent project as my base when I resubmit in 2019.
 
 ***Background***
 
@@ -37,12 +37,12 @@ There is currently no partner award/partner level recognition to having DECM-EA 
 
 You need three recent projects that must be submitted in PDF format, including the solution documentation, executive presentation, etc. Each project needs to be a single PDF, so you will have to stitch your PDFs together. At least one of these projects must include Dell EMC technologies and that will be the one you must defend.
 
-You must have one of the following certifications to submit. [CCDE](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/expert/ccde.html), [NPX](https://go.nutanix.com/npx-application.html) and [VCIX6/VCDX-DTM](/events/watch/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4) are not recognized as prerequisites at the moment, which may change at a later time.
+You must have one of the following certifications to submit. [CCDE](https://www.cisco.com/c/en/us/training-events/training-certifications/certifications/expert/ccde.html), [NPX](https://go.nutanix.com/npx-application.html) and [VCIX6/VCDX-DTM](/viewer/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4) are not recognized as prerequisites at the moment, which may change at a later time.
 
-- [Dell EMC Certified Specialist – Systems Administrator, Converged Infrastructure](/events/watch/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](/events/watch/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
-- [Dell EMC Certified Specialist – Systems Administrator, Hyper Converged Infrastructure](/events/watch/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](/events/watch/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
-- [Dell EMC Certified Specialist – Cloud Architecture, Cloud Infrastructure](/events/watch/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
-- [VCIX6-DCV, VCIX6-CMA/VCIX7-CMA or VCIX6-NV](/events/watch/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- [Dell EMC Certified Specialist – Systems Administrator, Converged Infrastructure](/viewer/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](/viewer/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- [Dell EMC Certified Specialist – Systems Administrator, Hyper Converged Infrastructure](/viewer/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc) & [VCP7-CMA](/viewer/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- [Dell EMC Certified Specialist – Cloud Architecture, Cloud Infrastructure](/viewer/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
+- [VCIX6-DCV, VCIX6-CMA/VCIX7-CMA or VCIX6-NV](/viewer/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
 - CCAr
 - IBM Certified Architect – Level 2 Expert
 - [Open Group Certified Architect (Open CA) – Distinguished](https://www.opengroup.org/certifications/professional/open-ca)
@@ -50,9 +50,9 @@ You must have one of the following certifications to submit. [CCDE](https://www.
 
 You must have the following certifications to be awarded DECM-EA if you pass the defense. If you do not have any of these, you will be awarded “DECM-EA Provisional” certification and have one year to achieve the prerequisite certification before being awarded the full “DECM-EA” designation.
 
-- [Dell EMC Certified Expert – Systems Administrator, Multi Cloud](/events/watch/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
-- [Dell EMC Certified Expert – Cloud Architecture, Cloud Services](/events/watch/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
-- [VCDX6-DCV, VCDX-CMA/VCDX7-CMA or VCDX6-NV](/events/watch/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
+- [Dell EMC Certified Expert – Systems Administrator, Multi Cloud](/viewer/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
+- [Dell EMC Certified Expert – Cloud Architecture, Cloud Services](/viewer/?v=IQBc1Zru6T_bQKrdU8AjA0K6AUFeJtIZ-GGzF6LOfRLsGoc)
+- [VCDX6-DCV, VCDX-CMA/VCDX7-CMA or VCDX6-NV](/viewer/?v=IQD3WnYABs-pToXmghYHW3zqAVH9mBwJUkcXzc94X9P7QH4)
 - CCAr
 - IBM Certified Architect – Level 2 Expert
 - [Open Group Certified Architect (Open CA) – Distinguished](https://www.opengroup.org/certifications/professional/open-ca)
@@ -65,7 +65,7 @@ You must have the following certifications to be awarded DECM-EA if you pass the
 
 ***The Blueprint***
 
-[The blueprint has three major areas: Business Enablement, Technology Strategy and Solution Planning for a total of 25 individual blueprint topics.](/events/watch/?v=IQAr8-0WVbJwQ7AjV4_MQtCjAcqhnTD5UhP3wXILwqsoCGY)
+[The blueprint has three major areas: Business Enablement, Technology Strategy and Solution Planning for a total of 25 individual blueprint topics.](/viewer/?v=IQAr8-0WVbJwQ7AjV4_MQtCjAcqhnTD5UhP3wXILwqsoCGY)
 
 ***Submission Process***
 
@@ -86,7 +86,7 @@ Currently one does not exist. One of my suggestions as GA Candidate #1, was to a
 
 ***Additional Resources:***
 
-- [Dell-EMC Certified Master Enterprise Architect Home Page](/events/watch/?v=IQCvLIT4LKx9SIaaG_7GoFSfAb31xKvUpuhIOPYPfCPd8ak)
-- [Board Review Schedule](/events/watch/?v=IQALEBjZX48qRKqoTFXNl34mAaQ_o8_VPfUaPezAsPXXl0E)
-- [Submission and Board Review Program Guide for Candidates (Blueprint included here)](/events/watch/?v=IQDXYsWrbtdwRI2ePTqb3XvWAXODGRBdl_RmjqLght9iLY8)
-- [Candidate Agreement](/events/watch/?v=IQCCJZpb7nL1R5cWdIE2sripATJuBpwRd5XnQhN2SkHNp5w)
+- [Dell-EMC Certified Master Enterprise Architect Home Page](/viewer/?v=IQCvLIT4LKx9SIaaG_7GoFSfAb31xKvUpuhIOPYPfCPd8ak)
+- [Board Review Schedule](/viewer/?v=IQALEBjZX48qRKqoTFXNl34mAaQ_o8_VPfUaPezAsPXXl0E)
+- [Submission and Board Review Program Guide for Candidates (Blueprint included here)](/viewer/?v=IQDXYsWrbtdwRI2ePTqb3XvWAXODGRBdl_RmjqLght9iLY8)
+- [Candidate Agreement](/viewer/?v=IQCCJZpb7nL1R5cWdIE2sripATJuBpwRd5XnQhN2SkHNp5w)

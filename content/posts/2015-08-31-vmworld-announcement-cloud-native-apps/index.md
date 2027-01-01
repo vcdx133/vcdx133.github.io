@@ -25,14 +25,14 @@ VMware has introduced **vSphere Integrated Containers** and the **Photon Platfor
 - The **VMware Photon Platform** comprises of a Photon Controller (including Project Lightwave) and Photon Machine
 - **Project Photon OS** is sourced on GitHub, along with **Project Lightwave**
 - **VMware and Pivotal** will offer Cloud Native Applications for this eco-system
-- [Official VMware Press Release](/events/watch/?v=IQAowvjxtAcmQZ3GIsRoN6beAYka3ujS7g_ikGJx1q1oAiU)
+- [Official VMware Press Release](/viewer/?v=IQAowvjxtAcmQZ3GIsRoN6beAYka3ujS7g_ikGJx1q1oAiU)
 
 **The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
 
-- [VMworld 2015 Homepage](/events/watch/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
+- [VMworld 2015 Homepage](/viewer/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
 - VMworld 2015 Registration
 - VMworld 2015 Schedule Builder
-- [VMworld 2015 Agenda](/events/watch/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
-- [VMworld 2015 Gatherings](/events/watch/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
-- [VMworld 2015 Official Bloggers](/events/watch/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
+- [VMworld 2015 Agenda](/viewer/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
+- [VMworld 2015 Gatherings](/viewer/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
+- [VMworld 2015 Official Bloggers](/viewer/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
 - VMworld 2015 Social Stream

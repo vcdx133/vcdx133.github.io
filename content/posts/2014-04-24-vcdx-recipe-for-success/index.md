@@ -24,7 +24,7 @@ wp_id: 5
 showComments: false
 ---
 
-After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved the [VCDX5-DCV](https://www.certmetrics.com/vmware/public/transcript.aspx?transcript=33L6R3W2CF442P5V) certification (#133) in [Frimley 2014](/events/watch/?v=IQCPEfXOz014TKlEztrMW_k8Aa57KrFIPD6EpByj333Jz4g).  Thank you to all that supported me, particularly my wife and kids.
+After two attempts, 12+ months and 1,000+ hours of effort, I finally achieved the [VCDX5-DCV](https://www.certmetrics.com/vmware/public/transcript.aspx?transcript=33L6R3W2CF442P5V) certification (#133) in [Frimley 2014](/viewer/?v=IQCPEfXOz014TKlEztrMW_k8Aa57KrFIPD6EpByj333Jz4g).  Thank you to all that supported me, particularly my wife and kids.
 
 [![vcdx#133](/wp-content/uploads/2014/04/vcdx133.jpg)](/wp-content/uploads/2014/04/vcdx133.jpg)
 
@@ -49,7 +49,7 @@ Rather than reiterate what other bloggers have already said about the VCDX progr
 - When you create your design, ensure that you follow a structured format for all decisions and link the Conceptual Model to the Logical Design to the Physical Design.  DO NOT follow an organic approach by writing globs of information; you will get lost and confused and more importantly, your design will be too difficult to digest by your peers and panelists.  Check out Josh Odgers’ [blog](https://joshodgers.com/) for sample design decisions.
 - If you do not have a lab, use the free [labs.hol.vmware.com](https://labs.hol.vmware.com/) resource to get started.  You can ignore the Lab guide and just use the environment for building your design or use the Labs to discover vSphere features and use cases.
 - Your first lab can be a decent specification laptop with nested ESXi hosts running on VMware Workstation or Fusion.  This is enough for Functional and Integration testing, but not enough for Performance and Reliability testing.
-- After you submit your design, do not waste time waiting for the acceptance email.  If accepted, it will be 60 days from the submission date that you will defend: work on your presentation, create flash cards, work with your study group, participate in mocks, present to a blank wall if necessary.  Build your confidence to a level where you will present with authority and not be timid in front of the Panelists; this is the toughest part of the process.  Public speaking tips from [vSphere-Land](/events/watch/?v=IQDNaZ0SZb_GQJDo9m1XZPdzAbxMCASppxS-SAvpibZtzsg).
+- After you submit your design, do not waste time waiting for the acceptance email.  If accepted, it will be 60 days from the submission date that you will defend: work on your presentation, create flash cards, work with your study group, participate in mocks, present to a blank wall if necessary.  Build your confidence to a level where you will present with authority and not be timid in front of the Panelists; this is the toughest part of the process.  Public speaking tips from [vSphere-Land](/viewer/?v=IQDNaZ0SZb_GQJDo9m1XZPdzAbxMCASppxS-SAvpibZtzsg).
 - VCDX is about the journey: pass or fail, you will become a better architect.  By the end of it, any fears that you have about crumbling under pressure or speaking in public will be gone.
 - A VCDX is expected to perform in front of the most hostile customers and promote/sell his/her design as an Enterprise Architect (ie. He/She has expertise in every area and can link their decisions to impacts/risks across all silos – operational and technical)
 - Keep yourself fit and healthy – work hard, play hard.  Lead a balanced life-style, otherwise you will burn out.
@@ -57,41 +57,41 @@ Rather than reiterate what other bloggers have already said about the VCDX progr
 Read the current VMware vSphere publications, in particular (be careful about the version: 5.0/5.1/5.5/6.0; issues described in 5.0 are fixed in 5.1/5.5/6.0):
 
 - [Mastering VMware vSphere](https://www.amazon.com/Mastering-VMware-vSphere-Scott-Lowe/dp/1118661141), by Scott Lowe
-- [vSphere High Performance Cookbook](/events/watch/?v=IQARGqJtihxtTpxtmvg2WNVvAZgfol5_TQnSkwMxJB-pJ8Y), by Prasenjit Sarkar
+- [vSphere High Performance Cookbook](/viewer/?v=IQARGqJtihxtTpxtmvg2WNVvAZgfol5_TQnSkwMxJB-pJ8Y), by Prasenjit Sarkar
 - [Networking for VMware Administrators](https://www.amazon.com/Networking-VMware-Administrators-Press-Technology/dp/0133511081), by Christopher Wahl & Steven Pantol
 - [vSphere Design](https://www.amazon.com/VMware-vSphere-Design-Forbes-Guthrie/dp/1118407911), by Forbes Guthrie, Scott Lowe & Maish Saidel-Keesing
 - [Storage Implementation in vSphere 5.0](https://www.amazon.com/Storage-Implementation-vSphere-VMware-Press/dp/0321799933) (Vol.1), by Mostafa Khalil
-- [Clustering Technical Deep Dive](/events/watch/?v=IQArNrb5xh8CSqNU40r7CW_lAaIcBGADGsUFT4RFygxAaaw) (5.0/5.1), by Frank Denneman & Duncan Epping
+- [Clustering Technical Deep Dive](/viewer/?v=IQArNrb5xh8CSqNU40r7CW_lAaIcBGADGsUFT4RFygxAaaw) (5.0/5.1), by Frank Denneman & Duncan Epping
 - [VCDX Bootcamp](https://www.amazon.com/VCDX-Boot-Camp-Preparing-Technology/dp/0321910591), by John Arrasjid, Ben Lin & Mostafa Khalil
 
 Listen to the VMware related podcasts available on iTunes when driving or working out.  These feature the Subject Matter Experts who give you the “low down” on each product feature, which saves you days of reading:
 
 - [VMware Communities Roundtable](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)
 - [vBrownBag](https://itunes.apple.com/us/podcast/professionalvmware-vbrownbag/id468638808?mt=2)
-- [VUPaaS](/events/watch/?v=IQD01padlzyPRZCMvCHmoQBBAQIH_PVz4OiIrwODkcSHE-g)
+- [VUPaaS](/viewer/?v=IQD01padlzyPRZCMvCHmoQBBAQIH_PVz4OiIrwODkcSHE-g)
 - [Packet Pushers](https://itunes.apple.com/us/podcast/packet-pushers-podcast/id533058860?mt=2&ign-mpt=uo%3D4)
-- Recordings from previous [VMworld sessions](/events/watch/?v=IQAH373jSlk2TJ2onQtepnCLASJDhjYw8nKl96y8kDdwV5w) (need valid login)
+- Recordings from previous [VMworld sessions](/viewer/?v=IQAH373jSlk2TJ2onQtepnCLASJDhjYw8nKl96y8kDdwV5w) (need valid login)
 
 Excellent online resources that I used:
 
 - VMware Certification [page](https://www.vmware.com/certification) for VCDX has the supporting documents and bootcamp slides along with some videos of defence scenarios.
 - Michael Webster’s [blog](https://longwhiteclouds.com/ "Long White Virtual Clouds") has loads of content that relates directly to the VCDX: use cases, technical breakdowns and “gotchas”.  Michael’s blogging efforts are prodigious.  Michael helped me tune my vSphere environment for running my company’s key SQL Server 2012 Database in vSphere 5.1, which was critical to the success of the project.
 - Josh Odgers’ [blog](https://www.joshodgers.com/ "CloudXC") is also very impressive, he has an excellent page for VCDX style design decisions and also a recent update on VCDX defence strategies for each component of the defence (Presentation, Design, Troubleshooting)
-- [Brian Suhr](/events/watch/?v=IQA1KPSDgSeuRZ1WoSKWsrAwAeDF1_jqq8JkkAr47BwpQqA "Virtualize Tips") maintains the VCDX Google Spreadsheet and a collation of the VCDX journey blogs from the past 5 years
+- [Brian Suhr](/viewer/?v=IQA1KPSDgSeuRZ1WoSKWsrAwAeDF1_jqq8JkkAr47BwpQqA "Virtualize Tips") maintains the VCDX Google Spreadsheet and a collation of the VCDX journey blogs from the past 5 years
 - Frank Denneman’s [blog](https://frankdenneman.nl/ "frankdenneman.nl") for detailed vSphere breakdowns
 - Duncan Epping’s [blog](https://www.yellow-bricks.com/ "Yellow-Bricks") for detailed vSphere breakdowns
-- Cormac Hogan’s [blog](/events/watch/?v=IQAiG_CSKE1KQ4e3qJBdRlftAeRcWrTBoZtSaQjdqchXltA) for detailed storage breakdowns
+- Cormac Hogan’s [blog](/viewer/?v=IQAiG_CSKE1KQ4e3qJBdRlftAeRcWrTBoZtSaQjdqchXltA) for detailed storage breakdowns
 - Brad Hedlund’s [blog](https://bradhedlund.com/ "bradhedlund.com") for Cisco Networking and VMware NSX
 - Gregg Robertson’s [blog](https://thesaffageek.co.uk/2014/04/28/vcdx-prep-round-2/ "The Saffa Geek") for VCAP and VCDX preparation **(Comprehensive list of resources)**
-- Matt Vandenbeld has a cool [blog](/events/watch/?v=IQCNBjrX0PkKR6Rq8r4IcFsBAVLbs9qpEL4DFheNuXXDlbg) post on vSphere integration points
-- [Study Group tips](/events/watch/?v=IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg) by vHipster
-- [vSphere-Land](/events/watch/?v=IQAr7WqS6I-KQpBaCAHqdMEiAWBgVyj3eQ86z2Dorfft5oc) for top 10 links per technology stack
+- Matt Vandenbeld has a cool [blog](/viewer/?v=IQCNBjrX0PkKR6Rq8r4IcFsBAVLbs9qpEL4DFheNuXXDlbg) post on vSphere integration points
+- [Study Group tips](/viewer/?v=IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg) by vHipster
+- [vSphere-Land](/viewer/?v=IQAr7WqS6I-KQpBaCAHqdMEiAWBgVyj3eQ86z2Dorfft5oc) for top 10 links per technology stack
 - CCAr to CCDE/CCIE comparison – Session BRKCRT-8862 for valuable insights that relate to VCDX, VCAP and VCP (you will have to create an ID – free – and login to search for the session)
 - [Zachman Framework](https://en.wikipedia.org/wiki/Zachman_framework "Zachman Framework") – VCDX/VCAP/CCAr/CCDE architecture/design frameworks are based upon the [Zachman Framework (Corporate site)](http://www.zachman.com) (Whitepaper linked in VCAP Blueprints also)
 - Derek Seaman’s VCDX Link-O-Rama resource collection
 
-And last but not least, VMware training ([check the latest course catalog](/events/watch/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0)):
+And last but not least, VMware training ([check the latest course catalog](/viewer/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0)):
 
-- [vSphere: Install, Configure & Manage](/events/watch/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0) (5 days)
-- [vSphere: Optimise and Scale](/events/watch/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0) (5 days)
-- [vSphere Design: Workshop](/events/watch/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0) (3 days)
+- [vSphere: Install, Configure & Manage](/viewer/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0) (5 days)
+- [vSphere: Optimise and Scale](/viewer/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0) (5 days)
+- [vSphere Design: Workshop](/viewer/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0) (3 days)

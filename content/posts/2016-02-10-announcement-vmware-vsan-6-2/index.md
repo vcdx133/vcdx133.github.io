@@ -31,7 +31,7 @@ Here is the list of current weaknesses I have found during testing and conversat
 - Adding more flash requires additional disk groups on hosts (hybrid only).
 - If a disk reaches 50ms of latency it will be removed from the disk group.  If a flash drive reaches 50ms of latency, the whole disk group is removed. **UPDATE: Changes made in 6.2 to correct this.**
 - Lack of VCAI support for VSAN.
-- [VSAN Caching software is licenced from IBM.](/events/watch/?v=IQDCpaMUp31ESaMJUtIYyNAuAcyovTjhkLMW5rRjGz9CsxY)
+- [VSAN Caching software is licenced from IBM.](/viewer/?v=IQDCpaMUp31ESaMJUtIYyNAuAcyovTjhkLMW5rRjGz9CsxY)
 - 70/30 R/W ratio of VSAN Cache cannot be changed (hybrid only).
 
 **VSAN 6.2 in a nutshell (more detail below):**

@@ -23,19 +23,19 @@ With the Software Defined Data Center, essential services are being pushed into 
 
 My take on the most difficult to obtain certifications on the planet at this point in time:
 
-- [VCDX-DCV](/events/watch/?v=IQDYu_AUXlJDTID8Pv28BADhAfXszzts5C-z0u8Q7Uporng)
-- [VCDX-Cloud](/events/watch/?v=IQC_5-h2HwvMQ7oeD7PyfS-7Af7ahJXdaSjSfSBxXde9K0A)
-- [VCDX-Desktop](/events/watch/?v=IQAh4CBchnnZQrYmkt0--lcoAX8Vu32kqWkexLRkdlYyf84)
+- [VCDX-DCV](/viewer/?v=IQDYu_AUXlJDTID8Pv28BADhAfXszzts5C-z0u8Q7Uporng)
+- [VCDX-Cloud](/viewer/?v=IQC_5-h2HwvMQ7oeD7PyfS-7Af7ahJXdaSjSfSBxXde9K0A)
+- [VCDX-Desktop](/viewer/?v=IQAh4CBchnnZQrYmkt0--lcoAX8Vu32kqWkexLRkdlYyf84)
 - VCDX-NV (coming soon)
-- [Cisco Certified Architect (CCAr – only problem is US$15K exam fee)](/events/watch/?v=IQBeXvF-QyI-SoW-KzoEu6hbAahCZF7fmowBhkLgu1uijt8)
+- [Cisco Certified Architect (CCAr – only problem is US$15K exam fee)](/viewer/?v=IQBeXvF-QyI-SoW-KzoEu6hbAahCZF7fmowBhkLgu1uijt8)
 
 These certifications deserve a mention – mix of Administrator, Design and Architect tracks:
 
 - [Cisco Certified Design Expert (CCDE)](http://www.cisco.com/web/learning/certifications/expert/ccde/index.html)
-- [RedHat Certified Architect (RHCA)](/events/watch/?v=IQDwkMowAHYyR5ewgYgqu7CaAVWp6qGsCXxGD2WvxtDpaDc)
+- [RedHat Certified Architect (RHCA)](/viewer/?v=IQDwkMowAHYyR5ewgYgqu7CaAVWp6qGsCXxGD2WvxtDpaDc)
 - [Cisco Certified Internetwork Expert (CCIE – R&S, Security, Service Provider, Wireless, Data Center, etc.)](http://www.cisco.com/web/learning/certifications/expert/index.html)
-- [VMware VCAPs (Administrator and Design – Data Center, Cloud, Desktop, NV)](/events/watch/?v=IQBJhXk01K5BQ701GtmEB6jnAf9uvVGD0JIEEfhjrR4SolM) – Pre-requisite to VCDX, but still very difficult.
+- [VMware VCAPs (Administrator and Design – Data Center, Cloud, Desktop, NV)](/viewer/?v=IQBJhXk01K5BQ701GtmEB6jnAf9uvVGD0JIEEfhjrR4SolM) – Pre-requisite to VCDX, but still very difficult.
 - [Microsoft Certified Solutions Expert (MCSE – Server, Desktop, Private Cloud, Messaging, etc.)](https://www.microsoft.com/learning/en-us/certification-overview.aspx)
-- [Citrix Certified Expert (CCE-V)](/events/watch/?v=IQAA0n3JAs1RTKAxiB4_wr_iAdx_zmqbp-Kmxau3Fm6bNNM)
+- [Citrix Certified Expert (CCE-V)](/viewer/?v=IQAA0n3JAs1RTKAxiB4_wr_iAdx_zmqbp-Kmxau3Fm6bNNM)
 
 This could also be interpreted as a representation of skill-sets.  There are plenty of top-level architects who have never bothered certifying but are world-class.

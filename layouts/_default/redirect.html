@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="robots" content="noindex">
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'self'; script-src 'self'; style-src 'none'; img-src 'none'; font-src 'none'; connect-src 'none'; media-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View event item &middot; {{ .Site.Title | emojify }}</title>
+    <link rel="canonical" href="{{ "/viewer/" | absURL }}">
+    {{ $alg := .Site.Params.fingerprintAlgorithm | default "sha256" }}
+    {{ with resources.Get "js/viewer-redirect.js" }}
+      {{ $js := . | resources.Minify | resources.Fingerprint $alg }}
+      <script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}"></script>
+    {{ end }}
+    <noscript>
+      <meta http-equiv="refresh" content="0;url=/viewer/">
+    </noscript>
+  </head>
+  <body>
+    <p><a href="/viewer/">Continue to the viewer</a></p>
+    <noscript>
+      <p><a href="/viewer/">Continue to the viewer</a></p>
+    </noscript>
+  </body>
+</html>

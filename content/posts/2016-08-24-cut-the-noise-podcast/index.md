@@ -15,9 +15,9 @@ wp_id: 6377
 showComments: false
 ---
 
-Over the last month I have been working with my colleagues within RoundTower to build the [“Cut the Noise” podcast](/events/watch/?v=IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w).  [“Cut the Noise”](/events/watch/?v=IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w) is the platform that RoundTower uses for providing advice to our customers as their trusted advisors.
+Over the last month I have been working with my colleagues within RoundTower to build the [“Cut the Noise” podcast](/viewer/?v=IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w).  [“Cut the Noise”](/viewer/?v=IQCBJpM6-02VTKd3IywsePsQAWlCh_-UcZHhDmjzmrfC33w) is the platform that RoundTower uses for providing advice to our customers as their trusted advisors.
 
-This podcast can be streamed from [iTunes](/events/watch/?v=IQAInSjB-GNcSbvsyXyK319UAe4VlYyik7m4elKXjUp8JnU), [SoundCloud](https://soundcloud.com/ctn-podcast), Google Play and [Stitcher](/events/watch/?v=IQDt2wuHE483QJOZDqe6k2fSAXECdbuzgfMvBQe8QazWkWQ).
+This podcast can be streamed from [iTunes](/viewer/?v=IQAInSjB-GNcSbvsyXyK319UAe4VlYyik7m4elKXjUp8JnU), [SoundCloud](https://soundcloud.com/ctn-podcast), Google Play and [Stitcher](/viewer/?v=IQDt2wuHE483QJOZDqe6k2fSAXECdbuzgfMvBQe8QazWkWQ).
 
 The intention is to release a 30-45 minute podcast episode every month where we have an honest, interesting and transparent conversation with our guests regarding their area of expertise.
 

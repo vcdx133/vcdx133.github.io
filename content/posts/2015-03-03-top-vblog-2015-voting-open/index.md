@@ -13,12 +13,12 @@ wp_id: 4031
 showComments: false
 ---
 
-[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) The **Top vBlog 2015 Voting** is now open until late March!  Vote for your favourite blogs now.  Sponsored by [Infinio](/events/watch/?v=IQARR6K7wnzrS73iPEwVGpP-AaWb7xkS97Ef93JySIrM_ow) and run by [Eric Siebert at vSphere-land.com](/events/watch/?v=IQCaQ3IfwJC7RK2ofXR4R0owASQdBIzdywu9-qvsFPnqWLw).
+[![topvblog20151smallest](/wp-content/uploads/2015/02/topvblog20151smallest.jpg)](/wp-content/uploads/2015/02/topvblog20151smallest.jpg) The **Top vBlog 2015 Voting** is now open until late March!  Vote for your favourite blogs now.  Sponsored by [Infinio](/viewer/?v=IQARR6K7wnzrS73iPEwVGpP-AaWb7xkS97Ef93JySIrM_ow) and run by [Eric Siebert at vSphere-land.com](/viewer/?v=IQCaQ3IfwJC7RK2ofXR4R0owASQdBIzdywu9-qvsFPnqWLw).
 
 Some stats on **VCDX133.COM**:
 
 - Started blogging in April 2014
-- *[Posted 154 articles in 11 months with 101K views](/events/watch/?v=IQDDciCND3mUQaHx6o5jXdxoARJFBfQ9h2NauEwWPVUHQTA)*
+- *[Posted 154 articles in 11 months with 101K views](/viewer/?v=IQDDciCND3mUQaHx6o5jXdxoARJFBfQ9h2NauEwWPVUHQTA)*
 - Registered for **“Best New Blog”** and **“Best Independent Blog”** categories
 - Most popular posts:
   1. [**NSX Link-O-Rama**](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)

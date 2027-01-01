@@ -14,7 +14,7 @@ wp_id: 6656
 showComments: false
 ---
 
-[I am inviting you to join me in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel on March 21/28 and April 4/11.](/events/watch/?v=IQDBGFsV6cOrQbRzYkzHDAxAAUd7XNbPhSzi02rZQD5ry1c)
+[I am inviting you to join me in the Data Center Madness Webinar Series presented by ActualTech Media, Nutanix and Intel on March 21/28 and April 4/11.](/viewer/?v=IQDBGFsV6cOrQbRzYkzHDAxAAUd7XNbPhSzi02rZQD5ry1c)
 
 There will be four rounds covering:
 

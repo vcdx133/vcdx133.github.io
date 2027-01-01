@@ -15,7 +15,7 @@ showComments: false
 
 I took the [AWS Certified Solutions Architect – Professional exam](https://aws.amazon.com/certification/certified-solutions-architect-professional/) recently and these are the study resources I used:
 
-- [A Cloud Guru AWS Certified SA-Pro Course (including practice exam & labs)](/events/watch/?v=IQCjnCiAPqH2SIeVgkTsRiQaAQ_mi6Y-MQakni9w5EBqfVE)
+- [A Cloud Guru AWS Certified SA-Pro Course (including practice exam & labs)](/viewer/?v=IQCjnCiAPqH2SIeVgkTsRiQaAQ_mi6Y-MQakni9w5EBqfVE)
 - Official AWS Certified SA-Pro Practice Exam
 - [AWS Solutions Library](https://aws.amazon.com/solutions/)
 - [AWS Whitepapers & Guides](https://aws.amazon.com/whitepapers/)

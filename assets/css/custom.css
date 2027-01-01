@@ -84,7 +84,7 @@ img.single_hero_round[src*="hero-npx"] {
   object-fit: contain;
 }
 
-/* Events viewer at /events/watch/ */
+/* Events viewer at /viewer/ */
 .events-watch-year {
   margin: 0.35rem 0 1.25rem;
   font-size: 0.95rem;

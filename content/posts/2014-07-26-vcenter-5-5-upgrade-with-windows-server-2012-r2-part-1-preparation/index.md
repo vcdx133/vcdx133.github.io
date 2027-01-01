@@ -77,12 +77,12 @@ I was unfortunate enough to make the decision to deploy the distributed vCenter 
 
 **Alternatives**
 
-- [Migrate the SSO 5.1 service to the Windows 2012 R2 server and then upgrade the SSO 5.1 service to SSO 5.5.](/events/watch/?v=IQDyGSJOI0lTQIzo1WSHrkxDAWNqhUFLYUNJKCsmrMPid6A)
+- [Migrate the SSO 5.1 service to the Windows 2012 R2 server and then upgrade the SSO 5.1 service to SSO 5.5.](/viewer/?v=IQDyGSJOI0lTQIzo1WSHrkxDAWNqhUFLYUNJKCsmrMPid6A)
 - Upgrade the existing vCenter 5.1/DB server from 5.1 to 5.5 U1c.  **WARNING: Inventory service installation failed with “Expired SSL Certificate” errors, even though the certificates had been regenerated and were valid.**
 
 **Other resources**
 
-- [VMware vSphere Installation & Setup Guide](/events/watch/?v=IQD-PD-yRu3fSK7TFJeRNSggAWY2OKki7i5aX_3JuRrktRo)
-- [Wahl Network – Migrating a vCenter Server Installation? Don’t Forget Your SSL Certificates!](/events/watch/?v=IQAHNXyy-vB_Sbs3GQG4jZ33Aflil5mHF6RgFPrAh8y47Qg)
+- [VMware vSphere Installation & Setup Guide](/viewer/?v=IQD-PD-yRu3fSK7TFJeRNSggAWY2OKki7i5aX_3JuRrktRo)
+- [Wahl Network – Migrating a vCenter Server Installation? Don’t Forget Your SSL Certificates!](/viewer/?v=IQAHNXyy-vB_Sbs3GQG4jZ33Aflil5mHF6RgFPrAh8y47Qg)
 
 You can now move to [Part 2](https://vcdx133.com/2014/07/26/vcenter-5-5-upgrade-with-windows-server-2012-r2-part-2-os-build/) of the Configuration Guide.

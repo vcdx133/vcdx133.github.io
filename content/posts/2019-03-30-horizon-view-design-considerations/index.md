@@ -27,7 +27,7 @@ This is the **VMware Horizon View Design Deep-Dive**.  I have aggregated all of
 
 [List of articles in my VCDX Deep-Dive series (more than 60 posts)](https://vcdx133.com/2015/01/27/vcdx-series/)
 
-I have separated the design considerations into the areas specified by the [VCDX-DTM blueprint](/events/watch/?v=IQCpy6HHwkApQ5H703iwRmnVAaktslZlp4UeHb-rHpcZzUs). This was before the new [VCDX-DTM 2019](/events/watch/?v=IQB7zwqICz2dSr9O3IIspPsDAa7gjzsKhOQwZBZDZzHnFk8) blueprint was released, which has been re-organized to include new components and areas.
+I have separated the design considerations into the areas specified by the [VCDX-DTM blueprint](/viewer/?v=IQCpy6HHwkApQ5H703iwRmnVAaktslZlp4UeHb-rHpcZzUs). This was before the new [VCDX-DTM 2019](/viewer/?v=IQB7zwqICz2dSr9O3IIspPsDAa7gjzsKhOQwZBZDZzHnFk8) blueprint was released, which has been re-organized to include new components and areas.
 
 ***Business Goals/Problems***
 
