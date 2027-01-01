@@ -78,7 +78,7 @@ The diagram below illustrates an ESXi host with PowerPath/VE configured with the
 The following sites provide details of the EMC Symmetrix VMAX with VMware vSphere and should be used for additional information:
 
 - [EMC FAST-VP & PowerPath/VE with Storage DRS & Storage I/O Control](/2014/04/24/emc-fast-vp-powerpathve-with-storage-drs-storage-io-control/)
-- [EMC Symmetrix VMAX Homepage](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA2Ev03rTxITIqDTO_RkljOAXcI1M3uqAv4zAc5mqWmAEY)
-- [Quick Reference Weekly](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAyCS-Fg6FjQadUToEmmM-pAcHzguIWB5LusO6lgby4MdU)
-- [VMware vSphere One Million IOPS with EMC Symmetrix VMAX](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB9C9HbGclvQaXbYx0P-H-CAYk7oqJ3Xjn33RRjm7DaKXQ)
-- [VMware vSphere integration with EMC Symmetrix VMAX](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
+- [EMC Symmetrix VMAX Homepage](/events/watch/?v=IQA2Ev03rTxITIqDTO_RkljOAXcI1M3uqAv4zAc5mqWmAEY)
+- [Quick Reference Weekly](/events/watch/?v=IQAyCS-Fg6FjQadUToEmmM-pAcHzguIWB5LusO6lgby4MdU)
+- [VMware vSphere One Million IOPS with EMC Symmetrix VMAX](/events/watch/?v=IQB9C9HbGclvQaXbYx0P-H-CAYk7oqJ3Xjn33RRjm7DaKXQ)
+- [VMware vSphere integration with EMC Symmetrix VMAX](/events/watch/?v=IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
