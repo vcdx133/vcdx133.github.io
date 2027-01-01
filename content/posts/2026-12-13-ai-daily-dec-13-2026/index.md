@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 11, 2026):** NVDA $127.53 (+1.56%), MSFT $439.91 (−0.38%), GOOGL $268.85 (−1.15%), META $687.34 (+5.85%), AMZN $252.39 (+1.00%), SPCX $144.76 (+3.98%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 1. **California Governor Gavin Newsom issued an executive order on December 11 directing state agencies to prepare new AI safety standards, independent oversight of powerful models, emergency shutdown authority for dangerous systems, and a cap on AI recursive self-improvement (RSI).** It also calls for stronger state encryption standards while related legislation moves forward. [Governor of California](https://www.gov.ca.gov/2026/12/11/governor-newsom-issues-executive-order-advancing-an-emergency-shutoff-caps-on-rsi-and-stronger-encryption-to-inform-pending-legislation/)
 2. **OpenAI missed most of its November revenue targets, with enterprise sales 42% below target, according to a Wall Street Journal report.** Corporate sales reportedly grew only 1% month over month and consumer sales 6%. [TechCrunch](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/)
