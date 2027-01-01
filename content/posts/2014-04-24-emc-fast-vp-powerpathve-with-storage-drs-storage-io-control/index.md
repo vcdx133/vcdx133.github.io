@@ -129,16 +129,16 @@ Investigate performance increases with VMDirectPath I/O and RDMs.
 Related blogs:
 
 - [Michael Webster](https://longwhiteclouds.com/2012/03/15/storage-io-control-with-emc-fast-auto-tiering-is-supported/)
-- [Blocks and Bytes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCwB7A6R28_TJQ8_IrXQ0q-AQe2iwhI0tV4slidC9uE5A4)
-- [Stretch Cloud](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDsFe_3AX_zQLRxt5WeZZUWAfntajU8uuEI9Tit1onwBbs)
+- [Blocks and Bytes](/events/watch/?v=IQCwB7A6R28_TJQ8_IrXQ0q-AQe2iwhI0tV4slidC9uE5A4)
+- [Stretch Cloud](/events/watch/?v=IQDsFe_3AX_zQLRxt5WeZZUWAfntajU8uuEI9Tit1onwBbs)
 - [Tony Pittman](https://tpittman.wordpress.com/2012/02/07/laying-out-vnx-fast-vp-storage-pools/)
-- [Virtual Geek](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBPcF3yJ57vQ6-v__VfkS6HAfS2pv_OeKtyW-jqcWmkXnU)
+- [Virtual Geek](/events/watch/?v=IQBPcF3yJ57vQ6-v__VfkS6HAfS2pv_OeKtyW-jqcWmkXnU)
 - [Josh Odgers](https://www.joshodgers.com/architectural-decisions/)
-- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCvVqEVIfqxRa6kNX8zbLNKAYVMNFVGi5_Sa5Q8DSDALX4)
+- [Cormac Hogan](/events/watch/?v=IQCvVqEVIfqxRa6kNX8zbLNKAYVMNFVGi5_Sa5Q8DSDALX4)
 
 EMC Documentation:
 
-- [Using EMC Symmetrix Storage in VMware vSphere Environments](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
-- [UniSphere for VMAX Configuration Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBFouCT7Cp3SYTu4mcBeCkuAdOaNMDMnAJOonf1siD135Y)
+- [Using EMC Symmetrix Storage in VMware vSphere Environments](/events/watch/?v=IQDHYsilh0-YQJw5_iYzVeaeATGHUqthc3SOwLeb1AjAq9g)
+- [UniSphere for VMAX Configuration Guide](/events/watch/?v=IQBFouCT7Cp3SYTu4mcBeCkuAdOaNMDMnAJOonf1siD135Y)
 
 If you have any additional insights or comments about these use cases, please add them and share your thoughts.
