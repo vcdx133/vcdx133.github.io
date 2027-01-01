@@ -26,7 +26,7 @@ featureimage: "feature.jpg"
 - **Photon Platform Components:** **Cloud-native Container Clusters** (Pivotal Cloud Foundry, Mesos, Docker, Google Kubernetes, etc.), **Photon Controller** (Distributed Management and Control, Project Lightwave, equivalent to vCenter Server), **Photon Machine** (equivalent to ESXi), **Photon OS** (equivalent to a VM that is container capable).
 - The Photon Machine will be a **stripped down version of ESXi**.
 - **Photon Platform licencing will be subscription based** (unlike vSphere Integrated Containers, which is Perpetual).
-- **[VMware Photon Controller Deep-Dive.](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQATJdqONqZqR6P55xenX50SAdvU4j2a_0eJUxXB7-OJ9IM)**
+- **[VMware Photon Controller Deep-Dive.](/events/watch/?v=IQATJdqONqZqR6P55xenX50SAdvU4j2a_0eJUxXB7-OJ9IM)**
 
 **Screenshots:**
 
