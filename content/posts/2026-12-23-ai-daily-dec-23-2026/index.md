@@ -12,7 +12,16 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 22, 2026):** NVDA $134.93 (−4.60%), MSFT $458.91 (+0.03%), GOOGL $289.92 (−0.08%), META $732.04 (+1.32%), AMZN $272.83 (+1.19%), SPCX $150.35 (−0.94%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+**AI stocks (close Dec 22, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $134.93 | −4.60% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $458.91 | +0.03% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $289.92 | −0.08% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $732.04 | +1.32% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $272.83 | +1.19% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $150.35 | −0.94% |
 
 ## Top stories
 
