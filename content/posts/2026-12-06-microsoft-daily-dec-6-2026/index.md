@@ -14,6 +14,8 @@ showComments: false
 
 Microsoft disclosed an already-exploited Critical Azure API Management vulnerability on December 3, and CISA added it to the Known Exploited Vulnerabilities catalog the next day with a December 7 federal deadline. Huntress also reported an ongoing Entra ID device-code phishing campaign that registered rogue devices in 305 organizations.
 
+**MSFT:** closed at $450.00 on Dec 4, 2026 (−$17.11 / −3.66% on the day; −8.69% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/)
+
 ### Top stories
 
 1. **CVE-2026-139934** (CVSS 9.8) in Azure API Management Classic is exploited; the platform was fixed November 19, but exposed secrets still need rotation. It is an unauthenticated incorrect-authorization flaw that can allow administrative operations, including secrets management, on Azure API Management Classic Developer, Basic, Standard, and Premium tiers; v2 and Consumption are not affected. Exposed instances should follow Service Health notice MZK9-GH0, rotate APIM credentials and referenced Key Vault secrets, and investigate unexpected activity. CISA added the CVE to KEV on December 4, with a December 7 due date for federal civilian agencies. [MSRC advisory](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-139934) · [CISA KEV alert](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog) · [Rotation guide](https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478)
