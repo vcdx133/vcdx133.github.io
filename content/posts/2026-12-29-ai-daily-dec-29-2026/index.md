@@ -12,6 +12,17 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 28, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $141.85 | +0.01% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $463.73 | −0.62% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $290.16 | −0.94% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $729.11 | −1.06% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $274.04 | −0.06% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $154.47 | −0.44% |
+
 ## Top stories
 
 - **Anthropic removes its Claude Desktop fraud test and deletes the data:** Anthropic said the test ran on fewer than 10% of Free, Pro, Max and Ultra accounts (not Team or Enterprise), did not read chats, documents or anything users typed, is now off for everyone, and that it is deleting the collected data and removing the code ([Claude Help Center](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude)); Axios reports users and security leaders cancelling subscriptions, and Anthropic said the code was shipped more widely than the test required ([Axios](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool)).
