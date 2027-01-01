@@ -24,11 +24,11 @@ This post covers the process of migrating from the Turbonomic openSUSE appliance
 **Prerequisites**
 
 - [Download the new Turbonomic CentOS Appliance (5.9.0)](https://turbonomic.com/product/)
-- [Download the Turbonomic Offline Upgrade 5.9.1 for openSUSE and CentOS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB77Q0GwOf2RKn13GNu_H03AWw2KnpF7TM_RtsNs2yyZq4)
-- [Download the Turbonomic Offline Upgrade 6.0 for CentOS](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQB77Q0GwOf2RKn13GNu_H03AWw2KnpF7TM_RtsNs2yyZq4)
+- [Download the Turbonomic Offline Upgrade 5.9.1 for openSUSE and CentOS](/events/watch/?v=IQB77Q0GwOf2RKn13GNu_H03AWw2KnpF7TM_RtsNs2yyZq4)
+- [Download the Turbonomic Offline Upgrade 6.0 for CentOS](/events/watch/?v=IQB77Q0GwOf2RKn13GNu_H03AWw2KnpF7TM_RtsNs2yyZq4)
 - Your Turbonomic License (XML format) file
 - [WinSCP](https://winscp.net/eng/download.php)
-- [Turbonomic GreenCircle for all documentation and forum information](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDC7ZdKOAGySIuflmkgtPRAAf-Pxui-gSx2dl2gmGfh2Gw)
+- [Turbonomic GreenCircle for all documentation and forum information](/events/watch/?v=IQDC7ZdKOAGySIuflmkgtPRAAf-Pxui-gSx2dl2gmGfh2Gw)
 
 **Step 1 – Perform a Full Backup of your existing Turbonomic openSUSE Appliance**
 
