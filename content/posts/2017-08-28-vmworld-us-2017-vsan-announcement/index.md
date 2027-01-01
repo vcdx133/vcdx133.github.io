@@ -25,7 +25,7 @@ VMware SABU has announced the **“HCI Acceleration Kit”**. Which allows enter
 - Includes vSphere Standard and vSAN Standard for a 3 node unlimited VM cluster of single socket servers.
 - VMware licence bundle priced at $7,850 (includes 25% discount built-in).
 - Total cost of 3 node solution is less than $25K.
-- More information here: [Hit Refresh on Distributed IT with the New HCI Acceleration Kit!](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA1XTZhXWXjQ5dKU-uMLmAQAfvBr0gv46sWemy0eaEF9kw)
+- More information here: [Hit Refresh on Distributed IT with the New HCI Acceleration Kit!](/events/watch/?v=IQA1XTZhXWXjQ5dKU-uMLmAQAfvBr0gv46sWemy0eaEF9kw)
 
 **Screenshots:**
 
