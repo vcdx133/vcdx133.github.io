@@ -13,6 +13,8 @@ showComments: false
 ---
 An 11-hour Azure Storage failure across multiple regions ended late Sunday, disrupting IndiGo's flight operations and MongoDB, Snowflake and Elastic deployments. CISA also put two actively exploited ASP.NET and IIS flaws on its KEV list, and Exchange Server's exploited OWA zero-day still has no permanent fix.
 
+**MSFT:** closed at $439.91 on Dec 11, 2026 (−$1.69 / −0.38% on the day; −2.24% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/)
+
 ### Top stories
 
 - **Azure Storage outage, Dec 13–14.** From 12:20 PM to 11:30 PM Eastern on Sunday, Azure Storage clusters in multiple regions failed when the RDAgent host agent crashed, with memory corruption suspected and no cyberattack evidence found. The root-cause change is still under investigation ([Azure status](https://azure.status.microsoft/en-us/status/history/?trackingId=YG6T-SK8)). More than a dozen services were affected, and about 12% of IndiGo's scheduled flights were cancelled Monday ([Computerworld](https://www.computerworld.com/article/4260343/azure-outage-hits-mongodb-snowflake-and-others-as-cloud-redundancy-falls-short-2.html)).
