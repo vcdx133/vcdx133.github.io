@@ -13,6 +13,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 4, 2026):** NVDA $138.81 (−7.81%), MSFT $450.00 (−3.66%), GOOGL $285.39 (−2.17%), META $625.70 (−0.29%), AMZN $254.52 (−1.65%), SPCX $132.01 (−4.85%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ### Top stories
 1. **OpenAI and Anthropic say unreleased models found weaknesses in internet cryptography.** In a Dec 5 joint statement, the labs said the flaws don't affect NIST's post-quantum standards and aren't an immediate public threat, and that they're moving their own systems to post-quantum crypto by the first half of 2027. [OpenAI](https://openai.com/index/joint-statement-recent-advances-cryptography/) · [CNBC](https://www.cnbc.com/2026/12/06/openai-anthropic-accelerating-efforts-to-prevent-cryptography-attacks.html)
 2. **China-linked hackers may have used the open-source AI attack tool Artex against the FBI and CIA.** US officials told The New York Times they are "more confident" China-linked actors carried out the recent attacks on federal agencies. [The Verge](https://www.theverge.com/ai-artificial-intelligence/1050787/china-linked-hackers-may-have-used-ai-to-attack-fbi-and-cia-nyt-reports) · [FBI/IC3 advisory on ARTEX](https://www.ic3.gov/CSA/2026/261113.pdf)
