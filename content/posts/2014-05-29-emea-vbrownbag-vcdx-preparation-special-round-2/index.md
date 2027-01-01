@@ -14,6 +14,6 @@ wp_id: 485
 showComments: true
 ---
 
-Last week on the EMEA vBrownbag, [Craig Kilborn](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDB_cX3goUsR5ZDcMvT_wRwAVLhd7w6QDR7L1LotDwe5gM), [Gregg Robertson](https://thesaffageek.co.uk/2014/05/27/vcdx-preparation-special/), [Bobby Stampfle](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAVmXEdpFbCSZkUh7bxCysbAS_juwxoeg3G6Tcaoeijmd4) and [myself](https://twitter.com/vcdx133) hosted a [VCDX preparation special podcast](https://1drv.ms/v/c/453dcf4b2d7a3d20/IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc).
+Last week on the EMEA vBrownbag, [Craig Kilborn](/events/watch/?v=IQDB_cX3goUsR5ZDcMvT_wRwAVLhd7w6QDR7L1LotDwe5gM), [Gregg Robertson](https://thesaffageek.co.uk/2014/05/27/vcdx-preparation-special/), [Bobby Stampfle](/events/watch/?v=IQAVmXEdpFbCSZkUh7bxCysbAS_juwxoeg3G6Tcaoeijmd4) and [myself](https://twitter.com/vcdx133) hosted a [VCDX preparation special podcast](/events/watch/?v=IQDHoMkTqONNS5NW2NUmc1sPAdRoH_RK2chPv02K3UFmKdc).
 
 We are planning on a second round if there is enough interest.  Just tweet [@vBrownbag](https://twitter.com/vBrownbag) with your suggested discussion item and if we have sufficient feedback, this will set the agenda for another VCDX preparation podcast.
