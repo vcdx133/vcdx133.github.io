@@ -11,6 +11,8 @@ tags:
   - "AI Disclaimer"
 showComments: false
 ---
+**AI stocks (close Dec 10, 2026):** NVDA $125.57 (−5.46%), MSFT $441.60 (−3.56%), GOOGL $271.98 (−3.74%), META $649.34 (−0.28%), AMZN $249.89 (−2.97%), SPCX $139.22 (+0.90%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 1. **Anthropic took Claude Duet, its proactive work agent, out of research preview and dropped the waitlist.** Duet checks connected tools like email and calendar and picks up tasks without being asked; it is now on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers outside the EEA, UK and Switzerland, and turns on for Team plans on December 17 unless owners change it. [Claude changelog](https://claude.com/changelog/claude-duet-out-of-research-preview)
 2. **Anthropic raised its rating of the catastrophic risk from AI models training their successors to "uncertain," up from "low" in August.** It cited advances in its latest models and security concerns, while CEO Dario Amodei, in a '60 Minutes' excerpt, said Mark Zuckerberg and Jensen Huang don't understand how complex and unpredictable AI systems are. [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-says-tech-leaders-misunderstand-ai-risks-5080823)
