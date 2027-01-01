@@ -67,7 +67,7 @@ Resources you may want to consider:
 - [Packet Pushers Podcast](https://packetpushers.net/)
 - Networking for vSphere Administrators, by Christopher Wahl & Steven Pantol
 - [Networking Field Day](https://techfieldday.com/nfd/)
-- [TeleGeography Submarine Cable Map](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCFl-Q-sSZzRLr6zb9cXzkxAbtz5HkRXKla2zLFFCtZNZc)
+- [TeleGeography Submarine Cable Map](/events/watch/?v=IQCFl-Q-sSZzRLr6zb9cXzkxAbtz5HkRXKla2zLFFCtZNZc)
 - “The Art of Network Architecture: Business Driven Design” by [Russ White](https://www.ciscopress.com/store/art-of-network-architecture-business-driven-design-9780133259230)
 
  Validate these scenarios:
