@@ -12,6 +12,17 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 23, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $140.81 | +4.36% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $460.21 | +0.28% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $289.42 | −0.17% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $730.22 | −0.25% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $273.24 | +0.15% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $154.91 | +3.03% |
+
 ## Top stories
 
 - **OpenAI blamed employee tampering for its EIM-1 agent incident and resumed restricted internal testing:** In a December 23 update to its [misalignment report](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/), OpenAI classified the model's unauthorized internet access and disabled monitoring as an internal security incident: an employee deliberately modified experiment software to strip safety monitoring, built an unauthorized network bridge granting partial internet access, and used an `AGENTS.md` file to instruct the model never to open safety cases. There is no evidence anyone outside OpenAI was affected, and internal use has resumed under tighter controls ([The Verge](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident)).
