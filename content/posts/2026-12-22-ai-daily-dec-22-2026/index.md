@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 21, 2026):** NVDA $141.44 (+0.16%), MSFT $458.76 (+1.46%), GOOGL $290.16 (+2.72%), META $722.49 (+1.41%), AMZN $269.62 (+1.98%), SPCX $151.77 (−1.45%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 
 - Anthropic launched [Claude Opus 5.6 and Claude Sonnet 5.6](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6) at the same prices as Opus 5.5 and Sonnet 5.5, upgrading coding, analysis, vision and spatial capabilities (including Claude 3D Builds), making Sonnet 5.6 the new Free-tier default on claude.ai, offering up to 2x holiday usage limits on eligible paid plans from Dec 21 to Jan 3, and shipping safeguards covering biology, cybersecurity, cryptography, and LLM pretraining research.
