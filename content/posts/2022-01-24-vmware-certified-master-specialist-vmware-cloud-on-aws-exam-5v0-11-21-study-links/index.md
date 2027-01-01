@@ -15,17 +15,17 @@ wp_id: 9608
 showComments: false
 ---
 
-I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCtUdFdHLWwQKU_faIc26shAV8l2k6t6Fll29OyTFd0zXQ) recently and these are the study links I used:
+I took the [VMware Certified Master Specialist – VMware Cloud on AWS Exam](/events/watch/?v=IQCtUdFdHLWwQKU_faIc26shAV8l2k6t6Fll29OyTFd0zXQ) recently and these are the study links I used:
 
 - [VMware Cloud on AWS Homepage](https://www.vmware.com/products/vmc-on-aws.html)
-- [VMware Cloud on AWS TechZone](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAbi5M7Z754S73O_pDkYx2HAYjHXNtBVuQgLrPIE5VGiBs)
-- [VMware Cloud on AWS Documentation](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQA-2gBV1PvrQqti2loVn2P6ATDe8YGxSvZt8afNQtHZ2lE)
+- [VMware Cloud on AWS TechZone](/events/watch/?v=IQAbi5M7Z754S73O_pDkYx2HAYjHXNtBVuQgLrPIE5VGiBs)
+- [VMware Cloud on AWS Documentation](/events/watch/?v=IQA-2gBV1PvrQqti2loVn2P6ATDe8YGxSvZt8afNQtHZ2lE)
 - VMware Cloud on AWS Sizer (VMC Sizer)
-- [VMware Cloud on AWS Release Notes](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQByrfhII58oRLpia0G_mAY5Abcb9Z9UbHN2qOH0XLd9nT8)
+- [VMware Cloud on AWS Release Notes](/events/watch/?v=IQByrfhII58oRLpia0G_mAY5Abcb9Z9UbHN2qOH0XLd9nT8)
 - [VMware Cloud on AWS Configuration Maximums](https://configmax.esp.vmware.com/guest?vmwareproduct=VMware%20Cloud%20on%20AWS&release=SDDC%201.17&categories=68-0,52-0,3-0,53-0,54-0,55-0,56-0,57-0,58-0,75-0,76-0)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- NOTE: The 2019 version of this certification had quite a few prerequisite courses which have now been simplified into one [VMware Cloud on AWS: Deploy, Configure, Manager 2021 course](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCCqI4VHqLNTL8x30F1x9yFAWzFujaGRvIHbI_1_s8PKpw) that has a variety of delivery options.
+- NOTE: The 2019 version of this certification had quite a few prerequisite courses which have now been simplified into one [VMware Cloud on AWS: Deploy, Configure, Manager 2021 course](/events/watch/?v=IQCCqI4VHqLNTL8x30F1x9yFAWzFujaGRvIHbI_1_s8PKpw) that has a variety of delivery options.
 - NOTE: Make sure you understand how to use VMC Sizer with the Quick Sizer and Advanced Sizer modes.
 - NOTE: The VMware Cloud on AWS service is comprised of a broad range of VMware products. It would be beneficial to have a good understanding of VMware vSphere, VMware NSX-T, VMware vSAN, VMware HCX and VMware SRM.
 - NOTE: VMware Cloud on AWS can also leverage the vRealize Cloud suite of products (vROps Cloud, vRLI Cloud, vRNI Cloud, vRA Cloud); make sure you understand the vRealize Cloud suite.
