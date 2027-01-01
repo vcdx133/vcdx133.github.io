@@ -15,6 +15,8 @@ showComments: false
 
 No new VMware security advisory has appeared since December 2: VMSA-2026-0011 (CVSS up to 9.8) is still the patch priority, starting with vCenter. Broadcom reports Q4 and full-year FY2026 results on Wednesday, December 9, and moved Avi Load Balancer 31.x end of service up by 13 months.
 
+**AVGO (Broadcom):** closed at $317.18 on Dec 4, 2026 (−$26.90 / −7.82% on the day; +1.55% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/AVGO/history/)
+
 ### Top stories
 
 1. **VMSA-2026-0011 (Critical, CVSS 3.4–9.8) is still the first job:** patch vCenter to 9.1.2, 9.0.2.0300 or 8.0 U3m, then ESX. Broadcom's page makes no exploitation statement, and ESX 9.0 still shows two CVEs as Patch Pending: CVE-2026-123914 and CVE-2026-123915. The advisory page shows a December 2 refresh, but the revision history still lists only the November 24 advisory. [Broadcom advisory](https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626) · [Community tracker](https://stephanmctighe.com/news/)
