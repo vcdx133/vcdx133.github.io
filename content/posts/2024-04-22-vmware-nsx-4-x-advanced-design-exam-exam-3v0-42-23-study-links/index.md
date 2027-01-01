@@ -18,7 +18,7 @@ showComments: false
 
 I took the [VMware NSX 4.X Advanced Design Exam](https://docs.broadcom.com/doc/vmw-vcap-nv-design-4x-exam-preparation-guide) recently and these are the study links I used:
 
-- [NSX 4.1 Reference Design Guide](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQC5cNnyFKbsQrYa_tu0GtthAa-UX5uMCX1JSvwHEADQdHg)
+- [NSX 4.1 Reference Design Guide](/events/watch/?v=IQC5cNnyFKbsQrYa_tu0GtthAa-UX5uMCX1JSvwHEADQdHg)
 - [NSX 4.1 Quick Start Guide](https://docs.vmware.com/en/VMware-NSX/4.1/quick_start/GUID-78489E7A-1F6F-4317-BD8B-DDF59FEF9860.html)
 - [NSX 4.1 Security Quick Start Guide](https://docs.vmware.com/en/VMware-NSX/4.1/nsx-security-quick-start/GUID-FFBA52E4-8BCF-42AC-9D30-D158E9369C5F.html)
 - [NSX 4.1 Installation Guide](https://docs.vmware.com/en/VMware-NSX/4.1/installation/GUID-3E0C4CEC-D593-4395-84C4-150CD6285963.html)
@@ -31,7 +31,7 @@ I took the [VMware NSX 4.X Advanced Design Exam](https://docs.broadcom.com/doc/v
 - [NSX Communication Ports](https://ports.esp.vmware.com/home/NSX)
 - [VMware Product Interoperability Matrices](https://interopmatrix.vmware.com/Interoperability)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBkMSaL-qxCQ6h678KsqS6dASgf2MHxCsFgrcm3rzfZhaA)
-- [Visualizing the Conceptual Model for IT Architecture](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBut2vkSd9tQKskJLY3bNpzAejNw6PWfz6XP9Ch5oqUEag)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/events/watch/?v=IQBkMSaL-qxCQ6h678KsqS6dASgf2MHxCsFgrcm3rzfZhaA)
+- [Visualizing the Conceptual Model for IT Architecture](/events/watch/?v=IQBut2vkSd9tQKskJLY3bNpzAejNw6PWfz6XP9Ch5oqUEag)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.
 - NOTE: If you only have time to read one PDF, then the NSX 4.1 Reference Design Guide is the one to focus upon.
