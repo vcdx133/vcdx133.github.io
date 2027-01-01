@@ -58,7 +58,7 @@ Some initial pointers:
 - What is the availability of the design?
 - Is it a multi-site solution with BC/DR?  If yes, how does the SLA translate to RPO, WRT, RTO and MTD?
 - NOTE: [Clearly understand the impact of Recoverability upon Availability.](https://vcdx133.com/2015/01/28/vcdx-availability-explained/)
-- NOTE: Here is an exhaustive list of [ESXi](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-12-esxi-design-considerations/) and [AHV](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-13-ahv-design-considerations/) design considerations with Nutanix.
+- NOTE: Here is an exhaustive list of [ESXi](https://vcdx133.com/2015/12/28/nutanix-xcp-deep-dive-part-6-esxi-design-considerations/) and [AHV](https://vcdx133.com/2015/12/30/nutanix-xcp-deep-dive-part-7-ahv-design-considerations/) design considerations with Nutanix.
 
 **Compute (11-20min)**
 
