@@ -13,6 +13,8 @@ showComments: false
 ---
 Microsoft confirmed that the Windows HTTP.sys flaw dubbed IIS2Bleed is now actively exploited in attacks and CISA added it to KEV. Separately, Microsoft's preliminary post-incident review revealed an internal security scan triggered last weekend's multi-region Azure Storage outage, hours before a West Europe Azure DNS fault disrupted Entra ID and Microsoft 365.
 
+**MSFT:** closed at $452.15 on Dec 18, 2026 (+$12.95 / +2.95% on the day; +2.78% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/MSFT/history/)
+
 ### Top stories
 
 - **Windows HTTP.sys IIS2Bleed flaw actively exploited.** Microsoft confirmed active exploitation of [CVE-2026-145705](https://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2026-145705) (Important, CVSS 7.5), an unauthenticated out-of-bounds read in Windows HTTP.sys patched on Dec 8, and [CISA added it to KEV on Dec 16](https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog). Attackers can leak IIS server memory—including ASP.NET machine keys, database connection strings and credentials—on SharePoint and on-premises Exchange OWA servers ([BleepingComputer](https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/)).
