@@ -12,6 +12,17 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 30, 2026)**
+
+| Ticker | Price | % change |
+|---|---|---|
+| [NVDA](https://finance.yahoo.com/quote/NVDA/history/) | $136.67 | −2.46% |
+| [MSFT](https://finance.yahoo.com/quote/MSFT/history/) | $462.17 | +0.07% |
+| [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) | $282.05 | −1.23% |
+| [META](https://finance.yahoo.com/quote/META/history/) | $705.19 | −2.34% |
+| [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $271.84 | −0.78% |
+| [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $151.00 | −2.27% |
+
 ## Top stories
 
 - **Oracle lines up to $15.7 billion from Broadcom for OpenAI's Jalapeño chips:** Oracle has arranged to borrow up to $15.7 billion from Broadcom to buy OpenAI's custom Jalapeño chips, which it could lease to OpenAI, The Information reported; Oracle's filing says it can draw funds through March 29, 2029 at a fixed 5.5% annual rate ([CNBC](https://www.cnbc.com/2026/12/30/oracle-broadcom-financing-openai-chips.html)).
