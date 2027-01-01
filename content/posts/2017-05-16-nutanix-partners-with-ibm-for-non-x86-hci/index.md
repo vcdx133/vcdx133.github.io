@@ -23,7 +23,7 @@ featureimage: "feature.jpg"
 
 For those of you that wrestle with the transformation of non-x86 to x86 platforms, you will appreciate how this will simplify the consolidation process. In particular, this will allow you to simplify from an Application Transformation, Database or Guest OS migration to a Hypervisor/Hardware Migration. Which reduces risk, complexity, timeline and cost. The diagram below illustrates an example of non-x86 to x86 transformation.
 
-[![](/wp-content/uploads/2017/05/app-transformation1.jpg)](/wp-content/uploads/2017/05/app-transformation1.jpg)
+[![](/wp-content/uploads/2017/05/app-transformation-dark.png)](/wp-content/uploads/2017/05/app-transformation-dark.png)
 
 This partnership has the following preliminary information:
 
