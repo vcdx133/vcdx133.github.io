@@ -26,5 +26,5 @@ As you can see in the [diagram below](https://blogs.vmware.com/learning/2022/12/
 Additional resources for VCP-VMC:
 
 - VMware Cloud: Designing, Configuring, and Managing the VMware Cloud training course
-- [VCP-VMC](/events/watch/?v=IQBxC7hTUOW6SKB9ZDiNtFX3AaVw5TlAAWLuuq86fGBbwd8) Page
-- [VCP-VMC Exam Blueprint](/events/watch/?v=IQAogFJEulqORaLr5RDHoXCiAZmDRNnoaBPAZ9RHFRnVrY4)
+- [VCP-VMC](/viewer/?v=IQBxC7hTUOW6SKB9ZDiNtFX3AaVw5TlAAWLuuq86fGBbwd8) Page
+- [VCP-VMC Exam Blueprint](/viewer/?v=IQAogFJEulqORaLr5RDHoXCiAZmDRNnoaBPAZ9RHFRnVrY4)

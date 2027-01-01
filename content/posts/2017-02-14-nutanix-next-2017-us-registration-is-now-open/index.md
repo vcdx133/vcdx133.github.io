@@ -15,7 +15,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-[![nextconference](/wp-content/uploads/2017/02/nextconference-e1487017702684.jpeg)](/wp-content/uploads/2017/02/nextconference-e1487017702684.jpeg) [Registration for Nutanix .NEXT 2017 in the US is now open.](/events/watch/?v=IQAaxfiUYuHLQ5kDhgw1_YoCAWnFF7NUS-SIIcxaC6-iNEE) It will be held from 28 – 30 June, 2017, at the Gaylord National Resort and Convention Center in Washington, D.C.
+[![nextconference](/wp-content/uploads/2017/02/nextconference-e1487017702684.jpeg)](/wp-content/uploads/2017/02/nextconference-e1487017702684.jpeg) [Registration for Nutanix .NEXT 2017 in the US is now open.](/viewer/?v=IQAaxfiUYuHLQ5kDhgw1_YoCAWnFF7NUS-SIIcxaC6-iNEE) It will be held from 28 – 30 June, 2017, at the Gaylord National Resort and Convention Center in Washington, D.C.
 
 Last year I really enjoyed Nutanix .NEXT 2016, it was a well organised event and I had some great conversations and was able to catch-up with the vCommunity.
 

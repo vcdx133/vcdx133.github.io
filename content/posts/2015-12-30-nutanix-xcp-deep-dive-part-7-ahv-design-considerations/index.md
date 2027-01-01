@@ -313,7 +313,7 @@ This post will be updated with additional information as part of the [NPX Link-O
 
 **Additional Resources**
 
-- [Nutanix Acropolis Hypervisor Best Practices Guide](/events/watch/?v=IQA039UtjnHsSKX7djWU7-QaAbtSFEpSQxRmgBlusKXA0Zk)
+- [Nutanix Acropolis Hypervisor Best Practices Guide](/viewer/?v=IQA039UtjnHsSKX7djWU7-QaAbtSFEpSQxRmgBlusKXA0Zk)
 - [The Nutanix Bible by Steven Poitras](https://nutanixbible.com)
 - [Nutanix Acropolis App Mobility Fabric Guide](https://portal.nutanix.com/#/page/docs/details?targetId=AMF_Guide-Acr_v4_5:AMF_Guide-Acr_v4_5)
 - Nutanix Acropolis Advanced Administration Guide (need valid support contract)

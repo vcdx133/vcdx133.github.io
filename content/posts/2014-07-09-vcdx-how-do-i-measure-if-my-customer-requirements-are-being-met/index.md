@@ -63,7 +63,7 @@ The same methodology is used for each Physical Design Choice.  Here the Require
 
 Similar to the Logical Design, you will have a series of Physical Design Choices across the blueprint: Compute – CPDCxx, Network – NPDCxx, Storage – SPDCxx, etc.
 
-Now comes the interesting part, the “Pay-Off”, to measure if your design actually meets the Customer Requirements.  You will use a spreadsheet or a document with tables to comb through your design and map the linkages/references to a matrix.  For example: [Customer\_Requirements\_Matrix](/events/watch/?v=IQD_EWlVZVHhSrIEtFp2J9xtAaLvZhYAXCyIo-ks1aaGaOg).
+Now comes the interesting part, the “Pay-Off”, to measure if your design actually meets the Customer Requirements.  You will use a spreadsheet or a document with tables to comb through your design and map the linkages/references to a matrix.  For example: [Customer\_Requirements\_Matrix](/viewer/?v=IQD_EWlVZVHhSrIEtFp2J9xtAaLvZhYAXCyIo-ks1aaGaOg).
 
 You will note that the first table is for the Conceptual Model, where Logical and Physical Design Choices can be mapped.  The second table is for Logical Design Choices, where only Physical Design Choices are mapped.  Any requirements conflicts that you resolved must be highlighted in RED.
 

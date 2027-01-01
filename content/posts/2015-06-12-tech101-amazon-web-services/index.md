@@ -120,6 +120,6 @@ Under The Hood: [AWS uses a heavily customised version of Xen as its hypervisor.
 
 **Additional Resources**
 
-- [CBTnuggets AWS Courses](/events/watch/?v=IQAUjOIp-GDMSIy6HtriOMtaAbZbg71P5PQ6XVsUnqwLUwc)
+- [CBTnuggets AWS Courses](/viewer/?v=IQAUjOIp-GDMSIy6HtriOMtaAbZbg71P5PQ6XVsUnqwLUwc)
 - Pluralsight AWS Courses
 - [AWS Documentation Center](https://aws.amazon.com/documentation/)

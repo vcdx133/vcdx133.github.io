@@ -58,16 +58,16 @@ Any IT professional who wants to develop their skills when not at work, there ar
 | 6 | 1m Cat-6 Patch Cables | SAR 5 | SAR 30 | $8 |
 |  |  | **Total Price** | SAR 16,495 | $4,399 |
 
-**If you are in Riyadh, Saudi Arabia:** Computer Souq, Olaya Street, Riyadh, KSA: [Softland PC Hardware and Accessories](http://www.softland.com.sa) and [Anas AlZaid Trading Company Networks and Wireless](/events/watch/?v=IQACcvuYEG0fRI-v4OEOotJEAaAusyqBrLRBM9Q9jvhaBos) (both stores are directly behind the Golden Tulip on the corner of Makkah and King Fahad Roads).
+**If you are in Riyadh, Saudi Arabia:** Computer Souq, Olaya Street, Riyadh, KSA: [Softland PC Hardware and Accessories](http://www.softland.com.sa) and [Anas AlZaid Trading Company Networks and Wireless](/viewer/?v=IQACcvuYEG0fRI-v4OEOotJEAaAusyqBrLRBM9Q9jvhaBos) (both stores are directly behind the Golden Tulip on the corner of Makkah and King Fahad Roads).
 
 Otherwise, you can order similar from [B&H Photo Video](http://www.bhphotovideo.com) in the US, which are very competitive and deliver world-wide (including KSA).
 
 **Limitations**
 
-- **Hardware is not listed in the [VMware Compatability Guide](/events/watch/?v=IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10).  There is no official support for this hardware configuration with VSAN.**
-- Must use ESXi 5.5 vsanbeta (Build 1439689) – this is because the “AHCI” storage controller driver is [not supported](/events/watch/?v=IQDolSMvkNJqTLkltoITiJU2AcDr9ISfvSCVEx5DhZI_DLI) in ESXi 5.5U1.  It may be fixed in the future, but for now, vsanbeta is the only way to go.  The VSAN beta has finished and the binaries are not publicly available, you will have to source them yourself.
-- You [must install](/events/watch/?v=IQDo5S0eS67MTpmgXp-2gDfnAQOj0MZ_Xflpqj-2Zx7Hp5w) ESXi 5.1 U1 (Build 1065491) and then upgrade it to ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) using esxcli.
-- You must [customise](/events/watch/?v=IQDCu_rIjbfkQJma3ver23HBAYJynhQvO-vjxN-RihPyHrA) the ESXi 5.1 U1 (Build 1065491) image with a driver to support the Intel NIC.  Use [ESXi-Customizer](/events/watch/?v=IQAlFdLiBjgrTb8sW9RR4QzcAXlHeEacSc9BVfNQT2hm7GA).
+- **Hardware is not listed in the [VMware Compatability Guide](/viewer/?v=IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10).  There is no official support for this hardware configuration with VSAN.**
+- Must use ESXi 5.5 vsanbeta (Build 1439689) – this is because the “AHCI” storage controller driver is [not supported](/viewer/?v=IQDolSMvkNJqTLkltoITiJU2AcDr9ISfvSCVEx5DhZI_DLI) in ESXi 5.5U1.  It may be fixed in the future, but for now, vsanbeta is the only way to go.  The VSAN beta has finished and the binaries are not publicly available, you will have to source them yourself.
+- You [must install](/viewer/?v=IQDo5S0eS67MTpmgXp-2gDfnAQOj0MZ_Xflpqj-2Zx7Hp5w) ESXi 5.1 U1 (Build 1065491) and then upgrade it to ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) using esxcli.
+- You must [customise](/viewer/?v=IQDCu_rIjbfkQJma3ver23HBAYJynhQvO-vjxN-RihPyHrA) the ESXi 5.1 U1 (Build 1065491) image with a driver to support the Intel NIC.  Use [ESXi-Customizer](/viewer/?v=IQAlFdLiBjgrTb8sW9RR4QzcAXlHeEacSc9BVfNQT2hm7GA).
 - The ASUS motherboard BIOS cannot be updated using a flash drive, you must use a CDROM for this task.
 - VSAN is quite RAM hungry (4GB/host), you may have to implement 32GB of RAM per host depending on your workload requirements.
 - 10Gb Thunderbolt adapters are not officially supported, hope to get that working for VSAN communications, would be cool to connect a Thunderbolt NAS box. this way also. The [Mac Mini builds](https://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html) use the Ethernet to Thunderbolt adapter to provide a second Gb Ethernet link.
@@ -92,7 +92,7 @@ This configuration guide will get VSAN working with the minimum of fuss.  You c
 2. Connect the SSD and SATA drives to the YELLOW Serial ATA connectors
 3. Configure the BIOS (procedure below)
 4. Install ESXi 5.1 U1 (Build 1065491) from your Flash Drive.  Prepare the flash drive with [UNetbootin](http://unetbootin.sourceforge.net).  Make sure you use the “Shift-O” option and add the “formatwithmbr” option, since this motherboard does not support booting from GPT partitions.  Also make sure your ESXi flash drive is plugged into a USB 2.0 slot, not 3.0.
-5. Format the SSD to copy the ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) to SSD ([or present it via a URL](/events/watch/?v=IQD5Nv-arLQ-RqGFHvZs2zukAY_j3neZeuzjcJoSCikovF0))
+5. Format the SSD to copy the ESXi 5.5 vsanbeta Build 1439689 (“update-from-esxi5.5-vsanbetaref.zip”) to SSD ([or present it via a URL](/viewer/?v=IQD5Nv-arLQ-RqGFHvZs2zukAY_j3neZeuzjcJoSCikovF0))
 6. Enable SSH on each host and upgrade the ESXi version from 5.1 t0 5.5 vsanbeta with the command “esxcli software vib update –depot=/vmfs/volumes/&lt;name>/update-from-esxi5.5-vsanbetaref.zip”.
 7. End result: three Baby Dragons running with ESXi 5.5 vsanbeta, configured with management IPs that you can ping from the PC (Workstation, Fusion, Parallels) where you will initially deploy vCSA to configure VSAN.  If you do not have a PC with this capability, then you will need to install an additional SSD or SATA drive that will become your vCSA staging area (not included in the BoM).
 8. Deploy vCSA, give it an IP and make sure you enable Synchronise Time from VMTools (otherwise the DB init process will fail).
@@ -133,7 +133,7 @@ Host Factory Default Procedure:
 
 **Future Additions**
 
-- Additional SSDs to test [VMware vFRC](/events/watch/?v=IQDlK8dL1JDaSbgfWjV6Z5EbAS5f7xlnQaRDEKGcv0ojkIw) and [PernixData FVP](/events/watch/?v=IQAcsUfNE5GRRaFP068OFLAcASBay1slvJIztWOIecFE6rk) with Shared Storage (iSCSI)
+- Additional SSDs to test [VMware vFRC](/viewer/?v=IQDlK8dL1JDaSbgfWjV6Z5EbAS5f7xlnQaRDEKGcv0ojkIw) and [PernixData FVP](/viewer/?v=IQAcsUfNE5GRRaFP068OFLAcASBay1slvJIztWOIecFE6rk) with Shared Storage (iSCSI)
 - QNAP TS-569 Pro NAS (iSCSI/NFS)
 - Motherboard has 3 PCIe 3.0 slots, 4 PCIe 2.0 slots and room for 6 drives.  So you can add additional Network and Storage hardware that supports PCIe and Serial ATA.
 - The Motherboard, Power Supply and Tower Case have space for additional fans if you increase the cooling load of the Tower.
@@ -157,7 +157,7 @@ vSphere Web Client Cluster Summary (note the high RAM utilisation due to VSAN)
 
 **Other Home Lab resources**
 
-- Adult Dragon home labs: [Michael Webster](https://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](/events/watch/?v=IQDoApAaGCdqTriEfn6EN5oyAbpST-pMZIYZvPbD8BZCgtY), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
-- Junior Dragon home labs: [Frank Denneman](https://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](https://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](/events/watch/?v=IQAcNPa82mHyR5Q7kOVY_pqZAcRioV5ojnTerawB0gvfC_4), [Craig Kilborn](/events/watch/?v=IQDzOVzGkkrrQr6_aliX3_nfARucrFRIt9lHJUuOwJlYGBM)
-- Baby Dragon home labs: [Erik Bussink](https://www.bussink.ch/?p=1450), [Eric Shanks](/events/watch/?v=IQABqZpRw7iJQbifFUnhqUqiARsntkorRuVZ2VBzQCBddkQ), [Chris Wahl](/events/watch/?v=IQCEFcD6jygsQ7RDKW7AABG-AUlFaH-sAZPvoMd7oT5gfHI), [Brian Suhr](/events/watch/?v=IQBcxGpQHpndT6QEYU6B5z1TAYeb0JX7VpsifWPtO4n6WsY), [Phillip Jaenke](/events/watch/?v=IQC1-DaABWCTQKmKsyXIyjyTAeg0I_yoreu-fUt3JlxlXX8), [William Lam](https://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](https://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
-- Configuration Guides: [Erik Bussink](https://www.bussink.ch/?p=1123), [Florian Grehl](https://www.virten.net/2013/12/vsan-lab-with-vmware-workstation-10/), [Cormac Hogan](/events/watch/?v=IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0), [Duncan Epping](/events/watch/?v=IQCYfsbVCVw4T4YU20lqIedHAeYkZVkx5o8qMG6imJee-_I), [Rawlinson Rivera](/events/watch/?v=IQAnKHBT04XsQ4ZEN2xGdxkFAQZOelqft6qMR-RCyo6R_RM)
+- Adult Dragon home labs: [Michael Webster](https://longwhiteclouds.com/2011/08/24/my-lab-environment/), [David Klee](/viewer/?v=IQDoApAaGCdqTriEfn6EN5oyAbpST-pMZIYZvPbD8BZCgtY), [Jason Boche](http://www.boche.net/blog/index.php/lab/)
+- Junior Dragon home labs: [Frank Denneman](https://frankdenneman.nl/2014/03/27/vsphere-5-5-home-lab/), [Josh Odgers](https://www.joshodgers.com/virtual-desktop-vdi/my-lab-part-1/), [Fabio Rapposelli](/viewer/?v=IQAcNPa82mHyR5Q7kOVY_pqZAcRioV5ojnTerawB0gvfC_4), [Craig Kilborn](/viewer/?v=IQDzOVzGkkrrQr6_aliX3_nfARucrFRIt9lHJUuOwJlYGBM)
+- Baby Dragon home labs: [Erik Bussink](https://www.bussink.ch/?p=1450), [Eric Shanks](/viewer/?v=IQABqZpRw7iJQbifFUnhqUqiARsntkorRuVZ2VBzQCBddkQ), [Chris Wahl](/viewer/?v=IQCEFcD6jygsQ7RDKW7AABG-AUlFaH-sAZPvoMd7oT5gfHI), [Brian Suhr](/viewer/?v=IQBcxGpQHpndT6QEYU6B5z1TAYeb0JX7VpsifWPtO4n6WsY), [Phillip Jaenke](/viewer/?v=IQC1-DaABWCTQKmKsyXIyjyTAeg0I_yoreu-fUt3JlxlXX8), [William Lam](https://www.virtuallyghetto.com/2013/09/running-esxi-55-on-apple-mac-mini.html), [Derek Seaman](https://www.derekseaman.com/2013/08/building-haswell-esxi-server-vsan.html)
+- Configuration Guides: [Erik Bussink](https://www.bussink.ch/?p=1123), [Florian Grehl](https://www.virten.net/2013/12/vsan-lab-with-vmware-workstation-10/), [Cormac Hogan](/viewer/?v=IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0), [Duncan Epping](/viewer/?v=IQCYfsbVCVw4T4YU20lqIedHAeYkZVkx5o8qMG6imJee-_I), [Rawlinson Rivera](/viewer/?v=IQAnKHBT04XsQ4ZEN2xGdxkFAQZOelqft6qMR-RCyo6R_RM)

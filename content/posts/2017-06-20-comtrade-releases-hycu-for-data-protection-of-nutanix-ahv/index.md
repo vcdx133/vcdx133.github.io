@@ -20,7 +20,7 @@ featureimage: "feature.jpg"
 
 Today, Comtrade Software has released version 1.0 of their HYCU (pronounced “Haiku” – yes, as in Japanese poetry) data protection solution that integrates natively with Nutanix AHV. I watched their demo and it does seem very easy to use and feature rich.
 
-[Currently, the only other options for Nutanix AHV Data Protection are CommVault IntelliSnap and the native Snapshot and Async-DR features of AHV.](/events/watch/?v=IQDSeOmBUtaZQ4TpZ2_xRxt3AVOkdCexN5kxtsGbFh-05vs) [It also looks like Rubrik recently introduced support for Nutanix AHV as well with Rubrik Alta.](https://www.rubrik.com/introducing-alta-instant-application-availability-modern-enterprise/)
+[Currently, the only other options for Nutanix AHV Data Protection are CommVault IntelliSnap and the native Snapshot and Async-DR features of AHV.](/viewer/?v=IQDSeOmBUtaZQ4TpZ2_xRxt3AVOkdCexN5kxtsGbFh-05vs) [It also looks like Rubrik recently introduced support for Nutanix AHV as well with Rubrik Alta.](https://www.rubrik.com/introducing-alta-instant-application-availability-modern-enterprise/)
 
 The low-down on HYCU:
 
@@ -39,6 +39,6 @@ The low-down on HYCU:
 
 **Additional Resources**
 
-- [HYCU 1.0 User Guide](/events/watch/?v=IQAGanlJG0fYRrWKX9kLpBwhAQ-BXkJMGSC7PWBs8flNBD4)
+- [HYCU 1.0 User Guide](/viewer/?v=IQAGanlJG0fYRrWKX9kLpBwhAQ-BXkJMGSC7PWBs8flNBD4)
 - Learn HYCU Video Series
 - [TryHYCU.com](http://tryhycu.com)

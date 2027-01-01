@@ -19,7 +19,7 @@ showComments: true
 
 [![VCDX-NV](/wp-content/uploads/2026/12/vcdx-nv-e1406976575658.png)](/wp-content/uploads/2026/12/vcdx-nv-e1406976575658.png) In a previous post I have talked about the expected [VCDX program announcements at VMworld 2014](https://vcdx133.com/2014/07/31/vmworld-2014-vcdx-program-announcements/).  There is now a very strong rumour that the first VCDX-NV candidates will be defending their designs next week.  The first batch of **newly minted VCDX-NVs** will likely be celebrated at the **VMworld US – VCDX/vExpert party**.  This was intimated by the [“VCDX-NV” option present in the VCDX/vExpert party registration](/wp-content/uploads/2014/08/vcdx_party.jpg).
 
-From reading the [VMware NSX Training and Certification page](/events/watch/?v=IQDZiZ8rdyq0QZOqzYzhyBsjAbeXjSTgbUqc3-Zmis4YJqs), it appears that there will be three levels to the **VMware Network Virtualisation Certification Program**:
+From reading the [VMware NSX Training and Certification page](/viewer/?v=IQDZiZ8rdyq0QZOqzYzhyBsjAbeXjSTgbUqc3-Zmis4YJqs), it appears that there will be three levels to the **VMware Network Virtualisation Certification Program**:
 
 - VMware Certified Design Expert – Network Virtualisation (**VCDX-NV**) – VMware equivalent to **Cisco CCAr**
 - VMware Certified Implementation Expert – Network Virtualisation (**VCIX-NV**) – VMware equivalent to **Cisco CCIE**
@@ -31,18 +31,18 @@ I am sure the entire VMware community is very eager to review the **blueprints**
 
 Currently, VMware Education have the **“NSX 6.0: Install, Configure and Manage”** course available, with the **“NSX Fast Track”**, “**NSX Integration and Design Best Practices”** and **“NSX Troubleshooting Workshop”** courses announced and on the way.
 
-Furthermore, the VMware community has been frustrated by the lack of access to the NSX 6.0 binaries for home lab testing.  This will soon be rectified for vExperts, where [Eric Nielsen announced on VMware Communities Roundtable Podcast #289 that vExperts would be added to the “NSX approved list in the near future”](/events/watch/?v=IQANaTnvqgMlTJCyJGqEX7ECAdEMCjPH8-lCRV2sxEfi5ew).
+Furthermore, the VMware community has been frustrated by the lack of access to the NSX 6.0 binaries for home lab testing.  This will soon be rectified for vExperts, where [Eric Nielsen announced on VMware Communities Roundtable Podcast #289 that vExperts would be added to the “NSX approved list in the near future”](/viewer/?v=IQANaTnvqgMlTJCyJGqEX7ECAdEMCjPH8-lCRV2sxEfi5ew).
 
 **Other Resources**
 
-- [Wahl Networks – VMware To Offer Hands-On Expert Level Certification for NSX](/events/watch/?v=IQCmbR8H-HeORJIjIRhH3yiwATnN9tvjzwfJ0_HB0Wospks)
-- [Jason Nash – Thoughts on VMware’s Expert-Level Certification Plan](/events/watch/?v=IQA__sVq4hLfTpEBDDnFRMHSATjKdPEMAqi34VgJFSQIlP4)
+- [Wahl Networks – VMware To Offer Hands-On Expert Level Certification for NSX](/viewer/?v=IQCmbR8H-HeORJIjIRhH3yiwATnN9tvjzwfJ0_HB0Wospks)
+- [Jason Nash – Thoughts on VMware’s Expert-Level Certification Plan](/viewer/?v=IQA__sVq4hLfTpEBDDnFRMHSATjKdPEMAqi34VgJFSQIlP4)
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 
-- [VMworld 2014 Homepage](/events/watch/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
-- [VMworld 2014 Registration](/events/watch/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
-- [VMworld 2014 Schedule Builder](/events/watch/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
-- [VMworld 2014 Agenda](/events/watch/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
-- [VMworld 2014 Gatherings](/events/watch/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
+- [VMworld 2014 Homepage](/viewer/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
+- [VMworld 2014 Registration](/viewer/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
+- [VMworld 2014 Schedule Builder](/viewer/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
+- [VMworld 2014 Agenda](/viewer/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
+- [VMworld 2014 Gatherings](/viewer/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
 - [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

@@ -14,7 +14,7 @@ wp_id: 5680
 showComments: true
 ---
 
-**[![NPX logos](/wp-content/uploads/2015/03/npx_logos_combined.png)](/wp-content/uploads/2015/03/npx_logos_combined.png)** Following the style of  [“VCDX Timer”](/events/watch/?v=IQDzGWUFs6WOQbyYp37D53pqAZsw8VnaQ99RBQb6tqerSTI) by [Andrew Mitchell](https://twitter.com/amitchell01), I have created the same for [NPX Candidates wanting to perform mock panel defences with the **NPX Certification Program**](/wp-content/uploads/2015/12/npx_timer.zip).  Many thanks to [Andrew](https://twitter.com/amitchell01) who has graciously allowed me to use his HTML/CSS code as a base template.
+**[![NPX logos](/wp-content/uploads/2015/03/npx_logos_combined.png)](/wp-content/uploads/2015/03/npx_logos_combined.png)** Following the style of  [“VCDX Timer”](/viewer/?v=IQDzGWUFs6WOQbyYp37D53pqAZsw8VnaQ99RBQb6tqerSTI) by [Andrew Mitchell](https://twitter.com/amitchell01), I have created the same for [NPX Candidates wanting to perform mock panel defences with the **NPX Certification Program**](/wp-content/uploads/2015/12/npx_timer.zip).  Many thanks to [Andrew](https://twitter.com/amitchell01) who has graciously allowed me to use his HTML/CSS code as a base template.
 
 Just [download the zip file](/wp-content/uploads/2015/12/npx_timer.zip), decompress and double click the ***NPX\_Timer.html*** file.
 

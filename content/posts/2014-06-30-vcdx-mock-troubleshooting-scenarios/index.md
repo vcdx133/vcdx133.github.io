@@ -27,7 +27,7 @@ This post provides two example VCDX mock troubleshooting scenarios that you can 
 
 Here they are in PDF format:
 
-- [VCDX Mock Troubleshooting Scenario 1](/events/watch/?v=IQADc79dgGCURrveWu_p-AcaAcW5EMzSeWyHQnrjtSxCk1E)
-- [VCDX Mock Troubleshooting Scenario 2](/events/watch/?v=IQAN5-ZO5ZMQS7TXv-QLt4RVAR9PJzGTHVt9OZ3eQOah9Dc)
+- [VCDX Mock Troubleshooting Scenario 1](/viewer/?v=IQADc79dgGCURrveWu_p-AcaAcW5EMzSeWyHQnrjtSxCk1E)
+- [VCDX Mock Troubleshooting Scenario 2](/viewer/?v=IQAN5-ZO5ZMQS7TXv-QLt4RVAR9PJzGTHVt9OZ3eQOah9Dc)
 
-There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication and via [Frank Büchsel](/events/watch/?v=IQCWAIznhOLWS6hFHXn3LPRVAdgGladuHCqvCt-PMmJRZVU).
+There are additional scenarios with a post-event break-down in John Arrasjid’s VCDX Boot Camp publication and via [Frank Büchsel](/viewer/?v=IQCWAIznhOLWS6hFHXn3LPRVAdgGladuHCqvCt-PMmJRZVU).

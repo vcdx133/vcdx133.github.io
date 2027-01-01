@@ -22,7 +22,7 @@ showComments: false
 featureimage: "feature.jpg"
 ---
 
-During my VCDX journey, I searched long and hard for a diagram that showed the components of VMware vSphere ESXi in a “big picture” to enhance my understanding.  The closest I could find was in the VMware vSphere: Optimise and Scale training manual (page 66 – [Image also here Section 4.1](/events/watch/?v=IQB-kuZsMZnBQKxI1NkONqRXAd8rfJ2toKRuUvr4F-C6UHo)), but it lacked detail.  So I collated all that I could find into this diagram, which is a very handy one to have when troubleshooting vSphere issues. (#**VCDX HINT, HINT!)**
+During my VCDX journey, I searched long and hard for a diagram that showed the components of VMware vSphere ESXi in a “big picture” to enhance my understanding.  The closest I could find was in the VMware vSphere: Optimise and Scale training manual (page 66 – [Image also here Section 4.1](/viewer/?v=IQB-kuZsMZnBQKxI1NkONqRXAd8rfJ2toKRuUvr4F-C6UHo)), but it lacked detail.  So I collated all that I could find into this diagram, which is a very handy one to have when troubleshooting vSphere issues. (#**VCDX HINT, HINT!)**
 
 This diagram illustrates the four fundamental layers of vSphere (click on image for the high resolution version):
 
@@ -37,9 +37,9 @@ The vSphere Management and Automation layers (vCenter, vCOPs, vCD, vCAC, etc.) a
 
 The following sites provided the details of each stack and should be used for additional information:
 
-- [VMware vCloud Networking Poster](/events/watch/?v=IQBNyPKLmLL4Q6nty7e13NiRAUJPXKoIm3Wrxt-qQCXmiOY)
-- [VMware vSphere: Optimise and Scale Training Course](/events/watch/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0)
-- [Interpreting esxtop statistics](/events/watch/?v=IQB-kuZsMZnBQKxI1NkONqRXAd8rfJ2toKRuUvr4F-C6UHo)
+- [VMware vCloud Networking Poster](/viewer/?v=IQBNyPKLmLL4Q6nty7e13NiRAUJPXKoIm3Wrxt-qQCXmiOY)
+- [VMware vSphere: Optimise and Scale Training Course](/viewer/?v=IQBsy6A72KpKQaX-7SronpyuAZqaiCrj1iT3cysZGoPUPM0)
+- [Interpreting esxtop statistics](/viewer/?v=IQB-kuZsMZnBQKxI1NkONqRXAd8rfJ2toKRuUvr4F-C6UHo)
 - [Troubleshooting Storage Performance in vSphere Part 1](https://blogs.vmware.com/vsphere/2012/05/troubleshooting-storage-performance-in-vsphere-part-1-the-basics.html)
 - [To which host-level latency statistic is the SIOC congestion threshold related?](https://frankdenneman.nl/2012/07/23/to-which-host-level-latency-statistic-is-the-sioc-congestion-threshold-related/)
 - ESX Disk I/O Stack

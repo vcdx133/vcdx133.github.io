@@ -25,4 +25,4 @@ VMware has announced **VMware Integrated OpenStack 4.0** today.
 - Firewall-as-a-Service
 - Live resize of VMs
 - CPU pinning
-- More information here: [Introducing VMware Integrated OpenStack 4.0](/events/watch/?v=IQDc_G4fyidSQL9hqOBPb36uAYHCTeVTvD5Ui9M4R9PTluQ)
+- More information here: [Introducing VMware Integrated OpenStack 4.0](/viewer/?v=IQDc_G4fyidSQL9hqOBPb36uAYHCTeVTvD5Ui9M4R9PTluQ)

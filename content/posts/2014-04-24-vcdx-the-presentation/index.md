@@ -50,7 +50,7 @@ As soon as you have answered the question, continue delivering your presentation
 
 Make sure you:
 
-- Practice standing whilst presenting with the [VCDX timer](/events/watch/?v=IQDzGWUFs6WOQbyYp37D53pqAZsw8VnaQ99RBQb6tqerSTI) running on a tablet
+- Practice standing whilst presenting with the [VCDX timer](/viewer/?v=IQDzGWUFs6WOQbyYp37D53pqAZsw8VnaQ99RBQb6tqerSTI) running on a tablet
 - Develop your presentation style; Eliminate any rocking, fidgeting, hand wringing, “umming”, “ahhing” or blathering
 - Use a remote mouse with a laser pointer
 - Get used to checking the timer to see how much time is remaining

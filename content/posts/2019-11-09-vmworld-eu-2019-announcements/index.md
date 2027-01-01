@@ -18,14 +18,14 @@ The following announcements where made at VMworld EU 2019 last week. VMware cont
 **In a nutshell:**
 
 - [VMworld EU 2019 session recordings are available.](https://github.com/lamw/vmworld2019-session-urls/blob/master/vmworld-eu-vmc-playback-urls.md)
-- [Workspace ONE “Day Zero” enhancements for users.](/events/watch/?v=IQCAcE7adROOTI_M1UTgmcwzAejwtxHSW7YW_5Py8E2gqpk)
-- [Workspace ONE Zero Trust Security model.](/events/watch/?v=IQA8H-nTvst8SZqX-JCbK4NgAXgisC5yk11VYUahuBkCE5I)
+- [Workspace ONE “Day Zero” enhancements for users.](/viewer/?v=IQCAcE7adROOTI_M1UTgmcwzAejwtxHSW7YW_5Py8E2gqpk)
+- [Workspace ONE Zero Trust Security model.](/viewer/?v=IQA8H-nTvst8SZqX-JCbK4NgAXgisC5yk11VYUahuBkCE5I)
 - [Workspace ONE integration with Microsoft Endpoint Manager.](https://blogs.vmware.com/euc/2019/11/workspace-one-microsoft-endpoint-manager.html)
 - Tanzu improvements.
-- [Project Maestro: Cloud Orchestrator for Cloud Service Providers.](/events/watch/?v=IQAFfY7KAEa3TqWBhZURa7uPAaAocpBNub00Vaxi1MXttAM)
-- [Cloud Director service (vCD SaaS) added to VMC.](/events/watch/?v=IQDZiEsADKkgSImQjaWeiDYTAdnK-lqqH6hDAPjdSoM7lWE)
+- [Project Maestro: Cloud Orchestrator for Cloud Service Providers.](/viewer/?v=IQAFfY7KAEa3TqWBhZURa7uPAaAocpBNub00Vaxi1MXttAM)
+- [Cloud Director service (vCD SaaS) added to VMC.](/viewer/?v=IQDZiEsADKkgSImQjaWeiDYTAdnK-lqqH6hDAPjdSoM7lWE)
 - [NSX Distributed IDS/IPS.](https://blogs.vmware.com/networkvirtualization/2019/11/extending-intrinsic-security.html)
 - vROps Cloud Beta announced, sign up here.
-- [Project Magna (Self-Driving Data Center with AI/ML engine) Beta announced, sign up here.](/events/watch/?v=IQCapFvD4uw5ToRcj96vagTnAfM3l67n5s02izuuCGTxbFw)
+- [Project Magna (Self-Driving Data Center with AI/ML engine) Beta announced, sign up here.](/viewer/?v=IQCapFvD4uw5ToRcj96vagTnAfM3l67n5s02izuuCGTxbFw)
 - [VMware Cloud Foundation 3.9 announced.](https://www.vmware.com/products/cloud-foundation.html)
-- [vRNI 5.1 (and vRNI Cloud) announced.](/events/watch/?v=IQBSiAsyUFLDRrxqWFLHdIC3AQyixx2iR0102TanA0Y64HI)
+- [vRNI 5.1 (and vRNI Cloud) announced.](/viewer/?v=IQBSiAsyUFLDRrxqWFLHdIC3AQyixx2iR0102TanA0Y64HI)

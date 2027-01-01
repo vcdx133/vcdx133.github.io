@@ -61,8 +61,8 @@ Here is a picture of CLETOP fiber cleaners (male and female) and a WWG Optical P
 **Additional Information:**
 
 - [Cisco 10Gigabit Ethernet SFP Module Data Sheet](http://www.cisco.com/c/en/us/products/collateral/interfaces-modules/transceiver-modules/data_sheet_c78-455693.pdf)
-- [Modulation techniques for 100Gb systems](/events/watch/?v=IQC6Z2shASFBRZ5yHZaO7x-RAcByOJ7gyN_b3uVjb7m_Q0s)
+- [Modulation techniques for 100Gb systems](/viewer/?v=IQC6Z2shASFBRZ5yHZaO7x-RAcByOJ7gyN_b3uVjb7m_Q0s)
 - [RP Photonics Encyclopedia](https://www.rp-photonics.com/fibers.html)
 - Alcatel-Lucent DWDM Article
 - [HubTechInsight](https://hubtechinsider.wordpress.com/2009/06/04/the-advantages-and-disadvantages-of-fiber-optics/) – Advantages and Disadvantages of Fiber Optics
-- [Cross-section of Submarine Fiber Cable](/events/watch/?v=IQA7GsGNyyH7RZlO6MBNEasDARjvE1_TS1i_lq6Bs9YgYL0)
+- [Cross-section of Submarine Fiber Cable](/viewer/?v=IQA7GsGNyyH7RZlO6MBNEasDARjvE1_TS1i_lq6Bs9YgYL0)

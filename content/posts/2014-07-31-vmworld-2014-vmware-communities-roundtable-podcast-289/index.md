@@ -17,7 +17,7 @@ wp_id: 1384
 showComments: false
 ---
 
-Yesterday I was very lucky to be a guest on the [VMware Communities Roundtable Podcast](/events/watch/?v=IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) to talk about my joint VMworld session with [Paul Chambre](https://twitter.com/paulchambre):
+Yesterday I was very lucky to be a guest on the [VMware Communities Roundtable Podcast](/viewer/?v=IQAik6mvtmhZQbrhdvAt5OnsAU4MDJZYuFfRS3UXlYvkKIE) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) to talk about my joint VMworld session with [Paul Chambre](https://twitter.com/paulchambre):
 
 - MGT2240 – Automate Your Cloud’s Configuration and Compliance Audits to Find Unexpected Changes and Save Time – Thursday, 28 Aug, 10:30am to 11:30am.
 
@@ -25,9 +25,9 @@ If you want to learn about how to use the VMware vCloud Management suite for con
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 
-- [VMworld 2014 Homepage](/events/watch/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
-- [VMworld 2014 Registration](/events/watch/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
-- [VMworld 2014 Schedule Builder](/events/watch/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
-- [VMworld 2014 Agenda](/events/watch/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
-- [VMworld 2014 Gatherings](/events/watch/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
+- [VMworld 2014 Homepage](/viewer/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
+- [VMworld 2014 Registration](/viewer/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
+- [VMworld 2014 Schedule Builder](/viewer/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
+- [VMworld 2014 Agenda](/viewer/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
+- [VMworld 2014 Gatherings](/viewer/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
 - [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

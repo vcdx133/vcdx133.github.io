@@ -13,20 +13,20 @@ wp_id: 9524
 showComments: true
 ---
 
-I took the [Advanced Design VMware Cloud Management & Automation 2021 Exam](/events/watch/?v=IQAzoxSbMY2ASLl25HYX6B0nAVpi-ON161pXw7--E4OvIE8) recently and these are the study links I used:
+I took the [Advanced Design VMware Cloud Management & Automation 2021 Exam](/viewer/?v=IQAzoxSbMY2ASLl25HYX6B0nAVpi-ON161pXw7--E4OvIE8) recently and these are the study links I used:
 
-- [VMware Architecture and Design for Cloud Operations and Automation with VVD 6.2](/events/watch/?v=IQCwkgUw3YW5QoDd5Qrl0UduAXMM_GcN1s7logOB1QWwpVo)
-- [VMware vRealize Suite and vCloud Suite Licensing & Features](/events/watch/?v=IQBPS56QfD-cTbyZjnp8y15CATEPHnuIPydjyDiy8DS-6Kg)
-- [VMware Validated Design 6.2 Release Notes](/events/watch/?v=IQA1TNzZ8rfTSrhUTAWCJwN3AdNsgNb85bvxQPTzndYfqVs)
-- [VMware vRealize Operations Cloud Release Notes](/events/watch/?v=IQAVkQlCJLh5Tr2pzYHykVAbATvLfr56JAQQXp9Ekgd8O38)
-- [VMware vRealize Log Insight Cloud Release Notes](/events/watch/?v=IQATIX4iPEHbSJfdQ9BOLIkqAWsjakvME6yZP-Y85plkZg4)
-- [VMware vRealize Automation Cloud Release Notes](/events/watch/?v=IQD6ouxlPRp_TL1BcBUTw2JEAR5_lmK1lz8ppQSCrfNCZMg)
-- [VMware vRealize Suite Lifecycle Manager 8.2 Release Notes](/events/watch/?v=IQD4LcjAL8cSR5bqhs103sgCARPdeNpzs_OhjrIkhIHRsB4)
-- [VMware vRealize Operations Manager 8.2 Release Notes](/events/watch/?v=IQBh6xUunxT8QZtFNlJj2GhTAVU_R5bq42CnSyym4rYwx9g)
-- [VMware vRealize Log Insight 8.2 Release Notes](/events/watch/?v=IQDFVs_wXsueQKDqbOXcaKIIAZLD0Q1UfihJRfF3REWFQ3g)
-- [VMware vRealize Automation 8.2 Release Notes](/events/watch/?v=IQCr8tB5fNhPRrNRH7WdrX-FAf0YVvMmIj_QGpn0PfjkgDI)
+- [VMware Architecture and Design for Cloud Operations and Automation with VVD 6.2](/viewer/?v=IQCwkgUw3YW5QoDd5Qrl0UduAXMM_GcN1s7logOB1QWwpVo)
+- [VMware vRealize Suite and vCloud Suite Licensing & Features](/viewer/?v=IQBPS56QfD-cTbyZjnp8y15CATEPHnuIPydjyDiy8DS-6Kg)
+- [VMware Validated Design 6.2 Release Notes](/viewer/?v=IQA1TNzZ8rfTSrhUTAWCJwN3AdNsgNb85bvxQPTzndYfqVs)
+- [VMware vRealize Operations Cloud Release Notes](/viewer/?v=IQAVkQlCJLh5Tr2pzYHykVAbATvLfr56JAQQXp9Ekgd8O38)
+- [VMware vRealize Log Insight Cloud Release Notes](/viewer/?v=IQATIX4iPEHbSJfdQ9BOLIkqAWsjakvME6yZP-Y85plkZg4)
+- [VMware vRealize Automation Cloud Release Notes](/viewer/?v=IQD6ouxlPRp_TL1BcBUTw2JEAR5_lmK1lz8ppQSCrfNCZMg)
+- [VMware vRealize Suite Lifecycle Manager 8.2 Release Notes](/viewer/?v=IQD4LcjAL8cSR5bqhs103sgCARPdeNpzs_OhjrIkhIHRsB4)
+- [VMware vRealize Operations Manager 8.2 Release Notes](/viewer/?v=IQBh6xUunxT8QZtFNlJj2GhTAVU_R5bq42CnSyym4rYwx9g)
+- [VMware vRealize Log Insight 8.2 Release Notes](/viewer/?v=IQDFVs_wXsueQKDqbOXcaKIIAZLD0Q1UfihJRfF3REWFQ3g)
+- [VMware vRealize Automation 8.2 Release Notes](/viewer/?v=IQCr8tB5fNhPRrNRH7WdrX-FAf0YVvMmIj_QGpn0PfjkgDI)
 - [VMware Product Interoperability Matrices](https://www.vmware.com/resources/compatibility/sim/interop_matrix.php)
 - [VMware Compatibility Guide](https://www.vmware.com/resources/compatibility/search.php)
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/events/watch/?v=IQAWDHv13-6_Rab6NNpviBDoActS10FD7bJfGqOKO_5GiS8)
-- [Visualizing the Conceptual Model for IT Architecture](/events/watch/?v=IQDVvmslYFG1Rawv8A3duXIOAWmWXA7ttqosaIsmyHolvd8)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/viewer/?v=IQAWDHv13-6_Rab6NNpviBDoActS10FD7bJfGqOKO_5GiS8)
+- [Visualizing the Conceptual Model for IT Architecture](/viewer/?v=IQDVvmslYFG1Rawv8A3duXIOAWmWXA7ttqosaIsmyHolvd8)
 - NOTE: Understanding the last 2 blog posts is essential to being effective in this exam.

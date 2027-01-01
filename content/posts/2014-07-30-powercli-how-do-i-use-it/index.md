@@ -40,7 +40,7 @@ PowerCLI is an interface from VMware that integrates vCenter with Windows PowerS
 
 **How do I Install PowerCLI?**
 
-1. Download the “vSphere PowerCLI” package from [my.vmware.com](/events/watch/?v=IQAaiwi2KXfkTKIM1Abig1PhAUQUl21oOcDk3FXyNuQnPxg).  Select “Downloads” and search for “vSphere PowerCLI”.
+1. Download the “vSphere PowerCLI” package from [my.vmware.com](/viewer/?v=IQAaiwi2KXfkTKIM1Abig1PhAUQUl21oOcDk3FXyNuQnPxg).  Select “Downloads” and search for “vSphere PowerCLI”.
 2. Install PowerCLI on your vCenter server (Windows Server 2012 R2, Windows Server 2012, Windows Server 2008 R2).
 3. Verify that your “Programs and Features” window has the “VMware Remote Console Plugin 5.1”, “VMware vSphere PowerCLI” and “VMware VIX” entries.
 4. Open a PowerShell windows (Run as Administrator) and type **“set-executionpolicy -executionpolicy RemoteSigned”**.
@@ -110,12 +110,12 @@ If you are using VADP for Backup/Recovery, make sure this script does not execut
 
 **Other Resources**
 
-- [VMware PowerCLI Product Page](/events/watch/?v=IQCqsPsJl7JaSalvy9uHdM2OAenCU22y3rg_0IGIgCsLw-k)
-- [VMware PowerCLI Blog](/events/watch/?v=IQB6DTVW7xsOTIer1e-1NGVBAZoWxfsxXpbPjuaiyMx5kng)
-- [VMware PowerCLI 5.1 Poster](/events/watch/?v=IQBd4zXr-dK-T5FeWUfctCwIAbIyIPtyzCYQvfmbm-vclD4)
+- [VMware PowerCLI Product Page](/viewer/?v=IQCqsPsJl7JaSalvy9uHdM2OAenCU22y3rg_0IGIgCsLw-k)
+- [VMware PowerCLI Blog](/viewer/?v=IQB6DTVW7xsOTIer1e-1NGVBAZoWxfsxXpbPjuaiyMx5kng)
+- [VMware PowerCLI 5.1 Poster](/viewer/?v=IQBd4zXr-dK-T5FeWUfctCwIAbIyIPtyzCYQvfmbm-vclD4)
 - [VMware vSphere PowerCLI Reference](https://www.amazon.com/dp/0470890797?tag=arnivanlies-20&camp=14573&creative=327641&linkCode=as1&creativeASIN=0470890797&adid=1Z7SWZ0X65ZV4PYEQ2ER&)
 - [VMware Comunity PowerPack](https://www.virtu-al.net/featured-scripts/vmware-powerpack/)
-- [Arnem Van Lieshout](/events/watch/?v=IQAmVE-P4Zz7Q5AzVb1CNcK_AaRFxm2ybnR_eSwcDEa2v48)
+- [Arnem Van Lieshout](/viewer/?v=IQAmVE-P4Zz7Q5AzVb1CNcK_AaRFxm2ybnR_eSwcDEa2v48)
 - [Luc Dekens](https://www.lucd.info)
 - [Jonathan Medd](https://www.jonathanmedd.net)
 - [Arne Fokkema](https://ict-freak.nl)

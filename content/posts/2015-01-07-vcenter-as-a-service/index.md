@@ -23,10 +23,10 @@ Those of you who use VMware products extensively know that vSphere is the bedroc
 
 **So why is vCenter Server still so complicated?**  VMware are moving in the right direction with increased configuration limits for the vCenter Server Appliance, but they still have a long way to go.
 
-[Your availability options as of vSphere 5.5](/events/watch/?v=IQCVjCOJgZM3TYZuvzbzqhMbAVHsk0GSP8tbuOo1SbM5e0A) ([vSphere 6 is still out of bounds](/2014/10/03/vsphere-6-0-rc-still-under-nda/)):
+[Your availability options as of vSphere 5.5](/viewer/?v=IQCVjCOJgZM3TYZuvzbzqhMbAVHsk0GSP8tbuOo1SbM5e0A) ([vSphere 6 is still out of bounds](/2014/10/03/vsphere-6-0-rc-still-under-nda/)):
 
 - **vSphere HA – Host, VM and App protection** – provides better than three 9s of availability, albeit with a vCenter restart and protecting yourself during upgrades is complicated.
-- **[Continue to use vCenter Heart Beat](/events/watch/?v=IQD-DymGUcjOR4hLiRMWbPZeAcX1dg37arR8JLY76LvRm08)** (assuming you already own it – End of Sale 06/14, End of Support 09/18) – better than four 9s of availability, expensive and complicated.
+- **[Continue to use vCenter Heart Beat](/viewer/?v=IQD-DymGUcjOR4hLiRMWbPZeAcX1dg37arR8JLY76LvRm08)** (assuming you already own it – End of Sale 06/14, End of Support 09/18) – better than four 9s of availability, expensive and complicated.
 - **Buy Neverfail to protect vCenter** (this is under the hood of vCHB) – same comments as previous point.
 - **Use Microsoft Clustering, Microsoft SQL Server 2012 Always-On (DB protection) or Veritas Cluster Services (VCS)** – better than four 9s of availabilty, but complicated and expensive!  (Disclaimer – I have never used VCS).
 
@@ -61,6 +61,6 @@ Which translates into the following **Technical Requirements**:
 Additional Resources:
 
 - [What VMware’s EOL of vCenter Server Heartbeat means for availability? by Julian Wood (coincidentally a guest on this vSoup Podcast episode)](https://www.wooditwork.com/2014/06/06/vmwares-eol-vcenter-server-heartbeat-means-availability/)
-- [vCenter Server – Solutions to increase the availability by Andrea Mauro](/events/watch/?v=IQARpmoVscNkQpOg1FQ-y_EsAWo5Jizc4zGUJ4qyLJdViSc)
+- [vCenter Server – Solutions to increase the availability by Andrea Mauro](/viewer/?v=IQARpmoVscNkQpOg1FQ-y_EsAWo5Jizc4zGUJ4qyLJdViSc)
 - [Protecting vCenter Server – HA or Heartbeat? by Duncan Epping](https://www.yellow-bricks.com/2012/09/19/protecting-vcenter-server-ha-or-heartbeat/)
-- [VMware vCenter Server 5.5 Deployment Guide White Paper by Justin King of VMware](/events/watch/?v=IQCLf-F3wUQ0T5_cufJRXbPCAcgGWVsxSaPoXZveQXjDJHw)
+- [VMware vCenter Server 5.5 Deployment Guide White Paper by Justin King of VMware](/viewer/?v=IQCLf-F3wUQ0T5_cufJRXbPCAcgGWVsxSaPoXZveQXjDJHw)

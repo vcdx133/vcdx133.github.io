@@ -18,23 +18,23 @@ showComments: false
 
 ###
 
-I took the [Advanced Design VMware vSphere 8.0 Exam](/events/watch/?v=IQC4e_6zokqeT6nmcT68IFjsAToBk9AhUq6aEGmS8hHSWQg) at VMware Explore US 2023 (50% event discount) and the VMware Exam Guide did not have active resource hyperlinks for each item in the PDF. Here they are, plus some additional ones I used:
+I took the [Advanced Design VMware vSphere 8.0 Exam](/viewer/?v=IQC4e_6zokqeT6nmcT68IFjsAToBk9AhUq6aEGmS8hHSWQg) at VMware Explore US 2023 (50% event discount) and the VMware Exam Guide did not have active resource hyperlinks for each item in the PDF. Here they are, plus some additional ones I used:
 
-- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/events/watch/?v=IQCNms_fvFIuRrFq1q6H_gKNAcd41Of2_iSJ5dT-2hPR2q8)
-- [Visualizing the Conceptual Model for IT Architecture](/events/watch/?v=IQDg1AUPWUzpT7vsIWn44VU0AZL-58t9KgqvwSzspFyI5SY)
+- [Breaking down the conceptual design, RCARs and AMPRS …. VCDX style](/viewer/?v=IQCNms_fvFIuRrFq1q6H_gKNAcd41Of2_iSJ5dT-2hPR2q8)
+- [Visualizing the Conceptual Model for IT Architecture](/viewer/?v=IQDg1AUPWUzpT7vsIWn44VU0AZL-58t9KgqvwSzspFyI5SY)
 - NOTE: Understanding the first 2 blog posts is essential to being effective in this exam.
-- [VMware vSphere 8.0 documentation](/events/watch/?v=IQAN_oLkbetkT6AUdlOFCcidASpcGQQa847zVAcZAuPloG4)
-- [VMware Cloud Foundation documentation](/events/watch/?v=IQAbhNIqo9TFTaDC2eZW0dOUARAYDWCKYh9sYS-DfpyNoFo)
-- [VMware Validated Solutions for VMware Cloud Foundation](/events/watch/?v=IQAbhNIqo9TFTaDC2eZW0dOUARAYDWCKYh9sYS-DfpyNoFo)
-- [VMware Validated Design](/events/watch/?v=IQBk4UTg8gSYT75lnIvnOD88Ab0lol7iCr_q3g8gbqxN8cM)
-- [VMware Tools documentation](/events/watch/?v=IQCPKzKP2Lu0QoBd9h8BjAg_ATdgOeli-j-j5JBwbAYvc3A)
+- [VMware vSphere 8.0 documentation](/viewer/?v=IQAN_oLkbetkT6AUdlOFCcidASpcGQQa847zVAcZAuPloG4)
+- [VMware Cloud Foundation documentation](/viewer/?v=IQAbhNIqo9TFTaDC2eZW0dOUARAYDWCKYh9sYS-DfpyNoFo)
+- [VMware Validated Solutions for VMware Cloud Foundation](/viewer/?v=IQAbhNIqo9TFTaDC2eZW0dOUARAYDWCKYh9sYS-DfpyNoFo)
+- [VMware Validated Design](/viewer/?v=IQBk4UTg8gSYT75lnIvnOD88Ab0lol7iCr_q3g8gbqxN8cM)
+- [VMware Tools documentation](/viewer/?v=IQCPKzKP2Lu0QoBd9h8BjAg_ATdgOeli-j-j5JBwbAYvc3A)
 - Migrating VMFS 5 datastore to VMFS 6 datastore (2147824)
 - Installing and upgrading the latest version of VMware Tools on existing hosts (2129825)
 - VMware Multipathing policies in ESXi/ESX (1011340)
 - SSH Daemon Sandboxing VOB in vSphere 8.0 release (87386)
-- [Frequently Asked Questions (FAQ) – VMware Validated Solutions](/events/watch/?v=IQAnT0g_hZXTR67iPg2zblWdAfLLJJhFZrp37AQ58T8MVjk)
-- [VMware vSphere 8 Virtual Machine Security Parameters](/events/watch/?v=IQBHknsENOgdQaBO5lM1Wts9AaaIbKCDy5dtUXfmJbwpLNg)
-- [What’s New in vSphere 8?](/events/watch/?v=IQD41M6CNKAQSJ9SXT6mPk56ATpQmk-1zRZf2EkDOrD6NR4)
+- [Frequently Asked Questions (FAQ) – VMware Validated Solutions](/viewer/?v=IQAnT0g_hZXTR67iPg2zblWdAfLLJJhFZrp37AQ58T8MVjk)
+- [VMware vSphere 8 Virtual Machine Security Parameters](/viewer/?v=IQBHknsENOgdQaBO5lM1Wts9AaaIbKCDy5dtUXfmJbwpLNg)
+- [What’s New in vSphere 8?](/viewer/?v=IQD41M6CNKAQSJ9SXT6mPk56ATpQmk-1zRZf2EkDOrD6NR4)
 - [Performance Best Practices for VMware vSphere 8.0](https://www.vmware.com/techpapers/2022/vsphere-esxi-vcenter-server-80-performance-best-practices.html)
 - [VMware vSphere 8.0 Virtual Topology](https://www.vmware.com/techpapers/2022/vsphere8-virtual-topology-perf.html)
 - [VMware vSphere 8.0 Configuration Maximums](https://configmax.esp.vmware.com/guest?vmwareproduct=vSphere&release=vSphere%208.0&categories=1-0,4-0,5-10,5-9,6-0,7-0,8-0,9-0,10-0,11-0,2-0,70-58,71-0,3-0,151-129)

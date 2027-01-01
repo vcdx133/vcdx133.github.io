@@ -26,7 +26,7 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 5. [vSphere 6.5 Basics – Part 5 – Upgrade vCSA 6.0 to vCSA 6.5](https://vcdx133.com/2017/04/17/vsphere-6-5-basics-part-5-upgrade-vcsa-6-0-to-vcsa-6-5/)
 6. [vSphere 6.5 Basics – Part 6 – Build a vCenter HA cluster](https://vcdx133.com/2017/03/21/vsphere-6-5-basics-part-6-build-a-vcenter-ha-cluster/)
 
-[This post has been constructed using the ESXi 6.5.0a (Build 4887370) release.](/events/watch/?v=IQBBMcCCS_DdS7vrHPcegzIbAfba2zucQ-zfbCKFtUX7XVs)
+[This post has been constructed using the ESXi 6.5.0a (Build 4887370) release.](/viewer/?v=IQBBMcCCS_DdS7vrHPcegzIbAfba2zucQ-zfbCKFtUX7XVs)
 
 **Prerequisites**
 
@@ -73,6 +73,6 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 2. Accept any SSL Certificate exceptions.
 3. Enter the credentials (username “root” and the password configured during the installation process).
 4. The Navigator screen should be presented with the Host, Manage and Monitor options.
-5. [To download and install the latest ESXi Embedded Host Client, visit the VMware Fling page.](/events/watch/?v=IQDPXy0eVlu2RIsm-L_UNT5KAcCwkEaAVcBY3Ncp8naLEYk)
+5. [To download and install the latest ESXi Embedded Host Client, visit the VMware Fling page.](/viewer/?v=IQDPXy0eVlu2RIsm-L_UNT5KAcCwkEaAVcBY3Ncp8naLEYk)
 
 [![esxi6-5_h1](/wp-content/uploads/2017/03/esxi6-5_h1.jpeg)](/wp-content/uploads/2017/03/esxi6-5_h1.jpeg) [![esxi6-5_h2](/wp-content/uploads/2017/03/esxi6-5_h2.jpeg)](/wp-content/uploads/2017/03/esxi6-5_h2.jpeg)

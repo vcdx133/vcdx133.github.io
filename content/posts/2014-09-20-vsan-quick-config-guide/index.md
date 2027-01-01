@@ -55,8 +55,8 @@ Five months ago I [built my home lab with VSAN](https://vcdx133.com/2014/05/23/b
 
 **Additional Resources**
 
-- [VMware vSphere 5.5 Documentation “Working with Virtual SAN”](/events/watch/?v=IQD3rs1XbS8qTY5ut06sczK_AeGbpHK0tjuBjyTEND7aATI)
-- [Rawlinson Rivera VSAN collection](/events/watch/?v=IQDt6CaCMZsqRo9N-hoQORlPAaeGfKhlOY-a3Kz4QcPPKmE)
-- [Cormac Hogan VSAN collection](/events/watch/?v=IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0)
-- [Duncan Epping VSAN collection](/events/watch/?v=IQCYfsbVCVw4T4YU20lqIedHAeYkZVkx5o8qMG6imJee-_I)
+- [VMware vSphere 5.5 Documentation “Working with Virtual SAN”](/viewer/?v=IQD3rs1XbS8qTY5ut06sczK_AeGbpHK0tjuBjyTEND7aATI)
+- [Rawlinson Rivera VSAN collection](/viewer/?v=IQDt6CaCMZsqRo9N-hoQORlPAaeGfKhlOY-a3Kz4QcPPKmE)
+- [Cormac Hogan VSAN collection](/viewer/?v=IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0)
+- [Duncan Epping VSAN collection](/viewer/?v=IQCYfsbVCVw4T4YU20lqIedHAeYkZVkx5o8qMG6imJee-_I)
 - [Essential Virtual SAN (VSAN): Administrator’s Guide to VMware Virtual SAN by Duncan Epping and Cormac Hogan](https://www.pearsonitcertification.com/store/essential-virtual-san-vsan-administrators-guide-to-9780133854992?c3ch=LinkShare&c3nid=hGFDm*RwAoc)

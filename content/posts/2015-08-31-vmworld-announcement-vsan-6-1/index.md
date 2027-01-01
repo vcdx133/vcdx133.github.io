@@ -31,7 +31,7 @@ VMware Virtual SAN version 6.1 has been announced.  This is the third evolution
 - Disk Group Bulk Claiming & Disk Claiming per Tier
 - Stretched Cluster Configuration & Health Monitoring
 - VSAN Health Check Plug-in Out-of-box
-- [Official VMware Press Release](/events/watch/?v=IQBQ1FZfF8N4R70w8b3xdqdWAXl2DaVCNRvAw-uA0nCCfAI)
+- [Official VMware Press Release](/viewer/?v=IQBQ1FZfF8N4R70w8b3xdqdWAXl2DaVCNRvAw-uA0nCCfAI)
 
 **Screenshots:**
 
@@ -39,10 +39,10 @@ VMware Virtual SAN version 6.1 has been announced.  This is the third evolution
 
 **The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
 
-- [VMworld 2015 Homepage](/events/watch/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
+- [VMworld 2015 Homepage](/viewer/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
 - VMworld 2015 Registration
 - VMworld 2015 Schedule Builder
-- [VMworld 2015 Agenda](/events/watch/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
-- [VMworld 2015 Gatherings](/events/watch/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
-- [VMworld 2015 Official Bloggers](/events/watch/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
+- [VMworld 2015 Agenda](/viewer/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
+- [VMworld 2015 Gatherings](/viewer/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
+- [VMworld 2015 Official Bloggers](/viewer/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
 - VMworld 2015 Social Stream

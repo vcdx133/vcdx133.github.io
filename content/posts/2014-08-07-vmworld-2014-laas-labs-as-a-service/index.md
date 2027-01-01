@@ -21,7 +21,7 @@ wp_id: 1510
 showComments: false
 ---
 
-[![HOL](/wp-content/uploads/2014/08/hol.jpg)](/wp-content/uploads/2014/08/hol.jpg) On the latest [VMware Communities Roundtable Podcast](/events/watch/?v=IQANaTnvqgMlTJCyJGqEX7ECAdEMCjPH8-lCRV2sxEfi5ew) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) podcast (Episode #290), Dave Rollins announced updates to the [Hands-On-Lab](https://labs.hol.vmware.com/HOL/catalogs/) program:
+[![HOL](/wp-content/uploads/2014/08/hol.jpg)](/wp-content/uploads/2014/08/hol.jpg) On the latest [VMware Communities Roundtable Podcast](/viewer/?v=IQANaTnvqgMlTJCyJGqEX7ECAdEMCjPH8-lCRV2sxEfi5ew) ([iTunes](https://itunes.apple.com/us/podcast/vmware-communities-roundtable/id292461263?mt=2)) podcast (Episode #290), Dave Rollins announced updates to the [Hands-On-Lab](https://labs.hol.vmware.com/HOL/catalogs/) program:
 
 - [**2013 HOL Catalog**](https://labs.hol.vmware.com/HOL/catalogs/) – Still available on the Internet.
 - **2014 HOL Catalog** – Third round of Beta testing has been completed in readiness for VMworld 2014.
@@ -41,9 +41,9 @@ For the best BYOD HOL experience, I have found that Mozilla FireFox is the ideal
 
 **The clock is ticking, register for VMworld US 2014, plan your travel and reserve your sessions:**
 
-- [VMworld 2014 Homepage](/events/watch/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
-- [VMworld 2014 Registration](/events/watch/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
-- [VMworld 2014 Schedule Builder](/events/watch/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
-- [VMworld 2014 Agenda](/events/watch/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
-- [VMworld 2014 Gatherings](/events/watch/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
+- [VMworld 2014 Homepage](/viewer/?v=IQA9X0frMsK1SJ5ZwSZd9KWNAX8ocG0CGiBwBcd9iL961UM)
+- [VMworld 2014 Registration](/viewer/?v=IQAeXW4-t1oIT6ogVAr5WOFjAcRQNZpViTcGMLee79dRARk)
+- [VMworld 2014 Schedule Builder](/viewer/?v=IQCogwgs2M6nQJABHHASvNatAXs0gkqrNtIoK3_7J4Nk7XQ)
+- [VMworld 2014 Agenda](/viewer/?v=IQB73KjS99K1Q7wMLRyQ_g7dAaWtv36cEI4tjle3N1FcFh8)
+- [VMworld 2014 Gatherings](/viewer/?v=IQDqlGP-MFGzSqjbkmC8LOASASn5oL-6RH2BdoiaSqalrBE)
 - [VMworld 2014 Spousetivities](https://www.eventbrite.com/e/vmworld-2014-spousetivities-san-francisco-tickets-12198817993)

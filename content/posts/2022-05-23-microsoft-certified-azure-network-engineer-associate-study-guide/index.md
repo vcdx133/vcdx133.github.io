@@ -15,7 +15,7 @@ showComments: false
 
 I took the [Microsoft Certified Azure Network Engineer Associate exam](https://docs.microsoft.com/en-us/learn/certifications/azure-network-engineer-associate/) recently and these are the study resources I used:
 
-- [Pluralsight Microsoft Azure Network Engineer: Design, Implement, and Manage Hybrid Networking (including labs)](/events/watch/?v=IQCHIwEW-99LR6BeJvHc_sreAeoyTnF2afBw0c8emCSzFnU)
+- [Pluralsight Microsoft Azure Network Engineer: Design, Implement, and Manage Hybrid Networking (including labs)](/viewer/?v=IQCHIwEW-99LR6BeJvHc_sreAeoyTnF2afBw0c8emCSzFnU)
 - [Microsoft Learning AZ-700 Designing and Implementing Microsoft Azure Networking Solutions (free)](https://docs.microsoft.com/en-us/learn/paths/design-implement-microsoft-azure-networking-solutions-az-700/)
 - [Official Microsoft Certified Azure Network Engineer Associate Practice Exam](https://www.mindhub.com/az-700-designing-and-implementing-azure-networking-solutions-microsoft-official-practice-test/p/MU-AZ-700)
 - [Microsoft Azure Reference Architectures](https://docs.microsoft.com/en-us/azure/architecture/browse/)
@@ -23,7 +23,7 @@ I took the [Microsoft Certified Azure Network Engineer Associate exam](https://
 - [Microsoft Azure Well-Architected Framework](https://docs.microsoft.com/en-us/azure/architecture/framework/)
 - [Microsoft Azure Cloud Adoption Framework](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/)
 - [Microsoft Azure Assessments](https://docs.microsoft.com/en-us/assessments/)
-- [Microsoft Azure Podcast](/events/watch/?v=IQC3yHPDdOaAR4ZoccVWKbc_Adh_1HuBbDABtFeL8ZzDGb4)
+- [Microsoft Azure Podcast](/viewer/?v=IQC3yHPDdOaAR4ZoccVWKbc_Adh_1HuBbDABtFeL8ZzDGb4)
 - Having a generalist understanding of networking (CCNA level) is necessary to be successful with this certification (e.g. DNS, DHCP, RFC 1918 private networks, public networks – ARIN/RIPE, CIDR subnets, firewall rules, Static and BGP routing, NATing, Load Balancing, IEEE 802.1q VLANs, etc.).
 - I do not have Azure ExpressRoute in my lab, this was the most challenging part of my study. I had to rely upon videos and documentation to learn about the service, where normally I learn by building, breaking and fixing a service.
 - This exam is over 2 hours long and you should have plenty of time to fully read and review each of the 38 questions. Time management is important and using the Flag Question feature of the test platform is the best way to maintain your momentum by answering the questions you are completely sure of and then circling back later to the ones that require more thought (these are the ones you flag). NOTE: Flagging is not supported for all question types (see next point).

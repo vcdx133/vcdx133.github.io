@@ -34,22 +34,22 @@ Until I go through and list each individual blog post from an author, you can cl
 
 # **Official VMware vRealize Suite Resources**
 
-- [VMware vRealize Suite Overview](/events/watch/?v=IQDXDQOeQLiOTqryvRT7g7zAAZXxzqfOo3KI3UE03iRXO6M)
-- [VMware vRealize Suite Features](/events/watch/?v=IQBnVdW22OUqQ6g7uTQ0By-ZAaJWJmIiAI8vdmUKb-4PeIU)
-- [VMware vRealize Suite Resources Page](/events/watch/?v=IQBTt7S2Hja0QKsqiOe3JKvrAWT0ijydnrSSkU_MgGMdag0)
-- [VMware vRealize Suite Documentation Center](/events/watch/?v=IQCsXEJ8Y0mFSKhu2vgEcZtrAdrW8UiI2hM9bLqn4fT38hc)
-- [VMware vRealize Suite Support Center](/events/watch/?v=IQDKF52qStiGTLBKtMNjiAyLAVuj92qeQlh9YtitL-KvACk)
+- [VMware vRealize Suite Overview](/viewer/?v=IQDXDQOeQLiOTqryvRT7g7zAAZXxzqfOo3KI3UE03iRXO6M)
+- [VMware vRealize Suite Features](/viewer/?v=IQBnVdW22OUqQ6g7uTQ0By-ZAaJWJmIiAI8vdmUKb-4PeIU)
+- [VMware vRealize Suite Resources Page](/viewer/?v=IQBTt7S2Hja0QKsqiOe3JKvrAWT0ijydnrSSkU_MgGMdag0)
+- [VMware vRealize Suite Documentation Center](/viewer/?v=IQCsXEJ8Y0mFSKhu2vgEcZtrAdrW8UiI2hM9bLqn4fT38hc)
+- [VMware vRealize Suite Support Center](/viewer/?v=IQDKF52qStiGTLBKtMNjiAyLAVuj92qeQlh9YtitL-KvACk)
 - [VMware Cloud Management TV](https://www.youtube.com/channel/UCKON30YeSGIeqsueMYgEa9A)
-- [VMware Product Interoperability Matrixes](/events/watch/?v=IQA3CIKpHk4ISKGd69TZYuVZAeGMkofqqyUEXbFlqdQXnU4)
+- [VMware Product Interoperability Matrixes](/viewer/?v=IQA3CIKpHk4ISKGd69TZYuVZAeGMkofqqyUEXbFlqdQXnU4)
 - [VMware Hands On Labs](https://labs.hol.vmware.com/HOL/catalogs/?src=vmw_so_vex_rvand_772)
 - [VMware Cloud Management Blog](http://blogs.vmware.com/management/?src=vmw_so_vex_rvand_772)
-- [VMware vCloud Architecture Toolkit Blog](/events/watch/?v=IQCOJo_OIiyFQZ0XgA3VErzEARAgzFzaZ9nLrBGhjfY4iyw)
-- [VMware Education – vRealize Suite Training and Certification](/events/watch/?v=IQD-bdYBTzqpR7jMrA-abiYxAXg5B6XFklKspsIi0qXNmEE)
-- [VMware SDDC on Twitter](/events/watch/?v=IQDIXrs6cx5NTqcNrHIHIdugAaLoSt0WnE5jOxELaxbTDhE)
-- [VMware vCloud on Twitter](/events/watch/?v=IQAEdk3B1MI4TZ6LKFQteur0AeohEV4Mjfz75GLEFjar--Q)
-- [VMware on Facebook](/events/watch/?v=IQBEiAJEWsR9TY273i6DPt-dAdPH57oY1EFVfkQQViGEB4w)
+- [VMware vCloud Architecture Toolkit Blog](/viewer/?v=IQCOJo_OIiyFQZ0XgA3VErzEARAgzFzaZ9nLrBGhjfY4iyw)
+- [VMware Education – vRealize Suite Training and Certification](/viewer/?v=IQD-bdYBTzqpR7jMrA-abiYxAXg5B6XFklKspsIi0qXNmEE)
+- [VMware SDDC on Twitter](/viewer/?v=IQDIXrs6cx5NTqcNrHIHIdugAaLoSt0WnE5jOxELaxbTDhE)
+- [VMware vCloud on Twitter](/viewer/?v=IQAEdk3B1MI4TZ6LKFQteur0AeohEV4Mjfz75GLEFjar--Q)
+- [VMware on Facebook](/viewer/?v=IQBEiAJEWsR9TY273i6DPt-dAdPH57oY1EFVfkQQViGEB4w)
 - [VMware Cloud Foundation](https://www.vmware.com/products/cloud-foundation.html?src=vmw_so_vex_rvand_772)
-- [VMware Validated Designs](/events/watch/?v=IQAoUMOytQnmTrP75QQltmxRARCplFYfrH-dA2i2B_RCNwY)
+- [VMware Validated Designs](/viewer/?v=IQAoUMOytQnmTrP75QQltmxRARCplFYfrH-dA2i2B_RCNwY)
 
 # **VMware vRealize Automation**
 
@@ -84,7 +84,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 **vRA posts by Grant Orchard**
 
 - The Unofficial vRA Guide (learnvra.com)
-- [The Little Black Book of vCAC](/events/watch/?v=IQAkAJimmCzNRp32zEV5F4E2AaX_-HOKBXzjPPtlvTKUbp4)
+- [The Little Black Book of vCAC](/viewer/?v=IQAkAJimmCzNRp32zEV5F4E2AaX_-HOKBXzjPPtlvTKUbp4)
 - [A Visual Guide to vRA7 Permissions](https://grantorchard.com/vcac/concepts/a-visual-guide-to-vra7-permissions/)
 - [vRA without Windows – The Business Group API](https://grantorchard.com/vcac/concepts/vra-without-windows-business-group-api/)
 - [vRA 6.1 API – Catalog Requests](https://grantorchard.com/vcac/concepts/vra-6-1-api-catalog-requests/)
@@ -112,15 +112,15 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [vRA and NSX – Part 3, Security Groups and Policies](https://www.virtualjad.com/2016/07/vra-and-nsx-part-3-security-groups-and-policies.html)
 - More coming soon.
 
-[**vRA posts by VMGuru**](/events/watch/?v=IQClw923KCRWS6ROnSL5QUg6AXRpKzynz1sscG8s0XwoBzk)
+[**vRA posts by VMGuru**](/viewer/?v=IQClw923KCRWS6ROnSL5QUg6AXRpKzynz1sscG8s0XwoBzk)
 
-- [How to transfer vRealize Automation payload to Orchestrator](/events/watch/?v=IQBVR_waeNYhT4y1lqEUO1MFAU9s6F38NbSUJjA68TO4PLg)
-- [vRealize Automation 7 – New Architecture & Installation](/events/watch/?v=IQDaNIxZCL3TR7_2cMk3DsPWAfQH48kgqMUgTzBuIhuSUVE)
-- [vRealize Automation 7 – Improved Authentication](/events/watch/?v=IQDedjr8j2aHS6i0c23Cw9iQAW5-ELH9dibFGBqVBu3SPuU)
-- [vRealize Automation 7 – Converged Blueprints](/events/watch/?v=IQDeNlqcb8_OR4zjSK8rhFs-AXqOHNxQddxJ3-EnyjA2Rdg)
-- [Setup a vCloud Air Endpoint in vRealize Automation](/events/watch/?v=IQD1mNqqjgqrT6MBB0OgN2x5AbInyrPCy597y_7kKLhteek)
-- [Setup Postgres database high availability for vRealize Automation](/events/watch/?v=IQD6Kc_sQtNYRZUNVe7Y4hW4AViI2Ti1GGYhm1oTcZfpFMM)
-- [Setup vRealize Automation Cost profiles & currency](/events/watch/?v=IQCsC0elgiWtTZh7umLshsEOARhWwxP8almRu4BzNASEHCI)
+- [How to transfer vRealize Automation payload to Orchestrator](/viewer/?v=IQBVR_waeNYhT4y1lqEUO1MFAU9s6F38NbSUJjA68TO4PLg)
+- [vRealize Automation 7 – New Architecture & Installation](/viewer/?v=IQDaNIxZCL3TR7_2cMk3DsPWAfQH48kgqMUgTzBuIhuSUVE)
+- [vRealize Automation 7 – Improved Authentication](/viewer/?v=IQDedjr8j2aHS6i0c23Cw9iQAW5-ELH9dibFGBqVBu3SPuU)
+- [vRealize Automation 7 – Converged Blueprints](/viewer/?v=IQDeNlqcb8_OR4zjSK8rhFs-AXqOHNxQddxJ3-EnyjA2Rdg)
+- [Setup a vCloud Air Endpoint in vRealize Automation](/viewer/?v=IQD1mNqqjgqrT6MBB0OgN2x5AbInyrPCy597y_7kKLhteek)
+- [Setup Postgres database high availability for vRealize Automation](/viewer/?v=IQD6Kc_sQtNYRZUNVe7Y4hW4AViI2Ti1GGYhm1oTcZfpFMM)
+- [Setup vRealize Automation Cost profiles & currency](/viewer/?v=IQCsC0elgiWtTZh7umLshsEOARhWwxP8almRu4BzNASEHCI)
 - More coming soon.
 
 [**vRA posts by Eric Shanks**](https://theithollow.com/2016/01/11/vrealize-automation-7-guide/)
@@ -159,47 +159,47 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [Requesting Certificates for vRealize Automation Components](https://thesaffageek.co.uk/2015/03/23/requesting-certificates-for-vrealize-automation-components/)
 - [vRealize Automation 6.x Resources](https://thesaffageek.co.uk/2014/12/02/vrealize-automation-6-x-resources/)
 
-[**vRA posts by Hany Michael (hypervizor.com)**](/events/watch/?v=IQDYE5ddYukmRrRMLVsortZwAYL-XQdYx-GtYOVJ5LZx59s)
+[**vRA posts by Hany Michael (hypervizor.com)**](/viewer/?v=IQDYE5ddYukmRrRMLVsortZwAYL-XQdYx-GtYOVJ5LZx59s)
 
 - Coming soon.
 
-[**vRA posts by Hany Michael (networkskyx.com)**](/events/watch/?v=IQAOJjuzbsMiR4Hlqq9RaEMQAXwRiiG3nXyJhQkN6VAa-jU)
+[**vRA posts by Hany Michael (networkskyx.com)**](/viewer/?v=IQAOJjuzbsMiR4Hlqq9RaEMQAXwRiiG3nXyJhQkN6VAa-jU)
 
 - Coming soon.
 
-[**vRA posts by Michael Rudloff**](/events/watch/?v=IQAzZQ4sdHJuS4JpQ-vVk3hOAYn11FAQ-jNZLaLi2Kas_4o)
+[**vRA posts by Michael Rudloff**](/viewer/?v=IQAzZQ4sdHJuS4JpQ-vVk3hOAYn11FAQ-jNZLaLi2Kas_4o)
 
 - Coming soon.
 
-**[vRA posts by Ben King](/events/watch/?v=IQBo0VL-jXStQqrgacvowxjRAWmXHVA2xLZYVDBRlLg3KC8)**
+**[vRA posts by Ben King](/viewer/?v=IQBo0VL-jXStQqrgacvowxjRAWmXHVA2xLZYVDBRlLg3KC8)**
 
 - Coming soon.
 
-[**vRA posts by Jonathan Frappier**](/events/watch/?v=IQDnZNHhwv6-SIW2Fp4I5PNDAWN2eari9MuJmyFRINi8xJQ)
+[**vRA posts by Jonathan Frappier**](/viewer/?v=IQDnZNHhwv6-SIW2Fp4I5PNDAWN2eari9MuJmyFRINi8xJQ)
 
-- [Adding Stand Alone Hyper-V – vRealize Automation Series Part 16](/events/watch/?v=IQDMpI6Tq5AZT66W9sei6_qoAbMBWHRkxpAnSTcBA5nPo4Q)
-- [Create a Logical Template – Application Services Series Part 3](/events/watch/?v=IQAz8pje-btGR7xzyIMXgYSPAeIN4oB0IgjqMUEXmp2Rx5E)
-- [Create an Application Blueprint – Application Services Series Part 4](/events/watch/?v=IQDckVtggbLjR7i6lms_cZKHAcz6wVtghEN3pWn5-jnw_gg)
-- [Create a Deployment Environment – Application Services Series Part 2](/events/watch/?v=IQDzkbwR9Ep3SrAmLffqhTH1AWm7PxE4P05VyBFS_TD5lZA)
-- [Create a New Cloud Provider – Application Services Series Part 1](/events/watch/?v=IQBJzw9FOzQtTr5vu-6pR92QAe0t0FxmBtQrowI7qbCigr0)
-- [Creating Entitlements – vRealize Automation Series Part 15](/events/watch/?v=IQBWgjivemoBSq02luh4hm2mAU92dWq6EPxokJE8MAxSoXY)
-- [Adding Blueprints from vSphere Templates – vRealize Automation Series Part 14](/events/watch/?v=IQCOLsx1XhnjTZAN2es5tiZdAatRA4xOHmhVIHDXYfZFSB0)
-- [Preparing vSphere Templates – vRealize Automation Series Part 13](/events/watch/?v=IQDr3tMfo_qiQI6PZnMc1gMDAUoMgDmPoQcknABMaXn5JmQ)
-- [Deploying Application Services – vRealize Automation Series Part 12](/events/watch/?v=IQDqyiWMLZrNQ4TWLEDlv9wfAZ2amxlX302KMoOuvGrV9yw)
-- [Creating Reservations – vRealize Automation Series Part 11](/events/watch/?v=IQCRebBDwwJgQLSTwwbQcwdtAXHFGdwI0bKJ2WAusbWkPME)
-- [Adding Business Groups – vRealize Automation Series Part 10](/events/watch/?v=IQBj5jbotUwYR7TTKE-fQ2UGAakeRTUhYSoI1X4i5K9jkZQ)
-- [Configure Fabric Groups – vRealize Automation Series Part 9](/events/watch/?v=IQB0XofBX9w6RJMkMaIqFlD-AUlqIVo-CKMNmA4jxrMyCl0)
-- [Add vCenter Endpoint – vRealize Automation Series Part 8](/events/watch/?v=IQDYIGnZ_S2mRbpvvT1efi0HAWoZ4ORSkjHRWGnQtrqLoq8)
-- [Configure vRealize Permissions – vRealize Automation Series Part 7](/events/watch/?v=IQADKjPQvjSzRYrQ_xi4jo37AQ9HBV7MiTLuMoFw9mV-llI)
-- [Install vRealize Automation IaaS SQL 2014 Installation – vRealize Automation Series Part 5](/events/watch/?v=IQBRfoCYBFe-T4oUEy7AghDbAYB1f-o0ZJ1ZPc1rpbbH2JE)
-- [Install vRealize Automation IaaS Installation – vRealize Automation Series Part 6](/events/watch/?v=IQCVMwKu2Iz1QaWG8cNuz8BjAR0NSa6Saha3Q1m7UntSkxE)
-- [Install vRealize Automation IaaS Preparation – vRealize Automation Series Part 4](/events/watch/?v=IQDGzziB44YORYc3Q7SGjKG8AeTPCkbJsTtnqu7zua0MqtE)
-- [Configure the vRealize Automation Appliance – vRealize Automation Series Part 3](/events/watch/?v=IQATNb6ohAHSRbD0xL4RQjZ6AQzp9w5Rfl0dfg_Is0y7X8k)
-- [Deploy the vRealize Automation Appliance – vRealize Automation Series Part 2](/events/watch/?v=IQD24_aNtISOTIDJ5aJj3DR0AdxuNWgBLzfhGb-6f-Fstv0)
-- [vSphere SSO or vRA Identity Appliance – vRealize Automation Series Part 1](/events/watch/?v=IQDkLPD_52mZTZAZCsj4y9QjAW2eJzassN8i2gLzH379Lyc)
-- [VMware Workstation Home Lab Setup Part 9 – Importing VCSA via vSphere Client](/events/watch/?v=IQDmp2RWAG0jSZSrSmq9VaHdARuItQzg9LoRTTJ_KLBjqS4)
-- [Configure rsyslog in vCAC vRA appliance to send to a syslog server](/events/watch/?v=IQCnbl--RN8wTrGwsfZVYbzkAZQK-OixUiP_O5fo5-Zw5wk)
-- [vCAC vRA Tenant Identity Store – User and Group search DN base](/events/watch/?v=IQBwjbMI55QnRbh_XxP_H6I_AcIY6XfzEqtX3-37a45FNN4)
+- [Adding Stand Alone Hyper-V – vRealize Automation Series Part 16](/viewer/?v=IQDMpI6Tq5AZT66W9sei6_qoAbMBWHRkxpAnSTcBA5nPo4Q)
+- [Create a Logical Template – Application Services Series Part 3](/viewer/?v=IQAz8pje-btGR7xzyIMXgYSPAeIN4oB0IgjqMUEXmp2Rx5E)
+- [Create an Application Blueprint – Application Services Series Part 4](/viewer/?v=IQDckVtggbLjR7i6lms_cZKHAcz6wVtghEN3pWn5-jnw_gg)
+- [Create a Deployment Environment – Application Services Series Part 2](/viewer/?v=IQDzkbwR9Ep3SrAmLffqhTH1AWm7PxE4P05VyBFS_TD5lZA)
+- [Create a New Cloud Provider – Application Services Series Part 1](/viewer/?v=IQBJzw9FOzQtTr5vu-6pR92QAe0t0FxmBtQrowI7qbCigr0)
+- [Creating Entitlements – vRealize Automation Series Part 15](/viewer/?v=IQBWgjivemoBSq02luh4hm2mAU92dWq6EPxokJE8MAxSoXY)
+- [Adding Blueprints from vSphere Templates – vRealize Automation Series Part 14](/viewer/?v=IQCOLsx1XhnjTZAN2es5tiZdAatRA4xOHmhVIHDXYfZFSB0)
+- [Preparing vSphere Templates – vRealize Automation Series Part 13](/viewer/?v=IQDr3tMfo_qiQI6PZnMc1gMDAUoMgDmPoQcknABMaXn5JmQ)
+- [Deploying Application Services – vRealize Automation Series Part 12](/viewer/?v=IQDqyiWMLZrNQ4TWLEDlv9wfAZ2amxlX302KMoOuvGrV9yw)
+- [Creating Reservations – vRealize Automation Series Part 11](/viewer/?v=IQCRebBDwwJgQLSTwwbQcwdtAXHFGdwI0bKJ2WAusbWkPME)
+- [Adding Business Groups – vRealize Automation Series Part 10](/viewer/?v=IQBj5jbotUwYR7TTKE-fQ2UGAakeRTUhYSoI1X4i5K9jkZQ)
+- [Configure Fabric Groups – vRealize Automation Series Part 9](/viewer/?v=IQB0XofBX9w6RJMkMaIqFlD-AUlqIVo-CKMNmA4jxrMyCl0)
+- [Add vCenter Endpoint – vRealize Automation Series Part 8](/viewer/?v=IQDYIGnZ_S2mRbpvvT1efi0HAWoZ4ORSkjHRWGnQtrqLoq8)
+- [Configure vRealize Permissions – vRealize Automation Series Part 7](/viewer/?v=IQADKjPQvjSzRYrQ_xi4jo37AQ9HBV7MiTLuMoFw9mV-llI)
+- [Install vRealize Automation IaaS SQL 2014 Installation – vRealize Automation Series Part 5](/viewer/?v=IQBRfoCYBFe-T4oUEy7AghDbAYB1f-o0ZJ1ZPc1rpbbH2JE)
+- [Install vRealize Automation IaaS Installation – vRealize Automation Series Part 6](/viewer/?v=IQCVMwKu2Iz1QaWG8cNuz8BjAR0NSa6Saha3Q1m7UntSkxE)
+- [Install vRealize Automation IaaS Preparation – vRealize Automation Series Part 4](/viewer/?v=IQDGzziB44YORYc3Q7SGjKG8AeTPCkbJsTtnqu7zua0MqtE)
+- [Configure the vRealize Automation Appliance – vRealize Automation Series Part 3](/viewer/?v=IQATNb6ohAHSRbD0xL4RQjZ6AQzp9w5Rfl0dfg_Is0y7X8k)
+- [Deploy the vRealize Automation Appliance – vRealize Automation Series Part 2](/viewer/?v=IQD24_aNtISOTIDJ5aJj3DR0AdxuNWgBLzfhGb-6f-Fstv0)
+- [vSphere SSO or vRA Identity Appliance – vRealize Automation Series Part 1](/viewer/?v=IQDkLPD_52mZTZAZCsj4y9QjAW2eJzassN8i2gLzH379Lyc)
+- [VMware Workstation Home Lab Setup Part 9 – Importing VCSA via vSphere Client](/viewer/?v=IQDmp2RWAG0jSZSrSmq9VaHdARuItQzg9LoRTTJ_KLBjqS4)
+- [Configure rsyslog in vCAC vRA appliance to send to a syslog server](/viewer/?v=IQCnbl--RN8wTrGwsfZVYbzkAZQK-OixUiP_O5fo5-Zw5wk)
+- [vCAC vRA Tenant Identity Store – User and Group search DN base](/viewer/?v=IQBwjbMI55QnRbh_XxP_H6I_AcIY6XfzEqtX3-37a45FNN4)
 
 # **VMware vRealize Operations**
 
@@ -253,7 +253,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [Guest Post : vRealize Operations Manager Metric Guide!](https://vxpresss.blogspot.in/2015/09/guest-post-vrealize-operations-manager.html)
 - [Monitor Datastores using the Datastore Usage Dashboard in vROps.](https://vxpresss.blogspot.in/2015/07/monitor-datastores-using-datastore.html)
 - [Use vRealize Operations to Monitor the Health of VSAN.](https://vxpresss.blogspot.in/2015/08/use-vrealize-operations-to-monitor.html)
-- [Part 13: The Power of Alert Definitions in vRealize Operations Manager 6.0!](/events/watch/?v=IQDoJquhEfZSSI5YjTlS_NixAdZ5W6l3pZ_phWaRnq1Bs-U)
+- [Part 13: The Power of Alert Definitions in vRealize Operations Manager 6.0!](/viewer/?v=IQDoJquhEfZSSI5YjTlS_NixAdZ5W6l3pZ_phWaRnq1Bs-U)
 - [The return of the One Click Cluster Capacity Dashboard on vROps 6.0](https://vxpresss.blogspot.in/2015/04/the-return-of-one-click-cluster.html)
 - [Catching up with World Cup Cricket 2015 using vRealize Operations Manager 6.0](https://vxpresss.blogspot.in/2015/02/catching-up-with-world-cup-cricket-2015.html)
 - [Part 12: Monitoring Goals in vRealize Operations Manager 6.0](https://vxpresss.blogspot.in/2015/02/part-12-monitoring-goals-in-vrealize.html)
@@ -304,7 +304,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [Part 14: Can I deploy Deploy vROps Cluster Nodes Across Two Sites?](https://vxpresss.blogspot.in/2015/04/part-14-can-i-deploy-deploy-vrops.html)
 - [Part 6: vRealize Operations 6.0 – Am I missing the Badge Scores?](https://vxpresss.blogspot.in/2014/12/part-6-vrealize-operations-60-am-i.html)
 
-**[vROps posts by Iwan Rahabok](/events/watch/?v=IQDrVvW5GW3CT7QKiqeAarGeAffPcH0fD699VkNO2CQ6uP8)**
+**[vROps posts by Iwan Rahabok](/viewer/?v=IQDrVvW5GW3CT7QKiqeAarGeAffPcH0fD699VkNO2CQ6uP8)**
 
 - Coming soon.
 
@@ -316,7 +316,7 @@ I have included vRA 7.x and vRA/vCAC 6.x posts. vCAC 5.x posts have been exclude
 - [vRops 6.1 – Installation, configuration and licensing tips](https://www.viktorious.nl/2015/11/11/vrealize-operations-6-1-installation-configuration-and-licensing-tips/)
 - [vCops: Building a custom dashboard using the vCops NetApp adapter](https://www.viktorious.nl/2014/07/01/custom-dashboard-vcops-netapp-adapter/)
 
-[**vROps posts by Sam McGeown**](/events/watch/?v=IQCB5sOgleQiS5mc-LqNnoi-AfG6Gs3DsJRtgSI9DCVg504)
+[**vROps posts by Sam McGeown**](/viewer/?v=IQCB5sOgleQiS5mc-LqNnoi-AfG6Gs3DsJRtgSI9DCVg504)
 
 - Coming soon.
 
@@ -369,10 +369,10 @@ Coming soon.
 
 # **Publications**
 
-- [Mastering vRealize Automation 6.2 by J.Powell](/events/watch/?v=IQDdVOr7SRCySKQx3hqajkSUAbHQtzcaTevk6faCHMxxqoI)
-- [Learning VMware vRealize Automation by Sriram Rajendran](/events/watch/?v=IQCypolPaMuMS7T7Tg2LT7AZAYGu6jyIqIOGofal7oPFUos)
+- [Mastering vRealize Automation 6.2 by J.Powell](/viewer/?v=IQDdVOr7SRCySKQx3hqajkSUAbHQtzcaTevk6faCHMxxqoI)
+- [Learning VMware vRealize Automation by Sriram Rajendran](/viewer/?v=IQCypolPaMuMS7T7Tg2LT7AZAYGu6jyIqIOGofal7oPFUos)
 - [VMware vRealize Automation Handbook by Guido, Jens-Henrik & Constantin Soeldner](https://www.amazon.com/VMware-vRealize-Automation-Handbook-Implementing/dp/1515264335)
-- [VMware vRealize Operations Essentials by Matthew Steiner](/events/watch/?v=IQC2uHmKNOqqRakGYbzTGIy-AUf5ssc9WzUYpfDi4jn7KC8)
-- [VMware vRealize Operations Performance and Capacity Management by Iwan Rahabok](/events/watch/?v=IQA7rgkdC9tKTIMWdlTtIMWaAemkXxKyxlVQTWH1qx1ppkE)
+- [VMware vRealize Operations Essentials by Matthew Steiner](/viewer/?v=IQC2uHmKNOqqRakGYbzTGIy-AUf5ssc9WzUYpfDi4jn7KC8)
+- [VMware vRealize Operations Performance and Capacity Management by Iwan Rahabok](/viewer/?v=IQA7rgkdC9tKTIMWdlTtIMWaAemkXxKyxlVQTWH1qx1ppkE)
 - [Mastering vRealize Operations Manager by Scott Norris and Christian Slater](https://www.amazon.com/Mastering-vRealize-Operations-Manager-Norris/dp/1784392545)
 - [VMware vRealize Orchestrator Cookbook by Daniel Lengenhan](https://www.amazon.com/VMware-vRealize-Orchestrator-Cookbook-Langenhan/dp/1784392243)

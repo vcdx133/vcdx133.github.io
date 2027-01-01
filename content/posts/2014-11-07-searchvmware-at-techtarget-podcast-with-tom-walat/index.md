@@ -15,4 +15,4 @@ wp_id: 3075
 showComments: false
 ---
 
-I recently had a great chat with [Tom Walat](http://www.techtarget.com/contributor/Tom-Walat) from [SearchVMware at TechTarget](/events/watch/?v=IQDNVrml_lW2TKZ7oTqSqWu7AU8t_3wsKHKNi39-SwEsOZg), have a [listen to the podcast here](/events/watch/?v=IQCtHE_52hsdSLxc8Oa3aqnNAVG_U5EFaBUmZ5gBuv0JteE).
+I recently had a great chat with [Tom Walat](http://www.techtarget.com/contributor/Tom-Walat) from [SearchVMware at TechTarget](/viewer/?v=IQDNVrml_lW2TKZ7oTqSqWu7AU8t_3wsKHKNi39-SwEsOZg), have a [listen to the podcast here](/viewer/?v=IQCtHE_52hsdSLxc8Oa3aqnNAVG_U5EFaBUmZ5gBuv0JteE).

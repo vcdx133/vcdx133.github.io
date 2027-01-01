@@ -35,7 +35,7 @@ Today I took the **VCIX-NV exam (VCXN610)** and failed with a score of 277/500 (
 **What does it take to pass the exam?**  Aside from the obvious “know the blueprint”, my advice is this:
 
 - Read the following **VCDX Study Plans for [Network](https://vcdx133.com/2014/04/24/vcdx-study-plan-networking/) and [Security](https://vcdx133.com/2014/04/24/vcdx-study-plan-security/).**  If these lists make no sense to you, consider taking the courses for CCNA and CCNP to understand the fundamentals of networking and security.
-- Take the **[Pluralsight NSX courses by Jason Nash](/events/watch/?v=IQBVwnggeiUGTbiJcaklTfsFAWOfulfBSM8spwaI-QrsWcQ)**, they have enough information and lab demonstrations to understand most of the VCIX-NV blueprint.  Currently DFW, API and Service Composer are not covered in detail.  If you have the budget, take the [VMware NSX ICM course instead](/events/watch/?v=IQDZiZ8rdyq0QZOqzYzhyBsjAbeXjSTgbUqc3-Zmis4YJqs).
+- Take the **[Pluralsight NSX courses by Jason Nash](/viewer/?v=IQBVwnggeiUGTbiJcaklTfsFAWOfulfBSM8spwaI-QrsWcQ)**, they have enough information and lab demonstrations to understand most of the VCIX-NV blueprint.  Currently DFW, API and Service Composer are not covered in detail.  If you have the budget, take the [VMware NSX ICM course instead](/viewer/?v=IQDZiZ8rdyq0QZOqzYzhyBsjAbeXjSTgbUqc3-Zmis4YJqs).
 - Follow the [HOL NSX lab guides](https://labs.hol.vmware.com/HOL/catalogs/?src=vmw_so_vex_rvand_772), there is **enough information here to fill in most of the gaps.**
 - Go to the **Education section of the [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)** for loads of study and certification material.
 - Use the **[HOL for building and testing each component of NSX-v](https://labs.hol.vmware.com/HOL/catalogs/?src=vmw_so_vex_rvand_772).**  You can perform most tasks except for the NSX Manager install and NSX-v upgrades.  You can **reserve each lab for 4 hours and 40 minutes (with two time extensions)**, delete every NSX component except for the NSX manager, delete the vCenter-NSX Manager relationship and start from scratch.
@@ -52,5 +52,5 @@ I normally attend the Global Knowledge test center on Al-Oroubah Road, however T
 
 - [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
 - [NSX-v – Troubleshooting Deep Dive by Rene Van Den Bedem (@vcdx133)](https://vcdx133.com/2015/05/14/nsx-v-troubleshooting-deep-dive/)
-- [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](/events/watch/?v=IQBe8S4IVw0nToftDU9HIaYxAewClEb3T71VgfhuYJJvnhQ)
-- [NSX Compendium by Network Inferno](/events/watch/?v=IQB4GDssMGbuSqlQhHhjbR3jAWoQHpheaIeh09zYIlnnpEU)
+- [The (Un)Official VMware VCIX-NV Study Guide by LostDomain.org](/viewer/?v=IQBe8S4IVw0nToftDU9HIaYxAewClEb3T71VgfhuYJJvnhQ)
+- [NSX Compendium by Network Inferno](/viewer/?v=IQB4GDssMGbuSqlQhHhjbR3jAWoQHpheaIeh09zYIlnnpEU)

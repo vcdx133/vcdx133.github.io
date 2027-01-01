@@ -40,4 +40,4 @@ Here is a list of common courtesies when participating in a Study Group that wil
 
 Additional resources:
 
-- [Study Group](/events/watch/?v=IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg) tips by vHipster
+- [Study Group](/viewer/?v=IQBKPCpJkPfoRqEJ7mDErLGpAb3v5KokWcEAXJ8eqAslwqg) tips by vHipster

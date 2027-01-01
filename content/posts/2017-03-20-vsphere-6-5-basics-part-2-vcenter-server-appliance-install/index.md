@@ -26,7 +26,7 @@ This is a 6 part series, describing the installation basics of vSphere 6.5:
 5. [vSphere 6.5 Basics – Part 5 – Upgrade vCSA 6.0 to vCSA 6.5](https://vcdx133.com/2017/04/17/vsphere-6-5-basics-part-5-upgrade-vcsa-6-0-to-vcsa-6-5/)
 6. [vSphere 6.5 Basics – Part 6 – Build a vCenter HA cluster](https://vcdx133.com/2017/03/21/vsphere-6-5-basics-part-6-build-a-vcenter-ha-cluster/)
 
-[This post has been constructed using the vCenter Server 6.5.0a (Build 4944578) release.](/events/watch/?v=IQA5NtUfbGCnRpgHY_Nfxn6jAQIz3hmEfT_bOJE2naHCqm0)
+[This post has been constructed using the vCenter Server 6.5.0a (Build 4944578) release.](/viewer/?v=IQA5NtUfbGCnRpgHY_Nfxn6jAQIz3hmEfT_bOJE2naHCqm0)
 
 If you have used vCSA in vSphere 6.0, the deploy process has now been broken into 2 stages (1. Install, 2. Setup) and you no longer need the VMware Client Integration Plug-in. This also includes the ability to deploy to hosts that will not be reachable from the vCenter Server Appliance (eg. vCSA in Management cluster that connects to Resource hosts) and you have the ability to correct an error via Retry in Stage 2 where the appliance is not deleted if the setup fails. You can also use the UI or Shell methods to deploy vCSA from Windows, Mac OS X and Linux Operating Systems. This post uses the Windows UI method.
 

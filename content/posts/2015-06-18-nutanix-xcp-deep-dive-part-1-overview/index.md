@@ -88,7 +88,7 @@ The **Nutanix hardware, software, binaries and licences** you will need to start
 - Register for [Nutanix Training](http://www.nutanix.com/services/education/) and get certified (free and paid options)
 - Register for the [Nutanix Next Community](https://next.nutanix.com/) to access Blogs, Activities and Forums
 - Register for the [Nutanix Community Edition](https://www.nutanix.com/products/community-edition/) and deploy it in your lab (nested or physical)
-- Contact your local [Nutanix office](/events/watch/?v=IQCuAr7K-tlJQafbSAx98xqSAfBGO6G1euRt94ijw6GDrP8) and request a PoC for your company
+- Contact your local [Nutanix office](/viewer/?v=IQCuAr7K-tlJQafbSAx98xqSAfBGO6G1euRt94ijw6GDrP8) and request a PoC for your company
 - Work with a Nutanix SE to witness and participate in the deployment process in your PoC
 - Become a Nutanix Customer
 - Join a [Nutanix Partner](https://www.nutanix.com/partners/)
@@ -98,6 +98,6 @@ The **Nutanix hardware, software, binaries and licences** you will need to start
 
 **Other Resources**
 
-- [The Nutanix Bible by Steven Poitras](/events/watch/?v=IQCMhMBH9fcxR4kzNDNka1HqAV7AVVVGjSOBPJrFqzpothA)
-- [NutanixIndex.com by Andre Leibovici](/events/watch/?v=IQApA2dZtpbbQ4ELZcmvWWwJASGhSngEipgawX6jMH6t3Ew)
+- [The Nutanix Bible by Steven Poitras](/viewer/?v=IQCMhMBH9fcxR4kzNDNka1HqAV7AVVVGjSOBPJrFqzpothA)
+- [NutanixIndex.com by Andre Leibovici](/viewer/?v=IQApA2dZtpbbQ4ELZcmvWWwJASGhSngEipgawX6jMH6t3Ew)
 - [NPX Link-O-Rama](https://vcdx133.com/2015/03/06/nutanix-platform-link-o-rama/)

@@ -35,7 +35,7 @@ featureimage: "feature.jpg"
 
 **Additional Turbonomic Resources:**
 
-- [**Turbonomic Technical Poster**](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
-- **[Turbonomic Automation Platform with VMware vSphere Reference Architecture](/events/watch/?v=IQDIyAHJWO3eQaYbrOZ6YmlSAeemGtWrjF3EZcblutVZoHI)**
+- [**Turbonomic Technical Poster**](/viewer/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I)
+- **[Turbonomic Automation Platform with VMware vSphere Reference Architecture](/viewer/?v=IQDIyAHJWO3eQaYbrOZ6YmlSAeemGtWrjF3EZcblutVZoHI)**
 
 [![](/wp-content/uploads/2017/09/turbo-6-0-ui.jpeg)](/wp-content/uploads/2017/09/turbo-6-0-ui.jpeg)

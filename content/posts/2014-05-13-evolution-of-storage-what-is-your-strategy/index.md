@@ -43,7 +43,7 @@ This post covers what is available on the market right now and what use cases yo
 
 [![Traditional Monolithic Storage Array](/wp-content/uploads/2026/12/traditional-monolithic-storage-array.png)](/wp-content/uploads/2026/12/traditional-monolithic-storage-array.png)
 
-Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](/events/watch/?v=IQD1LsS-31PsTqcFsmhSyy53AbbkLCqUhVAy190yET2e-G8), [QLogic](/events/watch/?v=IQA8whDzr6wATpvvUmbBFiQxAfoE--fDR_UiCKRLQq2Z2IM), etc.
+Vendors in this space: [EMC](http://www.emc.com), [IBM](https://www.ibm.com/), [Hitachi](http://www.hds.com/), [Brocade](/viewer/?v=IQD1LsS-31PsTqcFsmhSyy53AbbkLCqUhVAy190yET2e-G8), [QLogic](/viewer/?v=IQA8whDzr6wATpvvUmbBFiQxAfoE--fDR_UiCKRLQq2Z2IM), etc.
 
 **Server-Side Flash-Cache Acceleration**
 
@@ -51,7 +51,7 @@ If you have a substantial investment in SAN storage, then server-side flash acce
 
 [![Traditional Monolithic Storage Array with Host Flash Cache Acceleration](/wp-content/uploads/2026/12/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.png)](/wp-content/uploads/2026/12/traditional-monolithic-storage-array-with-host-flash-cache-acceleration.png)
 
-Vendors in this space: [VMware vFRC](/events/watch/?v=IQDlK8dL1JDaSbgfWjV6Z5EbAS5f7xlnQaRDEKGcv0ojkIw), [PernixData FVP](/events/watch/?v=IQDJap7GNJ0_Tb0M10YMRg52AeG8SiUsxqq4sawygHqqwbo), [EMC XtremSF/XtremCache](/events/watch/?v=IQDIR6WoKzbQTIzLEm5FPX4gAR4Z_69Bxni5GSvIKCX210A), etc.
+Vendors in this space: [VMware vFRC](/viewer/?v=IQDlK8dL1JDaSbgfWjV6Z5EbAS5f7xlnQaRDEKGcv0ojkIw), [PernixData FVP](/viewer/?v=IQDJap7GNJ0_Tb0M10YMRg52AeG8SiUsxqq4sawygHqqwbo), [EMC XtremSF/XtremCache](/viewer/?v=IQDIR6WoKzbQTIzLEm5FPX4gAR4Z_69Bxni5GSvIKCX210A), etc.
 
 NOTE: Consider Guest OS Read/Write I/O optimisation software as an alternative, eg. [Condusiv V-locity](https://www.condusiv.com/solutions/storage-solutions/storage-performance/)
 
@@ -63,7 +63,7 @@ I heard an unconfirmed rumour that VMware may be implementing NFS v4.0/4.1 in th
 
 [![Scale Out NAS](/wp-content/uploads/2026/12/scale-out-nas.png)](/wp-content/uploads/2026/12/scale-out-nas.png)
 
-Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.com/), [HP](https://www.hp.com/), [EMC](/events/watch/?v=IQDNqyQsciB9S51gTJXG8lf9AT70vkU0MgDhCbTd_EEUE9g), etc.
+Vendors in this space: [NetApp](http://www.netapp.com/), [IBM](https://www.ibm.com/), [HP](https://www.hp.com/), [EMC](/viewer/?v=IQDNqyQsciB9S51gTJXG8lf9AT70vkU0MgDhCbTd_EEUE9g), etc.
 
 **Converged Infrastructure**
 
@@ -71,7 +71,7 @@ Pre-installed, pre-cabled, pre-configured, pre-tested solutions that provide a f
 
 [![Converged Computing](/wp-content/uploads/2026/12/converged-computing.png)](/wp-content/uploads/2026/12/converged-computing.png)
 
-Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](/events/watch/?v=IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](/events/watch/?v=IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
+Vendors in this space: [NetApp FlexPod](http://www.netapp.com/us/solutions/flexpod/), [VCE vBlock](/viewer/?v=IQCZ8djWiWQeRp4F8tqbs2b3AVYgrmlQcNKOJ7-_JdofF8E), [HP ConvergedSystem](/viewer/?v=IQCd7M1sZpknTps4Q0AtxEX4AbPGNzsCSRiMw07oWnlCv6s), [Dell](https://www.dell.com/), etc.
 
 **Hyper-Converged Infrastructure**
 
@@ -83,11 +83,11 @@ Some very interesting Use Cases come to mind for Hyper-converged computing:
 
 - Management, DMZ and PCI/HIPAA compliant clusters ideally require an Air-Gap for compliance and security. We currently get by with logical separation and compensating controls, but every auditor appreciates physical separation.
 - VDI – hyper-convergence and VDI naturally go hand-in-hand, with scale-out growth. Nutanix have a program where they guarantee the design and will provide additional nodes for free if the implemented solution does not meet the design requirements.
-- SMB/Regional Office/Branch Office – traditionally, vSphere server infrastructure deployed at a regional office would be two tower servers and one small SAN node, or for the budget conscious, DAS on a single physical server. Hyper-convergence gives you redundancy at a very low price.  NOTE: alternative for this is [HP Moonshot](/events/watch/?v=IQAALlpURSbGT5uPQXaLUUv6AXw18tmZwnU6X5V5UaL1skA).
+- SMB/Regional Office/Branch Office – traditionally, vSphere server infrastructure deployed at a regional office would be two tower servers and one small SAN node, or for the budget conscious, DAS on a single physical server. Hyper-convergence gives you redundancy at a very low price.  NOTE: alternative for this is [HP Moonshot](/viewer/?v=IQAALlpURSbGT5uPQXaLUUv6AXw18tmZwnU6X5V5UaL1skA).
 
 Currently I would not use VMware vSAN for Business Critical Applications since it has only just been released as GA, I would wait until Update 1 or higher is available. However, Nutanix and SimpliVity are considered mature products and suitable for BCA.
 
-Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](/events/watch/?v=IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [VMware vSAN](/events/watch/?v=IQCvMzLuk0GKRL-p-rCLHyahAbfmv95oji66XT98x1mSQmM) (with supported hardware from the [VMware Compatibility Guide](/events/watch/?v=IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10)), Scale Computing, etc.
+Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/product-overview/), [SimpliVity OmniCube](/viewer/?v=IQBBq9lCxtj9T4HIoUBlHi8eAc2r0WwgB1z2YKPKTIHV-JY), [VMware vSAN](/viewer/?v=IQCvMzLuk0GKRL-p-rCLHyahAbfmv95oji66XT98x1mSQmM) (with supported hardware from the [VMware Compatibility Guide](/viewer/?v=IQDSarGfcGK7QJomMYPTZdUzAWmA9VaE6KCrEEzsRn8GR10)), Scale Computing, etc.
 
 **Possible Strategies:**
 
@@ -99,12 +99,12 @@ Vendors in this space: [Nutanix](http://www.nutanix.com/the-nutanix-solution/pro
 
 **Some other interesting posts on this subject:**
 
-- Steven Poitras – [The Nutanix Bible](/events/watch/?v=IQCZpTXtOdmoQIWi2I9u8GlpAU7fPuW0Qc55iiuMvWpLcD8)
+- Steven Poitras – [The Nutanix Bible](/viewer/?v=IQCZpTXtOdmoQIWi2I9u8GlpAU7fPuW0Qc55iiuMvWpLcD8)
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/06/nutanix-vdi-example-architecture-for-20k-to-200k-power-user-desktops/) Nutanix VDI Example Architecture
-- [Frank Denneman](/events/watch/?v=IQC64AU8MkwSQZH4AJjm2iFvAefmKVUBIWNROyAWVondhZ8) PernixData posts
-- [Cormac Hogan](/events/watch/?v=IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0) VMware vSAN series
+- [Frank Denneman](/viewer/?v=IQC64AU8MkwSQZH4AJjm2iFvAefmKVUBIWNROyAWVondhZ8) PernixData posts
+- [Cormac Hogan](/viewer/?v=IQB49c36_osaS7QfIOdPNRdnAV_xfpHioIe_4ZF_GlfXbN0) VMware vSAN series
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2014/05/11/the-gotcha-with-vfrc-and-vcenter-5-5/) Gotcha with vFRC and vCenter 5.5
-- [WikiBon](/events/watch/?v=IQCL0tush1h_Ta76GM4wRH88AavrLXIwAnGAa2WI9dLY2pc) VMware vSAN versus the simplicity of Hyper Convergence
+- [WikiBon](/viewer/?v=IQCL0tush1h_Ta76GM4wRH88AavrLXIwAnGAa2WI9dLY2pc) VMware vSAN versus the simplicity of Hyper Convergence
 - [Yellow-Bricks](https://www.yellow-bricks.com/2013/12/11/re-vmware-vsan-vs-the-simplicity-of-hyperconvergence/) response to some of the statements made in the WikiBon post
-- [Data Center Zombie](/events/watch/?v=IQBcqoAmulF1TI9lZQkEwVeLAZpHGQeA6_odi9rAtBYQubQ) Nutanix Platform Review
+- [Data Center Zombie](/viewer/?v=IQBcqoAmulF1TI9lZQkEwVeLAZpHGQeA6_odi9rAtBYQubQ) Nutanix Platform Review
 - DataCenterDan vSphere 5.5 Performance Best Practices – Disk Alignment

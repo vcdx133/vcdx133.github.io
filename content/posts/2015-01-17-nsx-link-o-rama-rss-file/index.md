@@ -17,6 +17,6 @@ wp_id: 3276
 showComments: false
 ---
 
-Sick of trying to filter specific **NSX content** from the flood of RSS blog aggregators?  I took the [“**Top 10/25/50/100 vBlogs RSS File”** idea from Eric Siebert at vSphere-land.com](/events/watch/?v=IQA6yXysdG8LSITJy2oZMj1qAS0i0eLpbNsSN2MDGrXjYWg) and applied it to the [NSX-Link-O-Rama](/2014/10/05/nsx-link-o-rama/).
+Sick of trying to filter specific **NSX content** from the flood of RSS blog aggregators?  I took the [“**Top 10/25/50/100 vBlogs RSS File”** idea from Eric Siebert at vSphere-land.com](/viewer/?v=IQA6yXysdG8LSITJy2oZMj1qAS0i0eLpbNsSN2MDGrXjYWg) and applied it to the [NSX-Link-O-Rama](/2014/10/05/nsx-link-o-rama/).
 
-[This XML file contains the complete list of blog sites for NSX related content.](/wp-content/uploads/2015/01/nsx_link_o_rama_rss_list-xml2.zip)  Use it with your favourite RSS reader to keep track of the world of NSX.  It will be updated regularly and reside on the [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/) page.  [Eric also describes how to import the OPML XML](/events/watch/?v=IQA6yXysdG8LSITJy2oZMj1qAS0i0eLpbNsSN2MDGrXjYWg) into [FeedDemon](http://www.feeddemon.com/).
+[This XML file contains the complete list of blog sites for NSX related content.](/wp-content/uploads/2015/01/nsx_link_o_rama_rss_list-xml2.zip)  Use it with your favourite RSS reader to keep track of the world of NSX.  It will be updated regularly and reside on the [NSX Link-O-Rama](/2014/10/05/nsx-link-o-rama/) page.  [Eric also describes how to import the OPML XML](/viewer/?v=IQA6yXysdG8LSITJy2oZMj1qAS0i0eLpbNsSN2MDGrXjYWg) into [FeedDemon](http://www.feeddemon.com/).

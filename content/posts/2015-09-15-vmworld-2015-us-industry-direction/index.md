@@ -24,7 +24,7 @@ Cloud-native applications are already here in the **“Public Cloud space”** a
 
 **What do you need to do to evolve?**  I will use my last year of efforts as an example:
 
-- Educating myself on Amazon Web Services ([AWS Certified Solutions Architect – Associate Level](/events/watch/?v=IQB8zAkcqHoAT4X77jOWX_O3Aenvv3Z7R-rRyhbnh0CfXh8))
+- Educating myself on Amazon Web Services ([AWS Certified Solutions Architect – Associate Level](/viewer/?v=IQB8zAkcqHoAT4X77jOWX_O3Aenvv3Z7R-rRyhbnh0CfXh8))
 - Learning about DevOps methodology and the tools that enable people and process to maximise the throughput of work through an organisation
 - Submitted my second VCDX (NV track) – expecting the result in early October
 - Working on my [NPX submission (Nutanix Hyper-Converged Infrastructure)](/2015/03/17/nutanix-platform-expert-vcdx-squared/) – hoping to defend in December
@@ -40,10 +40,10 @@ I do not think that you need to become an expert in each area.  But you do need
 
 **The clock is ticking, register for VMworld EU 2015, plan your travel and reserve your sessions:**
 
-- [VMworld 2015 Homepage](/events/watch/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
+- [VMworld 2015 Homepage](/viewer/?v=IQCKTGeAazaGTqm6FyIUHMBEASx1UKs7SnHs9HQNX5whsZg)
 - VMworld 2015 Registration
 - VMworld 2015 Schedule Builder
-- [VMworld 2015 Agenda](/events/watch/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
-- [VMworld 2015 Gatherings](/events/watch/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
-- [VMworld 2015 Official Bloggers](/events/watch/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
+- [VMworld 2015 Agenda](/viewer/?v=IQAHmKR9ILA-Qbz82_7-dyhlATiZ_yHkqynCTEhVVup0qMc)
+- [VMworld 2015 Gatherings](/viewer/?v=IQBTqtBF4VWET7pJrkgutlp_AUfs5a8_X_6IuIhyU5gNlRE)
+- [VMworld 2015 Official Bloggers](/viewer/?v=IQB2NI5E7scJQ7ChYC1Cn86kAQzZLtnjC3FNcEJ0_TBlLZQ)
 - VMworld 2015 Social Stream

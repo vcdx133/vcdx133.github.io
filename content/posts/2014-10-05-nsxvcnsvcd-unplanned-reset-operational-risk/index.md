@@ -36,7 +36,7 @@ This behaviour has been **around for a very long time**:
 
 - [Isn’t Ctrl-Alt-Delete on Linux \*really\* dangerous?](http://serverfault.com/questions/614051/isnt-ctrl-alt-delete-on-linux-really-dangerous)
 - [Disabling Control-Alt-Delete shutdown is not working](http://askubuntu.com/questions/190631/disabling-control-alt-delete-shutdown-is-not-working)
-- [Don’t Hit Ctrl+Alt+Del On the ESX 4 Console](/events/watch/?v=IQACMmE1BcjUR4JAhkpSny83AekHGpf3-GNWwhCFz4ZY1m8)
+- [Don’t Hit Ctrl+Alt+Del On the ESX 4 Console](/viewer/?v=IQACMmE1BcjUR4JAhkpSny83AekHGpf3-GNWwhCFz4ZY1m8)
 
 With a **solution for Linux Operating Systems to ignore the “Control-Alt-Delete”** key sequence:
 
@@ -44,7 +44,7 @@ With a **solution for Linux Operating Systems to ignore the “Control-Alt-Delet
 
 **VMware Workstation** has a “Control-Alt-Delete” **ignore setting** (**“mks.CtlAltDel.ignore”**) that is **not available in vSphere 5.x**:
 
-- [KB 1595 describing the solution for VMware Workstation](/events/watch/?v=IQDc3_dgn5bNSJU0uI0l16muAUBF9kT7-k77fq38bbeESw0)
+- [KB 1595 describing the solution for VMware Workstation](/viewer/?v=IQDc3_dgn5bNSJU0uI0l16muAUBF9kT7-k77fq38bbeESw0)
 
 As a Customer of VMware, I have opened a ticket with GSS and also contacted GSS employees who I know via Twitter to investigate.  It is too early to tell yet, but it appears that this feature has been scheduled but never implemented in vSphere 5.x.
 

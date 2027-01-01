@@ -15,8 +15,8 @@ wp_id: 7039
 showComments: false
 ---
 
-[Turbonomic](http://turbonomic.com) and [RoundTower Technologies](/events/watch/?v=IQCrzahIaJ1mS5hYA7NWwzloAY6_hcbnMRqYQDPmzVVlIeI) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
+[Turbonomic](http://turbonomic.com) and [RoundTower Technologies](/viewer/?v=IQCrzahIaJ1mS5hYA7NWwzloAY6_hcbnMRqYQDPmzVVlIeI) are collaborating on a series of **“Powered by Turbonomic”** Reference Architecture and Best Practice Guide white papers.
 
-[Eric Wright](https://twitter.com/discoposse) and [myself](https://twitter.com/vcdx133) worked together on producing the [**Turbonomic Technical Poster**](/events/watch/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I). Click on the link to download. Any feedback or questions you may have are welcomed. You will also be able to collect your hardcopy from the Turbonomic boot at industry events such as VMworld.
+[Eric Wright](https://twitter.com/discoposse) and [myself](https://twitter.com/vcdx133) worked together on producing the [**Turbonomic Technical Poster**](/viewer/?v=IQAfW3z0vQwLQJHhDkTci_zJAbSqMpbfmLqBwO8X66qVQ9I). Click on the link to download. Any feedback or questions you may have are welcomed. You will also be able to collect your hardcopy from the Turbonomic boot at industry events such as VMworld.
 
 [Previously, we also collaborated on a Turbonomic Reference Architecture for VMware vSphere.](https://vcdx133.com/2017/03/16/6650/)

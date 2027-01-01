@@ -18,7 +18,7 @@ featureimage: "feature.jpg"
 
 I recently setup an Intel NUC 9 Extreme with ESXi and found the included printed instructions a little vague. Here are some photos to show what the internals look like and where to install the RAM and NVMe M.2 devices.
 
-What I like about the [Intel NUC 9 Extreme](/events/watch/?v=IQA1mH4yRp9BSoZ-XDBueTHHAfdrsNyar6iVzHDWwmVqtCo):
+What I like about the [Intel NUC 9 Extreme](/viewer/?v=IQA1mH4yRp9BSoZ-XDBueTHHAfdrsNyar6iVzHDWwmVqtCo):
 
 - Very compact form factor with loads of options
 - Has the NUC9VXQNX option for Intel Xeon E-2286M CPU 8 core (16 H/T) @ 2.4GHz Processor
