@@ -9,6 +9,7 @@ categories:
   - "Architecture Design & Strategy"
   - "Microsoft"
   - "NPX"
+hero: "npx"
 wp_id: 9893
 showComments: false
 ---
