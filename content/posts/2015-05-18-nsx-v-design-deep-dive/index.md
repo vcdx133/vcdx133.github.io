@@ -46,7 +46,7 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 
 **A. NSX Infrastructure Components**
 
-1. **NSX-v version?** Understand the feature disparity between 6.0 and [6.1, eg. ECMP, L2VPN](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBkshHdkiFLTpoYbZO-MmpUAZReLo0Q_I_3GytkyfMzoGs).
+1. **NSX-v version?** Understand the feature disparity between 6.0 and [6.1, eg. ECMP, L2VPN](/events/watch/?v=IQBkshHdkiFLTpoYbZO-MmpUAZReLo0Q_I_3GytkyfMzoGs).
 2. **Cluster Design:** Separate or combined Compute, Management, Edge Clusters?
 3. **Management Cluster:** Dedicated or shared vCenter (with NSX Manager)?
 4. **Logical Routing Deployment:** Physical Router as Next Hop (1 Tier) or ESG as Next Hop (2 Tier)?
@@ -122,8 +122,8 @@ I have separated the design decisions into the areas specified by the VCDX-NV bl
 
 - [NSX Link-O-Rama](https://vcdx133.com/2014/10/05/nsx-link-o-rama/)
 - VMware Education will be releasing their **VMware NSX Design and Deploy** course soon
-- [VMware NSX for vSphere (NSX-V) Network Virtualization Design Guide Version 2.1](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCRw7-1zU4lTK4Uvztjmoi4AePKRAjy8IMuDQnuD5faXL8)
-- [Pluralsight course “NSX configuration and administration” & “Network Services” by Jason Nash](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBVwnggeiUGTbiJcaklTfsFAWOfulfBSM8spwaI-QrsWcQ)
-- [Reference Design: Deploying NSX with Cisco UCS and Nexus 9000 Infrastructure by VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCLw-AKKiLrSLnoulZ4MTJ9ARdyvzhMuNt0icqnu3itvPA)
-- [VMware Brocade Network Virtualization Technical Paper by VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDwCLsKlySeQ6SU2BnAJf4dAcJtr5LBG-1po2TeUztDoTU)
-- [Network Virtualization with Dell Infrastructure and VMware Reference Architecture by VMware](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQBeWF7Zy7P5S68qmv5imPzBAX0GIfBJtkeUgkYxtGMcGLg)
+- [VMware NSX for vSphere (NSX-V) Network Virtualization Design Guide Version 2.1](/events/watch/?v=IQCRw7-1zU4lTK4Uvztjmoi4AePKRAjy8IMuDQnuD5faXL8)
+- [Pluralsight course “NSX configuration and administration” & “Network Services” by Jason Nash](/events/watch/?v=IQBVwnggeiUGTbiJcaklTfsFAWOfulfBSM8spwaI-QrsWcQ)
+- [Reference Design: Deploying NSX with Cisco UCS and Nexus 9000 Infrastructure by VMware](/events/watch/?v=IQCLw-AKKiLrSLnoulZ4MTJ9ARdyvzhMuNt0icqnu3itvPA)
+- [VMware Brocade Network Virtualization Technical Paper by VMware](/events/watch/?v=IQDwCLsKlySeQ6SU2BnAJf4dAcJtr5LBG-1po2TeUztDoTU)
+- [Network Virtualization with Dell Infrastructure and VMware Reference Architecture by VMware](/events/watch/?v=IQBeWF7Zy7P5S68qmv5imPzBAX0GIfBJtkeUgkYxtGMcGLg)
