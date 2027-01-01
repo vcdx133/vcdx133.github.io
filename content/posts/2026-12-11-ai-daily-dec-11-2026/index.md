@@ -11,7 +11,7 @@ tags:
   - "AI Disclaimer"
 showComments: false
 ---
-**AI stocks (close Dec 10, 2026)**
+## AI stocks (close Dec 10, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -21,6 +21,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $649.34 | −0.28% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $249.89 | −2.97% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $139.22 | +0.90% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $347.87 | −0.33% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $96.76 | −2.61% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $116.20 | −1.92% |
 
 ## Top stories
 1. **Anthropic took Claude Duet, its proactive work agent, out of research preview and dropped the waitlist.** Duet checks connected tools like email and calendar and picks up tasks without being asked; it is now on iOS, Android, Mac and the web for Pro, Max, Ultra and Team subscribers outside the EEA, UK and Switzerland, and turns on for Team plans on December 17 unless owners change it. [Claude changelog](https://claude.com/changelog/claude-duet-out-of-research-preview)
