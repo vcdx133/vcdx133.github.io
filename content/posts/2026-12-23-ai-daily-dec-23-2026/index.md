@@ -12,7 +12,7 @@ tags:
 showComments: false
 ---
 
-**AI stocks (close Dec 22, 2026)**
+## AI stocks (close Dec 22, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -22,6 +22,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $732.04 | +1.32% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $272.83 | +1.19% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $150.35 | −0.94% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $392.16 | +0.16% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $118.06 | −2.41% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $137.85 | −7.17% |
 
 ## Top stories
 
