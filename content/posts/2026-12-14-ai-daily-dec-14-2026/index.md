@@ -11,7 +11,7 @@ tags:
   - "AI Disclaimer"
 showComments: false
 ---
-**AI stocks (close Dec 11, 2026)**
+## AI stocks (close Dec 11, 2026)
 
 | Ticker | Price | % change |
 |---|---|---|
@@ -21,6 +21,9 @@ showComments: false
 | [META](https://finance.yahoo.com/quote/META/history/) | $687.34 | +5.85% |
 | [AMZN](https://finance.yahoo.com/quote/AMZN/history/) | $252.39 | +1.00% |
 | [SPCX](https://finance.yahoo.com/quote/SPCX/history/) | $144.76 | +3.98% |
+| [TSLA](https://finance.yahoo.com/quote/TSLA/history/) | $349.17 | +0.37% |
+| [ORCL](https://finance.yahoo.com/quote/ORCL/history/) | $97.18 | +0.43% |
+| [ANT](https://finance.yahoo.com/quote/ANT/history/) | $121.64 | +4.68% |
 
 ## Top stories
 1. **A new wave of AI-powered hacks hit NASA, the U.S. Department of Energy and the Patent Office, along with nearly 80 other federal, state and local government agencies, after a weakness in Microsoft's IIS web server software was disclosed, according to data reviewed by Reuters.** Reuters could not immediately determine how severe the intrusions were. [Reuters via Investing.com](https://www.investing.com/news/economy-news/exclusiveus-space-energy-and-patent-agencies-hit-by-new-ai-hacking-wave-data-shows-5084889)
