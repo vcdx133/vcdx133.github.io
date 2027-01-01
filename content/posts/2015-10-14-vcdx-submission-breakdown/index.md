@@ -30,7 +30,7 @@ Last week I submitted my NPX document bundle to the [Nutanix Platform eXpert pro
 
 | Year | 2013 | 2014 | 2015 | 2015 | 2016 | 2018 |
 | --- | --- | --- | --- | --- | --- | --- |
-| Area | VCDX-DCV #1 | VCDX-DCV #2 | VCDX-NV | NPX | VCDX-CMA | VCDX-DTM #1 |
+| Area | VCDX-DCV #1 | VCDX-DCV #2 | VCDX-NV | NPX | VCDX-CMA | VCDX-DTM |
 | Conceptual Model (# of R,C,A) | 34 | 45 | 32 | 43 | 32 | 24 |
 | # of Logical Design Decisions | 49 | 67 | 30 | 63 | 68 | 61 |
 | # of Physical Design Decisions | 99 | 131 | 64 | 104 | 166 | 103 |
