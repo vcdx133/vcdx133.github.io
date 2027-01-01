@@ -20,9 +20,9 @@ showComments: false
 As Veeam Software have evolved, they now have the following rich eco-system of products that are worth a look:
 
 - [Veeam Backup & Replication v7](http://www.veeam.com/vm-backup-recovery-replication-software.html) (**v8 coming soon!**)
-- [Veeam Backup Management Suite for VMware and Hyper-V](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDzW1UG9Yy5TJpTRk4i_JP_AUhxMk95zOVEGgiMhiw93SM)
+- [Veeam Backup Management Suite for VMware and Hyper-V](/events/watch/?v=IQDzW1UG9Yy5TJpTRk4i_JP_AUhxMk95zOVEGgiMhiw93SM)
 - [Veeam Management Pack v7 for System Center](http://www.veeam.com/system-center-management-pack-vmware-hyperv.html)
-- [**New – Coming Soon!** Veeam Availability Suite v8](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAi7xIv8gcgQaXyUOYKeIBVAcx80TUxRPS1MBlGD5w2AqM)
+- [**New – Coming Soon!** Veeam Availability Suite v8](/events/watch/?v=IQAi7xIv8gcgQaXyUOYKeIBVAcx80TUxRPS1MBlGD5w2AqM)
 - [Veeam Backup Essentials for VMware and Hyper-V](http://www.veeam.com/smb-vmware-hyper-v-essentials.html)
 - [Veeam ONE and Veeam ONE Free Edition v7.0](http://www.veeam.com/virtualization-management-one-solution.html)
 - [Veeam versus the Competition](http://www.veeam.com/switch-to-veeam.html)
