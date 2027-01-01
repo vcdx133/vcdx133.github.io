@@ -14,6 +14,8 @@ showComments: false
 
 Nutanix published SA-0070, a High-severity "Dirty Wrap" Linux kernel flaw that hits AHV, NKP, MSP and Foundation with no fixes yet. Qatar's Al Rayyan TV moved off VMware vSphere and Huawei FusionCompute onto Nutanix in about a month.
 
+**NTNX:** closed at $50.19 on Dec 28, 2026 (−$0.09 / −0.18% on the day; +0.74% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/NTNX/history/)
+
 ### Top stories
 
 1. **New advisory: SA-0070 "Dirty Wrap" (Dec 22).** [SA-0070](https://download.nutanix.com/alerts/Security_Advisory_0070.pdf) (CVE-2026-145930, CVSS 7.8 High) is a kTLS page-cache overwrite that lets a low-privilege local process escalate to root or escape a container; it is not remotely exploitable and does not affect standard guest VM isolation. AHV, NKP, MSP 3.1.x/3.2.x and Foundation 5.11.x are impacted (Foundation 5.12.x est. end of January 2027), most other products are under investigation, and the next update is Jan 8, 2027.
