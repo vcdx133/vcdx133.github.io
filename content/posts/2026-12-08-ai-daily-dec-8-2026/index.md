@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 7, 2026):** NVDA $130.87 (−5.72%), MSFT $458.57 (+1.90%), GOOGL $287.75 (+0.83%), META $650.60 (+3.98%), AMZN $255.26 (+0.29%), SPCX $128.20 (−2.89%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 1. **OpenAI, Microsoft, Nvidia and Notion back "Interoperable Context."** In a Dec 7 letter, the companies commit to adopting and extending existing standards such as MCP, AGENTS.md, Agent Skills and Agent Plugins, and to developing new ones together where none exist, so knowledge bases, skills, plugins and instructions can move between agents. The letter says conversation histories, memories and personalization may reasonably stay private to an agent or platform. [Interoperable Context](https://interoperable-context.org/en/letter) · [The Verge](https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect)
 2. **Dario Amodei says the US shouldn't pause AI unless China joins a global pause.** In an X post late Sunday, Anthropic's CEO called the chances of China joining "very low" ("but we should try") and said a more realistic path is a global slowdown driven by democracies' security and export controls. [Reuters via Investing.com](https://www.investing.com/news/stock-market-news/anthropic-ceo-says-us-should-only-pause-ai-developmentif-china-does-too-5070329)
