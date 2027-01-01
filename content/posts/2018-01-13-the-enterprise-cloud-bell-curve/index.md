@@ -25,7 +25,7 @@ And yes, for those statistics majors out there, I am using a normal distribution
 
 ***The Enterprise Cloud Bell Curve***
 
-[![](/wp-content/uploads/2018/01/enterprise-cloud-bell-curve.jpg)](/wp-content/uploads/2018/01/enterprise-cloud-bell-curve.jpg)
+[![The Enterprise Cloud Bell Curve](/wp-content/uploads/2027/01/enterprise-cloud-bell-curve.png)](/wp-content/uploads/2027/01/enterprise-cloud-bell-curve.png)
 
 ***The 1st Percentile***
 
