@@ -18,7 +18,7 @@ I know, not another request for VMworld voting.  Thanks to Shiv Diddee, VMware 
 
 “I would like your help, to assist the MENA team, to gain votes for the 9 papers we have submitted to be presented at VMworld 2014. It will be a great honour to have regional representation, both from customers, and internally at VMworld. The voting process is now open, and I would encourage all of you to vote for our sessions – the more votes the greater the chance we have! I have collected a list of all sessions being presented from MENA below – get voting now!
 
-The voting site is as follows : </events/watch/?v=IQBhIOy2IgaiR5wMWkahKM-kASyKM7v8f7vf5J5QIr_r_94> (You would need to log in with your VMworld credentials, or create one, its very simple)
+The voting site is as follows : <https://vcdx133.com/events/watch/?v=IQBhIOy2IgaiR5wMWkahKM-kASyKM7v8f7vf5J5QIr_r_94> (You would need to log in with your VMworld credentials, or create one, its very simple)
 
 I have aggregated all the sessions from our region, so you can just search for them by session number – look for the “Display Filter Options” button, and type in the session number to directly take you to the session details. Once there, click on the THUMBS UP sign on the left of the session (it will turn green). The whole process should take just a few minutes, but your contribution will be extremely critical in getting us the votes that we need!
 
