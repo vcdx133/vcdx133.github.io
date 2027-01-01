@@ -15,6 +15,8 @@ showComments: false
 
 Broadcom's critical Kubernetes SSRF advisory VMSA-2026-0013 is still patch pending for vSphere Supervisor, Data Services Manager and TKGm, and Microsoft disclosed an unpatched SMB 3.1.1 signing flaw that matters for SMB backup targets. On the business side, HPE says VM Essentials now runs on about 1.8 million cores, while Poland's courts set up a PLN 147 million VMware licensing framework.
 
+**AVGO (Broadcom):** closed at $397.98 on Dec 29, 2026 (−$6.14 / −1.52% on the day; −0.45% over the past week). [Yahoo Finance](https://finance.yahoo.com/quote/AVGO/history/)
+
 ### Top stories
 
 #### Security
