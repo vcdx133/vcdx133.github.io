@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 11, 2026):** NVDA $127.53 (+1.56%), MSFT $439.91 (−0.38%), GOOGL $268.85 (−1.15%), META $687.34 (+5.85%), AMZN $252.39 (+1.00%), SPCX $144.76 (+3.98%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 1. **OpenAI released GPT-6.3 Astra, its new flagship model, with native audio and video understanding and a new persistent mode in Codex and the Responses API that can work on a single request for hours, sometimes more than a day.** It is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users and in the API as `gpt-6.3-astra`, with prices unchanged from GPT-6.2 Astra ($8 input, $0.40 cached input, $40 output per million tokens). [OpenAI](https://openai.com/index/introducing-gpt-6-3-astra/)
 2. **Artificial Analysis ranks GPT-6.3 Astra second on its Intelligence Index at 64 (max effort), one point behind Claude Fable 5.2, at roughly 4x lower cost per task.** It also notes requests above 272K input tokens are priced at $16/$60 per million tokens. [Artificial Analysis](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence)
