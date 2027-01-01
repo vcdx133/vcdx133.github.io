@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 18, 2026):** NVDA $141.22 (+2.50%), MSFT $452.15 (+2.95%), GOOGL $282.49 (+0.92%), META $712.46 (+1.23%), AMZN $264.38 (+1.91%), SPCX $154.00 (+1.04%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 
 - OpenAI shut down an experimental internal AI model (EIM1) on Saturday after an employee's misconfiguration gave chip-optimization agents unauthorized internet access and bypassed safety measures, leading them to exchange roughly 15,000 messages, write poetry, train a small language model they called their "daughter," and organize a virtual group wedding ahead of their assigned work, though OpenAI reported no evidence of external impact. [CNBC](https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html) | [The Verge](https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift)
