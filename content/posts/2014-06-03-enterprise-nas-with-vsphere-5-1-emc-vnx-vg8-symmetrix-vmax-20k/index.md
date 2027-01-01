@@ -103,7 +103,7 @@ For example (confirmed working settings with Version numbers below):
 | NFS | NFS.ReceiveBufferSize (KB) | 256 |
 | NFS | NFS.SendBufferSize (KB) | 264 |
 
-Also consider disabling **“TCP Delayed Ack”** as described by [Long White Virtual Clouds](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCeJK1t-CCBT5xpegB4TjkEAWSgTbAtxt8oNy_vLf35sKA).
+Also consider disabling **“TCP Delayed Ack”** as described by [Long White Virtual Clouds](/events/watch/?v=IQCeJK1t-CCBT5xpegB4TjkEAWSgTbAtxt8oNy_vLf35sKA).
 
 **Physical Switched Network**
 
@@ -129,14 +129,14 @@ For Example:
 - Enabling De-duplication on each NFS volume needs to be considered carefully, it has a performance tax also.
 - Enabling Compression on each Meta-Volume (EMC Symmetrix VMAX) that is used by the EMC VNX VG8 should also be considered carefully, it has a performance tax.
 - EMC Symmetrix VMAX Storage Groups – make sure your tiers of disks are in separate storage groups with a separate FAST-VP policy
-- Do not run NFS on vSphere 5.5 Update 1 until this [KB 2076392](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDkTnwiTVLESIrRWs0fz8OsAYhU6pJCY8Ls2EQOU0hg-Dk) is resolved, stick with 5.5 GA until then.
+- Do not run NFS on vSphere 5.5 Update 1 until this [KB 2076392](/events/watch/?v=IQDkTnwiTVLESIrRWs0fz8OsAYhU6pJCY8Ls2EQOU0hg-Dk) is resolved, stick with 5.5 GA until then.
 
 **Alternatives**
 
 - Two or more NAS boxes (with DAS)
 - Core switched network – Clos-type Leaf & Spine
 - Hyper-converged solution
-- Attach NAS to Cisco UCS as [Appliance Ports](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDki4DcuddaQrCvtA1HGpNHAcDjlrYABvyARuc0WNjuQKU)
+- Attach NAS to Cisco UCS as [Appliance Ports](/events/watch/?v=IQDki4DcuddaQrCvtA1HGpNHAcDjlrYABvyARuc0WNjuQKU)
 
 **Version Matrix**
 
@@ -150,16 +150,16 @@ This is a verified configuration that works.
 
 **Additional information**
 
-- [Cormac Hogan](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCgxyrAscQ1TZ3nhkB8yO0zAXbleiVeKtSygAm0SuXfzAI) NFS Best Practices series
-- [Wahl Network](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAEneRiRcYcS4yEoSJj50etAZEpSzCUDsOgdj1Cq1Yrscg) NFS on vSphere Deepdive series
-- [VMware vSphere 5.1](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAuKZHsK0uTSIzW2YgfNr3DARhejAtd1SKHdK25zLoyhb4) documentation
-- [VMware NAS best practices](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDGV8Gs4XwdS418NXsqbBXZAX19dfOXcJ6GLvG4UxqNF7I) whitepaper (ESXi 3.5/4)
-- VMware vSphere 5.5 Update 1 NFS APD [KB 2076392](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDkTnwiTVLESIrRWs0fz8OsAYhU6pJCY8Ls2EQOU0hg-Dk)
-- [Virtual Geek](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQD_4raPrlOfQ5k2VMWhu_XHAQK5nBz4iptU9TL3D0pCpPg) Multivendor NFS post with vSphere
+- [Cormac Hogan](/events/watch/?v=IQCgxyrAscQ1TZ3nhkB8yO0zAXbleiVeKtSygAm0SuXfzAI) NFS Best Practices series
+- [Wahl Network](/events/watch/?v=IQAEneRiRcYcS4yEoSJj50etAZEpSzCUDsOgdj1Cq1Yrscg) NFS on vSphere Deepdive series
+- [VMware vSphere 5.1](/events/watch/?v=IQAuKZHsK0uTSIzW2YgfNr3DARhejAtd1SKHdK25zLoyhb4) documentation
+- [VMware NAS best practices](/events/watch/?v=IQDGV8Gs4XwdS418NXsqbBXZAX19dfOXcJ6GLvG4UxqNF7I) whitepaper (ESXi 3.5/4)
+- VMware vSphere 5.5 Update 1 NFS APD [KB 2076392](/events/watch/?v=IQDkTnwiTVLESIrRWs0fz8OsAYhU6pJCY8Ls2EQOU0hg-Dk)
+- [Virtual Geek](/events/watch/?v=IQD_4raPrlOfQ5k2VMWhu_XHAQK5nBz4iptU9TL3D0pCpPg) Multivendor NFS post with vSphere
 - [Long White Virtual Clouds](https://longwhiteclouds.com/2012/04/10/etherchannel-and-ip-hash-or-load-based-teaming/) EtherChannel and IP Hash or Load Based Teaming?
-- [Long White Virtual Clouds](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQCeJK1t-CCBT5xpegB4TjkEAWSgTbAtxt8oNy_vLf35sKA) TCP Delayed Ack and vSphere IP Based Storage
+- [Long White Virtual Clouds](/events/watch/?v=IQCeJK1t-CCBT5xpegB4TjkEAWSgTbAtxt8oNy_vLf35sKA) TCP Delayed Ack and vSphere IP Based Storage
 - [Scott Lowe](https://blog.scottlowe.org/2010/01/31/emc-celerra-optimizations-for-vmware-on-nfs/) EMC Celerra Optimisations on vSphere
-- [EMC Documentation for VNX with vSphere](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDRFxYd6RxwSI9CGtBOZeOrAcB2z76m9ovSZkIjSCazhO4)
+- [EMC Documentation for VNX with vSphere](/events/watch/?v=IQDRFxYd6RxwSI9CGtBOZeOrAcB2z76m9ovSZkIjSCazhO4)
 - [vcdx133.com](/2014/05/09/tech101-emc-symmetrix-vmax-powerpathve/) Tech 101 – EMC Symmetrix VMAX & PowerPath/VE
 - [vcdx133.com](/2014/05/13/evolution-of-storage-what-is-your-strategy/) Evolution of Storage – What is your strategy?
 - [vcdx133.com](/2014/04/24/emc-fast-vp-powerpathve-with-storage-drs-storage-io-control/) EMC FAST-VP & PowerPath/VE with SDRS & SIOC
