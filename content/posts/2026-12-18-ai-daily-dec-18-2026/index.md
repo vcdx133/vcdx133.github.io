@@ -12,6 +12,8 @@ tags:
 showComments: false
 ---
 
+**AI stocks (close Dec 17, 2026):** NVDA $137.77 (+11.75%), MSFT $439.20 (+4.00%), GOOGL $279.92 (+5.23%), META $703.80 (+3.82%), AMZN $259.43 (+3.65%), SPCX $152.41 (+3.53%) [Yahoo Finance](https://finance.yahoo.com/quote/NVDA/history/) · [MSFT](https://finance.yahoo.com/quote/MSFT/history/) · [GOOGL](https://finance.yahoo.com/quote/GOOGL/history/) · [META](https://finance.yahoo.com/quote/META/history/) · [AMZN](https://finance.yahoo.com/quote/AMZN/history/) · [SPCX](https://finance.yahoo.com/quote/SPCX/history/)
+
 ## Top stories
 
 - Mistral previewed open-weight Mistral 5 Nano (95B total parameters, 7B active, runnable on a single Nvidia Hopper GPU) and Mistral 5 Flash (422B total, 24B active, scoring 40.4 on the Artificial Analysis Intelligence Index), developed with Nvidia and the Nemotron Coalition. [Mistral](https://mistral.ai/news/mistral-5/)
