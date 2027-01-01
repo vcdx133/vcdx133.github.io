@@ -93,7 +93,7 @@ So you are creating loads of interesting content but only getting 5 views a day?
 - Tweeting your blog posts links with an appropriate hash-tag that will pique the interest of your target audience.  Interested people will click the link and you will start to grow your following.
 - Similar to Twitter, you can also post your blog links to LinkedIn.  If you already have a large number of professional connections within your “industry”, then you already have a target audience to leverage.
 - Pinging creates a “Ping-back” which provides a link to your blog for readers of the popular site you referenced.
-- Contact “blogging aggregators” to see if they will list your blog and stream your RSS feed to their website and Twitter account.  For example, [VMware Planet V12n](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQAHuXncrI_2QY-LSsU7IZwmAWB13WLfA_B4Akd9kRkMd8s) does an excellent job of this for technology blogging.
+- Contact “blogging aggregators” to see if they will list your blog and stream your RSS feed to their website and Twitter account.  For example, [VMware Planet V12n](/events/watch/?v=IQAHuXncrI_2QY-LSsU7IZwmAWB13WLfA_B4Akd9kRkMd8s) does an excellent job of this for technology blogging.
 - Watch-out for “Blogger” passes to industry events in your area of expertise.  By attending events and blogging about them, you will increase your readership.
 - Present at local forums and industry events.
 - Nominate yourself as a guest for industry podcasts.
@@ -117,4 +117,4 @@ Whatever your blog interest is, try to write about what is popular and in demand
 
 After two years your readership is reaching 2,000 views per day, then you can approach “advertisers” to list banner advertising on your blog site.  This allows you to generate income from your efforts.  Example: [BuySellAds.com](https://BuySellAds.com)
 
-Thanks to [Craig Kilborn](https://twitter.com/craig_kilborn) at [VMFocus.com](https://1drv.ms/b/c/453dcf4b2d7a3d20/IQDB_cX3goUsR5ZDcMvT_wRwAVLhd7w6QDR7L1LotDwe5gM) for a lot of these tips.
+Thanks to [Craig Kilborn](https://twitter.com/craig_kilborn) at [VMFocus.com](/events/watch/?v=IQDB_cX3goUsR5ZDcMvT_wRwAVLhd7w6QDR7L1LotDwe5gM) for a lot of these tips.
